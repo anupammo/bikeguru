@@ -1,0 +1,421 @@
+{
+  "slug": "honda-dio-110",
+  "brand": "honda-bikes",
+  "name": "Honda Dio 110",
+  "short": "Dio 110",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "scooter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Honda Motorcycle and Scooter India: Dio 110",
+      "url": "https://www.honda2wheelersindia.com/scooter/dio-110",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Honda Motorcycle and Scooter India: Dio 125 X-Edition",
+      "url": "https://www.honda2wheelersindia.com/scooter/dio125-x-edition",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Honda Dio",
+      "url": "https://www.zigwheels.com/honda-bikes/dio/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Honda Dio specifications",
+      "url": "https://www.zigwheels.com/honda-bikes/dio/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Honda Dio",
+      "url": "https://www.autocarindia.com/bikes/honda-bikes/dio",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "STD",
+      "price": 71360,
+      "source": "s1",
+      "note": {
+        "en": "Halogen headlamp, analogue meter, steel wheels",
+        "hi": "हैलोजन हेडलैंप, एनालॉग मीटर, स्टील के पहिए",
+        "bn": "হ্যালোজেন হেডল্যাম্প, অ্যানালগ মিটার, স্টিলের চাকা"
+      }
+    },
+    {
+      "name": "DLX",
+      "price": 83920,
+      "source": "s1",
+      "note": {
+        "en": "LED headlamp, TFT meter, USB-C port, alloy wheels",
+        "hi": "LED हेडलैंप, TFT मीटर, USB-C पोर्ट, अलॉय व्हील",
+        "bn": "LED হেডল্যাম্প, TFT মিটার, USB-C পোর্ট, অ্যালয় হুইল"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are the Delhi ex-showroom figures in the price box on Honda's Dio 110 page on 2 January 2027. ZigWheels and Autocar India show slightly lower prices for both versions, all within 2 percent. The Dio 125 is a separate scooter and is not covered here.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 2 जनवरी 2027 को Honda के Dio 110 पेज के प्राइस बॉक्स में दी गई थीं। ZigWheels और Autocar India पर दोनों वेरिएंट की कीमतें थोड़ी कम हैं, फ़र्क 2 प्रतिशत के अंदर है। Dio 125 अलग स्कूटर है और इस पेज में शामिल नहीं है।",
+    "bn": "দামগুলো 2 জানুয়ারি 2027-এ Honda-র Dio 110 পেজের দামের বক্সে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels ও Autocar India-তে দুটো ভ্যারিয়েন্টের দামই একটু কম, তফাত 2 শতাংশের মধ্যে। Dio 125 আলাদা স্কুটার, এই পেজে সেটা নেই।"
+  },
+  "headline": {
+    "cc": 109.51,
+    "power_ps": 8.0,
+    "torque_nm": 9.03,
+    "kerb_kg": 106,
+    "seat_mm": 765,
+    "tank_l": 5.3,
+    "mileage_kmpl": 50,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "50 km/l, ARAI figure as listed by ZigWheels; Autocar India gives the same one. Honda's page gives no mileage figure.",
+      "hi": "50 km/l, ZigWheels पर दिया गया ARAI का आँकड़ा; Autocar India पर भी यही है। Honda के पेज पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "50 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ; Autocar India-তেও একই। Honda-র পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "109.51 cc, 4-stroke petrol engine with PGM-FI fuel injection",
+        "hi": "109.51 cc, PGM-FI फ़्यूल इंजेक्शन वाला 4-स्ट्रोक पेट्रोल इंजन",
+        "bn": "109.51 cc, 4-স্ট্রোক পেট্রোল ইঞ্জিন, সঙ্গে PGM-FI ফুয়েল ইনজেকশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "109.51 cc",
+        "hi": "109.51 cc",
+        "bn": "109.51 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "5.85 kW (about 8 PS) at 8,000 rpm",
+        "hi": "5.85 kW (करीब 8 PS), 8,000 rpm पर",
+        "bn": "8,000 rpm-এ 5.85 kW (প্রায় 8 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "9.03 Nm at 5,500 rpm",
+        "hi": "9.03 Nm, 5,500 rpm पर",
+        "bn": "5,500 rpm-এ 9.03 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "CVT automatic",
+        "hi": "CVT ऑटोमैटिक",
+        "bn": "CVT অটোমেটিক"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "5.3 litres",
+        "hi": "5.3 लीटर",
+        "bn": "5.3 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "83 km/h (claimed, as listed by ZigWheels)",
+        "hi": "83 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "83 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "106 kg (STD and DLX)",
+        "hi": "106 kg (STD और DLX)",
+        "bn": "106 kg (STD ও DLX)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "765 mm",
+        "hi": "765 mm",
+        "bn": "765 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "160 mm",
+        "hi": "160 mm",
+        "bn": "160 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,260 mm",
+        "hi": "1,260 mm",
+        "bn": "1,260 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,808 mm long, 677 mm wide, 1,151 mm high",
+        "hi": "1,808 mm लंबा, 677 mm चौड़ा, 1,151 mm ऊँचा",
+        "bn": "লম্বায় 1,808 mm, চওড়ায় 677 mm, উচ্চতায় 1,151 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "130 mm drum on both versions",
+        "hi": "दोनों वेरिएंट में 130 mm ड्रम",
+        "bn": "দুটো ভ্যারিয়েন্টেই 130 mm ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS on the STD or DLX; combined braking",
+        "hi": "STD और DLX दोनों में ABS नहीं; कंबाइंड ब्रेकिंग",
+        "bn": "STD ও DLX কোনওটাতেই ABS নেই; কম্বাইন্ড ব্রেকিং"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic",
+        "hi": "टेलिस्कोपिक",
+        "bn": "টেলিস্কোপিক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Unit swing",
+        "hi": "यूनिट स्विंग",
+        "bn": "ইউনিট সুইং"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12, tubeless",
+        "hi": "90/90-12, ट्यूबलेस",
+        "bn": "90/90-12, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "90/100-10, tubeless",
+        "hi": "90/100-10, ट्यूबलेस",
+        "bn": "90/100-10, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "On both versions: idling stop system, silent start, self and kick start, external fuel filler, side stand engine cut-off, passing switch. Headlamp: LED on the DLX, halogen on the STD. Meter: TFT on the DLX, analogue on the STD. Charging: USB-C port on the DLX, optional socket on the STD. Under-seat storage: 18 litres (ZigWheels figure)",
+        "hi": "दोनों वेरिएंट में: आइडलिंग स्टॉप सिस्टम, साइलेंट स्टार्ट, सेल्फ़ और किक स्टार्ट, बाहर से पेट्रोल भरने की सुविधा, साइड स्टैंड इंजन कट-ऑफ़, पासिंग स्विच। हेडलैंप: DLX में LED, STD में हैलोजन। मीटर: DLX में TFT, STD में एनालॉग। चार्जिंग: DLX में USB-C पोर्ट, STD में सॉकेट अलग से लेना पड़ता है। सीट के नीचे जगह: 18 लीटर (ZigWheels का आँकड़ा)",
+        "bn": "দুটো ভ্যারিয়েন্টেই: আইডলিং স্টপ সিস্টেম, সাইলেন্ট স্টার্ট, সেলফ ও কিক স্টার্ট, বাইরে থেকে তেল ভরার ব্যবস্থা, সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ, পাসিং সুইচ। হেডল্যাম্প: DLX-এ LED, STD-তে হ্যালোজেন। মিটার: DLX-এ TFT, STD-তে অ্যানালগ। চার্জিং: DLX-এ USB-C পোর্ট, STD-তে সকেট আলাদা করে নিতে হয়। সিটের নিচে জায়গা: 18 লিটার (ZigWheels-এর তথ্য)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 36,000 km, with up to 7 more years at extra cost",
+        "hi": "3 साल या 36,000 km, अलग से पैसे देकर 7 साल तक और बढ़ा सकते हैं",
+        "bn": "3 বছর বা 36,000 km, বাড়তি খরচে আরও 7 বছর পর্যন্ত"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Imperial Red Metallic",
+      "Mat Axis Gray Metallic",
+      "Mat Marvel Blue",
+      "Pearl Igneous Black",
+      "Pearl Igneous Black + Pearl Deep Ground Gray"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Honda Dio 110 is a 109.51 cc automatic scooter with sharper styling than Honda's Activa 110. It comes as the STD and the DLX, both with the same engine and drum brakes. It suits students and office riders who want a simple scooter for short city trips.",
+    "hi": "Honda Dio 110, 109.51 cc का ऑटोमैटिक स्कूटर है, जिसकी स्टाइलिंग Honda Activa 110 से ज़्यादा स्पोर्टी है। यह STD और DLX दो वेरिएंट में आता है, और दोनों में इंजन व ड्रम ब्रेक एक जैसे हैं। यह उन छात्रों और ऑफ़िस जाने वालों के लिए ठीक है जिन्हें शहर में थोड़ी दूरी के लिए सीधा-सादा स्कूटर चाहिए।",
+    "bn": "Honda Dio 110 একটা 109.51 cc অটোমেটিক স্কুটার, চেহারা Honda Activa 110-এর চেয়ে বেশি স্পোর্টি। STD আর DLX, দুটো ভ্যারিয়েন্টে পাওয়া যায়, দুটোতেই একই ইঞ্জিন আর ড্রাম ব্রেক। যেসব ছাত্রছাত্রী বা অফিসযাত্রী শহরে অল্প দূরত্বের জন্য সাদামাটা স্কুটার চান, তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Students who want a sporty-looking scooter in the 110 class",
+      "New riders who do not want to deal with gears",
+      "Buyers who plan to keep one scooter for many years under warranty"
+    ],
+    "hi": [
+      "छात्र, जिन्हें 110 क्लास में स्पोर्टी दिखने वाला स्कूटर चाहिए",
+      "नए राइडर, जो गियर के झंझट में नहीं पड़ना चाहते",
+      "जो एक ही स्कूटर कई साल तक वारंटी में रखना चाहते हैं"
+    ],
+    "bn": [
+      "ছাত্রছাত্রী, যাঁরা 110 ক্লাসে স্পোর্টি চেহারার স্কুটার চান",
+      "নতুন রাইডার, যাঁরা গিয়ারের ঝামেলায় যেতে চান না",
+      "যাঁরা একটাই স্কুটার অনেক বছর ওয়ারেন্টিতে রাখতে চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "The fuel filler is outside, so the seat stays shut at the pump",
+      "Idling stop system switches the engine off when you halt",
+      "Self start and kick start on both versions",
+      "3-year standard warranty that can be extended to 10 years"
+    ],
+    "hi": [
+      "पेट्रोल भरने का ढक्कन बाहर है, इसलिए पंप पर सीट नहीं खोलनी पड़ती",
+      "रुकने पर आइडलिंग स्टॉप सिस्टम इंजन बंद कर देता है",
+      "दोनों वेरिएंट में सेल्फ़ और किक स्टार्ट",
+      "3 साल की स्टैंडर्ड वारंटी, जिसे 10 साल तक बढ़ाया जा सकता है"
+    ],
+    "bn": [
+      "তেল ভরার মুখ বাইরে, তাই পাম্পে সিট খুলতে হয় না",
+      "থামলে আইডলিং স্টপ সিস্টেম ইঞ্জিন বন্ধ করে দেয়",
+      "দুটো ভ্যারিয়েন্টেই সেলফ ও কিক স্টার্ট",
+      "3 বছরের স্ট্যান্ডার্ড ওয়ারেন্টি, যা 10 বছর পর্যন্ত বাড়ানো যায়"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Drum brakes at both ends, with no disc option and no ABS",
+      "18 litres under the seat, against 33 litres in the TVS Jupiter",
+      "The STD has a halogen headlamp, and its charging socket is optional"
+    ],
+    "hi": [
+      "आगे-पीछे दोनों तरफ़ ड्रम ब्रेक; डिस्क का विकल्प नहीं और ABS भी नहीं",
+      "सीट के नीचे 18 लीटर जगह है, जबकि TVS Jupiter में 33 लीटर मिलती है",
+      "STD में हैलोजन हेडलैंप है, और चार्जिंग सॉकेट अलग से लेना पड़ता है"
+    ],
+    "bn": [
+      "সামনে-পিছনে ড্রাম ব্রেক; ডিস্কের অপশন নেই, ABS-ও নেই",
+      "সিটের নিচে 18 লিটার জায়গা, TVS Jupiter-এ সেটা 33 লিটার",
+      "STD-তে হ্যালোজেন হেডল্যাম্প, আর চার্জিং সকেট আলাদা করে নিতে হয়"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Dio 110 STD and DLX?",
+        "hi": "Dio 110 के STD और DLX में क्या फ़र्क है?",
+        "bn": "Dio 110-এর STD আর DLX-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine, brakes and weight are the same. The DLX adds an LED headlamp, a TFT meter, a USB-C port and alloy wheels. The STD has a halogen headlamp, an analogue meter and steel wheels.",
+        "hi": "इंजन, ब्रेक और वज़न एक जैसे हैं। DLX में LED हेडलैंप, TFT मीटर, USB-C पोर्ट और अलॉय व्हील मिलते हैं। STD में हैलोजन हेडलैंप, एनालॉग मीटर और स्टील के पहिए हैं।",
+        "bn": "ইঞ্জিন, ব্রেক আর ওজন একই। DLX-এ বাড়তি পাওয়া যায় LED হেডল্যাম্প, TFT মিটার, USB-C পোর্ট আর অ্যালয় হুইল। STD-তে হ্যালোজেন হেডল্যাম্প, অ্যানালগ মিটার আর স্টিলের চাকা।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Dio 110 DLX have a front disc brake?",
+        "hi": "क्या Dio 110 DLX में आगे डिस्क ब्रेक है?",
+        "bn": "Dio 110 DLX-এ কি সামনে ডিস্ক ব্রেক আছে?"
+      },
+      "a": {
+        "en": "No. Honda lists a 130 mm drum at the front and the rear for both the STD and the DLX. An answer on ZigWheels says the DLX has a front disc, but Honda's own table and the rest of that page do not agree with it.",
+        "hi": "नहीं। Honda ने STD और DLX दोनों के लिए आगे और पीछे 130 mm का ड्रम लिखा है। ZigWheels के एक जवाब में DLX में आगे डिस्क बताई गई है, लेकिन Honda की अपनी टेबल और उसी पेज का बाकी हिस्सा इससे मेल नहीं खाता।",
+        "bn": "না। STD আর DLX দুটোর জন্যই Honda সামনে ও পিছনে 130 mm ড্রাম লিখেছে। ZigWheels-এর একটা উত্তরে DLX-এ সামনে ডিস্কের কথা আছে, কিন্তু Honda-র নিজের টেবিল আর ওই পেজেরই বাকি অংশের সঙ্গে তা মেলে না।"
+      }
+    },
+    {
+      "q": {
+        "en": "How is the Dio 110 different from the Activa 110?",
+        "hi": "Dio 110 और Activa 110 में क्या फ़र्क है?",
+        "bn": "Dio 110 আর Activa 110-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Both have a 109.51 cc engine, drum brakes and a 5.3 litre tank. The Dio 110 has sportier styling and is 25 mm shorter. Honda sells the Activa 110 in more versions, including one with a smart key.",
+        "hi": "दोनों में 109.51 cc का इंजन, ड्रम ब्रेक और 5.3 लीटर की टंकी है। Dio 110 की स्टाइलिंग ज़्यादा स्पोर्टी है और लंबाई 25 mm कम है। Activa 110 ज़्यादा वेरिएंट में आता है, जिनमें एक स्मार्ट चाबी वाला भी है।",
+        "bn": "দুটোতেই 109.51 cc ইঞ্জিন, ড্রাম ব্রেক আর 5.3 লিটারের ট্যাঙ্ক। Dio 110-এর চেহারা বেশি স্পোর্টি, লম্বায় 25 mm কম। Activa 110 বেশি ভ্যারিয়েন্টে পাওয়া যায়, তার একটায় স্মার্ট চাবিও আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Dio 110 the same as the Dio 125?",
+        "hi": "क्या Dio 110 और Dio 125 एक ही स्कूटर हैं?",
+        "bn": "Dio 110 আর Dio 125 কি একই স্কুটার?"
+      },
+      "a": {
+        "en": "No. The Dio 125 is a separate model with a 123.92 cc engine and its own price list. This page covers only the 109.51 cc Dio 110, which ZigWheels and Autocar India simply call the Dio.",
+        "hi": "नहीं। Dio 125 अलग मॉडल है, जिसमें 123.92 cc का इंजन है और कीमतें भी अलग हैं। यह पेज सिर्फ़ 109.51 cc वाले Dio 110 के बारे में है, जिसे ZigWheels और Autocar India सिर्फ़ Dio लिखते हैं।",
+        "bn": "না। Dio 125 আলাদা মডেল, ইঞ্জিন 123.92 cc, দামের তালিকাও আলাদা। এই পেজটা শুধু 109.51 cc Dio 110 নিয়ে, ZigWheels আর Autocar India যাকে শুধু Dio লেখে।"
+      }
+    }
+  ],
+  "rivals": [
+    "honda-activa-110",
+    "tvs-jupiter",
+    "hero-xoom-110"
+  ],
+  "owner_note": "New page. Delhi prices read in a browser from Honda's own price box: DLX 83,920 by default, STD 71,360 after choosing DIO STD; the lowest agrees with the brand row. ZigWheels (January 2027): 71,085 and 83,512. Autocar India: about 70,310 and 82,360 (rounded on the page). All under 2 percent apart, so no second figure. Honda calls the lower version Standard in its tables and DIO STD in the price box; STD is used. Honda's own table on the page prints N/A for both prices. Honda's table: 5.85 kW; ZigWheels 7.95 PS; the ZigWheels expert text says 7.85 PS. Mileage: 50 as ARAI on ZigWheels and in Autocar India's FAQ; user figures not used. Front disc on the DLX in a ZigWheels answer is wrong against Honda's 130 mm drum. Phone connectivity on the DLX is unclear: the ZigWheels expert text says none, Autocar India's table ticks it, and Honda's Dio 110 page does not list it, so the page leaves it out. Steel wheels on the STD are from Autocar India and ZigWheels; the 18 litre storage is from the ZigWheels expert section only. Idling stop on both versions is stated by Autocar India. Honda lists the same five colours for both versions. PS converted from kW. The Dio 125 engine size in the FAQ is from Honda's Dio 125 X-Edition page. Autocar India calls the STD meter a negative LCD; Honda and ZigWheels say analogue, and Honda is followed."
+}

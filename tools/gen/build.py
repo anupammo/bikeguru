@@ -34,7 +34,7 @@ EVA = [b for b in BR if b not in EVB and any(r['fuel'] == 'electric' for r in BR
 UP = json.loads((ROOT / 'data/upcoming.json').read_text(encoding='utf-8'))
 BY_NAME = {d['name'].lower(): b for b, d in BRANDS.items()}
 
-def bn_gen(x): return re.sub(r'\b(Honda|Hero|Ola|Yamaha|Suzuki|Jawa|Yezdi|Rizta|BMW|S1 Pro|Vida|Vespa|Aprilia|Ducati|Kawasaki|Benelli|Husqvarna|Keeway|Simple Energy|BSA|VX2|N160)-এর', r'\1-র', x)   # Bengali: -র after a vowel sound
+def bn_gen(x): return re.sub(r'\b(Honda|Hero|Ola|Yamaha|Suzuki|Jawa|Yezdi|Rizta|BMW|S1 Pro|Vida|Vespa|Aprilia|Ducati|Kawasaki|Benelli|Husqvarna|Keeway|Simple Energy|BSA|VX2|N160|India|OBD2B)-এর', r'\1-র', re.sub(r'\bIndia-এ(?!র)', 'India-তে', x))   # Bengali: -র after a vowel sound
 class L:
     """Text in one language. Missing translations stop the build unless --draft is given."""
     def __init__(s, lang): s.l, s.i = lang, LANGS.index(lang)

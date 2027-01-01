@@ -9,6 +9,7 @@ English, Hindi and Bengali are generated from them. Run `python3 tools/gen/valid
   not be read on an official page, set the variant's `price` to `null` and explain in `price_note`.
   Trade press may be used only with `"official": false`, and the page then says so.
 - Mileage and EV range are **claimed** figures with a source, or `null`. Never guess.
+- If sources disagree on the mileage of the current version, set `headline.mileage_kmpl` to `null` and give every figure in `mileage.text`, the lower one first: the mileage list reads the first number.
 - A spec that cannot be sourced is left out. No superlatives, no first-person test claims, no ratings,
   no road-test results, no text copied from any site: write original sentences.
 - **Never write a rupee amount in prose** (summary, pros, cons, faqs, intro). The generator prints
@@ -22,7 +23,7 @@ English, Hindi and Bengali are generated from them. Run `python3 tools/gen/valid
   "slug": "yamaha-r-15", "brand": "yamaha-bikes", "name": "Yamaha R15 V4", "short": "R15 V4",
   "status": "on-sale",              // or "discontinued"
   "fuel": "petrol",                 // or "electric"
-  "segment": "sports",              // commuter sports naked cruiser roadster scooter
+  "segment": "sports",              // commuter sports naked cruiser roadster adventure scooter
   "checked": "2027-01-01",
   "sources": [{"id": "s1", "title": "Yamaha India: R15 V4", "url": "https://...", "official": true, "seen": "2027-01-01"}],
   "city": "Delhi",                  // city the prices apply to, exactly as the source states
@@ -40,7 +41,7 @@ English, Hindi and Bengali are generated from them. Run `python3 tools/gen/valid
   "pros": {"en": ["..."]},          // 3-4, each follows from a sourced spec
   "cons": {"en": ["..."]},          // 2-3, honest, each follows from a sourced spec
   "faqs": [{"q": {"en": "..."}, "a": {"en": "..."}}],   // 3-4. Price, mileage and EMI questions are added by the generator
-  "rivals": ["yamaha-mt-15"],       // 2-4 slugs that exist in data/models
+  "rivals": ["yamaha-mt-15"],       // 2-4 slugs that exist in data/models; one with its own comparison page first, discontinued models last
   "owner_note": "What changed from the old page (plain English, not published)."
 }
 ```

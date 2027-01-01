@@ -1,0 +1,395 @@
+{
+  "slug": "honda-unicorn",
+  "brand": "honda-bikes",
+  "name": "Honda Unicorn",
+  "short": "Unicorn",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "commuter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Honda Motorcycle and Scooter India: Unicorn",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/unicorn",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Honda Unicorn",
+      "url": "https://www.zigwheels.com/honda-bikes/unicorn/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Honda Unicorn",
+      "url": "https://www.autocarindia.com/bikes/honda-bikes/unicorn",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Standard",
+      "price": 117340,
+      "source": "s1",
+      "note": {
+        "en": "The only version: front disc with single-channel ABS, rear drum",
+        "hi": "यही एक वेरिएंट है: आगे डिस्क और सिंगल-चैनल ABS, पीछे ड्रम",
+        "bn": "এই একটাই ভ্যারিয়েন্ট: সামনে ডিস্ক আর সিঙ্গল-চ্যানেল ABS, পিছনে ড্রাম"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "The price is the Delhi ex-showroom figure on Honda's own page on 2 January 2027. ZigWheels and Autocar India show slightly lower prices.",
+    "hi": "यह दिल्ली की एक्स-शोरूम कीमत है, जो 2 जनवरी 2027 को Honda के अपने पेज पर दी गई थी। ZigWheels और Autocar India पर कीमत थोड़ी कम है।",
+    "bn": "এটা 2 জানুয়ারি 2027-এ Honda-র নিজের পেজে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels আর Autocar India-তে দাম একটু কম।"
+  },
+  "headline": {
+    "cc": 162.71,
+    "power_ps": 13.2,
+    "torque_nm": null,
+    "kerb_kg": 139,
+    "seat_mm": 798,
+    "tank_l": 13,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "50 km/l, ARAI figure as listed by ZigWheels. Autocar India lists 60 km/l as the ARAI figure. Honda's page gives no mileage figure.",
+      "hi": "50 km/l, ZigWheels पर दिया गया ARAI का आँकड़ा। Autocar India पर ARAI का आँकड़ा 60 km/l दिया है। Honda के पेज पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "50 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ। Autocar India-তে ARAI মাইলেজ লেখা 60 km/l। Honda-র পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "162.71 cc, 4-stroke petrol engine with PGM-FI fuel injection",
+        "hi": "162.71 cc, PGM-FI फ़्यूल इंजेक्शन वाला 4-स्ट्रोक पेट्रोल इंजन",
+        "bn": "162.71 cc, 4-স্ট্রোক পেট্রোল ইঞ্জিন, সঙ্গে PGM-FI ফুয়েল ইনজেকশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "162.71 cc",
+        "hi": "162.71 cc",
+        "bn": "162.71 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "9.7 kW (about 13.2 PS) at 7,500 rpm",
+        "hi": "9.7 kW (करीब 13.2 PS), 7,500 rpm पर",
+        "bn": "7,500 rpm-এ 9.7 kW (প্রায় 13.2 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "14.8 Nm according to Honda and ZigWheels; 14.58 Nm on Autocar India, both at 5,250 rpm",
+        "hi": "Honda और ZigWheels के मुताबिक 14.8 Nm; Autocar India पर 14.58 Nm, दोनों 5,250 rpm पर",
+        "bn": "Honda ও ZigWheels-এর হিসেবে 14.8 Nm; Autocar India-তে 14.58 Nm, দুটোই 5,250 rpm-এ"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed",
+        "hi": "5-स्पीड",
+        "bn": "5-স্পিড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "13 litres",
+        "hi": "13 लीटर",
+        "bn": "13 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "106 km/h (claimed, as listed by ZigWheels)",
+        "hi": "106 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "106 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "139 kg",
+        "hi": "139 kg",
+        "bn": "139 kg"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "798 mm",
+        "hi": "798 mm",
+        "bn": "798 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "187 mm",
+        "hi": "187 mm",
+        "bn": "187 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,335 mm",
+        "hi": "1,335 mm",
+        "bn": "1,335 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,081 mm long, 756 mm wide, 1,103 mm high",
+        "hi": "2,081 mm लंबी, 756 mm चौड़ी, 1,103 mm ऊँची",
+        "bn": "লম্বায় 2,081 mm, চওড়ায় 756 mm, উচ্চতায় 1,103 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "240 mm disc",
+        "hi": "240 mm डिस्क",
+        "bn": "240 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Single-channel",
+        "hi": "सिंगल-चैनल",
+        "bn": "সিঙ্গল-চ্যানেল"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic",
+        "hi": "टेलिस्कोपिक",
+        "bn": "টেলিস্কোপিক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Monoshock",
+        "hi": "मोनोशॉक",
+        "bn": "মনোশক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "80/100-18, tubeless",
+        "hi": "80/100-18, ट्यूबलेस",
+        "bn": "80/100-18, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "100/90-18, tubeless",
+        "hi": "100/90-18, ट्यूबलेस",
+        "bn": "100/90-18, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "LED headlamp, digital LCD meter, 15 W USB-C port, side stand engine cut-off, self and kick start; gear position indicator and service reminder as listed by Autocar India",
+        "hi": "LED हेडलैंप, डिजिटल LCD मीटर, 15 W का USB-C पोर्ट, साइड स्टैंड इंजन कट-ऑफ़, सेल्फ़ और किक स्टार्ट; Autocar India के मुताबिक गियर पोज़िशन इंडिकेटर और सर्विस रिमाइंडर भी",
+        "bn": "LED হেডল্যাম্প, ডিজিটাল LCD মিটার, 15 W USB-C পোর্ট, সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ, সেলফ ও কিক স্টার্ট; Autocar India-র তথ্য অনুযায়ী গিয়ার পজিশন ইন্ডিকেটর আর সার্ভিস রিমাইন্ডারও আছে"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 42,000 km, whichever comes first, with up to 7 more years at extra cost",
+        "hi": "3 साल या 42,000 km, जो भी पहले हो, अलग से पैसे देकर 7 साल तक और बढ़ा सकते हैं",
+        "bn": "3 বছর বা 42,000 km, যেটা আগে হয়, বাড়তি খরচে আরও 7 বছর পর্যন্ত"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Pearl Igneous Black",
+      "Matt Axis Grey Metallic",
+      "Radiant Red Metallic"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Honda Unicorn is a 162.71 cc commuter bike with a long seat, a 13 litre tank and a rear monoshock. It comes in a single version with a front disc brake and single-channel ABS. It suits daily riders and families who want a bigger engine than a 125 without sporty styling.",
+    "hi": "Honda Unicorn, 162.71 cc की कम्यूटर बाइक है, जिसमें लंबी सीट, 13 लीटर का टैंक और पीछे मोनोशॉक है। यह एक ही वेरिएंट में आती है, जिसमें आगे डिस्क ब्रेक और सिंगल-चैनल ABS है। यह रोज़ चलाने वालों और परिवारों के लिए ठीक है जिन्हें 125 से बड़ा इंजन चाहिए, पर स्पोर्टी लुक नहीं।",
+    "bn": "Honda Unicorn একটা 162.71 cc কমিউটার বাইক, এতে লম্বা সিট, 13 লিটারের ট্যাঙ্ক আর পিছনে মনোশক আছে। একটাই ভ্যারিয়েন্ট, তাতে সামনে ডিস্ক ব্রেক আর সিঙ্গল-চ্যানেল ABS। যেসব রোজকার রাইডার বা পরিবার 125-এর চেয়ে বড় ইঞ্জিন চান কিন্তু স্পোর্টি চেহারা চান না, এটা তাঁদের জন্য।"
+  },
+  "suits": {
+    "en": [
+      "Daily commuters moving up from a 125 cc bike",
+      "Riders who often carry a passenger and want a long seat",
+      "People on broken roads, who can use the 187 mm of ground clearance"
+    ],
+    "hi": [
+      "रोज़ आने-जाने वाले, जो 125 cc बाइक से आगे बढ़ना चाहते हैं",
+      "जो अक्सर किसी को पीछे बिठाते हैं और लंबी सीट चाहते हैं",
+      "टूटी सड़कों पर चलने वाले, जिनके काम 187 mm का ग्राउंड क्लीयरेंस आएगा"
+    ],
+    "bn": [
+      "রোজকার যাত্রী, যাঁরা 125 cc বাইক থেকে বড় বাইকে যেতে চান",
+      "যাঁরা প্রায়ই পিছনে কাউকে নিয়ে চালান আর লম্বা সিট চান",
+      "যাঁরা ভাঙা রাস্তায় চালান, 187 mm গ্রাউন্ড ক্লিয়ারেন্স যাঁদের কাজে লাগবে"
+    ]
+  },
+  "pros": {
+    "en": [
+      "13 litre fuel tank",
+      "Weighs 139 kg, less than the Bajaj Pulsar N160 at 148 kg or more",
+      "187 mm of ground clearance and a rear monoshock",
+      "Warranty can be extended to 10 years in all, at extra cost"
+    ],
+    "hi": [
+      "13 लीटर का फ़्यूल टैंक",
+      "वज़न 139 kg, यानी Bajaj Pulsar N160 से कम, जो 148 kg या उससे ज़्यादा की है",
+      "187 mm का ग्राउंड क्लीयरेंस और पीछे मोनोशॉक",
+      "अलग से पैसे देकर वारंटी कुल 10 साल तक बढ़ाई जा सकती है"
+    ],
+    "bn": [
+      "13 লিটারের ফুয়েল ট্যাঙ্ক",
+      "ওজন 139 kg, Bajaj Pulsar N160-র চেয়ে কম, যার ওজন 148 kg বা তার বেশি",
+      "187 mm গ্রাউন্ড ক্লিয়ারেন্স আর পিছনে মনোশক",
+      "বাড়তি খরচে ওয়ারেন্টি সব মিলিয়ে 10 বছর পর্যন্ত বাড়ানো যায়"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Rear drum brake and single-channel ABS, with no version that offers more",
+      "13.2 PS, while the TVS Apache RTR 160 4V makes 17.55 PS in Sport mode",
+      "Tail lamp and indicators use bulbs, as listed by ZigWheels"
+    ],
+    "hi": [
+      "पीछे ड्रम ब्रेक और सिंगल-चैनल ABS है, और इससे ऊपर कोई वेरिएंट नहीं मिलता",
+      "पावर 13.2 PS है, जबकि TVS Apache RTR 160 4V में Sport मोड पर 17.55 PS मिलती है",
+      "ZigWheels के मुताबिक टेललैंप और इंडिकेटर बल्ब वाले हैं"
+    ],
+    "bn": [
+      "পিছনে ড্রাম ব্রেক আর সিঙ্গল-চ্যানেল ABS, এর চেয়ে বেশি কিছু দেওয়া কোনও ভ্যারিয়েন্ট নেই",
+      "পাওয়ার 13.2 PS, TVS Apache RTR 160 4V-তে Sport মোডে সেটা 17.55 PS",
+      "ZigWheels-এর তথ্য অনুযায়ী টেলল্যাম্প আর ইন্ডিকেটর বাল্বের"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Is the Honda Unicorn a 150 cc or a 160 cc bike?",
+        "hi": "Honda Unicorn 150 cc की बाइक है या 160 cc की?",
+        "bn": "Honda Unicorn 150 cc নাকি 160 cc বাইক?"
+      },
+      "a": {
+        "en": "The Unicorn on sale now has a 162.71 cc engine. Honda's page calls it a 160 cc engine.",
+        "hi": "अभी बिक रही Unicorn में 162.71 cc का इंजन है। Honda के पेज पर इसे 160 cc इंजन कहा गया है।",
+        "bn": "এখন যে Unicorn বিক্রি হচ্ছে তার ইঞ্জিন 162.71 cc। Honda-র পেজে এটাকে 160 cc ইঞ্জিন বলা হয়েছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Honda Unicorn have ABS?",
+        "hi": "क्या Honda Unicorn में ABS है?",
+        "bn": "Honda Unicorn-এ কি ABS আছে?"
+      },
+      "a": {
+        "en": "Yes, single-channel ABS. It has a 240 mm disc at the front and a 130 mm drum at the rear. There is no version with a rear disc.",
+        "hi": "हाँ, सिंगल-चैनल ABS है। इसमें आगे 240 mm की डिस्क और पीछे 130 mm का ड्रम है। पीछे डिस्क वाला कोई वेरिएंट नहीं है।",
+        "bn": "হ্যাঁ, সিঙ্গল-চ্যানেল ABS। সামনে 240 mm ডিস্ক আর পিছনে 130 mm ড্রাম। পিছনে ডিস্ক দেওয়া কোনও ভ্যারিয়েন্ট নেই।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the warranty on the Honda Unicorn?",
+        "hi": "Honda Unicorn पर कितनी वारंटी मिलती है?",
+        "bn": "Honda Unicorn-এ কত দিনের ওয়ারেন্টি পাওয়া যায়?"
+      },
+      "a": {
+        "en": "3 years or 42,000 km, whichever comes first. You can pay for 1 to 7 more years, which makes 10 years in all.",
+        "hi": "3 साल या 42,000 km, जो भी पहले हो। अलग से पैसे देकर इसे 1 से 7 साल और बढ़ाया जा सकता है, यानी कुल 10 साल तक।",
+        "bn": "3 বছর বা 42,000 km, যেটা আগে হয়। বাড়তি খরচে আরও 1 থেকে 7 বছর নেওয়া যায়, মানে সব মিলিয়ে 10 বছর পর্যন্ত।"
+      }
+    },
+    {
+      "q": {
+        "en": "What colours does the Honda Unicorn come in?",
+        "hi": "Honda Unicorn किन रंगों में आती है?",
+        "bn": "Honda Unicorn কী কী রঙে পাওয়া যায়?"
+      },
+      "a": {
+        "en": "Three: Pearl Igneous Black, Matt Axis Grey Metallic and Radiant Red Metallic. The equipment is the same in every colour.",
+        "hi": "तीन रंगों में: Pearl Igneous Black, Matt Axis Grey Metallic और Radiant Red Metallic। हर रंग में फ़ीचर एक जैसे हैं।",
+        "bn": "তিনটে রঙে: Pearl Igneous Black, Matt Axis Grey Metallic আর Radiant Red Metallic। সব রঙেই ফিচার এক।"
+      }
+    }
+  ],
+  "rivals": [
+    "bajaj-pulsar-n160",
+    "tvs-rtr",
+    "suzuki-gixxer-sf-150"
+  ],
+  "owner_note": "New page. Price 1,17,340 read on Honda's own page in a browser with Delhi selected, on 2 January 2027; it agrees with the brand row. ZigWheels (January 2027) has 1,15,832 and Autocar India 1,13,605, both under 5 percent lower, so no second figure. Honda calls the only version UNICORN; ZigWheels says STD and Autocar India Standard. CONFLICTS shown in the text: mileage (ZigWheels 50, Autocar India 60, both called ARAI) and torque (Honda and ZigWheels 14.8 Nm, Autocar India 14.58 Nm), so both are empty in the headline. Honda's page says ABS without the channel count; single-channel is on ZigWheels and Autocar India. Air cooling is from Autocar India. Tail lamp: ZigWheels says bulb and Autocar India halogen bulb. Honda's brochure sits on a host this session could not open. PS converted from kW; ZigWheels prints 13.18 PS. The comparison figures for the Pulsar N160 and Apache RTR 160 4V are from our own pages for those bikes. Checker, 2 January 2027: price, colours and every specification tab re-read on Honda's page in a browser. The warranty good point now leads with the extension, because the standard 3 years is shorter than the 5 years on the Bajaj Pulsar N160. Autocar India also lists 106 km/h."
+}

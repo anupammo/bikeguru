@@ -144,7 +144,7 @@
       "price_from": 227623,
       "city": "Delhi",
       "source": "s3",
-      "model": null
+      "model": "ktm-250-duke"
     },
     {
       "name": "390 Duke",

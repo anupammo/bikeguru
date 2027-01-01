@@ -225,7 +225,7 @@
       "price_from": 311110,
       "city": "Chennai",
       "source": "s9",
-      "model": null
+      "model": "royal-enfield-himalayan-450"
     },
     {
       "name": "Interceptor 650",
@@ -356,5 +356,5 @@
       }
     }
   ],
-  "owner_note": "Added a full price table; the old hub had none and carried a KTM heading. Every price is the lowest colour price on the model's own official page, which labels it ex-showroom Chennai. Most are higher than ZigWheels, which still lists the late-2026 prices. The Interceptor page's FAQ text still has an older, lower figure; the colour price was used. The electric Flying Flea C6 appears on ZigWheels but not in the official line-up opened, so it is left out. Added 1 January 2027: C6 price is for Delhi, from ZigWheels (January 2027), not official, while the other rows are for Chennai. Royal Enfield's own site links to the C6, but that page is on an address that could not be opened. ZigWheels also lists a lower entry price of 1,99,000 with the battery on a separate plan (BaaS). It does not include the battery, so the row uses the full price and its name says so; change it if you prefer the lower figure. The Flying Flea S6 is not launched yet and is in the upcoming list."
+  "owner_note": "Added a full price table; the old hub had none and carried a KTM heading. Every price is the lowest colour price on the model's own official page, which labels it ex-showroom Chennai. Most are higher than ZigWheels, which still lists the late-2026 prices. The Interceptor page's FAQ text still has an older, lower figure; the colour price was used. The electric Flying Flea C6 appears on ZigWheels but not in the official line-up opened, so it was left out at first. Added 1 January 2027: C6 price is for Delhi, from ZigWheels (January 2027), not official, while the other rows are for Chennai. Royal Enfield's own site links to the C6, but that page is on an address that could not be opened. ZigWheels also lists a lower entry price of 1,99,000 with the battery on a separate plan (BaaS). It does not include the battery, so the row uses the full price and its name says so; change it if you prefer the lower figure. The Flying Flea S6 is not launched yet and is in the upcoming list."
 }

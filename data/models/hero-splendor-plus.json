@@ -6,14 +6,14 @@
   "status": "on-sale",
   "fuel": "petrol",
   "segment": "commuter",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "sources": [
     {
       "id": "s1",
       "title": "Hero MotoCorp: Splendor+ price in Delhi",
       "url": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus-price-in-delhi-in-del.html",
       "official": true,
-      "seen": "2027-01-01"
+      "seen": "2027-01-02"
     },
     {
       "id": "s2",
@@ -34,14 +34,14 @@
       "title": "Hero MotoCorp: Splendor+ XTEC price in Delhi",
       "url": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus-xtec-price-in-delhi-in-del.html",
       "official": true,
-      "seen": "2027-01-01"
+      "seen": "2027-01-02"
     },
     {
       "id": "s5",
       "title": "Hero MotoCorp: Splendor+ XTEC 2.0 price in Delhi",
       "url": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus-xtec-2-0-price-in-delhi-in-del.html",
       "official": true,
-      "seen": "2027-01-01"
+      "seen": "2027-01-02"
     },
     {
       "id": "s6",
@@ -55,12 +55,12 @@
   "variants": [
     {
       "name": "Drum Brake OBD2B",
-      "price": 78912,
+      "price": 79662,
       "source": "s1"
     },
     {
       "name": "i3S OBD2B",
-      "price": 80045,
+      "price": 80795,
       "source": "s1",
       "note": {
         "en": "Adds the i3S idle stop-start system.",
@@ -70,17 +70,17 @@
     },
     {
       "name": "Special Editions OBD2B",
-      "price": 81666,
+      "price": 82416,
       "source": "s1"
     },
     {
       "name": "125 Million Edition",
-      "price": 81666,
+      "price": 82416,
       "source": "s1"
     },
     {
       "name": "XTEC Drum Brake OBD2B",
-      "price": 82418,
+      "price": 83168,
       "source": "s4",
       "note": {
         "en": "Digital meter with Bluetooth alerts.",
@@ -90,7 +90,7 @@
     },
     {
       "name": "XTEC 2.0 Drum Brake OBD2B",
-      "price": 84549,
+      "price": 85299,
       "source": "s5",
       "note": {
         "en": "LED headlamp and digital meter with Bluetooth alerts.",
@@ -100,7 +100,7 @@
     },
     {
       "name": "XTEC Disc Brake OBD2B",
-      "price": 85461,
+      "price": 86211,
       "source": "s4",
       "note": {
         "en": "Front disc brake.",
@@ -110,9 +110,9 @@
     }
   ],
   "price_note": {
-    "en": "Prices are from Hero's Delhi price pages, which carry no effective date. ZigWheels shows the same prices for the standard bike. Hero's own range page shows a slightly lower starting price for the XTEC than its Delhi price page, so confirm the XTEC price with the dealer.",
-    "hi": "ये कीमतें Hero के दिल्ली वाले प्राइस पेज से ली गई हैं, जिन पर यह नहीं लिखा कि कीमतें किस तारीख से लागू हैं। स्टैंडर्ड बाइक के लिए ZigWheels भी यही कीमतें दिखाती है। Hero के अपने रेंज पेज पर XTEC की शुरुआती कीमत उसके दिल्ली वाले प्राइस पेज की कीमत से थोड़ी कम है, इसलिए XTEC की कीमत के बारे में डीलर से पक्का कर लें।",
-    "bn": "দামগুলো Hero-র দিল্লির দামের পেজ থেকে নেওয়া, সেখানে কবে থেকে এই দাম চালু তা লেখা নেই। সাধারণ মডেলের জন্য ZigWheels একই দাম দেখাচ্ছে। XTEC-এর শুরুর দাম Hero-র দিল্লির দামের পেজের চেয়ে তাদের নিজেদের রেঞ্জ পেজে একটু কম দেখাচ্ছে, তাই XTEC-এর দাম ডিলারের কাছে জেনে নিন।"
+    "en": "Prices are from Hero's Delhi price pages, which carry no effective date. Hero raised every version by ₹750 at the start of January 2027. ZigWheels still shows the older, lower prices. Hero's own range page shows a slightly lower starting price for the XTEC than its Delhi price page, so confirm the XTEC price with the dealer.",
+    "hi": "ये कीमतें Hero के दिल्ली वाले प्राइस पेज से ली गई हैं, जिन पर यह नहीं लिखा कि कीमतें किस तारीख से लागू हैं। जनवरी 2027 की शुरुआत में Hero ने हर वेरिएंट की कीमत ₹750 बढ़ाई है। ZigWheels पर अभी पुरानी, कम कीमतें दिख रही हैं। Hero के अपने रेंज पेज पर XTEC की शुरुआती कीमत उसके दिल्ली वाले प्राइस पेज की कीमत से थोड़ी कम है, इसलिए XTEC की कीमत के बारे में डीलर से पक्का कर लें।",
+    "bn": "দামগুলো Hero-র দিল্লির দামের পেজ থেকে নেওয়া, সেখানে কবে থেকে এই দাম চালু তা লেখা নেই। জানুয়ারি 2027-এর শুরুতে Hero সব ভ্যারিয়েন্টের দাম ₹750 বাড়িয়েছে। ZigWheels এখনও পুরনো, কম দামই দেখাচ্ছে। XTEC-এর শুরুর দাম Hero-র দিল্লির দামের পেজের চেয়ে তাদের নিজেদের রেঞ্জ পেজে একটু কম দেখাচ্ছে, তাই XTEC-এর দাম ডিলারের কাছে জেনে নিন।"
   },
   "headline": {
     "cc": 97.2,
@@ -447,5 +447,5 @@
     "honda-sp-125",
     "tvs-raider-125"
   ],
-  "owner_note": "Old page showed older prices, 148 kg, 5-speed, monoshock and 1,340 mm wheelbase; some figures belonged to another bike. All replaced from Hero pages: 112 kg, 4-speed, 1,236 mm. XTEC and XTEC 2.0 added because Hero sells them on the same product page. Checker, 1 January 2027: all seven prices re-read on Hero's Delhi pages. Hero's range page shows 81,471 for the XTEC against 82,418 on the Delhi page; ZigWheels has 82,418. Hero's page FAQ still quotes 69 and 73 km/l for the XTEC versions, but its spec blocks say 70. Colours listed are for the standard bike, not the XTEC."
+  "owner_note": "Old page showed older prices, 148 kg, 5-speed, monoshock and 1,340 mm wheelbase; some figures belonged to another bike. All replaced from Hero pages: 112 kg, 4-speed, 1,236 mm. XTEC and XTEC 2.0 added because Hero sells them on the same product page. Checker, 1 January 2027: all seven prices re-read on Hero's Delhi pages. Hero's range page shows 81,471 for the XTEC against 83,168 on the Delhi page after the January 2027 rise of 750 on every version; ZigWheels still has the old 82,418. Hero's page FAQ still quotes 69 and 73 km/l for the XTEC versions, but its spec blocks say 70. Colours listed are for the standard bike, not the XTEC."
 }

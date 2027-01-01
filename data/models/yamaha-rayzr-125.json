@@ -1,0 +1,470 @@
+{
+  "slug": "yamaha-rayzr-125",
+  "brand": "yamaha-bikes",
+  "name": "Yamaha RayZR 125",
+  "short": "RayZR 125",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "scooter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Yamaha India: RayZR 125 Fi",
+      "url": "https://www.yamaha-motor-india.com/yamaha-ray-zr125fihybrid.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Yamaha India: RayZR Street Rally 125 Fi Hybrid",
+      "url": "https://www.yamaha-motor-india.com/yamaha-ray-zrstreetrally125fihybrid.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Yamaha RayZR 125 Fi Hybrid specifications",
+      "url": "https://www.zigwheels.com/yamaha-bikes/rayzr-125-fi-hybrid/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Yamaha RayZR 125 Fi Hybrid (2020-2026)",
+      "url": "https://www.zigwheels.com/yamaha-bikes/ray-zr-125/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Yamaha RayZR 125 Fi price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/yamaha/ray-zr-125/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Yamaha RayZR 125 Fi",
+      "url": "https://www.autocarindia.com/bikes/yamaha/ray-zr-125",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a3",
+      "title": "Autocar India: RayZR 125 Fi Hybrid variants explained",
+      "url": "https://www.autocarindia.com/auto-features/yamaha-rayzr-125-fi-hybrid-price-and-variants-explained-440941",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a4",
+      "title": "Autocar India: Yamaha RayZR Street Rally 125 Fi price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/yamaha/rayzr-125-fi-street-rally/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Drum",
+      "price": 83140,
+      "source": "s1",
+      "also": {
+        "price": 77730,
+        "source": "a1"
+      },
+      "note": {
+        "en": "Drum brakes, analogue meter, no Bluetooth",
+        "hi": "ड्रम ब्रेक, एनालॉग मीटर, Bluetooth नहीं",
+        "bn": "ড্রাম ব্রেক, অ্যানালগ মিটার, Bluetooth নেই"
+      }
+    },
+    {
+      "name": "Disc",
+      "price": 91030,
+      "source": "s1",
+      "also": {
+        "price": 85530,
+        "source": "a1"
+      },
+      "note": {
+        "en": "Front disc, LED headlamp, digital meter, Bluetooth",
+        "hi": "आगे डिस्क, LED हेडलैंप, डिजिटल मीटर, Bluetooth",
+        "bn": "সামনে ডিস্ক, LED হেডল্যাম্প, ডিজিটাল মিটার, Bluetooth"
+      }
+    },
+    {
+      "name": "Street Rally LCD",
+      "price": 97360,
+      "source": "s2",
+      "note": {
+        "en": "Front disc, hand guards, LCD meter, Bluetooth",
+        "hi": "आगे डिस्क, हैंड गार्ड, LCD मीटर, Bluetooth",
+        "bn": "সামনে ডিস্ক, হ্যান্ড গার্ড, LCD মিটার, Bluetooth"
+      }
+    },
+    {
+      "name": "Street Rally TFT",
+      "price": 103940,
+      "source": "s2",
+      "note": {
+        "en": "Front disc, hand guards, colour TFT meter with navigation",
+        "hi": "आगे डिस्क, हैंड गार्ड, नेविगेशन वाला कलर TFT मीटर",
+        "bn": "সামনে ডিস্ক, হ্যান্ড গার্ড, নেভিগেশন-সহ কালার TFT মিটার"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "The main prices are the Delhi ex-showroom figures in the price boxes on Yamaha's two RayZR pages on 2 January 2027. ZigWheels shows the same prices for the Drum and Disc and about 1 percent less for the Street Rally versions. The second figure is from Autocar India, updated on 26 December 2026. It is 6 to 7 percent lower, and its starting price equals the last price ZigWheels gives for the older 2020-2026 version, so it may be out of date. Autocar India also lists a single Street Rally at ₹91,780 without saying whether it is the LCD or the TFT, so that figure is not in the table.",
+    "hi": "मुख्य कीमतें दिल्ली की एक्स-शोरूम कीमतें हैं, जो 2 जनवरी 2027 को Yamaha के दोनों RayZR पेजों के प्राइस बॉक्स में दी गई थीं। ZigWheels पर Drum और Disc की कीमत यही है और Street Rally वेरिएंट की करीब 1 प्रतिशत कम। दूसरी कीमत Autocar India से है, जो 26 दिसंबर 2026 को अपडेट हुई। वह 6 से 7 प्रतिशत कम है, और उसकी शुरुआती कीमत वही है जो ZigWheels ने पुराने 2020-2026 वाले मॉडल की आखिरी कीमत बताई है, इसलिए हो सकता है कि वह पुरानी हो। Autocar India पर एक ही Street Rally है, ₹91,780 की, और यह नहीं लिखा कि वह LCD है या TFT, इसलिए वह कीमत टेबल में नहीं है।",
+    "bn": "মূল দামগুলো দিল্লির এক্স-শোরুম দাম, 2 জানুয়ারি 2027-এ Yamaha-র দুটো RayZR পেজের দামের বক্সে এই দামই ছিল। ZigWheels-এ Drum ও Disc-এর দাম একই, Street Rally ভ্যারিয়েন্টগুলোর দাম প্রায় 1 শতাংশ কম। দ্বিতীয় দামটা Autocar India-র, 26 ডিসেম্বর 2026-এ আপডেট করা। সেটা 6 থেকে 7 শতাংশ কম, আর তার শুরুর দামটা ZigWheels-এ দেওয়া পুরনো 2020-2026 মডেলের শেষ দামের সমান, তাই হতে পারে ওটা পুরনো দাম। Autocar India-তে একটাই Street Rally আছে, দাম ₹91,780, কিন্তু সেটা LCD না TFT তা লেখা নেই, তাই ওই দাম টেবিলে রাখা হয়নি।"
+  },
+  "headline": {
+    "cc": 125,
+    "power_ps": 8.2,
+    "torque_nm": 10.3,
+    "kerb_kg": 99,
+    "seat_mm": 785,
+    "tank_l": 5.2,
+    "mileage_kmpl": 49,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "49 km/l, ARAI figure as listed by Autocar India. ZigWheels gives no ARAI figure for the current version and 71.33 km/l for the older 2020-2026 one. Yamaha's pages give no km/l figure.",
+      "hi": "49 km/l, Autocar India पर दिया गया ARAI का आँकड़ा। ZigWheels ने मौजूदा मॉडल के लिए ARAI का आँकड़ा नहीं दिया है, और पुराने 2020-2026 वाले मॉडल के लिए 71.33 km/l लिखा है। Yamaha के पेजों पर km/l में कोई आँकड़ा नहीं है।",
+      "bn": "49 km/l, Autocar India-তে দেওয়া ARAI মাইলেজ। ZigWheels-এ এখনকার মডেলের ARAI মাইলেজ দেওয়া নেই, আর পুরনো 2020-2026 মডেলের জন্য লেখা আছে 71.33 km/l। Yamaha-র পেজে km/l-এ কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "a2"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "125 cc, air-cooled, 4-stroke, SOHC, 2 valves, fuel injection, with hybrid power assist",
+        "hi": "125 cc, एयर कूल्ड, 4-स्ट्रोक, SOHC, 2 वाल्व, फ़्यूल इंजेक्शन, साथ में हाइब्रिड पावर असिस्ट",
+        "bn": "125 cc, এয়ার কুলড, 4-স্ট্রোক, SOHC, 2 ভালভ, ফুয়েল ইনজেকশন, সঙ্গে হাইব্রিড পাওয়ার অ্যাসিস্ট"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "125 cc",
+        "hi": "125 cc",
+        "bn": "125 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "6.0 kW (8.2 PS) at 6,500 rpm",
+        "hi": "6.0 kW (8.2 PS), 6,500 rpm पर",
+        "bn": "6,500 rpm-এ 6.0 kW (8.2 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "10.3 Nm at 5,000 rpm, with the hybrid assist working",
+        "hi": "10.3 Nm, 5,000 rpm पर, जब हाइब्रिड असिस्ट काम कर रहा हो",
+        "bn": "5,000 rpm-এ 10.3 Nm, হাইব্রিড অ্যাসিস্ট চালু থাকলে"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "V-belt automatic",
+        "hi": "V-बेल्ट ऑटोमैटिक",
+        "bn": "V-বেল্ট অটোমেটিক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "5.2 litres",
+        "hi": "5.2 लीटर",
+        "bn": "5.2 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "91 km/h (claimed, as listed by ZigWheels)",
+        "hi": "91 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "91 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "99 kg on all four variants, with a full tank",
+        "hi": "चारों वेरिएंट में 99 kg, टंकी भरी होने पर",
+        "bn": "চারটে ভ্যারিয়েন্টেই 99 kg, ট্যাঙ্ক ভরা অবস্থায়"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "785 mm",
+        "hi": "785 mm",
+        "bn": "785 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "145 mm",
+        "hi": "145 mm",
+        "bn": "145 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,280 mm",
+        "hi": "1,280 mm",
+        "bn": "1,280 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,880 mm long, 1,190 mm high; 685 mm wide (Drum, Disc), 750 mm wide (Street Rally LCD, Street Rally TFT)",
+        "hi": "1,880 mm लंबा, 1,190 mm ऊँचा; चौड़ाई 685 mm (Drum, Disc), 750 mm (Street Rally LCD, Street Rally TFT)",
+        "bn": "লম্বায় 1,880 mm, উচ্চতায় 1,190 mm; চওড়ায় 685 mm (Drum, Disc), 750 mm (Street Rally LCD, Street Rally TFT)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "190 mm disc on the Disc, Street Rally LCD and Street Rally TFT; 130 mm drum on the Drum",
+        "hi": "Disc, Street Rally LCD और Street Rally TFT में 190 mm डिस्क; Drum में 130 mm ड्रम",
+        "bn": "Disc, Street Rally LCD ও Street Rally TFT-তে 190 mm ডিস্ক; Drum-এ 130 mm ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "Drum",
+        "hi": "ड्रम",
+        "bn": "ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS; unified braking system (UBS) on all four variants",
+        "hi": "ABS नहीं; चारों वेरिएंट में यूनिफ़ाइड ब्रेकिंग सिस्टम (UBS)",
+        "bn": "ABS নেই; চারটে ভ্যারিয়েন্টেই ইউনিফায়েড ব্রেকিং সিস্টেম (UBS)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Unit swing",
+        "hi": "यूनिट स्विंग",
+        "bn": "ইউনিট সুইং"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12, tubeless",
+        "hi": "90/90-12, ट्यूबलेस",
+        "bn": "90/90-12, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "110/90-10, tubeless; block pattern on the Street Rally versions",
+        "hi": "110/90-10, ट्यूबलेस; Street Rally वेरिएंट में ब्लॉक पैटर्न",
+        "bn": "110/90-10, টিউবলেস; Street Rally ভ্যারিয়েন্টগুলোতে ব্লক প্যাটার্ন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "21 litre under-seat storage, automatic engine stop-start, silent electric start and side stand engine cut-off on all four variants; LED headlamp and Y-Connect Bluetooth with call, SMS and email alerts on the Disc, Street Rally LCD and Street Rally TFT; hand guards on the two Street Rally versions; colour TFT meter with turn-by-turn navigation, music control and Answer Back on the Street Rally TFT; analogue meter on the Drum",
+        "hi": "चारों वेरिएंट में सीट के नीचे 21 लीटर जगह, इंजन का ऑटोमैटिक स्टॉप-स्टार्ट, साइलेंट इलेक्ट्रिक स्टार्ट और साइड स्टैंड इंजन कट-ऑफ़; Disc, Street Rally LCD और Street Rally TFT में LED हेडलैंप और Bluetooth वाला Y-Connect, जिसमें कॉल, SMS और ईमेल अलर्ट आते हैं; दोनों Street Rally वेरिएंट में हैंड गार्ड; Street Rally TFT में कलर TFT मीटर, टर्न-बाय-टर्न नेविगेशन, म्यूज़िक कंट्रोल और Answer Back; Drum में एनालॉग मीटर",
+        "bn": "চারটে ভ্যারিয়েন্টেই সিটের নিচে 21 লিটার জায়গা, ইঞ্জিনের অটোমেটিক স্টপ-স্টার্ট, সাইলেন্ট ইলেকট্রিক স্টার্ট আর সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ; Disc, Street Rally LCD ও Street Rally TFT-তে LED হেডল্যাম্প আর Bluetooth-এ Y-Connect, যাতে কল, SMS ও ইমেল অ্যালার্ট আসে; দুটো Street Rally ভ্যারিয়েন্টে হ্যান্ড গার্ড; Street Rally TFT-তে কালার TFT মিটার, টার্ন-বাই-টার্ন নেভিগেশন, মিউজিক কন্ট্রোল আর Answer Back; Drum-এ অ্যানালগ মিটার"
+      },
+      "source": "a3"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "2 years or 24,000 km",
+        "hi": "2 साल या 24,000 km",
+        "bn": "2 বছর বা 24,000 km"
+      },
+      "source": "z1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Metallic Black",
+      "Dark Matte Blue",
+      "Ice Fluo Vermillion",
+      "Matte Titan",
+      "Matte Black"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Yamaha RayZR 125 is a 125 cc automatic scooter that weighs 99 kg. A small hybrid system helps the engine when you pull away. It comes as the Drum, the Disc and two Street Rally versions, and suits riders who want a light scooter with sporty looks.",
+    "hi": "Yamaha RayZR 125, 125 cc का ऑटोमैटिक स्कूटर है, जिसका वज़न 99 kg है। इसमें छोटा हाइब्रिड सिस्टम है, जो चलना शुरू करते समय इंजन की मदद करता है। यह Drum, Disc और दो Street Rally वेरिएंट में आता है। यह उनके लिए ठीक है जिन्हें स्पोर्टी दिखने वाला हल्का स्कूटर चाहिए।",
+    "bn": "Yamaha RayZR 125 একটা 125 cc অটোমেটিক স্কুটার, ওজন 99 kg। এতে ছোট একটা হাইব্রিড সিস্টেম আছে, যা চলা শুরু করার সময় ইঞ্জিনকে সাহায্য করে। Drum, Disc আর দুটো Street Rally ভ্যারিয়েন্টে পাওয়া যায়। যাঁরা স্পোর্টি চেহারার হালকা স্কুটার চান, তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Riders who find most 125 class scooters heavy",
+      "City riders who stop often at signals",
+      "Younger buyers who want hand guards and a rugged look"
+    ],
+    "hi": [
+      "जिन्हें 125 क्लास के ज़्यादातर स्कूटर भारी लगते हैं",
+      "शहर में चलाने वाले, जिन्हें सिग्नल पर बार-बार रुकना पड़ता है",
+      "युवा खरीदार, जिन्हें हैंड गार्ड और दमदार लुक चाहिए"
+    ],
+    "bn": [
+      "যাঁদের 125 ক্লাসের বেশিরভাগ স্কুটার ভারী লাগে",
+      "যাঁরা শহরে চালান আর সিগন্যালে বারবার থামতে হয়",
+      "কমবয়সি ক্রেতা, যাঁরা হ্যান্ড গার্ড আর শক্তপোক্ত চেহারা চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Weighs 99 kg, against 106 to 107 kg for the Suzuki Access 125",
+      "Hybrid power assist comes on every variant",
+      "The engine stops by itself at a halt and restarts when you twist the throttle",
+      "Three of the four variants have a 190 mm front disc"
+    ],
+    "hi": [
+      "वज़न 99 kg, जबकि Suzuki Access 125 का 106 से 107 kg है",
+      "हाइब्रिड पावर असिस्ट हर वेरिएंट में मिलता है",
+      "रुकने पर इंजन अपने आप बंद होता है और एक्सेलरेटर घुमाते ही चालू हो जाता है",
+      "चार में से तीन वेरिएंट में आगे 190 mm की डिस्क है"
+    ],
+    "bn": [
+      "ওজন 99 kg, Suzuki Access 125-এর ওজন 106 থেকে 107 kg",
+      "সব ভ্যারিয়েন্টেই হাইব্রিড পাওয়ার অ্যাসিস্ট আছে",
+      "থামলে ইঞ্জিন নিজে থেকে বন্ধ হয়, অ্যাক্সিলারেটর ঘোরালেই আবার চালু হয়",
+      "চারটের মধ্যে তিনটে ভ্যারিয়েন্টে সামনে 190 mm ডিস্ক"
+    ]
+  },
+  "cons": {
+    "en": [
+      "No variant has ABS",
+      "The Drum has no Bluetooth and no LED headlamp",
+      "Ground clearance is 145 mm, against 160 mm on the Suzuki Access 125"
+    ],
+    "hi": [
+      "किसी भी वेरिएंट में ABS नहीं है",
+      "Drum में न Bluetooth है, न LED हेडलैंप",
+      "ग्राउंड क्लीयरेंस 145 mm है, जबकि Suzuki Access 125 में 160 mm"
+    ],
+    "bn": [
+      "কোনও ভ্যারিয়েন্টেই ABS নেই",
+      "Drum-এ Bluetooth-ও নেই, LED হেডল্যাম্পও নেই",
+      "গ্রাউন্ড ক্লিয়ারেন্স 145 mm, Suzuki Access 125-এ সেটা 160 mm"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the RayZR 125 and the Street Rally?",
+        "hi": "RayZR 125 और Street Rally में क्या फ़र्क है?",
+        "bn": "RayZR 125 আর Street Rally-র মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine, weight and seat height are the same. The Street Rally versions add hand guards and a block pattern rear tyre, and are 65 mm wider. The Street Rally TFT also has a colour meter with navigation.",
+        "hi": "इंजन, वज़न और सीट की ऊँचाई एक जैसी है। Street Rally वेरिएंट में हैंड गार्ड और पीछे ब्लॉक पैटर्न वाला टायर मिलता है, और चौड़ाई 65 mm ज़्यादा है। Street Rally TFT में नेविगेशन वाला कलर मीटर भी है।",
+        "bn": "ইঞ্জিন, ওজন আর সিটের উচ্চতা একই। Street Rally ভ্যারিয়েন্টগুলোতে হ্যান্ড গার্ড আর পিছনে ব্লক প্যাটার্নের টায়ার পাওয়া যায়, চওড়াতেও 65 mm বেশি। Street Rally TFT-তে নেভিগেশন-সহ কালার মিটারও আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which RayZR 125 variants have Bluetooth?",
+        "hi": "RayZR 125 के किन वेरिएंट में Bluetooth है?",
+        "bn": "RayZR 125-এর কোন কোন ভ্যারিয়েন্টে Bluetooth আছে?"
+      },
+      "a": {
+        "en": "The Disc, Street Rally LCD and Street Rally TFT connect to Yamaha's Y-Connect app and show call, SMS and email alerts. The Drum does not. Turn-by-turn navigation is only on the Street Rally TFT.",
+        "hi": "Disc, Street Rally LCD और Street Rally TFT, Yamaha के Y-Connect ऐप से जुड़ते हैं और कॉल, SMS व ईमेल अलर्ट दिखाते हैं। Drum में यह सुविधा नहीं है। टर्न-बाय-टर्न नेविगेशन सिर्फ़ Street Rally TFT में है।",
+        "bn": "Disc, Street Rally LCD আর Street Rally TFT Yamaha-র Y-Connect অ্যাপের সঙ্গে জোড়া যায়, কল, SMS ও ইমেল অ্যালার্ট দেখায়। Drum-এ এই সুবিধা নেই। টার্ন-বাই-টার্ন নেভিগেশন শুধু Street Rally TFT-তে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can the RayZR 125 run on electricity alone?",
+        "hi": "क्या RayZR 125 सिर्फ़ बिजली से चल सकता है?",
+        "bn": "RayZR 125 কি শুধু বিদ্যুতে চলতে পারে?"
+      },
+      "a": {
+        "en": "No. It is a petrol scooter. The hybrid part is a small motor that helps the engine, for example when you start off, carry a load or climb a slope. There is nothing to plug in.",
+        "hi": "नहीं। यह पेट्रोल स्कूटर है। हाइब्रिड का मतलब यहाँ एक छोटी मोटर है, जो चलना शुरू करते समय, सामान ले जाते समय या चढ़ाई पर इंजन की मदद करती है। इसे चार्ज नहीं करना पड़ता।",
+        "bn": "না। এটা পেট্রোল স্কুটার। হাইব্রিড বলতে এখানে একটা ছোট মোটর, যা চলা শুরু করার সময়, জিনিসপত্র নিলে বা চড়াইয়ে উঠলে ইঞ্জিনকে সাহায্য করে। এটা চার্জ দিতে হয় না।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the RayZR 125 have a kick starter?",
+        "hi": "क्या RayZR 125 में किक स्टार्ट है?",
+        "bn": "RayZR 125-এ কি কিক স্টার্ট আছে?"
+      },
+      "a": {
+        "en": "Yamaha's specification table lists only an electric starter, and ZigWheels also says self start only. Autocar India's page mentions a kick starter as well, so check the scooter at the showroom if this matters to you.",
+        "hi": "Yamaha की स्पेसिफ़िकेशन टेबल में सिर्फ़ इलेक्ट्रिक स्टार्टर लिखा है, और ZigWheels पर भी सिर्फ़ सेल्फ़ स्टार्ट है। Autocar India के पेज पर किक स्टार्ट का भी ज़िक्र है, इसलिए ज़रूरी हो तो शोरूम में स्कूटर देखकर पक्का कर लें।",
+        "bn": "Yamaha-র স্পেসিফিকেশন টেবিলে শুধু ইলেকট্রিক স্টার্টার লেখা, ZigWheels-ও বলছে শুধু সেলফ স্টার্ট। Autocar India-র পেজে কিক স্টার্টের কথাও আছে, তাই দরকার হলে শোরুমে স্কুটারটা দেখে নিশ্চিত হয়ে নিন।"
+      }
+    }
+  ],
+  "rivals": [
+    "suzuki-access-125",
+    "tvs-ntorq-125",
+    "honda-dio-110"
+  ],
+  "owner_note": "New page. All four Delhi prices read in a browser from Yamaha's price boxes: Drum 83,140, Disc 91,030, Street Rally LCD 97,360, Street Rally TFT 1,03,940; both brand rows agree (83,140 and 97,360). Yamaha's hidden page data still has older prices (76,960, 80,875, 73,430), not used. ZigWheels: 83,140 / 91,030 / 96,300 / 1,02,810 (its Street Rally figures equal the second, older price field behind Yamaha's own price box). Autocar India's price page: 77,730 and 85,530, over 5 percent lower, so shown as second figures; its Street Rally page shows 91,780 for one unnamed version with older colours (Cyber Green), so that is in the note only. Its August 2026 article has 79,880 / 87,680 / 93,930 / 1,00,440. Mileage: Autocar India 49 as ARAI; ZigWheels none for the current listing and 71.33 for the 2020-2026 listing, which is a different version, so the headline uses 49. ZigWheels wrongly lists a rear disc on the Disc and navigation on the LCD; Yamaha and the Autocar India article were followed. Yamaha says the LED headlamp is only on disc versions but does not say what lamp the Drum has. Autocar India's article calls the Drum meter an LCD; Yamaha and ZigWheels say analogue. Answer Back: Yamaha marks it for select variants, the article names the TFT. Warranty and top speed are from ZigWheels only. The second figures and the ZigWheels 2020-2026 page are cited in the price note and mileage text."
+}

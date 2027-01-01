@@ -1,0 +1,439 @@
+{
+  "slug": "hero-xoom-110",
+  "brand": "hero-bikes",
+  "name": "Hero Xoom 110",
+  "short": "Xoom 110",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "scooter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Hero MotoCorp: Xoom 110 price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/scooters/xoom-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Hero MotoCorp: Xoom 110 product page",
+      "url": "https://www.heromotocorp.com/en-in/scooters/xoom.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s3",
+      "title": "Hero MotoCorp: Xoom 110 leaflet (PDF)",
+      "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/content-fragments/xoom-110/XOOM%20110%20Leaflet%209x16%20in_Red%20ctp.pdf",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s4",
+      "title": "Hero MotoCorp: Xoom mileage",
+      "url": "https://www.heromotocorp.com/en-in/scooters/xoom-mileage.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Hero Xoom 110",
+      "url": "https://www.zigwheels.com/hero-bikes/xoom-110/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Hero Xoom",
+      "url": "https://www.autocarindia.com/bikes/hero-motocorp/xoom",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "VX",
+      "price": 77321,
+      "source": "s1",
+      "note": {
+        "en": "Front drum brake, amber LCD meter, no Bluetooth",
+        "hi": "आगे ड्रम ब्रेक, एम्बर LCD मीटर, Bluetooth नहीं",
+        "bn": "সামনে ড্রাম ব্রেক, অ্যাম্বার LCD মিটার, Bluetooth নেই"
+      }
+    },
+    {
+      "name": "ZX",
+      "price": 83003,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, Bluetooth, corner bending lights, blue LCD meter",
+        "hi": "आगे डिस्क, Bluetooth, मोड़ पर जलने वाली कॉर्नर लाइट, नीला LCD मीटर",
+        "bn": "সামনে ডিস্ক, Bluetooth, বাঁক নেওয়ার সময় জ্বলা কর্নার লাইট, নীল LCD মিটার"
+      }
+    },
+    {
+      "name": "Combat Edition",
+      "price": 83556,
+      "source": "s1",
+      "note": {
+        "en": "ZX equipment in Matt Shadow Grey with its own graphics",
+        "hi": "ZX वाले ही फ़ीचर, Matt Shadow Grey रंग और अलग ग्राफ़िक्स",
+        "bn": "ZX-এর মতোই ফিচার, Matt Shadow Grey রং আর আলাদা গ্রাফিক্স"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are from Hero's own Delhi price page on 2 January 2027. ZigWheels still shows prices that are lower by 2,000 rupees on each version, and Autocar India's are lower too, by about 5 percent on the VX, so ask the dealer for the current figure.",
+    "hi": "ये कीमतें 2 जनवरी 2027 को Hero के दिल्ली वाले प्राइस पेज पर दी गई थीं। ZigWheels पर हर वेरिएंट की कीमत अभी भी 2,000 रुपये कम दिख रही है, और Autocar India पर भी कीमतें कम हैं (VX पर करीब 5 प्रतिशत), इसलिए डीलर से ताज़ा कीमत पूछ लें।",
+    "bn": "দামগুলো 2 জানুয়ারি 2027-এ Hero-র দিল্লির দামের পেজে দেওয়া ছিল। ZigWheels-এ এখনও প্রতিটা ভ্যারিয়েন্টের দাম 2,000 টাকা কম দেখাচ্ছে, Autocar India-তেও দাম কম (VX-এ প্রায় 5 শতাংশ), তাই এখনকার দাম ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 110.9,
+    "power_ps": 8.2,
+    "torque_nm": 8.7,
+    "kerb_kg": 108,
+    "seat_mm": 770,
+    "tank_l": 5.2,
+    "mileage_kmpl": 53.4,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s3",
+  "headline_for": "VX",
+  "mileage": {
+    "text": {
+      "en": "53.4 km/l, from Hero's mileage page, which credits ICAT testing. ZigWheels and Autocar India list the same figure.",
+      "hi": "53.4 km/l, Hero के माइलेज पेज के मुताबिक, जिसमें इसे ICAT टेस्ट का आँकड़ा बताया गया है। ZigWheels और Autocar India पर भी यही आँकड़ा है।",
+      "bn": "53.4 km/l, Hero-র মাইলেজ পেজ অনুযায়ী, সেখানে এটাকে ICAT পরীক্ষার ফল বলা হয়েছে। ZigWheels আর Autocar India-তেও একই মাইলেজ লেখা।"
+    },
+    "kind": "claimed",
+    "source": "s4"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "110.9 cc, 4-stroke petrol engine with fuel injection",
+        "hi": "110.9 cc, फ़्यूल इंजेक्शन वाला 4-स्ट्रोक पेट्रोल इंजन",
+        "bn": "110.9 cc, 4-স্ট্রোক পেট্রোল ইঞ্জিন, সঙ্গে ফুয়েল ইনজেকশন"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "110.9 cc",
+        "hi": "110.9 cc",
+        "bn": "110.9 cc"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "6.0 kW (8.05 bhp, about 8.2 PS) at 7,250 rpm",
+        "hi": "6.0 kW (8.05 bhp, करीब 8.2 PS), 7,250 rpm पर",
+        "bn": "7,250 rpm-এ 6.0 kW (8.05 bhp, প্রায় 8.2 PS)"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "8.7 Nm at 5,750 rpm",
+        "hi": "8.7 Nm, 5,750 rpm पर",
+        "bn": "5,750 rpm-এ 8.7 Nm"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "Variomatic automatic (CVT)",
+        "hi": "वेरियोमैटिक ऑटोमैटिक (CVT)",
+        "bn": "ভ্যারিওম্যাটিক অটোমেটিক (CVT)"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "5.2 litres",
+        "hi": "5.2 लीटर",
+        "bn": "5.2 লিটার"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "87 km/h (claimed, as listed by ZigWheels)",
+        "hi": "87 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "87 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "108 kg (VX), 109 kg (ZX and Combat Edition)",
+        "hi": "108 kg (VX), 109 kg (ZX और Combat Edition)",
+        "bn": "108 kg (VX), 109 kg (ZX ও Combat Edition)"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "770 mm",
+        "hi": "770 mm",
+        "bn": "770 mm"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "155 mm",
+        "hi": "155 mm",
+        "bn": "155 mm"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,300 mm",
+        "hi": "1,300 mm",
+        "bn": "1,300 mm"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,881 mm long; 717 mm wide (VX) or 731 mm (ZX and Combat Edition); 1,181 mm high in Hero's leaflet, 1,118 mm on Autocar India",
+        "hi": "1,881 mm लंबा; 717 mm चौड़ा (VX) या 731 mm (ZX और Combat Edition); ऊँचाई Hero के लीफ़लेट में 1,181 mm, Autocar India पर 1,118 mm",
+        "bn": "লম্বায় 1,881 mm; চওড়ায় 717 mm (VX) বা 731 mm (ZX ও Combat Edition); উচ্চতা Hero-র লিফলেটে 1,181 mm, Autocar India-তে 1,118 mm"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "130 mm drum (VX), 190 mm disc (ZX and Combat Edition)",
+        "hi": "130 mm ड्रम (VX), 190 mm डिस्क (ZX और Combat Edition)",
+        "bn": "130 mm ড্রাম (VX), 190 mm ডিস্ক (ZX ও Combat Edition)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS on any version",
+        "hi": "किसी भी वेरिएंट में ABS नहीं",
+        "bn": "কোনও ভ্যারিয়েন্টেই ABS নেই"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic, hydraulic",
+        "hi": "टेलिस्कोपिक, हाइड्रोलिक",
+        "bn": "টেলিস্কোপিক, হাইড্রলিক"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Unit swing with spring-loaded hydraulic damper",
+        "hi": "यूनिट स्विंग, स्प्रिंग वाला हाइड्रोलिक डैंपर",
+        "bn": "ইউনিট সুইং, স্প্রিং-সহ হাইড্রলিক ড্যাম্পার"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12",
+        "hi": "90/90-12",
+        "bn": "90/90-12"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "100/80-12",
+        "hi": "100/80-12",
+        "bn": "100/80-12"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "On every version: projector LED headlamp, LED tail lamp, digital meter with real-time mileage, i3S idle stop-start, front USB charger with glove box, boot light, self and kick start. ZX and Combat Edition add Bluetooth, corner bending lights and diamond-cut alloy wheels; the VX has plain alloy wheels. About 19 litres under the seat (Autocar India figure)",
+        "hi": "हर वेरिएंट में: प्रोजेक्टर LED हेडलैंप, LED टेललैंप, रियल-टाइम माइलेज दिखाने वाला डिजिटल मीटर, i3S आइडल स्टॉप-स्टार्ट, आगे ग्लव बॉक्स के साथ USB चार्जर, बूट लाइट, सेल्फ़ और किक स्टार्ट। ZX और Combat Edition में Bluetooth, कॉर्नर लाइट और डायमंड-कट अलॉय व्हील भी; VX में सादे अलॉय व्हील। सीट के नीचे करीब 19 लीटर जगह (Autocar India का आँकड़ा)",
+        "bn": "সব ভ্যারিয়েন্টে: প্রোজেক্টর LED হেডল্যাম্প, LED টেলল্যাম্প, রিয়েল-টাইম মাইলেজ দেখানো ডিজিটাল মিটার, i3S আইডল স্টপ-স্টার্ট, সামনে গ্লাভ বক্স সহ USB চার্জার, বুট লাইট, সেলফ ও কিক স্টার্ট। ZX ও Combat Edition-এ বাড়তি Bluetooth, কর্নার লাইট আর ডায়মন্ড-কাট অ্যালয় হুইল; VX-এ সাধারণ অ্যালয় হুইল। সিটের নিচে প্রায় 19 লিটার জায়গা (Autocar India-র তথ্য)"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "5 years or 50,000 km, whichever comes first",
+        "hi": "5 साल या 50,000 km, जो भी पहले हो",
+        "bn": "5 বছর বা 50,000 km, যেটা আগে হয়"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Black",
+      "Polestar Blue",
+      "Moon Yellow",
+      "Sports Red",
+      "Matt Shadow Grey"
+    ],
+    "source": "s2"
+  },
+  "summary": {
+    "en": "The Hero Xoom 110 is a 110.9 cc automatic scooter with sporty styling and 12-inch wheels at both ends. It comes in three versions with the same engine, and the ZX and Combat Edition add a front disc brake and Bluetooth. It suits riders who want a sportier-looking scooter than a family 110.",
+    "hi": "Hero Xoom 110, 110.9 cc का ऑटोमैटिक स्कूटर है, जिसका लुक स्पोर्टी है और दोनों पहिए 12 इंच के हैं। यह एक ही इंजन के साथ तीन वेरिएंट में आता है, और ZX और Combat Edition में आगे डिस्क ब्रेक और Bluetooth भी मिलता है। यह उनके लिए ठीक है जिन्हें आम फ़ैमिली 110 से ज़्यादा स्पोर्टी दिखने वाला स्कूटर चाहिए।",
+    "bn": "Hero Xoom 110 একটা 110.9 cc অটোমেটিক স্কুটার, চেহারা স্পোর্টি, দুটো চাকাই 12 ইঞ্চির। একই ইঞ্জিনে তিনটে ভ্যারিয়েন্ট, তার মধ্যে ZX আর Combat Edition-এ সামনে ডিস্ক ব্রেক ও Bluetooth পাওয়া যায়। সাধারণ ফ্যামিলি 110-এর চেয়ে স্পোর্টি চেহারার স্কুটার যাঁরা চান, এটা তাঁদের জন্য।"
+  },
+  "suits": {
+    "en": [
+      "Younger riders who want a sporty-looking scooter for daily use",
+      "Riders who are often out after dark, who can look at the corner bending lights on the ZX",
+      "Buyers who want a front disc brake on a 110 cc scooter"
+    ],
+    "hi": [
+      "युवा राइडर, जिन्हें रोज़ चलाने के लिए स्पोर्टी दिखने वाला स्कूटर चाहिए",
+      "जो अक्सर अँधेरे में चलाते हैं, वे ZX की कॉर्नर लाइट देख सकते हैं",
+      "जिन्हें 110 cc स्कूटर में आगे डिस्क ब्रेक चाहिए"
+    ],
+    "bn": [
+      "তরুণ রাইডার, যাঁরা রোজ চালানোর জন্য স্পোর্টি চেহারার স্কুটার চান",
+      "যাঁরা প্রায়ই অন্ধকারে চালান, তাঁরা ZX-এর কর্নার লাইট দেখতে পারেন",
+      "যাঁরা 110 cc স্কুটারে সামনে ডিস্ক ব্রেক চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "12-inch wheels at both ends, with a 100/80 rear tyre",
+      "Projector LED headlamp, USB charger and idle stop-start on every version",
+      "Front disc brake and corner bending lights on the ZX and Combat Edition",
+      "5-year or 50,000 km warranty"
+    ],
+    "hi": [
+      "आगे और पीछे दोनों पहिए 12 इंच के, और पीछे 100/80 का टायर",
+      "हर वेरिएंट में प्रोजेक्टर LED हेडलैंप, USB चार्जर और आइडल स्टॉप-स्टार्ट",
+      "ZX और Combat Edition में आगे डिस्क ब्रेक और कॉर्नर लाइट",
+      "5 साल या 50,000 km की वारंटी"
+    ],
+    "bn": [
+      "সামনে-পিছনে দুটো চাকাই 12 ইঞ্চির, পিছনে 100/80 টায়ার",
+      "সব ভ্যারিয়েন্টেই প্রোজেক্টর LED হেডল্যাম্প, USB চার্জার আর আইডল স্টপ-স্টার্ট",
+      "ZX ও Combat Edition-এ সামনে ডিস্ক ব্রেক আর কর্নার লাইট",
+      "5 বছর বা 50,000 km ওয়ারেন্টি"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The VX has drum brakes at both ends and no Bluetooth",
+      "No external fuel filler, according to Autocar India, while the TVS Jupiter has one at the front",
+      "About 19 litres under the seat, while the TVS Jupiter has 33 litres"
+    ],
+    "hi": [
+      "VX में दोनों तरफ़ ड्रम ब्रेक हैं और Bluetooth नहीं है",
+      "Autocar India के मुताबिक पेट्रोल भरने का ढक्कन बाहर की तरफ़ नहीं है, जबकि TVS Jupiter में यह आगे बाहर ही मिलता है",
+      "सीट के नीचे करीब 19 लीटर जगह है, जबकि TVS Jupiter में 33 लीटर मिलती है"
+    ],
+    "bn": [
+      "VX-এ সামনে-পিছনে ড্রাম ব্রেক, Bluetooth নেই",
+      "Autocar India-র তথ্য অনুযায়ী পেট্রোল ভরার ঢাকনা বাইরে নেই, TVS Jupiter-এ সেটা সামনে বাইরের দিকেই আছে",
+      "সিটের নিচে প্রায় 19 লিটার জায়গা, TVS Jupiter-এ সেটা 33 লিটার"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Xoom 110 VX and ZX?",
+        "hi": "Xoom 110 के VX और ZX में क्या फ़र्क है?",
+        "bn": "Xoom 110 VX আর ZX-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine is the same. The ZX adds a front disc brake, Bluetooth, corner bending lights and diamond-cut alloy wheels, and weighs 1 kg more. The VX has a front drum brake and an amber meter instead of a blue one.",
+        "hi": "इंजन एक ही है। ZX में आगे डिस्क ब्रेक, Bluetooth, कॉर्नर लाइट और डायमंड-कट अलॉय व्हील मिलते हैं, और उसका वज़न 1 kg ज़्यादा है। VX में आगे ड्रम ब्रेक है और मीटर नीले की जगह एम्बर रंग का है।",
+        "bn": "ইঞ্জিন একই। ZX-এ সামনে ডিস্ক ব্রেক, Bluetooth, কর্নার লাইট আর ডায়মন্ড-কাট অ্যালয় হুইল আছে, ওজনও 1 kg বেশি। VX-এ সামনে ড্রাম ব্রেক, আর মিটারটা নীলের বদলে অ্যাম্বার রঙের।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is different in the Xoom 110 Combat Edition?",
+        "hi": "Xoom 110 Combat Edition में क्या अलग है?",
+        "bn": "Xoom 110 Combat Edition-এ আলাদা কী আছে?"
+      },
+      "a": {
+        "en": "Only the look. It is based on the ZX and has the same equipment, but it comes in Matt Shadow Grey with its own graphics.",
+        "hi": "सिर्फ़ लुक। यह ZX पर ही बना है और फ़ीचर भी वही हैं, लेकिन यह Matt Shadow Grey रंग में अलग ग्राफ़िक्स के साथ आता है।",
+        "bn": "শুধু চেহারা। এটা ZX-এর ওপরেই তৈরি, ফিচারও এক, তবে রং Matt Shadow Grey আর গ্রাফিক্স আলাদা।"
+      }
+    },
+    {
+      "q": {
+        "en": "What do corner bending lights do?",
+        "hi": "कॉर्नर बेंडिंग लाइट क्या करती है?",
+        "bn": "কর্নার বেন্ডিং লাইট কী কাজ করে?"
+      },
+      "a": {
+        "en": "They light up the side you are turning towards, so you can see more of a dark corner. Hero gives them on the ZX and Combat Edition, not on the VX.",
+        "hi": "आप जिस तरफ़ मुड़ते हैं, ये उस तरफ़ रोशनी करती हैं, जिससे अँधेरे मोड़ पर ज़्यादा दिखता है। Hero ये लाइट ZX और Combat Edition में देती है, VX में नहीं।",
+        "bn": "আপনি যেদিকে বাঁক নেন, এই আলো সেদিকটা আলোকিত করে, তাই অন্ধকার মোড়ে বেশি দেখা যায়। Hero এটা ZX আর Combat Edition-এ দেয়, VX-এ নয়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Xoom 110 the same as the Xoom 125 and Xoom 160?",
+        "hi": "क्या Xoom 110, Xoom 125 और Xoom 160 एक ही स्कूटर हैं?",
+        "bn": "Xoom 110, Xoom 125 আর Xoom 160 কি একই স্কুটার?"
+      },
+      "a": {
+        "en": "No, they are separate scooters. Hero lists a 110.9 cc engine for the Xoom 110, a 124.6 cc engine for the Xoom 125 and a liquid cooled 156 cc engine for the Xoom 160. This page is only about the Xoom 110.",
+        "hi": "नहीं, ये अलग-अलग स्कूटर हैं। Hero के मुताबिक Xoom 110 में 110.9 cc, Xoom 125 में 124.6 cc और Xoom 160 में 156 cc का लिक्विड कूल्ड इंजन है। यह पेज सिर्फ़ Xoom 110 के बारे में है।",
+        "bn": "না, এগুলো আলাদা স্কুটার। Hero-র তথ্য অনুযায়ী Xoom 110-এ 110.9 cc, Xoom 125-এ 124.6 cc আর Xoom 160-এ 156 cc লিকুইড কুলড ইঞ্জিন। এই পেজটা শুধু Xoom 110 নিয়ে।"
+      }
+    }
+  ],
+  "rivals": [
+    "honda-dio-110",
+    "honda-activa-110",
+    "tvs-jupiter"
+  ],
+  "owner_note": "New page. All three prices read on Hero's Delhi price page on 2 January 2027: VX 77,321, ZX 83,003, Combat Edition 83,556. Hero raised every version by 2,000 at the start of January 2027 (the VX was 75,321 a day earlier); the brand row now has the new price. ZigWheels (January 2027) still shows 75,321 / 81,003 / 81,556. Autocar India's model page shows 73,551 (VX) and 79,786 (Combat), no city stated for the exact figures, about 4.9 percent under Hero's price (5.1 percent if measured the other way); its July 2026 article has 76,212 and 84,017 for Delhi. Because Autocar India's own figures disagree and the gap is at the line, no second figure is shown. Mileage 53.4 is on Hero's mileage page (ICAT), ZigWheels (ARAI) and Autocar India. Height: Hero's leaflet 1,181 mm, Autocar India 1,118 mm (one ZigWheels answer also says 1,118). Front disc size and the no-ABS line are from ZigWheels. Under-seat space: Autocar India 19 litres, ZigWheels 19.2. Autocar India's article gives a 100/90-12 rear tyre; Hero's leaflet and ZigWheels say 100/80-12. Hero calls it the fastest 110 cc scooter (0 to 60 km/h in 9.35 seconds, its own testing); not used. Colours per Hero's table: VX in three, ZX adds Sports Red, Combat only in Matt Shadow Grey. PS converted from kW; ZigWheels prints 8.15 PS. Checker, 2 January 2027: every source re-read and all three prices confirmed. The no-ABS drawback was replaced by the missing external fuel filler (Autocar India), because the TVS Jupiter has no ABS either; the ABS line stays in the table. Hero's leaflet prints the yellow as Moonlight Yellow; Hero's page, ZigWheels and Autocar India say Moon Yellow. Autocar India's table lists a halogen tail lamp, but its text and Hero's leaflet say LED."
+}

@@ -102,7 +102,7 @@
     "kerb_kg": 107,
     "seat_mm": 773,
     "tank_l": 5.3,
-    "mileage_kmpl": 45,
+    "mileage_kmpl": null,
     "battery_kwh": null,
     "range_km": null
   },
@@ -430,9 +430,9 @@
   ],
   "rivals": [
     "tvs-jupiter",
+    "tvs-ntorq-125",
     "honda-activa-125",
-    "tvs-jupiter-125",
-    "tvs-ntorq-125"
+    "suzuki-burgman-street"
   ],
-  "owner_note": "New page. All five prices read from the Delhi price table on Suzuki's own page (state Delhi, first district in the list, Central); ZigWheels (January 2027) is identical and Autocar India (1 January 2027) has the same rounded start and end. Suzuki's FAQ text on the same page says 82,486 to 1,03,179, and is not used. Suzuki gives seat length 856 mm but no seat height: 773 mm is from Autocar India. ZigWheels prints 856 mm as the seat height, which is the seat length, so it is not used. Kerb weight is Suzuki's (107 kg Standard, 106 kg others); ZigWheels and Autocar India say 106 and 105. Colours are the seven in Suzuki's colour picker across all editions; the FAQ on the page also names Pearl Shiny Beige, which the picker no longer shows. Autocar India also lists a Ride Connect TFT Edition without ABS, which Suzuki's price table does not. Warranty is from ZigWheels only. Headline weight is for the Standard Edition. PS converted from kW."
+  "owner_note": "New page. All five prices read from the Delhi price table on Suzuki's own page (state Delhi, first district in the list, Central); ZigWheels (January 2027) is identical and Autocar India (1 January 2027) has the same rounded start and end. Suzuki's FAQ text on the same page says 82,486 to 1,03,179, and is not used. Suzuki gives seat length 856 mm but no seat height: 773 mm is from Autocar India. ZigWheels prints 856 mm as the seat height, which is the seat length, so it is not used. Kerb weight is Suzuki's (107 kg Standard, 106 kg others); ZigWheels and Autocar India say 106 and 105. Colours are the seven in Suzuki's colour picker across all editions; the FAQ on the page also names Pearl Shiny Beige, which the picker no longer shows. Autocar India also lists a Ride Connect TFT Edition without ABS, which Suzuki's price table does not. Warranty is from ZigWheels only. Mileage conflict: ZigWheels 45, Autocar India 46.95; lower first, headline empty. Headline weight is for the Standard Edition. PS converted from kW."
 }

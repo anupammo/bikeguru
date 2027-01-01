@@ -1,0 +1,395 @@
+{
+  "slug": "ktm-250-duke",
+  "brand": "ktm-bikes",
+  "name": "KTM 250 Duke",
+  "short": "250 Duke",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "naked",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "KTM India: 250 Duke",
+      "url": "https://www.ktm.com/en-in/models/naked/ktm-250-duke",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: KTM 250 Duke",
+      "url": "https://www.zigwheels.com/ktm-bikes/duke-250/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: KTM 250 Duke",
+      "url": "https://www.autocarindia.com/bikes/ktm/250-duke-gen-3",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "250 Duke",
+      "price": 227623,
+      "source": "s1",
+      "note": {
+        "en": "One version, same price in all three colours",
+        "hi": "एक ही वर्ज़न, तीनों रंगों की कीमत एक जैसी",
+        "bn": "একটাই ভার্সন, তিনটে রঙেরই দাম এক"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "This is the ex-showroom Delhi price on KTM India's page, which gives no effective date. ZigWheels lists the same amount for Delhi in January 2027.",
+    "hi": "यह KTM India के पेज पर दी गई दिल्ली की एक्स-शोरूम कीमत है। पेज पर यह नहीं लिखा कि कीमत किस तारीख से लागू है। जनवरी 2027 में ZigWheels पर भी दिल्ली की यही कीमत है।",
+    "bn": "এটা KTM India-র পেজে দেওয়া দিল্লির এক্স-শোরুম দাম, কবে থেকে এই দাম চালু তা লেখা নেই। 2027 সালের জানুয়ারিতে ZigWheels-এও দিল্লির দাম একই।"
+  },
+  "headline": {
+    "cc": 249,
+    "power_ps": 31,
+    "torque_nm": 25,
+    "kerb_kg": 162.8,
+    "seat_mm": 800,
+    "tank_l": 15,
+    "mileage_kmpl": 30.08,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "30.08 km/l (ARAI figure listed by ZigWheels and Autocar India). KTM India's page gives no mileage figure.",
+      "hi": "30.08 km/l (ZigWheels और Autocar India पर दिया गया ARAI का आँकड़ा)। KTM India के पेज पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "30.08 km/l (ZigWheels ও Autocar India-তে দেওয়া ARAI মাইলেজ)। KTM India-র পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4-stroke, SOHC, ride-by-wire",
+        "hi": "सिंगल सिलेंडर, 4-स्ट्रोक, SOHC, राइड-बाय-वायर",
+        "bn": "সিঙ্গল সিলিন্ডার, 4-স্ট্রোক, SOHC, রাইড-বাই-ওয়্যার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "249 cc",
+        "hi": "249 cc",
+        "bn": "249 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "31 PS (22.8 kW) at 9,250 rpm",
+        "hi": "31 PS (22.8 kW), 9,250 rpm पर",
+        "bn": "9,250 rpm-এ 31 PS (22.8 kW)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "25 Nm at 7,250 rpm",
+        "hi": "25 Nm, 7,250 rpm पर",
+        "bn": "7,250 rpm-এ 25 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed with two-way Quickshifter+ and a power-assisted slipper clutch",
+        "hi": "6-स्पीड, गियर ऊपर-नीचे दोनों तरफ़ काम करने वाला Quickshifter+ और पावर-असिस्टेड स्लिपर क्लच",
+        "bn": "6-স্পিড, গিয়ার ওঠানো-নামানো দুটোতেই কাজ করে এমন Quickshifter+ আর পাওয়ার-অ্যাসিস্টেড স্লিপার ক্লাচ"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Liquid cooled",
+        "hi": "लिक्विड कूल्ड",
+        "bn": "লিকুইড কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "15 litres",
+        "hi": "15 लीटर",
+        "bn": "15 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "148 km/h claimed, as listed by ZigWheels",
+        "hi": "ZigWheels के मुताबिक कंपनी का दावा 148 km/h",
+        "bn": "ZigWheels-এর হিসেবে কোম্পানির দাবি 148 km/h"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "162.8 kg",
+        "hi": "162.8 kg",
+        "bn": "162.8 kg"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "800 mm; Autocar India says an optional taller seat raises it to 820 mm, the figure in ZigWheels' table",
+        "hi": "800 mm; Autocar India के मुताबिक अलग से मिलने वाली ऊँची सीट से यह 820 mm हो जाती है, और ZigWheels की तालिका में 820 mm ही लिखा है",
+        "bn": "800 mm; Autocar India জানিয়েছে, আলাদা করে উঁচু সিট নিলে সেটা 820 mm হয়, ZigWheels-এর তালিকায় 820 mm-ই লেখা"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "176 mm",
+        "hi": "176 mm",
+        "bn": "176 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,357 mm according to KTM; ZigWheels lists 1,354 mm and Autocar India 1,370 mm",
+        "hi": "KTM के मुताबिक 1,357 mm; ZigWheels पर 1,354 mm और Autocar India पर 1,370 mm दिया है",
+        "bn": "KTM-এর হিসেবে 1,357 mm; ZigWheels-এ 1,354 mm আর Autocar India-তে 1,370 mm লেখা"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,078 mm long, 831 mm wide",
+        "hi": "2,078 mm लंबी, 831 mm चौड़ी",
+        "bn": "লম্বায় 2,078 mm, চওড়ায় 831 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "320 mm disc, four-piston radial caliper",
+        "hi": "320 mm डिस्क, चार-पिस्टन रेडियल कैलिपर",
+        "bn": "320 mm ডিস্ক, চার-পিস্টন রেডিয়াল ক্যালিপার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "240 mm disc, two-piston floating caliper",
+        "hi": "240 mm डिस्क, दो-पिस्टन फ़्लोटिंग कैलिपर",
+        "bn": "240 mm ডিস্ক, দুই-পিস্টন ফ্লোটিং ক্যালিপার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "ABS with Supermoto mode, which switches off the rear ABS; no cornering ABS",
+        "hi": "Supermoto मोड वाला ABS, जिसमें पीछे का ABS बंद हो जाता है; कॉर्नरिंग ABS नहीं है",
+        "bn": "Supermoto মোড সহ ABS, এই মোডে পিছনের ABS বন্ধ থাকে; কর্নারিং ABS নেই"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "43 mm WP APEX upside-down fork, 151 mm travel",
+        "hi": "43 mm WP APEX अपसाइड-डाउन फ़ोर्क, 151 mm ट्रैवल",
+        "bn": "43 mm WP APEX আপসাইড-ডাউন ফর্ক, 151 mm ট্র্যাভেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "WP APEX monoshock, 10-step preload, 161 mm travel",
+        "hi": "WP APEX मोनोशॉक, 10-स्टेप प्रीलोड, 161 mm ट्रैवल",
+        "bn": "WP APEX মনোশক, 10-স্টেপ প্রিলোড, 161 mm ট্র্যাভেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "110/70 ZR17, tubeless",
+        "hi": "110/70 ZR17, ट्यूबलेस",
+        "bn": "110/70 ZR17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "150/60 ZR17, tubeless",
+        "hi": "150/60 ZR17, ट्यूबलेस",
+        "bn": "150/60 ZR17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "5-inch TFT display with Bluetooth and turn-by-turn navigation, track screen, LED lighting, USB charging; no traction control",
+        "hi": "Bluetooth और टर्न-बाय-टर्न नेविगेशन वाला 5 इंच का TFT डिस्प्ले, ट्रैक स्क्रीन, LED लाइटिंग, USB चार्जिंग; ट्रैक्शन कंट्रोल नहीं है",
+        "bn": "Bluetooth ও টার্ন-বাই-টার্ন নেভিগেশন সহ 5 ইঞ্চির TFT ডিসপ্লে, ট্র্যাক স্ক্রিন, LED লাইটিং, USB চার্জিং; ট্র্যাকশন কন্ট্রোল নেই"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "2 years or 50,000 km, as listed by ZigWheels",
+        "hi": "2 साल या 50,000 km, जैसा ZigWheels पर दिया है",
+        "bn": "2 বছর বা 50,000 km, ZigWheels-এর তালিকা অনুযায়ী"
+      },
+      "source": "z1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Metallic Silver",
+      "Ebony Black",
+      "Slate Grey"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The KTM 250 Duke is a naked street bike with a 249 cc liquid-cooled engine that makes 31 PS. It sits between the 200 Duke and the 390 Duke in price and power, and is sold in one version with three colours. It weighs 162.8 kg and has a two-way quickshifter, a 5-inch TFT display and a 15-litre tank.",
+    "hi": "KTM 250 Duke एक नेकेड स्ट्रीट बाइक है, जिसमें 31 PS देने वाला 249 cc का लिक्विड कूल्ड इंजन है। कीमत और पावर में यह 200 Duke और 390 Duke के बीच आती है, और एक ही वर्ज़न में तीन रंगों के साथ मिलती है। इसका वज़न 162.8 kg है, और इसमें दोनों तरफ़ काम करने वाला क्विकशिफ़्टर, 5 इंच का TFT डिस्प्ले और 15 लीटर का टैंक है।",
+    "bn": "KTM 250 Duke একটা নেকেড স্ট্রিট বাইক, এর 249 cc লিকুইড কুলড ইঞ্জিন 31 PS পাওয়ার দেয়। দাম আর পাওয়ারে এটা 200 Duke আর 390 Duke-এর মাঝামাঝি, একটাই ভার্সন তিনটে রঙে পাওয়া যায়। ওজন 162.8 kg, সঙ্গে আছে গিয়ার ওঠানো-নামানো দুটোতেই কাজ করা কুইকশিফটার, 5 ইঞ্চির TFT ডিসপ্লে আর 15 লিটারের ট্যাঙ্ক।"
+  },
+  "suits": {
+    "en": [
+      "Riders moving up from a 150 cc or 200 cc bike",
+      "City riders who want a light naked bike with Bluetooth navigation",
+      "Riders who want a quickshifter but do not need the power of the 390 Duke"
+    ],
+    "hi": [
+      "150 cc या 200 cc बाइक से आगे बढ़ने वाले राइडर",
+      "शहर में चलाने वाले, जिन्हें Bluetooth नेविगेशन वाली हल्की नेकेड बाइक चाहिए",
+      "जिन्हें क्विकशिफ़्टर चाहिए, पर 390 Duke जितनी पावर की ज़रूरत नहीं"
+    ],
+    "bn": [
+      "যাঁরা 150 cc বা 200 cc বাইক থেকে বড় বাইকে যেতে চান",
+      "শহরে চালান এমন রাইডার, যাঁরা Bluetooth নেভিগেশন সহ হালকা নেকেড বাইক চান",
+      "যাঁরা কুইকশিফটার চান, কিন্তু 390 Duke-এর মতো পাওয়ার দরকার নেই"
+    ]
+  },
+  "pros": {
+    "en": [
+      "31 PS in a bike that weighs 162.8 kg",
+      "Quickshifter+ works for both upshifts and downshifts",
+      "800 mm seat is lower than the 822 mm seat of the 200 Duke",
+      "15-litre tank, the same size as on the 390 Duke"
+    ],
+    "hi": [
+      "162.8 kg की बाइक में 31 PS की पावर",
+      "Quickshifter+ गियर बढ़ाने और घटाने, दोनों में काम करता है",
+      "800 mm की सीट, जो 200 Duke की 822 mm सीट से नीची है",
+      "15 लीटर का टैंक, जितना 390 Duke में है"
+    ],
+    "bn": [
+      "162.8 kg ওজনের বাইকে 31 PS পাওয়ার",
+      "Quickshifter+ গিয়ার বাড়ানো আর কমানো, দুটোতেই কাজ করে",
+      "800 mm সিট, 200 Duke-এর 822 mm সিটের চেয়ে নিচু",
+      "15 লিটারের ট্যাঙ্ক, 390 Duke-এর সমান"
+    ]
+  },
+  "cons": {
+    "en": [
+      "No traction control or cornering ABS; the 390 Duke has both",
+      "Full torque comes at a high 7,250 rpm",
+      "The Triumph Speed 400, close in price, has a larger 349 cc engine with 37 PS"
+    ],
+    "hi": [
+      "ट्रैक्शन कंट्रोल और कॉर्नरिंग ABS नहीं हैं; 390 Duke में दोनों मिलते हैं",
+      "पूरा टॉर्क ऊँचे rpm पर, यानी 7,250 rpm पर मिलता है",
+      "लगभग इसी कीमत की Triumph Speed 400 में 37 PS वाला बड़ा 349 cc इंजन है"
+    ],
+    "bn": [
+      "ট্র্যাকশন কন্ট্রোল আর কর্নারিং ABS নেই; 390 Duke-এ দুটোই আছে",
+      "পুরো টর্ক পেতে ইঞ্জিনকে 7,250 rpm পর্যন্ত তুলতে হয়",
+      "কাছাকাছি দামের Triumph Speed 400-এ বড় 349 cc ইঞ্জিন, পাওয়ার 37 PS"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "KTM 250 Duke or 200 Duke?",
+        "hi": "KTM 250 Duke लें या 200 Duke?",
+        "bn": "KTM 250 Duke নাকি 200 Duke?"
+      },
+      "a": {
+        "en": "The 250 Duke has 31 PS and 25 Nm against 25 PS and 19.3 Nm for the 200 Duke. It also has a larger tank, 15 litres against 13.5, and a lower seat. The 200 Duke costs less, weighs 159 kg and has traction control, which the 250 Duke does not.",
+        "hi": "250 Duke में 31 PS और 25 Nm हैं, जबकि 200 Duke में 25 PS और 19.3 Nm। 250 Duke का टैंक भी बड़ा है, 13.5 के मुकाबले 15 लीटर, और सीट नीची है। 200 Duke सस्ती है, उसका वज़न 159 kg है और उसमें ट्रैक्शन कंट्रोल है, जो 250 Duke में नहीं है।",
+        "bn": "250 Duke-এ 31 PS আর 25 Nm, 200 Duke-এ 25 PS আর 19.3 Nm। 250 Duke-এর ট্যাঙ্কও বড়, 13.5-এর জায়গায় 15 লিটার, আর সিট নিচু। 200 Duke-এর দাম কম, ওজন 159 kg আর তাতে ট্র্যাকশন কন্ট্রোল আছে, যা 250 Duke-এ নেই।"
+      }
+    },
+    {
+      "q": {
+        "en": "KTM 250 Duke or 390 Duke?",
+        "hi": "KTM 250 Duke लें या 390 Duke?",
+        "bn": "KTM 250 Duke নাকি 390 Duke?"
+      },
+      "a": {
+        "en": "The 390 Duke has a 349 cc engine with 41.5 PS, cornering ABS and traction control. The 250 Duke has 31 PS and neither of those aids, but it is 5.5 kg lighter and costs less. Seat height and tank size are the same.",
+        "hi": "390 Duke में 41.5 PS वाला 349 cc का इंजन, कॉर्नरिंग ABS और ट्रैक्शन कंट्रोल है। 250 Duke में 31 PS है और ये दोनों फ़ीचर नहीं हैं, पर वह 5.5 kg हल्की और सस्ती है। सीट की ऊँचाई और टैंक दोनों में बराबर हैं।",
+        "bn": "390 Duke-এ 41.5 PS-এর 349 cc ইঞ্জিন, কর্নারিং ABS আর ট্র্যাকশন কন্ট্রোল আছে। 250 Duke-এ 31 PS, ওই দুটো ফিচার নেই, তবে সেটা 5.5 kg হালকা আর দামও কম। সিটের উচ্চতা আর ট্যাঙ্ক দুটোতেই সমান।"
+      }
+    },
+    {
+      "q": {
+        "en": "KTM 250 Duke or Triumph Speed 400?",
+        "hi": "KTM 250 Duke लें या Triumph Speed 400?",
+        "bn": "KTM 250 Duke নাকি Triumph Speed 400?"
+      },
+      "a": {
+        "en": "Their prices are close. The Speed 400 has a 349 cc engine with 37 PS and 32 Nm, and weighs 179 kg. The 250 Duke has 31 PS and 25 Nm but is 16.2 kg lighter, and it comes with a quickshifter and a 5-inch TFT display.",
+        "hi": "दोनों की कीमत पास-पास है। Speed 400 में 37 PS और 32 Nm वाला 349 cc का इंजन है और वज़न 179 kg है। 250 Duke में 31 PS और 25 Nm हैं, पर वह 16.2 kg हल्की है और उसमें क्विकशिफ़्टर और 5 इंच का TFT डिस्प्ले मिलता है।",
+        "bn": "দুটোর দাম কাছাকাছি। Speed 400-এ 37 PS আর 32 Nm-এর 349 cc ইঞ্জিন, ওজন 179 kg। 250 Duke-এ 31 PS আর 25 Nm, তবে সেটা 16.2 kg হালকা, সঙ্গে কুইকশিফটার আর 5 ইঞ্চির TFT ডিসপ্লে আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is Supermoto ABS on the KTM 250 Duke?",
+        "hi": "KTM 250 Duke में Supermoto ABS क्या है?",
+        "bn": "KTM 250 Duke-এ Supermoto ABS কী?"
+      },
+      "a": {
+        "en": "It is a mode that turns off ABS on the rear wheel and keeps it on at the front. It is meant for experienced riders on a closed track, so leave full ABS on for road use.",
+        "hi": "यह ऐसा मोड है जिसमें पिछले पहिए का ABS बंद हो जाता है और अगले का चालू रहता है। यह बंद ट्रैक पर चलाने वाले अनुभवी राइडरों के लिए है, इसलिए सड़क पर पूरा ABS चालू रखें।",
+        "bn": "এটা এমন একটা মোড, যাতে পিছনের চাকার ABS বন্ধ হয়, সামনেরটা চালু থাকে। বন্ধ ট্র্যাকে চালানো অভিজ্ঞ রাইডারদের জন্য এই মোড, তাই রাস্তায় পুরো ABS চালু রাখুন।"
+      }
+    }
+  ],
+  "rivals": [
+    "ktm-duke-200",
+    "ktm-duke-390",
+    "triumph-speed-400"
+  ],
+  "owner_note": "New page. Price agrees with the brand row (2,27,623): read in a browser on KTM India's page, where all three colours carry it. The page's hidden structured data has one rupee less (2,27,622), a rounding difference. ZigWheels Delhi is identical. Mileage 30.08 (ARAI) is the same on ZigWheels and Autocar India; KTM gives none, and road-test figures are not used. CONFLICT on seat height: KTM and Autocar India 800 mm; ZigWheels' table says 820 and its own text 800. Autocar India explains 820 as an optional taller seat, so the headline stays 800. CONFLICT on wheelbase: KTM 1,357, ZigWheels 1,354, Autocar India 1,370. Six gears and the two-way quickshifter are from Autocar India; ZigWheels also says 6-speed. KTM's table says no for both traction control and cornering ABS. KTM says the bike has riding modes but does not name them; ZigWheels calls Street and Track display modes, so modes are left out apart from the track screen. Warranty and top speed are from ZigWheels only. Checker, 1 January 2027: all three sources re-opened and the price re-read in a browser for all three colours. The ABS row now points to KTM's page, which states Supermoto ABS and no cornering ABS; Autocar India confirms that the mode switches off the rear ABS."
+}

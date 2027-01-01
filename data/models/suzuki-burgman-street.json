@@ -1,0 +1,442 @@
+{
+  "slug": "suzuki-burgman-street",
+  "brand": "suzuki-bikes",
+  "name": "Suzuki Burgman Street",
+  "short": "Burgman Street",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "scooter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Suzuki Motorcycle India: Burgman Street",
+      "url": "https://www.suzukimotorcycle.co.in/product-details/burgman-street",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Suzuki Motorcycle India: Burgman Street EX",
+      "url": "https://www.suzukimotorcycle.co.in/product-details/burgman-street-ex",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Suzuki Burgman Street",
+      "url": "https://www.zigwheels.com/suzuki-bikes/burgman-street/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Suzuki Burgman Street EX price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/suzuki/burgman-street-ex/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Suzuki Burgman Street",
+      "url": "https://www.autocarindia.com/bikes/suzuki/burgman-street-125",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Ride Connect Edition",
+      "price": 105444,
+      "source": "s1",
+      "note": {
+        "en": "Single-colour meter, ordinary key, 24.6 litre storage",
+        "hi": "एक रंग वाला मीटर, साधारण चाबी, 24.6 लीटर स्टोरेज",
+        "bn": "একরঙা মিটার, সাধারণ চাবি, 24.6 লিটার স্টোরেজ"
+      }
+    },
+    {
+      "name": "Burgman Street EX",
+      "price": 114703,
+      "source": "s2",
+      "also": {
+        "price": 107902,
+        "source": "a1"
+      },
+      "note": {
+        "en": "Engine auto stop-start, silent starter, 21.5 litre storage",
+        "hi": "इंजन ऑटो स्टॉप-स्टार्ट, साइलेंट स्टार्टर, 21.5 लीटर स्टोरेज",
+        "bn": "ইঞ্জিন অটো স্টপ-স্টার্ট, সাইলেন্ট স্টার্টার, 21.5 লিটার স্টোরেজ"
+      }
+    },
+    {
+      "name": "Ride Connect TFT Edition",
+      "price": 115720,
+      "source": "s1",
+      "note": {
+        "en": "Colour TFT meter, keyless system, 24.6 litre storage",
+        "hi": "कलर TFT मीटर, बिना चाबी वाला सिस्टम, 24.6 लीटर स्टोरेज",
+        "bn": "কালার TFT মিটার, চাবি ছাড়া চালুর ব্যবস্থা, 24.6 লিটার স্টোরেজ"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "The main prices are the Delhi ex-showroom figures in the price tables on Suzuki's two Burgman Street pages on 2 January 2027, and ZigWheels shows the same ones. The second figure for the EX is from Autocar India, updated on 25 December 2026, and is about 6 percent lower. Autocar India is also 2 to 3 percent lower for the other two versions.",
+    "hi": "मुख्य कीमतें दिल्ली की एक्स-शोरूम कीमतें हैं, जो 2 जनवरी 2027 को Suzuki के दोनों Burgman Street पेजों की प्राइस टेबल में दी गई थीं। ZigWheels पर भी यही कीमतें हैं। EX की दूसरी कीमत Autocar India से है, जो 25 दिसंबर 2026 को अपडेट हुई, और करीब 6 प्रतिशत कम है। बाकी दोनों वेरिएंट की कीमत भी Autocar India पर 2 से 3 प्रतिशत कम है।",
+    "bn": "মূল দামগুলো 2 জানুয়ারি 2027-এ Suzuki-র দুটো Burgman Street পেজের দামের টেবিলে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels-এও একই দাম দেখাচ্ছে। EX-এর দ্বিতীয় দামটা Autocar India-র, 25 ডিসেম্বর 2026-এ আপডেট করা, আর প্রায় 6 শতাংশ কম। বাকি দুটো ভ্যারিয়েন্টের দামও Autocar India-তে 2 থেকে 3 শতাংশ কম।"
+  },
+  "headline": {
+    "cc": 124,
+    "power_ps": 8.4,
+    "torque_nm": 10.2,
+    "kerb_kg": 114,
+    "seat_mm": 775,
+    "tank_l": 5.5,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "headline_for": "Ride Connect Edition",
+  "mileage": {
+    "text": {
+      "en": "48 km/l, ARAI figure as listed by ZigWheels for all three versions. Autocar India lists 58.5 km/l as the ARAI figure. Suzuki's pages give no km/l figure.",
+      "hi": "48 km/l, ZigWheels पर तीनों वेरिएंट के लिए दिया गया ARAI का आँकड़ा। Autocar India पर ARAI का आँकड़ा 58.5 km/l लिखा है। Suzuki के पेजों पर km/l में कोई आँकड़ा नहीं है।",
+      "bn": "48 km/l, ZigWheels-এ তিনটে ভ্যারিয়েন্টের জন্যই দেওয়া ARAI মাইলেজ। Autocar India-তে ARAI মাইলেজ লেখা আছে 58.5 km/l। Suzuki-র পেজে km/l-এ কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "124 cc, single cylinder, air-cooled, 4-stroke, SOHC, fuel injection",
+        "hi": "124 cc, सिंगल सिलेंडर, एयर कूल्ड, 4-स्ट्रोक, SOHC, फ़्यूल इंजेक्शन",
+        "bn": "124 cc, সিঙ্গল সিলিন্ডার, এয়ার কুলড, 4-স্ট্রোক, SOHC, ফুয়েল ইনজেকশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "124 cc",
+        "hi": "124 cc",
+        "bn": "124 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "6.2 kW (about 8.4 PS) at 6,500 rpm; 8.6 PS at 6,500 rpm on the Burgman Street EX",
+        "hi": "6.2 kW (करीब 8.4 PS), 6,500 rpm पर; Burgman Street EX में 8.6 PS, 6,500 rpm पर",
+        "bn": "6,500 rpm-এ 6.2 kW (প্রায় 8.4 PS); Burgman Street EX-এ 6,500 rpm-এ 8.6 PS"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "10.2 Nm at 5,250 rpm; 10 Nm at 5,500 rpm on the Burgman Street EX",
+        "hi": "10.2 Nm, 5,250 rpm पर; Burgman Street EX में 10 Nm, 5,500 rpm पर",
+        "bn": "5,250 rpm-এ 10.2 Nm; Burgman Street EX-এ 5,500 rpm-এ 10 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "CVT automatic",
+        "hi": "CVT ऑटोमैटिक",
+        "bn": "CVT অটোমেটিক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "5.5 litres",
+        "hi": "5.5 लीटर",
+        "bn": "5.5 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "95 km/h as listed by Autocar India; ZigWheels says 104 km/h. Suzuki gives no figure",
+        "hi": "Autocar India पर 95 km/h; ZigWheels पर 104 km/h। Suzuki ने कोई आँकड़ा नहीं दिया है",
+        "bn": "Autocar India-তে 95 km/h; ZigWheels-এ 104 km/h। Suzuki কোনও সংখ্যা দেয়নি"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "114 kg (Ride Connect Edition), 115 kg (Ride Connect TFT Edition), 111 kg (Burgman Street EX)",
+        "hi": "114 kg (Ride Connect Edition), 115 kg (Ride Connect TFT Edition), 111 kg (Burgman Street EX)",
+        "bn": "114 kg (Ride Connect Edition), 115 kg (Ride Connect TFT Edition), 111 kg (Burgman Street EX)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "775 mm; 780 mm on the Burgman Street EX",
+        "hi": "775 mm; Burgman Street EX में 780 mm",
+        "bn": "775 mm; Burgman Street EX-এ 780 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "160 mm",
+        "hi": "160 mm",
+        "bn": "160 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,285 mm; 1,290 mm on the Burgman Street EX",
+        "hi": "1,285 mm; Burgman Street EX में 1,290 mm",
+        "bn": "1,285 mm; Burgman Street EX-এ 1,290 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,860 mm long (1,875 mm on the Burgman Street EX), 700 mm wide, 1,140 mm high",
+        "hi": "1,860 mm लंबा (Burgman Street EX 1,875 mm), 700 mm चौड़ा, 1,140 mm ऊँचा",
+        "bn": "লম্বায় 1,860 mm (Burgman Street EX 1,875 mm), চওড়ায় 700 mm, উচ্চতায় 1,140 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "190 mm disc on all three versions",
+        "hi": "तीनों वेरिएंट में 190 mm डिस्क",
+        "bn": "তিনটে ভ্যারিয়েন্টেই 190 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "Drum on all three versions; Suzuki gives the size as 130 mm for the two Ride Connect versions",
+        "hi": "तीनों वेरिएंट में ड्रम; दोनों Ride Connect वेरिएंट के लिए Suzuki ने साइज़ 130 mm बताया है",
+        "bn": "তিনটে ভ্যারিয়েন্টেই ড্রাম; দুটো Ride Connect ভ্যারিয়েন্টের জন্য Suzuki মাপ দিয়েছে 130 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS; combined braking",
+        "hi": "ABS नहीं; कंबाइंड ब्रेकिंग",
+        "bn": "ABS নেই; কম্বাইন্ড ব্রেকিং"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic",
+        "hi": "टेलिस्कोपिक",
+        "bn": "টেলিস্কোপিক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Swingarm",
+        "hi": "स्विंगआर्म",
+        "bn": "সুইংআর্ম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12, tubeless",
+        "hi": "90/90-12, ट्यूबलेस",
+        "bn": "90/90-12, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "100/80-12, tubeless",
+        "hi": "100/80-12, ट्यूबलेस",
+        "bn": "100/80-12, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "On all three versions: Bluetooth with navigation and call alerts, LED headlamp, USB outlet, electric and kick start, side stand interlock. Under-seat storage: 24.6 litres (Ride Connect Edition, Ride Connect TFT Edition), 21.5 litres (Burgman Street EX). Colour TFT meter and keyless system on the Ride Connect TFT Edition; engine auto stop-start and silent starter on the Burgman Street EX",
+        "hi": "तीनों वेरिएंट में: नेविगेशन और कॉल अलर्ट के साथ Bluetooth, LED हेडलैंप, USB सॉकेट, इलेक्ट्रिक और किक स्टार्ट, साइड स्टैंड इंटरलॉक। सीट के नीचे जगह: 24.6 लीटर (Ride Connect Edition, Ride Connect TFT Edition), 21.5 लीटर (Burgman Street EX)। Ride Connect TFT Edition में कलर TFT मीटर और बिना चाबी वाला सिस्टम; Burgman Street EX में इंजन ऑटो स्टॉप-स्टार्ट और साइलेंट स्टार्टर",
+        "bn": "তিনটে ভ্যারিয়েন্টেই: Bluetooth, সঙ্গে নেভিগেশন ও কল অ্যালার্ট, LED হেডল্যাম্প, USB সকেট, ইলেকট্রিক ও কিক স্টার্ট, সাইড স্ট্যান্ড ইন্টারলক। সিটের নিচে জায়গা: 24.6 লিটার (Ride Connect Edition, Ride Connect TFT Edition), 21.5 লিটার (Burgman Street EX)। Ride Connect TFT Edition-এ কালার TFT মিটার আর চাবি ছাড়া চালুর ব্যবস্থা; Burgman Street EX-এ ইঞ্জিন অটো স্টপ-স্টার্ট আর সাইলেন্ট স্টার্টার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "2 years, with extended warranty sold separately",
+        "hi": "2 साल; एक्सटेंडेड वारंटी अलग से मिलती है",
+        "bn": "2 বছর; এক্সটেন্ডেড ওয়ারেন্টি আলাদা করে কেনা যায়"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Metallic Royal Bronze",
+      "Pearl Mat Shadow Green",
+      "Pearl Grace White",
+      "Metallic Mat Black No. 2",
+      "Metallic Mat Stellar Blue",
+      "Pearl Grace White / Metallic Mat Luxe Copper",
+      "Metallic Mat Black No. 2 / Metallic Mat Luxe Copper",
+      "Metallic Mat Stellar Blue / Metallic Mat Luxe Copper",
+      "Metallic Mat Platinum Silver No. 2 / Metallic Mat Luxe Copper",
+      "Metallic Royal Bronze / Metallic Mat Luxe Copper",
+      "Pearl Glacier White / Metallic Oort Gray"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Suzuki Burgman Street is a 124 cc automatic scooter with the wide front and large footboard of a maxi-scooter. All three versions have a front disc brake, Bluetooth and 12 inch wheels at both ends. It suits riders who want room and comfort more than a light scooter.",
+    "hi": "Suzuki Burgman Street, 124 cc का ऑटोमैटिक स्कूटर है, जिसमें मैक्सी-स्कूटर जैसा चौड़ा अगला हिस्सा और बड़ा फ़ुटबोर्ड है। तीनों वेरिएंट में आगे डिस्क ब्रेक, Bluetooth और दोनों तरफ़ 12 इंच के पहिए हैं। यह उनके लिए ठीक है जिनके लिए कम वज़न से ज़्यादा ज़रूरी खुली जगह और आराम है।",
+    "bn": "Suzuki Burgman Street একটা 124 cc অটোমেটিক স্কুটার, ম্যাক্সি-স্কুটারের মতো চওড়া সামনের দিক আর বড় ফুটবোর্ড। তিনটে ভ্যারিয়েন্টেই সামনে ডিস্ক ব্রেক, Bluetooth আর দুদিকে 12 ইঞ্চির চাকা। যাঁদের কাছে কম ওজনের চেয়ে জায়গা আর আরাম বেশি জরুরি, তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Riders who want space to stretch their legs",
+      "Couples who often ride together and want a long seat",
+      "Buyers who like the look of a maxi-scooter but want a 125 class engine"
+    ],
+    "hi": [
+      "जिन्हें पैर फैलाकर बैठने की जगह चाहिए",
+      "अक्सर साथ सफ़र करने वाले जोड़े, जिन्हें लंबी सीट चाहिए",
+      "जिन्हें मैक्सी-स्कूटर का लुक पसंद है, पर इंजन 125 क्लास का चाहिए"
+    ],
+    "bn": [
+      "যাঁরা পা ছড়িয়ে বসার জায়গা চান",
+      "যেসব দম্পতি প্রায়ই একসঙ্গে বেরোন আর লম্বা সিট চান",
+      "যাঁদের ম্যাক্সি-স্কুটারের চেহারা পছন্দ, কিন্তু ইঞ্জিন 125 ক্লাসের চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "12 inch wheels at both ends on all three versions",
+      "Front disc brake and Bluetooth even on the lowest-priced version",
+      "Large footboard with extra foot space at the front",
+      "Kick start as well as electric start"
+    ],
+    "hi": [
+      "तीनों वेरिएंट में आगे और पीछे 12 इंच के पहिए",
+      "सबसे सस्ते वेरिएंट में भी आगे डिस्क ब्रेक और Bluetooth",
+      "बड़ा फ़ुटबोर्ड, जिसमें आगे पैर रखने की अलग जगह है",
+      "इलेक्ट्रिक स्टार्ट के साथ किक स्टार्ट भी"
+    ],
+    "bn": [
+      "তিনটে ভ্যারিয়েন্টেই সামনে-পিছনে 12 ইঞ্চির চাকা",
+      "সবচেয়ে কম দামের ভ্যারিয়েন্টেও সামনে ডিস্ক ব্রেক আর Bluetooth",
+      "বড় ফুটবোর্ড, সামনে পা রাখার বাড়তি জায়গা",
+      "ইলেকট্রিক স্টার্টের সঙ্গে কিক স্টার্টও আছে"
+    ]
+  },
+  "cons": {
+    "en": [
+      "No version has ABS, which two editions of the Suzuki Access 125 offer",
+      "At 111 to 115 kg it is heavier than the Suzuki Access 125",
+      "No single version has both the colour TFT meter and the auto stop-start"
+    ],
+    "hi": [
+      "किसी भी वेरिएंट में ABS नहीं है, जबकि Suzuki Access 125 के दो एडिशन में मिलता है",
+      "111 से 115 kg वज़न के साथ यह Suzuki Access 125 से भारी है",
+      "कलर TFT मीटर और ऑटो स्टॉप-स्टार्ट, दोनों किसी एक वेरिएंट में साथ नहीं मिलते"
+    ],
+    "bn": [
+      "কোনও ভ্যারিয়েন্টেই ABS নেই, অথচ Suzuki Access 125-এর দুটো এডিশনে আছে",
+      "ওজন 111 থেকে 115 kg, Suzuki Access 125-এর চেয়ে বেশি",
+      "কালার TFT মিটার আর অটো স্টপ-স্টার্ট, দুটো একসঙ্গে কোনও ভ্যারিয়েন্টে নেই"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Burgman Street and the Burgman Street EX?",
+        "hi": "Burgman Street और Burgman Street EX में क्या फ़र्क है?",
+        "bn": "Burgman Street আর Burgman Street EX-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The EX stops its engine at a halt and restarts it quietly when you open the throttle. It is 3 to 4 kg lighter, but has 21.5 litres under the seat against 24.6 litres on the two Ride Connect versions.",
+        "hi": "EX रुकने पर इंजन अपने आप बंद करता है और एक्सेलरेटर घुमाते ही बहुत कम आवाज़ में चालू कर देता है। यह 3 से 4 kg हल्का है, लेकिन सीट के नीचे 21.5 लीटर जगह है, जबकि दोनों Ride Connect वेरिएंट में 24.6 लीटर मिलती है।",
+        "bn": "EX থামলে ইঞ্জিন নিজে থেকে বন্ধ হয়, আর অ্যাক্সিলারেটর ঘোরালে খুব কম শব্দে আবার চালু হয়। ওজন 3 থেকে 4 kg কম, তবে সিটের নিচে জায়গা 21.5 লিটার, দুটো Ride Connect ভ্যারিয়েন্টে সেটা 24.6 লিটার।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Burgman Street works without a key?",
+        "hi": "Burgman Street का कौन सा वेरिएंट बिना चाबी के चलता है?",
+        "bn": "Burgman Street-এর কোন ভ্যারিয়েন্ট চাবি ছাড়া চলে?"
+      },
+      "a": {
+        "en": "Only the Ride Connect TFT Edition. With its remote nearby you can start the scooter, open the fuel lid and open the seat without a key. The Ride Connect Edition and the EX use an ordinary key.",
+        "hi": "सिर्फ़ Ride Connect TFT Edition। रिमोट पास में हो तो स्कूटर स्टार्ट करना, पेट्रोल का ढक्कन खोलना और सीट खोलना बिना चाबी के हो जाता है। Ride Connect Edition और EX में साधारण चाबी है।",
+        "bn": "শুধু Ride Connect TFT Edition। রিমোট কাছে থাকলে চাবি ছাড়াই স্কুটার স্টার্ট করা, তেলের ঢাকনা আর সিট খোলা যায়। Ride Connect Edition আর EX-এ সাধারণ চাবি।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does a full-face helmet fit under the Burgman Street seat?",
+        "hi": "क्या Burgman Street की सीट के नीचे फ़ुल-फ़ेस हेलमेट आता है?",
+        "bn": "Burgman Street-এর সিটের নিচে কি ফুল-ফেস হেলমেট ধরে?"
+      },
+      "a": {
+        "en": "Suzuki says it does on the two Ride Connect versions, which have 24.6 litres. For the EX, with 21.5 litres, Suzuki's page mentions shopping bags and rain gear but not a full-face helmet.",
+        "hi": "Suzuki के मुताबिक 24.6 लीटर वाले दोनों Ride Connect वेरिएंट में आ जाता है। EX में 21.5 लीटर जगह है, और उसके पेज पर Suzuki ने शॉपिंग बैग और रेनकोट की बात की है, फ़ुल-फ़ेस हेलमेट की नहीं।",
+        "bn": "Suzuki বলছে, 24.6 লিটারের দুটো Ride Connect ভ্যারিয়েন্টে ধরে। EX-এ জায়গা 21.5 লিটার, তার পেজে Suzuki কেনাকাটার ব্যাগ আর রেনকোটের কথা লিখেছে, ফুল-ফেস হেলমেটের কথা নয়।"
+      }
+    },
+    {
+      "q": {
+        "en": "How is the Burgman Street different from the Access 125?",
+        "hi": "Burgman Street और Access 125 में क्या फ़र्क है?",
+        "bn": "Burgman Street আর Access 125-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Both are Suzuki scooters with 124 cc engines. The Burgman Street has a bigger body and a 12 inch rear wheel. The Access 125 is lighter at 106 to 107 kg, has a 10 inch rear wheel and offers ABS on two editions.",
+        "hi": "दोनों Suzuki के 124 cc इंजन वाले स्कूटर हैं। Burgman Street की बॉडी बड़ी है और पीछे 12 इंच का पहिया है। Access 125 हल्का है, 106 से 107 kg, उसमें पीछे 10 इंच का पहिया है और दो एडिशन में ABS मिलता है।",
+        "bn": "দুটোই Suzuki-র 124 cc ইঞ্জিনের স্কুটার। Burgman Street-এর বডি বড়, পিছনের চাকা 12 ইঞ্চির। Access 125 হালকা, 106 থেকে 107 kg, পিছনের চাকা 10 ইঞ্চির, আর দুটো এডিশনে ABS পাওয়া যায়।"
+      }
+    }
+  ],
+  "rivals": [
+    "suzuki-access-125",
+    "tvs-ntorq-125",
+    "honda-activa-125"
+  ],
+  "owner_note": "New page. Delhi prices read in a browser from the price tables on Suzuki's two pages (state Delhi, first district, Central): Ride Connect Edition 1,05,444, Ride Connect TFT Edition 1,15,720, EX 1,14,703; both brand rows agree and ZigWheels is identical. Autocar India: EX 1,07,902 (6 percent lower, shown as a second figure), Ride Connect Edition 1,01,944 and Ride Connect TFT Edition 1,13,220 (2 to 3 percent lower, so note only). Headline figures are for the Ride Connect Edition. The title built from the model name is 61 characters. Mileage conflict: ZigWheels 48 as ARAI for every version, Autocar India 58.5 as ARAI, so the headline is empty; test and user figures are not used. The EX seems to keep the earlier body (our reading, not stated by Suzuki): its length, wheelbase, seat height, storage and weight differ. Suzuki does not give a rear drum size for the EX, and the 120 mm discs and drums ZigWheels lists for it contradict Suzuki's 190 mm disc. Suzuki calls the base meter a monochrome LED display, the press calls it an LCD, so the page says single-colour meter. Top speed conflict: Autocar India lists 95 km/h (Ride Connect TFT Edition); ZigWheels says 104 km/h in its text but leaves the field empty in its table. Both are shown. Colours: the picker on Suzuki's Burgman Street page has five single colours (Ride Connect Edition) and five with Luxe Copper (Ride Connect TFT Edition); Suzuki's EX picker shows three: Pearl Glacier White / Metallic Oort Gray (EX only), Metallic Matte Black No. 2 and Metallic Royal Bronze. Met. and Prl. are written out as Metallic and Pearl, as on the Access page. Warranty: Suzuki's EX page says the standard warranty is 2 years and the same for both; ZigWheels adds a 24,000 km limit for the EX. PS converted from kW for the two Ride Connect versions."
+}

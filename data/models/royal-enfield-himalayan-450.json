@@ -1,0 +1,451 @@
+{
+  "slug": "royal-enfield-himalayan-450",
+  "brand": "royal-enfield",
+  "name": "Royal Enfield Himalayan 450",
+  "short": "Himalayan 450",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "adventure",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Royal Enfield India: Himalayan 450",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/new-himalayan/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Royal Enfield Himalayan 450",
+      "url": "https://www.zigwheels.com/royal-enfield-bikes/himalayan/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Royal Enfield Himalayan 450 specifications",
+      "url": "https://www.zigwheels.com/royal-enfield-bikes/himalayan/specifications/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Royal Enfield Himalayan 440 and 450 compared (September 2026)",
+      "url": "https://www.autocarindia.com/auto-features/royal-enfield-himalayan-440-vs-450-price-and-specifications-compared-441027",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Royal Enfield Himalayan",
+      "url": "https://www.autocarindia.com/bikes/royal-enfield/himalayan",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Chennai",
+  "variants": [
+    {
+      "name": "Kaza Brown",
+      "price": 311110,
+      "source": "s1",
+      "note": {
+        "en": "Base version, 825 mm seat, tube-type tyres; tubeless spoke wheels cost extra",
+        "hi": "Base वर्ज़न, 825 mm सीट, ट्यूब वाले टायर; ट्यूबलेस स्पोक व्हील के लिए अलग से पैसे लगते हैं",
+        "bn": "Base ভার্সন, 825 mm সিট, টিউব টায়ার; টিউবলেস স্পোক হুইলের জন্য আলাদা খরচ"
+      }
+    },
+    {
+      "name": "Slate Poppy Blue",
+      "price": 315476,
+      "source": "s1",
+      "note": {
+        "en": "Pass version, 825 mm seat, tube-type tyres; tubeless spoke wheels cost extra",
+        "hi": "Pass वर्ज़न, 825 mm सीट, ट्यूब वाले टायर; ट्यूबलेस स्पोक व्हील के लिए अलग से पैसे लगते हैं",
+        "bn": "Pass ভার্সন, 825 mm সিট, টিউব টায়ার; টিউবলেস স্পোক হুইলের জন্য আলাদা খরচ"
+      }
+    },
+    {
+      "name": "Kamet White",
+      "price": 319844,
+      "source": "s1",
+      "note": {
+        "en": "Summit version, 825 mm seat, tubeless spoke wheels",
+        "hi": "Summit वर्ज़न, 825 mm सीट, ट्यूबलेस स्पोक व्हील",
+        "bn": "Summit ভার্সন, 825 mm সিট, টিউবলেস স্পোক হুইল"
+      }
+    },
+    {
+      "name": "Hanle Black",
+      "price": 325302,
+      "source": "s1",
+      "note": {
+        "en": "Summit version, 825 mm seat, tubeless spoke wheels",
+        "hi": "Summit वर्ज़न, 825 mm सीट, ट्यूबलेस स्पोक व्हील",
+        "bn": "Summit ভার্সন, 825 mm সিট, টিউবলেস স্পোক হুইল"
+      }
+    },
+    {
+      "name": "Mana Black",
+      "price": 342960,
+      "source": "s1",
+      "note": {
+        "en": "860 mm rally seat, tubeless spoke wheels, hand guards and rally-style mudguards",
+        "hi": "860 mm की रैली सीट, ट्यूबलेस स्पोक व्हील, हैंड गार्ड और रैली स्टाइल मडगार्ड",
+        "bn": "860 mm র‍্যালি সিট, টিউবলেস স্পোক হুইল, হ্যান্ড গার্ড আর র‍্যালি ধাঁচের মাডগার্ড"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Royal Enfield labels these colour prices ex-showroom Chennai. They are about 1 percent higher than the Delhi prices ZigWheels lists for January 2027, and a line of text on Royal Enfield's own page still gives a lower starting price. Confirm the amount with the dealer.",
+    "hi": "Royal Enfield रंगों के हिसाब से दी गई इन कीमतों को एक्स-शोरूम चेन्नई की कीमत बताती है। ये जनवरी 2027 के लिए ZigWheels पर दी गई दिल्ली की कीमतों से करीब 1 प्रतिशत ज़्यादा हैं, और Royal Enfield के अपने पेज की एक लाइन में इससे कम शुरुआती कीमत लिखी है। डीलर से सही कीमत पक्की कर लें।",
+    "bn": "রং অনুযায়ী দেওয়া এই দামগুলোকে Royal Enfield চেন্নাইয়ের এক্স-শোরুম দাম বলে দেখায়। 2027 সালের জানুয়ারির জন্য ZigWheels-এ দেওয়া দিল্লির দামের চেয়ে এগুলো প্রায় 1 শতাংশ বেশি, আর Royal Enfield-এর নিজের পেজের একটা লাইনে এর চেয়ে কম শুরুর দাম লেখা আছে। ডিলারের কাছে ঠিক দামটা জেনে নিন।"
+  },
+  "headline": {
+    "cc": 452,
+    "power_ps": 40.02,
+    "torque_nm": 40,
+    "kerb_kg": 196,
+    "seat_mm": 825,
+    "tank_l": 17,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "29.15 km/l, ARAI figure listed by ZigWheels for every variant. An answer on the same site says 30 km/l. Royal Enfield's page gives no mileage figure.",
+      "hi": "29.15 km/l, ZigWheels पर हर वेरिएंट के लिए दिया गया ARAI का आँकड़ा। उसी साइट के एक जवाब में 30 km/l लिखा है। Royal Enfield के पेज पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "29.15 km/l, ZigWheels-এ সব ভ্যারিয়েন্টের জন্য দেওয়া ARAI মাইলেজ। ওই সাইটেরই একটা উত্তরে লেখা আছে 30 km/l। Royal Enfield-এর পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, DOHC, 4 valves, fuel injection, ride-by-wire",
+        "hi": "सिंगल सिलेंडर, DOHC, 4 वाल्व, फ़्यूल इंजेक्शन, राइड-बाय-वायर",
+        "bn": "সিঙ্গল সিলিন্ডার, DOHC, 4 ভালভ, ফুয়েল ইনজেকশন, রাইড-বাই-ওয়্যার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "452 cc",
+        "hi": "452 cc",
+        "bn": "452 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "40.02 PS (29.44 kW) at 8,000 rpm",
+        "hi": "40.02 PS (29.44 kW), 8,000 rpm पर",
+        "bn": "8,000 rpm-এ 40.02 PS (29.44 kW)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "40 Nm at 5,500 rpm",
+        "hi": "40 Nm, 5,500 rpm पर",
+        "bn": "5,500 rpm-এ 40 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed, wet multi-plate slip and assist clutch",
+        "hi": "6-स्पीड, वेट मल्टी-प्लेट असिस्ट और स्लिपर क्लच",
+        "bn": "6-স্পিড, ওয়েট মাল্টি-প্লেট অ্যাসিস্ট ও স্লিপার ক্লাচ"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Liquid cooled",
+        "hi": "लिक्विड कूल्ड",
+        "bn": "লিকুইড কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "17 litres",
+        "hi": "17 लीटर",
+        "bn": "17 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "135 km/h claimed, according to ZigWheels; Autocar India puts it at roughly 150 to 165 km/h",
+        "hi": "ZigWheels के मुताबिक कंपनी का दावा 135 km/h; Autocar India के मुताबिक करीब 150 से 165 km/h",
+        "bn": "ZigWheels-এর হিসেবে কোম্পানির দাবি 135 km/h; Autocar India বলছে মোটামুটি 150 থেকে 165 km/h"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "196 kg with 90% fuel and oil; ZigWheels lists 195 kg for Mana Black and 196 kg for the other four",
+        "hi": "196 kg, 90% फ़्यूल और ऑयल के साथ; ZigWheels पर Mana Black के लिए 195 kg और बाकी चारों के लिए 196 kg दिया है",
+        "bn": "196 kg, 90% ফুয়েল ও অয়েল সহ; ZigWheels-এ Mana Black-এর জন্য 195 kg আর বাকি চারটের জন্য 196 kg লেখা"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "825 mm, adjustable to 845 mm; 860 mm rally seat on Mana Black. A low seat gives 805 mm, adjustable to 825 mm",
+        "hi": "825 mm, 845 mm तक एडजस्टेबल; Mana Black में 860 mm की रैली सीट। लो सीट लगाने पर 805 mm, 825 mm तक एडजस्टेबल",
+        "bn": "825 mm, 845 mm পর্যন্ত অ্যাডজাস্ট করা যায়; Mana Black-এ 860 mm র‍্যালি সিট। লো সিট নিলে 805 mm, 825 mm পর্যন্ত অ্যাডজাস্ট করা যায়"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "230 mm",
+        "hi": "230 mm",
+        "bn": "230 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,510 mm",
+        "hi": "1,510 mm",
+        "bn": "1,510 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,245 x 852 x 1,316 mm; ZigWheels lists 2,285 x 900 x 1,316 mm for Mana Black",
+        "hi": "2,245 x 852 x 1,316 mm; ZigWheels पर Mana Black के लिए 2,285 x 900 x 1,316 mm दिया है",
+        "bn": "2,245 x 852 x 1,316 mm; ZigWheels-এ Mana Black-এর জন্য 2,285 x 900 x 1,316 mm লেখা"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "320 mm ventilated disc, twin-piston caliper",
+        "hi": "320 mm वेंटिलेटेड डिस्क, ट्विन-पिस्टन कैलिपर",
+        "bn": "320 mm ভেন্টিলেটেড ডিস্ক, টুইন-পিস্টন ক্যালিপার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "270 mm ventilated disc, single-piston caliper",
+        "hi": "270 mm वेंटिलेटेड डिस्क, सिंगल-पिस्टन कैलिपर",
+        "bn": "270 mm ভেন্টিলেটেড ডিস্ক, সিঙ্গল-পিস্টন ক্যালিপার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel; the rear ABS can be switched off",
+        "hi": "डुअल-चैनल; पीछे का ABS बंद किया जा सकता है",
+        "bn": "ডুয়াল-চ্যানেল; পিছনের ABS বন্ধ করা যায়"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "43 mm upside-down fork, 200 mm travel",
+        "hi": "43 mm अपसाइड-डाउन फ़ोर्क, 200 mm ट्रैवल",
+        "bn": "43 mm আপসাইড-ডাউন ফর্ক, 200 mm ট্র্যাভেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Linkage-type monoshock, 200 mm travel",
+        "hi": "लिंकेज टाइप मोनोशॉक, 200 mm ट्रैवल",
+        "bn": "লিঙ্কেজ টাইপ মনোশক, 200 mm ট্র্যাভেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-21 on spoke wheels: tubeless wheels on Kamet White, Hanle Black and Mana Black, an extra-cost option on Kaza Brown and Slate Poppy Blue",
+        "hi": "90/90-21, स्पोक व्हील पर: Kamet White, Hanle Black और Mana Black में ट्यूबलेस व्हील, Kaza Brown और Slate Poppy Blue में ये अलग से पैसे देकर मिलते हैं",
+        "bn": "90/90-21, স্পোক হুইলে: Kamet White, Hanle Black ও Mana Black-এ টিউবলেস হুইল, Kaza Brown ও Slate Poppy Blue-তে সেটা আলাদা খরচে নেওয়া যায়"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "140/80 R17 on spoke wheels, tubeless on the same three colours",
+        "hi": "140/80 R17, स्पोक व्हील पर, इन्हीं तीन रंगों में ट्यूबलेस",
+        "bn": "140/80 R17, স্পোক হুইলে, ওই তিনটে রঙেই টিউবলেস"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "4-inch round TFT display with Google Maps navigation and media controls, ride modes, full LED lighting and a USB Type-C port on all five colours; hand guards and rally-style mudguards on Mana Black",
+        "hi": "पाँचों रंगों में Google Maps नेविगेशन और मीडिया कंट्रोल वाला 4 इंच का गोल TFT डिस्प्ले, राइड मोड, पूरी LED लाइटिंग और USB Type-C पोर्ट; Mana Black में हैंड गार्ड और रैली स्टाइल मडगार्ड भी",
+        "bn": "পাঁচটা রঙেই Google Maps নেভিগেশন ও মিডিয়া কন্ট্রোল সহ 4 ইঞ্চির গোল TFT ডিসপ্লে, রাইড মোড, পুরো LED লাইটিং আর USB Type-C পোর্ট; Mana Black-এ সঙ্গে হ্যান্ড গার্ড ও র‍্যালি ধাঁচের মাডগার্ড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 30,000 km, as listed by ZigWheels",
+        "hi": "3 साल या 30,000 km, जैसा ZigWheels पर दिया है",
+        "bn": "3 বছর বা 30,000 km, ZigWheels-এর তালিকা অনুযায়ী"
+      },
+      "source": "z2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Kaza Brown",
+      "Slate Poppy Blue",
+      "Kamet White",
+      "Hanle Black",
+      "Mana Black"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Himalayan 450 is Royal Enfield's adventure tourer with a 452 cc liquid-cooled engine, a 21-inch front wheel and 200 mm of suspension travel at both ends. All five colours share the same engine; the two lower-priced ones have tube-type tyres and the other three have tubeless spoke wheels. The other bikes compared on this page, the Triumph Speed 400, KTM 390 Duke and Classic 350, are road bikes and not adventure tourers.",
+    "hi": "Himalayan 450, Royal Enfield की एडवेंचर टूरर है, जिसमें 452 cc का लिक्विड कूल्ड इंजन, 21 इंच का अगला पहिया और आगे-पीछे 200 mm का सस्पेंशन ट्रैवल है। पाँचों रंगों में इंजन एक ही है; कम कीमत वाले दो रंगों में ट्यूब वाले टायर हैं और बाकी तीन में ट्यूबलेस स्पोक व्हील। इस पेज पर जिन बाइकों से तुलना है, यानी Triumph Speed 400, KTM 390 Duke और Classic 350, वे पक्की सड़क के लिए बनी बाइक हैं, एडवेंचर टूरर नहीं।",
+    "bn": "Himalayan 450 হল Royal Enfield-এর অ্যাডভেঞ্চার ট্যুরার, এতে আছে 452 cc লিকুইড কুলড ইঞ্জিন, সামনে 21 ইঞ্চির চাকা আর সামনে-পিছনে 200 mm সাসপেনশন ট্র্যাভেল। পাঁচটা রঙেই ইঞ্জিন এক; কম দামের দুটো রঙে টিউব টায়ার, বাকি তিনটেয় টিউবলেস স্পোক হুইল। এই পেজে যেসব বাইকের সঙ্গে তুলনা আছে, মানে Triumph Speed 400, KTM 390 Duke আর Classic 350, সেগুলো পাকা রাস্তার বাইক, অ্যাডভেঞ্চার ট্যুরার নয়।"
+  },
+  "suits": {
+    "en": [
+      "Riders who tour on highways and also take broken or unpaved roads",
+      "Tall riders who are comfortable with a seat of 825 mm or more",
+      "Riders who want map navigation built into the bike's display"
+    ],
+    "hi": [
+      "जो हाईवे पर टूर करते हैं और टूटी या कच्ची सड़कों पर भी जाते हैं",
+      "लंबे राइडर, जिन्हें 825 mm या उससे ऊँची सीट से दिक्कत नहीं होती",
+      "जिन्हें बाइक के डिस्प्ले में ही मैप वाला नेविगेशन चाहिए"
+    ],
+    "bn": [
+      "যাঁরা হাইওয়েতে ট্যুর করেন, আবার ভাঙা বা কাঁচা রাস্তাতেও যান",
+      "লম্বা রাইডার, যাঁদের 825 mm বা তার বেশি উঁচু সিটে অসুবিধা হয় না",
+      "যাঁরা বাইকের ডিসপ্লেতেই ম্যাপ নেভিগেশন চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "200 mm of suspension travel front and rear, with 230 mm of ground clearance",
+      "17-litre tank, larger than the 13 litres of the Classic 350 and Speed 400",
+      "Dual-channel ABS on all five colours, and the rear ABS can be switched off",
+      "Round TFT display shows Google Maps navigation on every colour"
+    ],
+    "hi": [
+      "आगे और पीछे 200 mm का सस्पेंशन ट्रैवल, साथ में 230 mm का ग्राउंड क्लीयरेंस",
+      "17 लीटर का टैंक, जबकि Classic 350 और Speed 400 में 13 लीटर का है",
+      "पाँचों रंगों में डुअल-चैनल ABS, जिसमें पीछे का ABS बंद किया जा सकता है",
+      "हर रंग में गोल TFT डिस्प्ले पर Google Maps नेविगेशन दिखता है"
+    ],
+    "bn": [
+      "সামনে-পিছনে 200 mm সাসপেনশন ট্র্যাভেল, সঙ্গে 230 mm গ্রাউন্ড ক্লিয়ারেন্স",
+      "17 লিটারের ট্যাঙ্ক, Classic 350 আর Speed 400-এ সেটা 13 লিটার",
+      "পাঁচটা রঙেই ডুয়াল-চ্যানেল ABS, পিছনের ABS বন্ধ করা যায়",
+      "সব রঙেই গোল TFT ডিসপ্লেতে Google Maps নেভিগেশন দেখা যায়"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Seat is 825 mm high, and 860 mm on Mana Black, which is tall for shorter riders; the 805 mm low seat is an accessory",
+      "Kaza Brown and Slate Poppy Blue come with tube-type tyres unless you pay extra for tubeless wheels",
+      "At 196 kg it is heavier than the 168.3 kg KTM 390 Duke and the 179 kg Speed 400"
+    ],
+    "hi": [
+      "सीट 825 mm ऊँची है और Mana Black में 860 mm, जो कम कद वालों के लिए ज़्यादा है; 805 mm की लो सीट एक्सेसरी के तौर पर मिलती है",
+      "Kaza Brown और Slate Poppy Blue में ट्यूब वाले टायर आते हैं; ट्यूबलेस व्हील के लिए अलग से पैसे देने पड़ते हैं",
+      "196 kg वज़न के साथ यह 168.3 kg की KTM 390 Duke और 179 kg की Speed 400 से भारी है"
+    ],
+    "bn": [
+      "সিট 825 mm উঁচু, Mana Black-এ 860 mm, কম উচ্চতার রাইডারদের পক্ষে বেশ উঁচু; 805 mm-এর লো সিট অ্যাক্সেসরি হিসেবে নিতে হয়",
+      "Kaza Brown ও Slate Poppy Blue-তে টিউব টায়ার; টিউবলেস হুইল চাইলে আলাদা খরচ করতে হয়",
+      "ওজন 196 kg, যেখানে KTM 390 Duke 168.3 kg আর Speed 400 179 kg"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Himalayan 450 colours?",
+        "hi": "Himalayan 450 के रंगों में क्या फ़र्क है?",
+        "bn": "Himalayan 450-এর রংগুলোর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine, brakes and suspension are the same. Kaza Brown and Slate Poppy Blue have tube-type tyres, while Kamet White and Hanle Black add tubeless spoke wheels. Mana Black has tubeless wheels too, plus an 860 mm rally seat, hand guards and rally-style mudguards.",
+        "hi": "इंजन, ब्रेक और सस्पेंशन एक जैसे हैं। Kaza Brown और Slate Poppy Blue में ट्यूब वाले टायर हैं, जबकि Kamet White और Hanle Black में ट्यूबलेस स्पोक व्हील मिलते हैं। Mana Black में भी ट्यूबलेस व्हील हैं, साथ में 860 mm की रैली सीट, हैंड गार्ड और रैली स्टाइल मडगार्ड।",
+        "bn": "ইঞ্জিন, ব্রেক আর সাসপেনশন একই। Kaza Brown ও Slate Poppy Blue-তে টিউব টায়ার, আর Kamet White ও Hanle Black-এ টিউবলেস স্পোক হুইল। Mana Black-এও টিউবলেস হুইল, সঙ্গে 860 mm র‍্যালি সিট, হ্যান্ড গার্ড আর র‍্যালি ধাঁচের মাডগার্ড।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Himalayan 450 have tubeless tyres?",
+        "hi": "क्या Himalayan 450 में ट्यूबलेस टायर आते हैं?",
+        "bn": "Himalayan 450-এ কি টিউবলেস টায়ার আছে?"
+      },
+      "a": {
+        "en": "Yes, on three of the five colours. Autocar India says the top three versions have tubeless spoke wheels as standard; by price these are Kamet White, Hanle Black and Mana Black. They are an extra-cost option on Kaza Brown and Slate Poppy Blue. ZigWheels still lists tube-type tyres for the bike, so check the wheels at the dealer.",
+        "hi": "हाँ, पाँच में से तीन रंगों में। Autocar India के मुताबिक ऊपर के तीन वर्ज़न में ट्यूबलेस स्पोक व्हील कंपनी से ही लगे आते हैं; कीमत के हिसाब से ये Kamet White, Hanle Black और Mana Black हैं। Kaza Brown और Slate Poppy Blue में ये अलग से पैसे देकर मिलते हैं। ZigWheels पर अब भी ट्यूब वाले टायर लिखे हैं, इसलिए डीलर के यहाँ व्हील देख लें।",
+        "bn": "হ্যাঁ, পাঁচটার মধ্যে তিনটে রঙে। Autocar India জানিয়েছে, উপরের তিনটে ভার্সনে টিউবলেস স্পোক হুইল কোম্পানি থেকেই লাগানো থাকে; দামের হিসেবে সেগুলো Kamet White, Hanle Black ও Mana Black। Kaza Brown ও Slate Poppy Blue-তে সেটা আলাদা খরচে নিতে হয়। ZigWheels-এ এখনও টিউব টায়ার লেখা, তাই ডিলারের কাছে হুইল দেখে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the difference between the Himalayan 440 and the Himalayan 450?",
+        "hi": "Himalayan 440 और Himalayan 450 में क्या फ़र्क है?",
+        "bn": "Himalayan 440 আর Himalayan 450-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "They are separate bikes. According to Autocar India, the 440 has a 443 cc air and oil cooled engine with 34 Nm, a 15-litre tank and an 800 mm seat. The 450 has a 452 cc liquid-cooled engine with 40 Nm, a 17-litre tank and an 825 mm seat. This page covers only the 450.",
+        "hi": "ये दोनों अलग-अलग बाइक हैं। Autocar India के मुताबिक 440 में 34 Nm वाला 443 cc का एयर और ऑयल कूल्ड इंजन, 15 लीटर का टैंक और 800 mm की सीट है। 450 में 40 Nm वाला 452 cc का लिक्विड कूल्ड इंजन, 17 लीटर का टैंक और 825 mm की सीट है। यह पेज सिर्फ़ 450 के बारे में है।",
+        "bn": "দুটো আলাদা বাইক। Autocar India-র তথ্য অনুযায়ী 440-এ আছে 443 cc এয়ার ও অয়েল কুলড ইঞ্জিন, টর্ক 34 Nm, 15 লিটারের ট্যাঙ্ক আর 800 mm সিট। 450-এ 452 cc লিকুইড কুলড ইঞ্জিন, টর্ক 40 Nm, 17 লিটারের ট্যাঙ্ক আর 825 mm সিট। এই পেজটা শুধু 450 নিয়ে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Himalayan 450 or KTM 390 Duke?",
+        "hi": "Himalayan 450 लें या KTM 390 Duke?",
+        "bn": "Himalayan 450 নাকি KTM 390 Duke?"
+      },
+      "a": {
+        "en": "They do different jobs. The 390 Duke is a naked road bike: 41.5 PS, 168.3 kg and an 800 mm seat. The Himalayan 450 is an adventure tourer with 40.02 PS, 196 kg, a 21-inch front wheel and 230 mm of ground clearance. Pick the Duke for tarmac and the Himalayan if your trips include rough roads.",
+        "hi": "दोनों का काम अलग है। 390 Duke पक्की सड़क के लिए बनी नेकेड बाइक है: 41.5 PS, 168.3 kg और 800 mm की सीट। Himalayan 450 एडवेंचर टूरर है, जिसमें 40.02 PS, 196 kg वज़न, आगे 21 इंच का पहिया और 230 mm का ग्राउंड क्लीयरेंस है। पक्की सड़क के लिए Duke लें, और अगर सफ़र में खराब रास्ते भी आते हैं तो Himalayan।",
+        "bn": "দুটোর কাজ আলাদা। 390 Duke পাকা রাস্তার নেকেড বাইক: 41.5 PS, 168.3 kg আর 800 mm সিট। Himalayan 450 অ্যাডভেঞ্চার ট্যুরার: 40.02 PS, 196 kg, সামনে 21 ইঞ্চির চাকা আর 230 mm গ্রাউন্ড ক্লিয়ারেন্স। পাকা রাস্তার জন্য Duke নিন, আর পথে খারাপ রাস্তা পড়লে Himalayan।"
+      }
+    }
+  ],
+  "rivals": [
+    "triumph-speed-400",
+    "ktm-duke-390",
+    "royal-enfield-classic-350"
+  ],
+  "owner_note": "New page, 452 cc bike only. Lowest price agrees with the brand row (3,11,110). All five prices are the colour prices on Royal Enfield's model page, labelled ex-showroom Chennai; the page holds the same amounts for Delhi and Mumbai. ZigWheels Delhi, January 2027: 3,08,029, 3,12,353, 3,16,678, 3,22,081, 3,39,564, about 1 percent lower. Royal Enfield's page description still says 3.08L. Base, Pass and Summit are names from ZigWheels and Autocar India; Royal Enfield's page shows colours only. CONFLICT on mileage: ZigWheels 29.15 (ARAI), but its question-and-answer section says 30; headline mileage empty. Road-test mileage in Autocar India is not used. CONFLICT on tyres: ZigWheels lists tube tyres for all; Autocar India (September 2026) says the top three versions have tubeless spoke wheels as standard and the lower two can add them at extra cost; Royal Enfield's text confirms tubeless wheels for Mana Black only. CONFLICT on top speed: ZigWheels 135 claimed, Autocar India 150 to 165. Mana Black weight and size differ only on ZigWheels. Headline seat is 825 mm, the figure for the four lower-priced colours; Mana Black is 860. Warranty is from ZigWheels only. Slate Himalayan Salt, still named by Autocar India, is not on Royal Enfield's colour list, so it is left out, as is the Rally version ZigWheels marks as upcoming. Autocar India lists traction control; Royal Enfield's specification does not, so it is left out. The three rivals are road bikes, and the summary says so, because the site has no adventure tourer page yet. Checker, 1 January 2027: all five sources re-opened; prices, colours and specifications re-read on Royal Enfield's page. Autocar India does not name the colours of its top three versions: they are matched by price."
+}

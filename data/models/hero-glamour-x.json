@@ -1,0 +1,455 @@
+{
+  "slug": "hero-glamour-x",
+  "brand": "hero-bikes",
+  "name": "Hero Glamour X",
+  "short": "Glamour X",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "commuter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Hero MotoCorp: Glamour X price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/glamour-x-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Hero MotoCorp: Glamour X ABS price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/glamour-x-abs-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s3",
+      "title": "Hero MotoCorp: Glamour X product page",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/glamour-x.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s4",
+      "title": "Hero MotoCorp: Glamour X ABS product page",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/glamour-x-abs.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s5",
+      "title": "Hero MotoCorp: Glamour X ABS brochure (PDF)",
+      "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/content-fragments/glamour-x/assets/product-overview/Glamour-X-ABS-Brochure-Updated.pdf",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s6",
+      "title": "Hero MotoCorp: Glamour product page",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/glamour.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Hero Glamour X 125",
+      "url": "https://www.zigwheels.com/hero-bikes/glamour-x-125/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Hero Glamour X",
+      "url": "https://www.autocarindia.com/bikes/hero-motocorp/glamour-x",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Drum",
+      "price": 90767,
+      "source": "s1",
+      "note": {
+        "en": "Drum brakes front and rear, no cruise control, bulb tail lamp",
+        "hi": "आगे-पीछे ड्रम ब्रेक, क्रूज़ कंट्रोल नहीं, बल्ब वाला टेललैंप",
+        "bn": "সামনে-পিছনে ড্রাম ব্রেক, ক্রুজ কন্ট্রোল নেই, বাল্বের টেলল্যাম্প"
+      }
+    },
+    {
+      "name": "Disc",
+      "price": 99086,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, cruise control, panic brake alert, no ABS",
+        "hi": "आगे डिस्क, क्रूज़ कंट्रोल, पैनिक ब्रेक अलर्ट, ABS नहीं",
+        "bn": "সামনে ডিস্ক, ক্রুজ কন্ট্রোল, প্যানিক ব্রেক অ্যালার্ট, ABS নেই"
+      }
+    },
+    {
+      "name": "ABS",
+      "price": 102000,
+      "source": "s2",
+      "note": {
+        "en": "240 mm front disc with single-channel ABS, cruise control, panic brake alert",
+        "hi": "आगे 240 mm डिस्क और सिंगल-चैनल ABS, क्रूज़ कंट्रोल, पैनिक ब्रेक अलर्ट",
+        "bn": "সামনে 240 mm ডিস্ক আর সিঙ্গল-চ্যানেল ABS, ক্রুজ কন্ট্রোল, প্যানিক ব্রেক অ্যালার্ট"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are from Hero's own Delhi price pages on 2 January 2027; the ABS version has a page of its own. ZigWheels still shows prices that are lower by 1,000 rupees on each version, so ask the dealer for the current figure.",
+    "hi": "ये कीमतें 2 जनवरी 2027 को Hero के दिल्ली वाले प्राइस पेजों पर दी गई थीं; ABS वेरिएंट का पेज अलग है। ZigWheels पर हर वेरिएंट की कीमत अभी भी 1,000 रुपये कम दिख रही है, इसलिए डीलर से ताज़ा कीमत पूछ लें।",
+    "bn": "দামগুলো 2 জানুয়ারি 2027-এ Hero-র দিল্লির দামের পেজে দেওয়া ছিল; ABS ভ্যারিয়েন্টের পেজ আলাদা। ZigWheels-এ এখনও প্রতিটা ভ্যারিয়েন্টের দাম 1,000 টাকা কম দেখাচ্ছে, তাই এখনকার দাম ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 124.7,
+    "power_ps": 11.6,
+    "torque_nm": 10.5,
+    "kerb_kg": 125.5,
+    "seat_mm": 790,
+    "tank_l": 10,
+    "mileage_kmpl": 65,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s3",
+  "headline_for": "Drum",
+  "mileage": {
+    "text": {
+      "en": "65 km/l with E20 petrol. Hero says this comes from third-party testing. ZigWheels lists 65 km/l as the ARAI figure.",
+      "hi": "E20 पेट्रोल के साथ 65 km/l। Hero के मुताबिक यह थर्ड पार्टी टेस्ट का आँकड़ा है। ZigWheels पर 65 km/l को ARAI का आँकड़ा बताया गया है।",
+      "bn": "E20 পেট্রোলে 65 km/l। Hero-র কথায় এটা তৃতীয় পক্ষের পরীক্ষার ফল। ZigWheels-এ 65 km/l-কে ARAI মাইলেজ বলা হয়েছে।"
+    },
+    "kind": "claimed",
+    "source": "s3"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "124.7 cc, 4-stroke petrol engine with fuel injection",
+        "hi": "124.7 cc, फ़्यूल इंजेक्शन वाला 4-स्ट्रोक पेट्रोल इंजन",
+        "bn": "124.7 cc, 4-স্ট্রোক পেট্রোল ইঞ্জিন, সঙ্গে ফুয়েল ইনজেকশন"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "124.7 cc",
+        "hi": "124.7 cc",
+        "bn": "124.7 cc"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "8.5 kW (11.4 bhp, about 11.6 PS) at 8,250 rpm",
+        "hi": "8.5 kW (11.4 bhp, करीब 11.6 PS), 8,250 rpm पर",
+        "bn": "8,250 rpm-এ 8.5 kW (11.4 bhp, প্রায় 11.6 PS)"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "10.5 Nm at 6,500 rpm",
+        "hi": "10.5 Nm, 6,500 rpm पर",
+        "bn": "6,500 rpm-এ 10.5 Nm"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed",
+        "hi": "5-स्पीड",
+        "bn": "5-স্পিড"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "10 litres",
+        "hi": "10 लीटर",
+        "bn": "10 লিটার"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "105 km/h (claimed, as listed by ZigWheels)",
+        "hi": "105 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "105 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "125.5 kg (Drum), 127 kg (Disc), 128.5 kg (ABS)",
+        "hi": "125.5 kg (Drum), 127 kg (Disc), 128.5 kg (ABS)",
+        "bn": "125.5 kg (Drum), 127 kg (Disc), 128.5 kg (ABS)"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "790 mm",
+        "hi": "790 mm",
+        "bn": "790 mm"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "170 mm",
+        "hi": "170 mm",
+        "bn": "170 mm"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,267 mm",
+        "hi": "1,267 mm",
+        "bn": "1,267 mm"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,045 mm long, 796 mm wide, 1,126 mm high",
+        "hi": "2,045 mm लंबी, 796 mm चौड़ी, 1,126 mm ऊँची",
+        "bn": "লম্বায় 2,045 mm, চওড়ায় 796 mm, উচ্চতায় 1,126 mm"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "Drum (Drum), disc (Disc), 240 mm disc (ABS)",
+        "hi": "ड्रम (Drum), डिस्क (Disc), 240 mm डिस्क (ABS)",
+        "bn": "ড্রাম (Drum), ডিস্ক (Disc), 240 mm ডিস্ক (ABS)"
+      },
+      "source": "s5"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "Drum on all three versions; Hero's brochure for the ABS gives 130 mm",
+        "hi": "तीनों वेरिएंट में ड्रम; ABS वेरिएंट के Hero ब्रोशर में 130 mm लिखा है",
+        "bn": "তিনটে ভ্যারিয়েন্টেই ড্রাম; ABS-এর জন্য Hero-র ব্রোশিওরে 130 mm লেখা"
+      },
+      "source": "s5"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Single-channel on the ABS version; the Drum and Disc have combined braking (IBS) and no ABS",
+        "hi": "ABS वेरिएंट में सिंगल-चैनल; Drum और Disc में कंबाइंड ब्रेकिंग (IBS) है, ABS नहीं",
+        "bn": "ABS ভ্যারিয়েন্টে সিঙ্গল-চ্যানেল; Drum ও Disc-এ কম্বাইন্ড ব্রেকিং (IBS), ABS নেই"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic, 30 mm",
+        "hi": "टेलिस्कोपिक, 30 mm",
+        "bn": "টেলিস্কোপিক, 30 mm"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Hydraulic shock absorbers, 5-step adjustable",
+        "hi": "हाइड्रोलिक शॉक एब्ज़ॉर्बर, 5-स्टेप एडजस्टेबल",
+        "bn": "হাইড্রলিক শক অ্যাবজর্বার, 5 ধাপে অ্যাডজাস্ট করা যায়"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "80/100-18, tubeless",
+        "hi": "80/100-18, ट्यूबलेस",
+        "bn": "80/100-18, টিউবলেস"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "100/80-18, tubeless",
+        "hi": "100/80-18, ट्यूबलेस",
+        "bn": "100/80-18, টিউবলেস"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Three ride modes (Eco, Road and Power) with ride-by-wire, 10.7 cm colour LCD meter, Bluetooth with turn-by-turn navigation and call alerts, USB-C port, LED headlamp, self and kick start. Cruise control, panic brake alert, LED tail lamp and LED indicators only on the Disc and ABS; the Drum has a bulb tail lamp and bulb indicators",
+        "hi": "राइड-बाय-वायर के साथ तीन राइड मोड (Eco, Road और Power), 10.7 cm का कलर LCD मीटर, टर्न-बाय-टर्न नेविगेशन और कॉल अलर्ट वाला Bluetooth, USB-C पोर्ट, LED हेडलैंप, सेल्फ़ और किक स्टार्ट। क्रूज़ कंट्रोल, पैनिक ब्रेक अलर्ट, LED टेललैंप और LED इंडिकेटर सिर्फ़ Disc और ABS में; Drum में टेललैंप और इंडिकेटर बल्ब वाले हैं",
+        "bn": "রাইড-বাই-ওয়্যার সহ তিনটে রাইড মোড (Eco, Road আর Power), 10.7 cm রঙিন LCD মিটার, টার্ন-বাই-টার্ন নেভিগেশন ও কল অ্যালার্ট সহ Bluetooth, USB-C পোর্ট, LED হেডল্যাম্প, সেলফ ও কিক স্টার্ট। ক্রুজ কন্ট্রোল, প্যানিক ব্রেক অ্যালার্ট, LED টেলল্যাম্প আর LED ইন্ডিকেটর শুধু Disc ও ABS-এ; Drum-এ টেলল্যাম্প আর ইন্ডিকেটর বাল্বের"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "5 years or 70,000 km, whichever comes first",
+        "hi": "5 साल या 70,000 km, जो भी पहले हो",
+        "bn": "5 বছর বা 70,000 km, যেটা আগে হয়"
+      },
+      "source": "s3"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Black Pearl Red",
+      "Black Teal Blue",
+      "Candy Blazing Red",
+      "Matt Metallic Silver",
+      "Metallic Nexus Blue",
+      "Gun Metal Grey",
+      "Matt Axis Grey"
+    ],
+    "source": "s5"
+  },
+  "summary": {
+    "en": "The Hero Glamour X is a 124.7 cc commuter bike with three ride modes and a colour LCD meter. It comes in Drum, Disc and ABS versions, and the Disc and ABS also have cruise control. It suits daily riders who want more electronics than a basic 125 has.",
+    "hi": "Hero Glamour X, 124.7 cc की कम्यूटर बाइक है, जिसमें तीन राइड मोड और कलर LCD मीटर मिलता है। यह Drum, Disc और ABS वेरिएंट में आती है, और Disc और ABS में क्रूज़ कंट्रोल भी है। यह रोज़ चलाने वाले उन लोगों के लिए ठीक है जिन्हें बेसिक 125 से ज़्यादा इलेक्ट्रॉनिक फ़ीचर चाहिए।",
+    "bn": "Hero Glamour X একটা 124.7 cc কমিউটার বাইক, এতে তিনটে রাইড মোড আর রঙিন LCD মিটার আছে। Drum, Disc আর ABS, এই তিন ভ্যারিয়েন্টে পাওয়া যায়, Disc ও ABS-এ ক্রুজ কন্ট্রোলও আছে। বেসিক 125-এর চেয়ে বেশি ইলেকট্রনিক ফিচার চান এমন রোজকার রাইডারদের জন্য এটা মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Daily commuters who want ride modes and a colour meter on a 125",
+      "Riders who also cover steady highway stretches, who can look at cruise control on the Disc or ABS",
+      "Buyers who want ABS on a 125 cc commuter, who can look at the ABS version"
+    ],
+    "hi": [
+      "रोज़ आने-जाने वाले, जिन्हें 125 cc बाइक में राइड मोड और कलर मीटर चाहिए",
+      "जो हाईवे पर भी एक-सी रफ़्तार से चलते हैं, वे Disc या ABS का क्रूज़ कंट्रोल देख सकते हैं",
+      "जिन्हें 125 cc कम्यूटर में ABS चाहिए, वे ABS वेरिएंट देख सकते हैं"
+    ],
+    "bn": [
+      "রোজকার যাত্রী, যাঁরা 125 cc বাইকে রাইড মোড আর রঙিন মিটার চান",
+      "যাঁরা হাইওয়েতেও একটানা চালান, তাঁরা Disc বা ABS-এর ক্রুজ কন্ট্রোল দেখতে পারেন",
+      "যাঁরা 125 cc কমিউটারে ABS চান, তাঁরা ABS ভ্যারিয়েন্ট দেখতে পারেন"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Cruise control on the Disc and ABS versions",
+      "Three ride modes and Bluetooth navigation come with the bike",
+      "Kick start works even when the battery is low, according to Hero",
+      "5-year or 70,000 km warranty"
+    ],
+    "hi": [
+      "Disc और ABS वेरिएंट में क्रूज़ कंट्रोल",
+      "बाइक में तीन राइड मोड और Bluetooth नेविगेशन मिलता है",
+      "Hero के मुताबिक बैटरी कम होने पर भी किक से स्टार्ट हो जाती है",
+      "5 साल या 70,000 km की वारंटी"
+    ],
+    "bn": [
+      "Disc ও ABS ভ্যারিয়েন্টে ক্রুজ কন্ট্রোল",
+      "বাইকে তিনটে রাইড মোড আর Bluetooth নেভিগেশন আছে",
+      "Hero-র কথায়, ব্যাটারি কম থাকলেও কিক মেরে স্টার্ট করা যায়",
+      "5 বছর বা 70,000 km ওয়ারেন্টি"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The Drum misses cruise control, panic brake alert and the LED tail lamp",
+      "ABS is only on the costliest version, and it is single-channel",
+      "The rear brake is a drum on all three versions"
+    ],
+    "hi": [
+      "Drum में क्रूज़ कंट्रोल, पैनिक ब्रेक अलर्ट और LED टेललैंप नहीं मिलता",
+      "ABS सिर्फ़ सबसे महँगे वेरिएंट में है, और वह भी सिंगल-चैनल",
+      "पीछे का ब्रेक तीनों वेरिएंट में ड्रम ही है"
+    ],
+    "bn": [
+      "Drum-এ ক্রুজ কন্ট্রোল, প্যানিক ব্রেক অ্যালার্ট আর LED টেলল্যাম্প নেই",
+      "ABS শুধু সবচেয়ে দামি ভ্যারিয়েন্টে, তাও সিঙ্গল-চ্যানেল",
+      "তিনটে ভ্যারিয়েন্টেই পিছনের ব্রেক ড্রাম"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Glamour X Drum, Disc and ABS?",
+        "hi": "Glamour X के Drum, Disc और ABS वेरिएंट में क्या फ़र्क है?",
+        "bn": "Glamour X-এর Drum, Disc আর ABS ভ্যারিয়েন্টের মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine, tank and seat height are the same. The Disc adds a front disc brake, cruise control, panic brake alert and LED tail lamp and indicators. The ABS has all of that plus single-channel ABS.",
+        "hi": "इंजन, टैंक और सीट की ऊँचाई एक जैसी है। Disc में आगे डिस्क ब्रेक, क्रूज़ कंट्रोल, पैनिक ब्रेक अलर्ट और LED टेललैंप व इंडिकेटर मिलते हैं। ABS में यह सब है, साथ में सिंगल-चैनल ABS भी।",
+        "bn": "ইঞ্জিন, ট্যাঙ্ক আর সিটের উচ্চতা একই। Disc-এ সামনে ডিস্ক ব্রেক, ক্রুজ কন্ট্রোল, প্যানিক ব্রেক অ্যালার্ট আর LED টেলল্যাম্প ও ইন্ডিকেটর আছে। ABS ভ্যারিয়েন্টে এগুলো সবই আছে, সঙ্গে সিঙ্গল-চ্যানেল ABS।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Glamour X the same as the Hero Glamour?",
+        "hi": "क्या Glamour X और Hero Glamour एक ही बाइक हैं?",
+        "bn": "Glamour X আর Hero Glamour কি একই বাইক?"
+      },
+      "a": {
+        "en": "No, Hero sells the plain Glamour as a separate bike. Both have a 124.7 cc engine, but Hero lists 8.5 kW for the Glamour X and 7.75 kW for the Glamour. Hero's Glamour page does not mention ride modes or cruise control.",
+        "hi": "नहीं, Hero सादी Glamour को अलग बाइक के तौर पर बेचती है। दोनों में 124.7 cc का इंजन है, लेकिन Hero ने Glamour X के लिए 8.5 kW और Glamour के लिए 7.75 kW पावर बताई है। Hero के Glamour वाले पेज पर राइड मोड या क्रूज़ कंट्रोल का ज़िक्र नहीं है।",
+        "bn": "না, Hero সাধারণ Glamour আলাদা বাইক হিসেবে বিক্রি করে। দুটোতেই 124.7 cc ইঞ্জিন, তবে Hero-র হিসেবে Glamour X-এর পাওয়ার 8.5 kW আর Glamour-এর 7.75 kW। Hero-র Glamour পেজে রাইড মোড বা ক্রুজ কন্ট্রোলের উল্লেখ নেই।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does every Glamour X have cruise control?",
+        "hi": "क्या हर Glamour X में क्रूज़ कंट्रोल है?",
+        "bn": "সব Glamour X-এই কি ক্রুজ কন্ট্রোল আছে?"
+      },
+      "a": {
+        "en": "No. It is on the Disc and ABS, not on the Drum. Hero's brochure for the ABS says it holds a steady speed between 29 and 81 km/h.",
+        "hi": "नहीं। यह Disc और ABS में है, Drum में नहीं। ABS वेरिएंट के Hero ब्रोशर के मुताबिक यह 29 से 81 km/h के बीच एक-सी रफ़्तार बनाए रखता है।",
+        "bn": "না। এটা Disc আর ABS-এ আছে, Drum-এ নেই। ABS-এর জন্য Hero-র ব্রোশিওর অনুযায়ী এটা 29 থেকে 81 km/h-এর মধ্যে একই গতি ধরে রাখে।"
+      }
+    },
+    {
+      "q": {
+        "en": "What does panic brake alert do?",
+        "hi": "पैनिक ब्रेक अलर्ट क्या करता है?",
+        "bn": "প্যানিক ব্রেক অ্যালার্ট কী কাজ করে?"
+      },
+      "a": {
+        "en": "When you brake hard, the indicators flash quickly to warn the vehicles behind you. Hero gives it on the Disc and ABS versions.",
+        "hi": "ज़ोर से ब्रेक लगाने पर इंडिकेटर तेज़ी से जलते-बुझते हैं, ताकि पीछे वाली गाड़ियाँ सावधान हो जाएँ। Hero यह फ़ीचर Disc और ABS वेरिएंट में देती है।",
+        "bn": "জোরে ব্রেক করলে ইন্ডিকেটরগুলো দ্রুত জ্বলে-নেভে, যাতে পিছনের গাড়ি সতর্ক হয়। Hero এটা Disc আর ABS ভ্যারিয়েন্টে দেয়।"
+      }
+    }
+  ],
+  "rivals": [
+    "honda-shine-125",
+    "tvs-raider-125",
+    "hero-xtreme-125r"
+  ],
+  "owner_note": "New page. Prices read on Hero's Delhi price pages on 2 January 2027: 90,767 (named Glamour X Drum Brake on Hero's page), Disc Brake 99,086, and ABS 1,02,000 on its own page. Hero raised the Drum and Disc by 1,000 at the start of January 2027 (the Drum was 89,767 a day earlier); the brand row now has the new price. The ABS row, 1,02,000, still agrees. ZigWheels (January 2027): 89,767 / 98,086 / 1,01,000. Autocar India: 86,567 and about 95,790, 3 to 5 percent lower, no ABS version listed; under 5 percent, so no second figure. Both brand rows (Glamour X and Glamour X ABS) can link to this page. The plain Glamour (from 86,223) is separate and only in an FAQ; its power is from Hero's Glamour page. Mileage 65 is Hero's third-party figure with E20. Weights: Drum and Disc on the product page, ABS 128.5 kg on the ABS page. Single-channel and the combined braking on the Drum and Disc are from ZigWheels; Autocar India's launch report also says single-channel with IBS. Hero's own 0 to 60 km/h figures conflict inside one brochure (5.7 seconds, and 5.9 to 6.5 plus 1 by mode), so left out. ZigWheels mentions a 5-inch TFT in one place; Hero says a 10.7 cm multicolour LCD. Ride modes, Bluetooth and the USB-C port are not in Hero's list of differences between versions, and ZigWheels calls Bluetooth standard. Colours are the seven in the ABS brochure; Hero's Glamour X page lists five and its ABS page names four (Gun Metal Grey, Black Pearl Red, Black Teal Blue, Matt Axis Grey), so availability by version is not stated. PS converted from kW; ZigWheels prints 11.5 PS. Checker, 2 January 2027: every source re-read and all three prices confirmed. The 65 km/l line was taken out of the good points because the TVS Raider 125 (67) and Hero Xtreme 125R (66) claim more; cruise control took its place. ZigWheels says in an answer that the Drum has Bluetooth. Autocar India also lists 105 km/h. ZigWheels still carries old answers saying there is no ABS; its price list and FAQ have the ABS version."
+}

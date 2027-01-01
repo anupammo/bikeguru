@@ -6,14 +6,14 @@
   "status": "on-sale",
   "fuel": "petrol",
   "segment": "commuter",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "sources": [
     {
       "id": "s1",
       "title": "Hero MotoCorp: HF Deluxe price in Delhi",
       "url": "https://www.heromotocorp.com/en-in/motorcycles/hf-deluxe-price-in-delhi-in-del.html",
       "official": true,
-      "seen": "2027-01-01"
+      "seen": "2027-01-02"
     },
     {
       "id": "s2",
@@ -51,7 +51,7 @@
     },
     {
       "name": "Kick Cast OBD2B",
-      "price": 63877,
+      "price": 64377,
       "source": "s1",
       "note": {
         "en": "Kick start only, with body graphics.",
@@ -61,7 +61,7 @@
     },
     {
       "name": "Self Cast OBD2B",
-      "price": 68792,
+      "price": 69292,
       "source": "s1",
       "note": {
         "en": "Adds self start.",
@@ -71,7 +71,7 @@
     },
     {
       "name": "i3S Cast OBD2B",
-      "price": 70442,
+      "price": 70942,
       "source": "s1",
       "note": {
         "en": "Self start and the i3S idle stop-start system.",
@@ -81,7 +81,7 @@
     },
     {
       "name": "Pro",
-      "price": 72620,
+      "price": 73120,
       "source": "s1",
       "note": {
         "en": "LED headlamp, digital meter and new graphics.",
@@ -91,9 +91,9 @@
     }
   ],
   "price_note": {
-    "en": "Prices are from Hero's Delhi price page, which carries no effective date. ZigWheels shows the same five prices. The HF 100 and the HF Deluxe Flex Fuel are separate models and are not listed here.",
-    "hi": "ये कीमतें Hero के दिल्ली वाले प्राइस पेज से ली गई हैं, जिस पर यह नहीं लिखा कि कीमतें किस तारीख से लागू हैं। ZigWheels पर भी यही पाँचों कीमतें दी हैं। HF 100 और HF Deluxe Flex Fuel अलग मॉडल हैं और यहाँ शामिल नहीं हैं।",
-    "bn": "দামগুলো Hero-র দিল্লির দামের পেজ থেকে নেওয়া, সেখানে কবে থেকে এই দাম চালু তা লেখা নেই। ZigWheels-ও এই পাঁচটা দামই দেখাচ্ছে। HF 100 আর HF Deluxe Flex Fuel আলাদা মডেল, এখানে ধরা হয়নি।"
+    "en": "Prices are from Hero's Delhi price page, which carries no effective date. Hero raised four of the five versions by ₹500 at the start of January 2027; the All Black did not change. ZigWheels still shows the older, lower prices for those four. The HF 100 and the HF Deluxe Flex Fuel are separate models and are not listed here.",
+    "hi": "ये कीमतें Hero के दिल्ली वाले प्राइस पेज से ली गई हैं, जिस पर यह नहीं लिखा कि कीमतें किस तारीख से लागू हैं। जनवरी 2027 की शुरुआत में Hero ने पाँच में से चार वेरिएंट की कीमत ₹500 बढ़ाई है; All Black की कीमत नहीं बदली। ZigWheels पर इन चारों की अभी पुरानी, कम कीमतें दिख रही हैं। HF 100 और HF Deluxe Flex Fuel अलग मॉडल हैं और यहाँ शामिल नहीं हैं।",
+    "bn": "দামগুলো Hero-র দিল্লির দামের পেজ থেকে নেওয়া, সেখানে কবে থেকে এই দাম চালু তা লেখা নেই। জানুয়ারি 2027-এর শুরুতে Hero পাঁচটার মধ্যে চারটে ভ্যারিয়েন্টের দাম ₹500 বাড়িয়েছে; All Black-এর দাম বদলায়নি। ওই চারটের জন্য ZigWheels এখনও পুরনো, কম দামই দেখাচ্ছে। HF 100 আর HF Deluxe Flex Fuel আলাদা মডেল, এখানে ধরা হয়নি।"
   },
   "headline": {
     "cc": 97.2,
@@ -107,6 +107,7 @@
     "range_km": null
   },
   "headline_source": "s2",
+  "headline_for": "All Black OBD2B",
   "mileage": {
     "text": {
       "en": "68 km/l, ARAI figure on Hero's mileage page. Hero's product page shows 72 km/l.",
@@ -432,5 +433,5 @@
     "hero-splendor-plus",
     "honda-shine-125"
   ],
-  "owner_note": "New page. All five prices are from Hero's Delhi price page; ZigWheels has the same figures (the Pro on its own ZigWheels page). Autocar India is about 1 to 2 percent lower (58,977 / 62,777 / 67,984 / 69,367 / 71,470), so no second figure. Mileage conflict to confirm: Hero's mileage page says 68 km/l ARAI, Hero's product page shows 72, ZigWheels lists 70 and Autocar India 68; the page uses 68 because Hero names the ARAI test there. Hero's product page prints one spec table, which includes the Pro's LED headlamp; engine, size and brake figures match ZigWheels for the normal versions. Hero gives 112 kg; ZigWheels gives 110 kg for the two kick-start versions. Self start on the Pro is from Hero's spec table. ZigWheels lists a low fuel warning lamp on every version, so it is not given as a Pro extra. Hero's brochure says the Pro also has i3S. Colour names are from the data in Hero's product page, with a repeat removed; ZigWheels has the same names. HF Deluxe Flex Fuel left out: it is a separate row in the brand file."
+  "owner_note": "New page. All five prices are from Hero's Delhi price page; Hero raised all but the All Black by 500 at the start of January 2027, and ZigWheels still has the old figures (the Pro on its own ZigWheels page). Autocar India, read before the rise, is about 1 to 2.5 percent lower (58,977 / 62,777 / 67,984 / 69,367 / 71,470), so no second figure. Mileage conflict to confirm: Hero's mileage page says 68 km/l ARAI, Hero's product page shows 72, ZigWheels lists 70 and Autocar India 68; the page uses 68 because Hero names the ARAI test there. Hero's product page prints one spec table, which includes the Pro's LED headlamp; engine, size and brake figures match ZigWheels for the normal versions. Hero gives 112 kg; ZigWheels gives 110 kg for the two kick-start versions. Self start on the Pro is from Hero's spec table. ZigWheels lists a low fuel warning lamp on every version, so it is not given as a Pro extra. Hero's brochure says the Pro also has i3S. Colour names are from the data in Hero's product page, with a repeat removed; ZigWheels has the same names. HF Deluxe Flex Fuel left out: it is a separate row in the brand file."
 }

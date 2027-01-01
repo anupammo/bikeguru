@@ -87,6 +87,13 @@
       "url": "https://www.zigwheels.com/suzuki-bikes/e-access/",
       "official": false,
       "seen": "2027-01-01"
+    },
+    {
+      "id": "p1",
+      "title": "Autocar India: Suzuki Burgman Street EX price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/suzuki/burgman-street-ex/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
     }
   ],
   "intro": {
@@ -173,7 +180,7 @@
       "price_from": 105444,
       "city": "Delhi",
       "source": "s6",
-      "model": null
+      "model": "suzuki-burgman-street"
     },
     {
       "name": "Burgman Street EX",
@@ -183,7 +190,11 @@
       "price_from": 114703,
       "city": "Delhi",
       "source": "s7",
-      "model": null
+      "model": "suzuki-burgman-street",
+      "also": {
+        "price": 107902,
+        "source": "p1"
+      }
     },
     {
       "name": "Gixxer SF 250 Flex Fuel",
@@ -274,5 +285,5 @@
       }
     }
   ],
-  "owner_note": "Old hub was global content with no prices and out-of-date racing claims. Every price is from the Delhi price table on Suzuki's model pages. The Access answer text on Suzuki's site is slightly lower than its own price table; the table was used. Added 1 January 2027: All five rows are ZigWheels Delhi prices marked January 2027, not official. Suzuki's own text puts the Hayabusa at about the same (rounded) figure. CONFLICT over 3 percent: Autocar India's Delhi page still shows 1,88,490 for the e-Access, but its own news story of 3 December 2026 reports a cut of 14,000 to a rounded 1.78 lakh, under 2 percent from ZigWheels' 1,75,200. The Gixxer SF 250 Flex Fuel has one source only."
+  "owner_note": "Old hub was global content with no prices and out-of-date racing claims. Every price is from the Delhi price table on Suzuki's model pages. The Access answer text on Suzuki's site is slightly lower than its own price table; the table was used. The Burgman Street EX row shows a second figure from Autocar India, 1,07,902, about 6 percent lower. Added 1 January 2027: All five rows are ZigWheels Delhi prices marked January 2027, not official. Suzuki's own text puts the Hayabusa at about the same (rounded) figure. CONFLICT over 3 percent: Autocar India's Delhi page still shows 1,88,490 for the e-Access, but its own news story of 3 December 2026 reports a cut of 14,000 to a rounded 1.78 lakh, under 2 percent from ZigWheels' 1,75,200. The Gixxer SF 250 Flex Fuel has one source only."
 }

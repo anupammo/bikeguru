@@ -368,9 +368,9 @@
   ],
   "rivals": [
     "yamaha-mt-15",
+    "ktm-250-duke",
     "ktm-duke-390",
-    "tvs-rtr",
-    "bajaj-ns-400z"
+    "tvs-rtr"
   ],
   "owner_note": "Replaced two conflicting spec tables (5-speed, 730 mm wheelbase, 159 km/h top speed, mpg mileage) with KTM India figures. Price confirmed on KTM and ZigWheels. KTM's page FAQ still lists older colours; the colour picker was used. Mileage is trade press only. Warranty length was not found on the KTM pages opened. Checker, 1 January 2027: the top speed comes from KTM's page FAQ, which has other older entries (colours, on-road price), so it may predate the October 2026 update."
 }
