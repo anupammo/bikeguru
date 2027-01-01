@@ -97,7 +97,15 @@
     "range_km": 176
   },
   "headline_source": "s2",
-  "mileage": null,
+  "mileage": {
+    "text": {
+      "en": "176 km (S1 Pro 3 kWh), 242 km (S1 Pro 4 kWh and S1 Pro+ 4 kWh) or 320 km (S1 Pro+ 5.2 kWh), IDC figures",
+      "hi": "176 km (S1 Pro 3 kWh), 242 km (S1 Pro 4 kWh और S1 Pro+ 4 kWh) या 320 km (S1 Pro+ 5.2 kWh), IDC आँकड़े",
+      "bn": "176 km (S1 Pro 3 kWh), 242 km (S1 Pro 4 kWh ও S1 Pro+ 4 kWh) বা 320 km (S1 Pro+ 5.2 kWh), IDC হিসাব"
+    },
+    "kind": "claimed",
+    "source": "s2"
+  },
   "specs": [
     {
       "key": "battery",

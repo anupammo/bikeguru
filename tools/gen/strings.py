@@ -51,28 +51,29 @@ S = {
  'emi_note': ('This is an example, not a loan offer. The rate is an assumption.', 'यह सिर्फ़ उदाहरण है, लोन का ऑफ़र नहीं। ब्याज दर मानी हुई है।', 'এটি শুধু উদাহরণ, ঋণের প্রস্তাব নয়। সুদের হার ধরে নেওয়া।'), 'emi_cta': ('Calculate your own EMI', 'अपनी EMI निकालें', 'নিজের EMI হিসাব করুন'),
  'cmp_cta': ('Compare {a} and {b}', '{a} और {b} की तुलना करें', '{a} ও {b} তুলনা করুন'), 'vs': ('{a} vs {b}', '{a} बनाम {b}', '{a} বনাম {b}'),
  'photo_note': ('Photo for reference. Colours, graphics and details can differ from the bike on sale now.', 'फ़ोटो सिर्फ़ पहचान के लिए है। रंग, ग्राफ़िक्स और दूसरी बारीकियाँ अभी बिक रहे मॉडल से अलग हो सकती हैं।', 'ছবিটি শুধু চেনার জন্য। রং, গ্রাফিক্স ও খুঁটিনাটি এখন বিক্রি হওয়া মডেলের থেকে আলাদা হতে পারে।'),
+ 'duo_note': ('The line drawing shows the body style only.', 'लाइन वाला चित्र सिर्फ़ बॉडी स्टाइल दिखाता है।', 'রেখায় আঁকা ছবিটি শুধু বডি স্টাইল দেখায়।'),
  'art_note': ('Illustration of the body style, not the exact model.', 'यह बॉडी स्टाइल का चित्र है, असल मॉडल का फ़ोटो नहीं।', 'এটি বডি স্টাইলের আঁকা ছবি, আসল মডেলের ফটো নয়।'),
  'official_site': ('Official {b} website', '{b} की आधिकारिक वेबसाइट', '{b}-এর অফিসিয়াল ওয়েবসাইট'),
  # page titles
- 'm_h1': ('{n}: price, mileage, specs and colours', '{n}: कीमत, माइलेज, स्पेसिफ़िकेशन और रंग', '{n}: দাম, মাইলেজ, স্পেসিফিকেশন ও রং'), 'e_h1': ('{n}: price, range, specs and colours', '{n}: कीमत, रेंज, स्पेसिफ़िकेशन और रंग', '{n}: দাম, রেঞ্জ, স্পেসিফিকেশন ও রং'),
- 'd_h1': ('{n}: specs and what to know before buying used', '{n}: स्पेसिफ़िकेशन और पुरानी खरीदने से पहले जानें', '{n}: স্পেসিফিকেশন ও পুরনো কেনার আগে যা জানবেন'),
- 'm_title': ('{n} price, mileage and specs', '{n} की कीमत, माइलेज और स्पेसिफ़िकेशन', '{n} দাম, মাইলেজ ও স্পেসিফিকেশন'), 'e_title': ('{n} price, range and specs', '{n} की कीमत, रेंज और स्पेसिफ़िकेशन', '{n} দাম, রেঞ্জ ও স্পেসিফিকেশন'), 'd_title': ('{n} (discontinued): specs', '{n} (बंद): स्पेसिफ़िकेशन', '{n} (বন্ধ): স্পেসিফিকেশন'),
- 'm_desc': ('{n} ex-showroom price in {c}, checked {d}, with every variant, claimed mileage, full specifications, colours and rivals.', '{n} की {c} एक्स-शोरूम कीमत, {d} को जाँची गई। सभी वेरिएंट, माइलेज, स्पेसिफ़िकेशन, रंग और मुकाबले की बाइक।', '{n}-এর {c} এক্স-শোরুম দাম, {d} তারিখে যাচাই করা। সব ভ্যারিয়েন্ট, মাইলেজ, স্পেসিফিকেশন, রং ও প্রতিদ্বন্দ্বী।'),
- 'e_desc': ('{n} ex-showroom price in {c}, checked {d}, with every variant, claimed range, full specifications, colours and rivals.', '{n} की {c} एक्स-शोरूम कीमत, {d} को जाँची गई। सभी वेरिएंट, रेंज, स्पेसिफ़िकेशन, रंग और मुकाबले के स्कूटर।', '{n}-এর {c} এক্স-শোরুম দাম, {d} তারিখে যাচাই করা। সব ভ্যারিয়েন্ট, রেঞ্জ, স্পেসিফিকেশন, রং ও প্রতিদ্বন্দ্বী।'),
+
+
+
+
+
  'd_desc': ('{n} is no longer sold new. See its specifications, what to check on a used one and the current alternatives. Checked {d}.', '{n} अब नई नहीं बिकती। इसके स्पेसिफ़िकेशन, पुरानी खरीदते समय क्या देखें और मौजूदा विकल्प जानें। {d} को जाँचा गया।', '{n} এখন আর নতুন বিক্রি হয় না। এর স্পেসিফিকেশন, পুরনো কেনার সময় কী দেখবেন ও এখনকার বিকল্প জানুন। {d} তারিখে যাচাই করা।'),
- 'b_h1': ('{b} {k} in India: prices and models', 'भारत में {b} {k}: कीमतें और मॉडल', 'ভারতে {b} {k}: দাম ও মডেল'), 'b_title': ('{b} {k} price list, {m}', '{b} {k} की कीमत सूची, {m}', '{b} {k}-এর দামের তালিকা, {m}'),
- 'b_desc': ('{b} {k} on sale in India with ex-showroom starting prices, each dated and sourced. Checked {d}.', 'भारत में बिकने वाले {b} {k} और उनकी शुरुआती एक्स-शोरूम कीमतें, तारीख और स्रोत के साथ। {d} को जाँचा गया।', 'ভারতে বিক্রি হওয়া {b} {k} ও তাদের শুরুর এক্স-শোরুম দাম, তারিখ ও সূত্র সহ। {d} তারিখে যাচাই করা।'),
+
+
  'k_bikes': ('bikes', 'बाइक', 'বাইক'), 'k_scooters': ('electric scooters', 'इलेक्ट्रिक स्कूटर', 'ইলেকট্রিক স্কুটার'),
- 'l_h1': ('Bikes under {p} (ex-showroom)', '{p} से कम की बाइक (एक्स-शोरूम)', '{p}-এর কমে বাইক (এক্স-শোরুম)'), 'l_title': ('Bikes and scooters under {p}, {m}', '{p} से कम की बाइक और स्कूटर, {m}', '{p}-এর কমে বাইক ও স্কুটার, {m}'),
- 'l_desc': ('Every bike and scooter we have price-checked that starts under {p} ex-showroom, sorted by price, with date and source. Checked {d}.', '{p} एक्स-शोरूम से कम में शुरू होने वाली सभी बाइक और स्कूटर जिनकी कीमत हमने जाँची है, तारीख और स्रोत के साथ। {d}।', '{p} এক্স-শোরুমের কমে শুরু হওয়া সব বাইক ও স্কুটার, যেগুলোর দাম আমরা যাচাই করেছি, তারিখ ও সূত্র সহ। {d}।'),
+
+
  'l_lead': ('{n} models whose starting price we checked, cheapest first. This is a price list, not a ranking.', '{n} मॉडल, जिनकी शुरुआती कीमत हमने जाँची है, सबसे सस्ता पहले। यह कीमत सूची है, रैंकिंग नहीं।', '{n}টি মডেল, যেগুলোর শুরুর দাম আমরা যাচাই করেছি, সবচেয়ে সস্তা আগে। এটি দামের তালিকা, র‍্যাঙ্কিং নয়।'),
- 'ev_h1': ('Electric scooters in India: prices and range', 'भारत में इलेक्ट्रिक स्कूटर: कीमत और रेंज', 'ভারতে ইলেকট্রিক স্কুটার: দাম ও রেঞ্জ'), 'ev_title': ('Electric scooter price list, {m}', 'इलेक्ट्रिक स्कूटर की कीमत सूची, {m}', 'ইলেকট্রিক স্কুটারের দামের তালিকা, {m}'),
- 'ev_desc': ('Electric scooters we have price-checked in India, with ex-showroom starting prices, dates and sources. Checked {d}.', 'भारत के इलेक्ट्रिक स्कूटर जिनकी कीमत हमने जाँची है, तारीख और स्रोत के साथ। {d} को जाँचा गया।', 'ভারতের যেসব ইলেকট্রিক স্কুটারের দাম আমরা যাচাই করেছি, তারিখ ও সূত্র সহ। {d} তারিখে যাচাই করা।'),
+
+
  # generated FAQs
  'fq_price': ('What is the price of the {n}?', '{n} की कीमत कितनी है?', '{n}-এর দাম কত?'),
  'fa_price1': ('The {n} costs {a} ex-showroom in {c}, checked on {d}. On-road prices are higher and depend on your state.', '{d} को जाँची गई {c} की एक्स-शोरूम कीमत {a} है। ऑन-रोड कीमत इससे ज़्यादा होगी और राज्य पर निर्भर है।', '{d} তারিখে যাচাই করা {c}-এর এক্স-শোরুম দাম {a}। অন-রোড দাম এর চেয়ে বেশি এবং রাজ্যের উপর নির্ভর করে।'),
  'fa_price2': ('The {n} ranges from {a} to {b} ex-showroom in {c}, checked on {d}. On-road prices are higher and depend on your state.', '{d} को जाँची गई {c} की एक्स-शोरूम कीमत {a} से {b} तक है। ऑन-रोड कीमत इससे ज़्यादा होगी और राज्य पर निर्भर है।', '{d} তারিখে যাচাই করা {c}-এর এক্স-শোরুম দাম {a} থেকে {b}। অন-রোড দাম এর চেয়ে বেশি এবং রাজ্যের উপর নির্ভর করে।'),
- 'fq_mil': ('What mileage does the {n} give?', '{n} कितना माइलेज देती है?', '{n} কত মাইলেজ দেয়?'), 'fq_range': ('What is the range of the {n}?', '{n} की रेंज कितनी है?', '{n}-এর রেঞ্জ কত?'),
+ 'fq_mil': ('What mileage does the {n} give?', '{n} कितना माइलेज देती है?', '{n} কত মাইলেজ দেয়?'), 'fq_range': ('What is the range of the {n}?', '{n} एक चार्ज में कितना चलता है?', '{n} এক চার্জে কত কিমি চলে?'),
  'fa_mil': ('{v}. Expect less in city traffic.', '{v}। शहर के ट्रैफ़िक में इससे कम मिलेगा।', '{v}। শহরের যানজটে এর চেয়ে কম পাবেন।'),
  # share
  'share': ('Share', 'शेयर करें', 'শেয়ার করুন'), 'share_t': ('Know someone buying a bike?', 'कोई बाइक खरीदने वाला है?', 'চেনা কেউ বাইক কিনছেন?'), 'share_s': ('Send them this page with the checked date.', 'जाँच की तारीख के साथ यह पेज उन्हें भेजें।', 'যাচাইয়ের তারিখ সহ এই পাতাটি পাঠিয়ে দিন।'),

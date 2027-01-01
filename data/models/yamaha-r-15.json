@@ -382,7 +382,8 @@
   "rivals": [
     "yamaha-mt-15",
     "suzuki-gixxer-sf-150",
-    "ktm-duke-200"
+    "ktm-duke-200",
+    "bmw-g310"
   ],
   "owner_note": "Rebuilt from Yamaha's live page. Removed MT-15 text, the wrong product name in the schema, the V3 image reference, a 13 litre tank, 155 mm clearance and other conflicting figures. Price now comes from the state price box (Delhi). The same Yamaha page still has older prices in its hidden description text; those were ignored."
 }

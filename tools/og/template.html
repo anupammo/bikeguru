@@ -14,11 +14,12 @@ h1{font-weight:800;letter-spacing:-.03em;line-height:1.1;text-wrap:balance}.ind 
 p{margin-top:22px;font-size:33px;font-weight:600;line-height:1.4;color:#c82333;font-weight:750;text-wrap:balance}
 .art svg{width:100%;height:auto;color:#212529}
 .art img{display:block;width:430px;max-height:360px;object-fit:contain;mix-blend-mode:multiply;margin-left:-20px}
+.pair{display:grid;gap:6px;justify-items:center}.pair img,.pair svg{width:auto!important;max-width:330px;height:205px!important;margin:0}.pair>:first-child{justify-self:start}.pair>:last-child{justify-self:end}
 .url{position:absolute;left:64px;bottom:42px;font-size:26px;font-weight:600;color:#212529}.line{position:absolute;left:0;right:0;bottom:0;height:12px;background:#dc3545}
 </style>
 <svg style="position:absolute;inset:0" width="1200" height="630" fill="none"><defs><pattern id="d" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="3" fill="#0277bd"/></pattern></defs><circle cx="1150" cy="560" r="72" fill="url(#d)"/><path d="M742 128l12 12-12 12 12 12M762 128l12 12-12 12 12 12" stroke="#ffd500" stroke-width="6"/><path d="M1100 138a44 44 0 0 1 76 26" stroke="#ffd500" stroke-width="8" stroke-dasharray="1 17" stroke-linecap="round"/><path d="M712 560l12-12 12 12 12-12 12 12" stroke="#dc3545" stroke-width="5"/><path d="M-20 470a60 60 0 0 1 60 90" stroke="#dc3545" stroke-width="3"/></svg><div class="top"><span id="m"></span>Wheelguru</div><div class="eye" id="e"></div>
 <div class="mid"><div id="tx"><h1 id="t"></h1><p id="s"></p></div><div class="art" id="a"></div></div><div class="url" id="u"></div><div class="line"></div>
 <script>
-window.draw=(s)=>{const $=i=>document.getElementById(i);document.body.className=s.lang==='en'?'':'ind';$('t').textContent=s.title;$('s').textContent=s.support;$('e').textContent=s.eyebrow;$('u').textContent=s.url;$('a').innerHTML=s.artSvg;$('m').innerHTML=s.mark;
+window.draw=(s)=>{const $=i=>document.getElementById(i);document.body.className=s.lang==='en'?'':'ind';$('t').innerHTML=s.title.replace(/[&<]/g,c=>c==='&'?'&amp;':'&lt;').replace(/\S+-\S+/g,'<span style="white-space:nowrap">$&</span>');$('s').textContent=s.support;$('e').textContent=s.eyebrow;$('u').textContent=s.url;$('a').innerHTML=s.artSvg;$('m').innerHTML=s.mark;
 let z=76;const box=document.querySelector('.mid'),tx=$('tx');for(;z>34;z-=2){$('t').style.fontSize=z+'px';if(tx.offsetHeight<=box.clientHeight&&tx.scrollWidth<=tx.clientWidth)break}return {size:z,ok:z>34}}
 </script>

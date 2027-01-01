@@ -383,7 +383,8 @@
     "triumph-speed-400",
     "bajaj-ns-400z",
     "ktm-duke-200",
-    "bajaj-dominar-400"
+    "bajaj-dominar-400",
+    "bmw-g310"
   ],
   "owner_note": "Major change: 390 Duke is now 349 cc and the 399 cc bike is the 390 Duke R. Removed old 373 cc text and the beginner claim. No official mileage found, so it is null. KTM's R page gives two rpm values for peak torque (7,000 and 6,500), so the rpm is left out, and its spec table repeats the 349 cc bore and stroke, so that is not used. Gear count is not stated on the KTM pages opened. Atlantic Blue is offered on both bikes. Checker, 1 January 2027: both prices re-read on KTM India. KTM's 390 Duke page also says the seat is adjustable, but gives no upper figure."
 }

@@ -7,8 +7,37 @@
  "scope": "/",
  "display": "standalone",
  "lang": "en",
+ "dir": "ltr",
+ "categories": [
+  "shopping",
+  "auto",
+  "finance"
+ ],
  "background_color": "#ffffff",
  "theme_color": "#dc3545",
+ "screenshots": [
+  {
+   "src": "/icons/phone-home.jpg",
+   "sizes": "1080x1920",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Bike and scooter prices with the date checked"
+  },
+  {
+   "src": "/icons/phone-model.jpg",
+   "sizes": "1080x1920",
+   "type": "image/jpeg",
+   "form_factor": "narrow",
+   "label": "Price, variants and figures for each model"
+  },
+  {
+   "src": "/icons/wide-compare.jpg",
+   "sizes": "1920x1080",
+   "type": "image/jpeg",
+   "form_factor": "wide",
+   "label": "Two models side by side"
+  }
+ ],
  "icons": [
   {
    "src": "/icon-192.png",
@@ -32,11 +61,51 @@
  "shortcuts": [
   {
    "name": "Compare bikes and scooters",
-   "url": "/compare-bikes"
+   "short_name": "Compare",
+   "url": "/compare-bikes?utm_source=pwa",
+   "icons": [
+    {
+     "src": "/icons/cmp.png",
+     "sizes": "96x96",
+     "type": "image/png"
+    }
+   ]
   },
   {
    "name": "Bike loan EMI calculator",
-   "url": "/bike-loan-emi-calculator"
+   "short_name": "EMI",
+   "url": "/bike-loan-emi-calculator?utm_source=pwa",
+   "icons": [
+    {
+     "src": "/icons/emi.png",
+     "sizes": "96x96",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Bike fuel cost calculator",
+   "short_name": "Fuel cost",
+   "url": "/fuel-cost-calculator?utm_source=pwa",
+   "icons": [
+    {
+     "src": "/icons/fuel.png",
+     "sizes": "96x96",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Electric scooter prices",
+   "short_name": "Electric",
+   "url": "/electric-scooters?utm_source=pwa",
+   "icons": [
+    {
+     "src": "/icons/ev.png",
+     "sizes": "96x96",
+     "type": "image/png"
+    }
+   ]
   }
  ]
 }

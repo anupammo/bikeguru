@@ -1,13 +1,24 @@
-/* Wheelguru service worker. Pages: network first, then the saved copy, then the offline page.
-   Static files have a hash in the name, so a saved copy never goes stale. Other sites are never touched. */
-const VERSION = 'wg-678782b751';
-const CORE = ["/", "/offline", "/assets/img/ktm-duke-200.040c42c9ec.webp", "/assets/img/logo-ola-scooter.20952f491e.webp", "/assets/img/hero-splendor-plus.201e7f3e59.webp", "/assets/img/ola-s1-pro.1f03699aa9.webp", "/assets/img/logo-yamaha-bikes.7a0f11c2c7.webp", "/assets/img/ather-rizta.a8daa82bf0.webp", "/assets/img/logo-suzuki-bikes.f40b1c52fe.webp", "/assets/img/yezdi-bikes.a2391031e3.webp", "/assets/img/logo-yezdi-bikes.8b8e3fc9de.webp", "/assets/img/jawa-perak.45ca219b59.webp", "/assets/img/logo-ather-scooter.cd3431618b.webp", "/assets/img/ather-450x.e2ed0bff11.webp", "/assets/img/sports-bike-orange.664d9259e5.webp", "/assets/img/logo-ktm-bikes.ca5d635d5f.webp", "/assets/img/royal-enfield-hunter-350.71da831374.webp", "/assets/img/yamaha-r-15.cb814fa968.webp", "/assets/img/logo-tvs-bikes.4f7af728b5.webp", "/assets/img/sports-bike.0ea9947ed4.webp", "/assets/img/tvs-raider-125.b78ab86860.webp", "/assets/img/suzuki-gixxer-sf-150.29996478ee.webp", "/assets/img/harley-davidson-x440.d745caf2f6.webp", "/assets/img/bajaj-dominar-400.38ca238e89.webp", "/assets/img/honda-sp-125.417fba72b9.webp", "/assets/img/logo-bmw-bikes.cac9554132.webp", "/assets/img/hero-xtreme-125r.4ac9470034.webp", "/assets/img/logo-bajaj-auto.53527eb2fc.webp", "/assets/img/logo-honda-bikes.13f7bc5eac.webp", "/assets/img/triumph-speed-400.b4aa445c17.webp", "/assets/img/logo-hero-bikes.8464bbae59.webp", "/assets/img/tvs-rtr.a4265e1338.webp", "/assets/img/ktm-duke-390.09829ec65c.webp", "/assets/img/royal-enfield-classic-350.0cddb77c28.webp", "/assets/img/yamaha-mt-15.ce04d0a220.webp", "/assets/img/logo-royal-enfield.7aa11a2cdb.webp", "/assets/img/logo-jawa-bikes.65878b1014.webp", "/assets/css/site.8cf4293a8d.css", "/assets/js/tools.a07a067833.js", "/assets/js/site.34ef2c438a.js", "/assets/fonts/inter-var.woff2", "/assets/search-en.56112bc82d.json", "/assets/search-hi.2f1f3d6161.json", "/assets/search-bn.b79570f3f3.json", "/favicon.svg"];
+/* Wheelguru service worker. Other sites are never touched.
+   Pages: network first (4 seconds), then the saved copy, then the offline page.
+   Static files have a hash in the name, so a saved copy never goes stale.
+   Saved pages and photos live in their own stores, so a new version of the site does not wipe them. */
+const VERSION = 'wg-07a1c8a177', PAGES = 'wg-pages', FILES = 'wg-files', MAX = { [PAGES]: 40, [FILES]: 80 };
+const CORE = ["/", "/hi", "/bn", "/offline", "/assets/fonts/Inter-OFL.cc36dd53b8.txt", "/assets/fonts/inter-var.a4625d875c.woff2", "/assets/js/site.722bb99b22.js", "/assets/js/tools.a07a067833.js", "/assets/css/site.f427202029.css", "/assets/search-en.83a134596a.json", "/assets/search-hi.2a9a752d29.json", "/assets/search-bn.a54e4b30ae.json", "/favicon.svg"];
+const keep = async (name, key, res) => { const c = await caches.open(name); await c.put(key, res); const k = await c.keys(); for (const x of k.slice(0, Math.max(0, k.length - MAX[name]))) await c.delete(x); };
+const from = async (name, key) => (await caches.open(name)).match(key);
 self.addEventListener('install', (e) => e.waitUntil(caches.open(VERSION).then((c) => c.addAll(CORE)).then(() => self.skipWaiting())));
-self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((x) => x !== VERSION).map((x) => caches.delete(x)))).then(() => self.clients.claim())));
+self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((x) => ![VERSION, PAGES, FILES].includes(x)).map((x) => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => {
-  const r = e.request, u = new URL(r.url);
+  const r = e.request, u = new URL(r.url), key = u.pathname;
   if (r.method !== 'GET' || u.origin !== self.location.origin) return;
-  const save = (res) => { if (res.ok && !res.redirected) { const copy = res.clone(); e.waitUntil(caches.open(VERSION).then((c) => c.put(u.pathname, copy))); } return res; };
-  if (r.mode === 'navigate') { e.respondWith(fetch(r).then(save).catch(() => caches.match(u.pathname).then((h) => h || caches.match('/offline')))); return; }
-  if (u.pathname.startsWith('/assets/')) e.respondWith(caches.match(u.pathname).then((h) => h || fetch(r).then(save)));
+  const save = (name) => (res) => { if (res.ok && !res.redirected) { const copy = res.clone(); e.waitUntil(keep(name, key, copy).catch(() => { })); } return res; };
+  if (r.mode === 'navigate') {
+    const saved = async () => (await from(PAGES, key)) || (await from(VERSION, key));
+    const net = fetch(r).then(save(PAGES));
+    const slow = new Promise((ok) => setTimeout(ok, 4000)).then(saved).then((h) => h || net);
+    e.respondWith(Promise.race([net, slow]).catch(() => saved().then((h) => h || from(VERSION, '/offline'))));
+    return;
+  }
+  if (CORE.includes(key)) { e.respondWith(from(VERSION, key).then((h) => h || fetch(r))); return; }
+  if (key.startsWith('/assets/')) e.respondWith(from(FILES, key).then((h) => h || fetch(r).then(save(FILES))));
 });

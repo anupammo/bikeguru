@@ -25,7 +25,7 @@ for f in sorted(OUT.rglob('*.html')):
     u = '/' + str(f.relative_to(OUT))[:-5]; u = re.sub(r'/?index$', '', u) or '/'
     raw = f.read_text(encoding='utf-8'); p = P(); p.feed(raw); pages[u] = (raw, p)
 def squash(x): return re.sub(r'\s+', '', html.unescape(x))
-titles, descs = Counter(), Counter()
+titles, descs, heads = Counter(), Counter(), Counter()
 for u, (raw, p) in pages.items():
     one = lambda rx: (re.findall(rx, raw) or [''])[0]
     lang = one(r'<html lang="(\w+)"'); noindex = 'noindex' in one(r'name="robots" content="([^"]*)"')
@@ -53,9 +53,9 @@ for u, (raw, p) in pages.items():
                 if squash(q['name']) not in vis or squash(q['acceptedAnswer']['text']) not in vis: err(u, f'FAQ not visible: {q["name"]}')
         if d['@type'] == 'Product' and d['offers']['lowPrice'] > d['offers']['highPrice']: err(u, 'price order')
     if not noindex:
-        t, d = html.unescape(one(r'<title>([^<]*)')), html.unescape(one(r'name="description" content="([^"]*)"')); titles[t] += 1; descs[lang, d] += 1
-        if len(t) > 75: err(u, f'title {len(t)} characters')
-        if not 50 <= len(d) <= 185: err(u, f'description {len(d)} characters')
+        t, d = html.unescape(one(r'<title>([^<]*)')), html.unescape(one(r'name="description" content="([^"]*)"')); titles[t] += 1; heads[lang, squash(one(r'<h1[^>]*>(.*?)</h1>'))] += 1; descs[lang, d] += 1
+        if len(t) > 60: err(u, f'title {len(t)} characters')
+        if not 50 <= len(d) <= 155: err(u, f'description {len(d)} characters')
         if one(r'rel="canonical" href="([^"]*)"') != BASE + u: err(u, 'canonical')
         al = dict(re.findall(r'rel="alternate" hreflang="([\w-]+)" href="([^"]*)"', raw))
         if al and (set(al) != {'en', 'hi', 'bn', 'x-default'} or al[lang] != BASE + u): err(u, 'hreflang set')
@@ -69,8 +69,10 @@ for u, (raw, p) in pages.items():
     if re.search(r'\bNone\b|\{[a-z]+\}|undefined', re.sub(r'<script.*?</script>', '', raw, flags=re.S)): err(u, 'template leftover')
 for t, n in titles.items():
     if n > 1: err('titles', f'{n} pages share: {t}')
+for (l, h), n in heads.items():
+    if n > 1: err('headings', f'{n} {l} pages share: {h}')
 for (l, d), n in descs.items():
-    if n > 1 and 'sitemap' not in d.lower(): bad.append(f'note descriptions: {n} {l} pages share: {d[:60]}') if n > 2 else None
+    if n > 1: err('descriptions', f'{n} {l} pages share: {d[:60]}')
 red = {r['source']: r['destination'] for r in json.loads((ROOT / 'vercel.json').read_text())['redirects']}
 n = 0
 for x in (ROOT / 'docs/url-map.txt').read_text().splitlines():

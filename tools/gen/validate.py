@@ -70,6 +70,7 @@ def check(d, kind, langs, slugs):
         for k, v in d.get('headline', {}).items():
             if v is not None and not isinstance(v, (int, float)): e.append(f'headline.{k} must be a number or null')
         if any(v is not None for v in d.get('headline', {}).values()): src(d.get('headline_source'), 'headline_source')
+        if d.get('fuel') and not d.get('mileage') and (d.get('headline', {}).get('range_km') or d.get('headline', {}).get('mileage_kmpl') or any(x.get('key') == 'range_claimed' for x in d.get('specs', []))): e.append('mileage is empty but a range or mileage figure exists')
         if d.get('mileage'): text(d['mileage'].get('text'), 'mileage.text', prose=False); src(d['mileage'].get('source'), 'mileage')
         if d.get('colours'): src(d['colours'].get('source'), 'colours')
         seen = set()

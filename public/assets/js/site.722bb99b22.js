@@ -41,7 +41,7 @@
     if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
     q.focus();
     if (index) return draw();
-    fetch(dlg.getAttribute('data-src')).then(function (r) { return r.json(); }).then(function (j) { index = j; draw(); })
+    fetch(dlg.getAttribute('data-src')).then(function (r) { if (!r.ok) throw 0; return r.json(); }).then(function (j) { index = j; draw(); })
       .catch(function () { hits.innerHTML = '<li class="note">' + esc(T.offline) + '</li>'; });
   }
   d.querySelectorAll('[data-search]').forEach(function (b) { b.addEventListener('click', openSearch); });
@@ -93,6 +93,20 @@
   var inst = $('.install'), ev = null;
   addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); ev = e; inst.hidden = false; });
   inst.addEventListener('click', function () { if (!ev) return; ev.prompt(); ev.userChoice.then(function (r) { track('pwa_prompt_result', { outcome: r.outcome }); ev = null; inst.hidden = true; }); });
+  // iPhone and iPad have no install prompt, so the button explains the two taps
+  var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (ios && !navigator.standalone && !matchMedia('(display-mode: standalone)').matches) {
+    inst.hidden = false;
+    inst.addEventListener('click', function () {
+      var x = $('#ios');
+      if (!x) {
+        x = d.createElement('dialog'); x.id = 'ios'; x.setAttribute('aria-labelledby', 'iost');
+        x.innerHTML = '<div class="sheet"><h2 id="iost" style="font-size:1.1rem">' + esc(T.ios_t) + '</h2><p>' + esc(T.ios_p) + '</p><button type="button" class="btn">' + esc(T.close) + '</button></div>';
+        x.addEventListener('click', function (e) { if (e.target === x || e.target.closest('button')) x.close(); }); d.body.appendChild(x);
+      }
+      x.showModal(); track('pwa_ios_help');
+    });
+  }
   addEventListener('appinstalled', function () { inst.hidden = true; track('pwa_installed'); });
   if ('serviceWorker' in navigator) addEventListener('load', function () { navigator.serviceWorker.register('/serviceWorker.js').catch(function () { }); });
 })();

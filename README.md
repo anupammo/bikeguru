@@ -36,6 +36,8 @@ Change `site_url` in `site.json`, take the new domain out of `other_own_hosts`, 
 | `static/` | CSS, JavaScript and fonts |
 | `tools/gen/` | The page generator, page text and checks |
 | `static/assets/img/` | Bike photos and brand logos kept from the first version of the site. A file named after a page (`yamaha-r-15.webp`) appears there by itself; delete the file and the page goes back to its drawing |
+| `tools/gen/seo_text.py`, `data/names.json` | Titles, headings, descriptions, comparison and list pages, names in Hindi and Bengali. Map: `docs/KEYWORDS.md` |
+| `tools/og/shots.cjs` | Screenshots shown when the app is installed. Run while `public/` is being served, then build again |
 | `tools/og/` | Share image and icon drawing |
 | `verification/` | `ads.txt` and site verification files, copied unchanged |
 | `docs/` | Data format and the list of old addresses |

@@ -112,6 +112,9 @@ main{overflow-x:clip}
 @media(max-width:560px){.grid:has(>li>.tile:not(.row)){grid-template-columns:1fr 1fr;gap:.65rem}.tile:not(.row){padding:.7rem}.tile .ic.photo img{height:96px!important}.tile:not(.row) .ic{min-height:118px!important;padding:.5rem!important}.tile h3{font-size:1rem}}
 a.tile{transition:border-color .2s,transform .2s var(--ease)}a.tile:hover{border-color:var(--red)}.tile .ic{--primary:var(--red)}.tile:not(.row) .ic{width:100%;max-width:none;background:var(--surface-2);border-radius:var(--r);padding:.9rem 0;color:var(--heading)}.tile:not(.row) .ic svg{width:168px;height:auto;margin-inline:auto}.tile .amt{color:var(--primary)}
 .big{color:var(--primary)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.duo figure{display:flex;flex-direction:column;justify-content:center}.duo figcaption{text-align:center;font-weight:650;font-size:1rem}.duo .photo figcaption{color:#212529}.duo.duo .art{padding:.9rem}.duo svg{width:100%;height:auto}
+.tbl th[scope=row]{min-width:7.5rem}.cmp th[scope=row]{min-width:0}
+.vs .diff th{box-shadow:inset 3px 0 0 var(--red)}.more{margin:.75rem 0 0}.more a{display:inline-flex;align-items:center;min-height:var(--tap)}
 /* photos have a white or clear background, so their panel stays light in both themes */
 figure.art{margin:0}.art figcaption{margin-top:.4rem;font-size:.85rem;color:var(--muted)}
 .photo.photo.photo.photo{background:#f8f9fa}.photo figcaption{color:#565e64}.photo img{display:block;max-width:100%;height:auto;margin:auto;mix-blend-mode:multiply}.tile .ic.photo img{width:100%;height:118px;object-fit:contain}.tile:not(.row) .ic{min-height:146px;display:flex;align-items:center;justify-content:center}
