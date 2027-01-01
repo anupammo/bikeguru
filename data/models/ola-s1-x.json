@@ -1,0 +1,445 @@
+{
+  "slug": "ola-s1-x",
+  "brand": "ola-scooter",
+  "name": "Ola S1 X",
+  "short": "S1 X",
+  "status": "on-sale",
+  "fuel": "electric",
+  "segment": "scooter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ola Electric: home page with current starting prices",
+      "url": "https://www.olaelectric.com/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Ola Electric: S1 X and S1 X+ Gen 3",
+      "url": "https://www.olaelectric.com/s1x-gen3",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Ola Electric: scooter prices in Delhi",
+      "url": "https://www.olaelectric.com/electric-scooter-price/delhi/delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Ola S1X price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/ola-electric/s1x/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Ola S1X",
+      "url": "https://www.autocarindia.com/bikes/ola-electric/s1x",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Ola S1 X",
+      "url": "https://www.zigwheels.com/ola-electric-bikes/2025-s1x/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "India (Ola states no city)",
+  "variants": [
+    {
+      "name": "S1 X 2 kWh",
+      "price": 91999,
+      "source": "s1",
+      "note": {
+        "en": "Starting price. 108 km IDC range, 101 km/h top speed",
+        "hi": "शुरुआती कीमत। 108 km की IDC रेंज, 101 km/h की टॉप स्पीड",
+        "bn": "শুরুর দাম। IDC রেঞ্জ 108 km, টপ স্পিড 101 km/h"
+      }
+    },
+    {
+      "name": "S1 X 3 kWh",
+      "price": null,
+      "source": "s2",
+      "note": {
+        "en": "176 km IDC range, 115 km/h top speed",
+        "hi": "176 km की IDC रेंज, 115 km/h की टॉप स्पीड",
+        "bn": "IDC রেঞ্জ 176 km, টপ স্পিড 115 km/h"
+      }
+    },
+    {
+      "name": "S1 X 4 kWh",
+      "price": null,
+      "source": "s2",
+      "note": {
+        "en": "242 km IDC range, 123 km/h top speed",
+        "hi": "242 km की IDC रेंज, 123 km/h की टॉप स्पीड",
+        "bn": "IDC রেঞ্জ 242 km, টপ স্পিড 123 km/h"
+      }
+    },
+    {
+      "name": "S1 X+ 4 kWh",
+      "price": 129999,
+      "source": "s1",
+      "note": {
+        "en": "Starting price of the S1 X+. 242 km IDC range, front disc brake",
+        "hi": "S1 X+ की शुरुआती कीमत। 242 km की IDC रेंज, आगे डिस्क ब्रेक",
+        "bn": "S1 X+-এর শুরুর দাম। IDC রেঞ্জ 242 km, সামনে ডিস্ক ব্রেক"
+      }
+    },
+    {
+      "name": "S1 X+ 5.2 kWh",
+      "price": 163999,
+      "source": "s2",
+      "also": {
+        "price": 149999,
+        "source": "a1"
+      },
+      "note": {
+        "en": "320 km IDC range, front disc brake",
+        "hi": "320 km की IDC रेंज, आगे डिस्क ब्रेक",
+        "bn": "IDC রেঞ্জ 320 km, সামনে ডিস্ক ব্রেক"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "The prices of the S1 X 2 kWh and S1 X+ 4 kWh are the starting prices on Ola's home page, and its S1 X page shows the same. The S1 X+ 5.2 kWh price is from the comparison table on the S1 X page; the lower second figure is Autocar India's ex-showroom price for Delhi. We give no price for the S1 X 3 kWh and 4 kWh because Ola's own pages disagree: the S1 X page shows ₹1,07,999 and ₹1,22,999, while the Delhi page shows ₹1,03,999 and ₹1,19,999. The Delhi page is also lower for two other versions, at ₹89,999 for the S1 X 2 kWh and ₹1,24,999 for the S1 X+ 4 kWh. Ola's home page says prices will reset soon, so ask for a written quote.",
+    "hi": "S1 X 2 kWh और S1 X+ 4 kWh की कीमतें Ola के होम पेज पर दी गई शुरुआती कीमतें हैं, और उसका S1 X पेज भी यही दिखाता है। S1 X+ 5.2 kWh की कीमत S1 X पेज की तुलना वाली टेबल से है; साथ में दी गई दूसरी, कम कीमत Autocar India की दिल्ली की एक्स-शोरूम कीमत है। S1 X 3 kWh और 4 kWh की कीमत हम नहीं दे रहे, क्योंकि Ola के अपने ही पेजों पर अलग-अलग कीमतें हैं: S1 X पेज पर ₹1,07,999 और ₹1,22,999 हैं, जबकि दिल्ली वाले पेज पर ₹1,03,999 और ₹1,19,999। दिल्ली वाले पेज पर दो और वेरिएंट की कीमतें भी कम हैं: S1 X 2 kWh की ₹89,999 और S1 X+ 4 kWh की ₹1,24,999। Ola के होम पेज पर लिखा है कि कीमतें जल्द रीसेट होंगी, इसलिए लिखित कोटेशन माँगें।",
+    "bn": "S1 X 2 kWh আর S1 X+ 4 kWh-এর দাম Ola-র হোম পেজে দেওয়া শুরুর দাম, S1 X পেজেও একই দাম আছে। S1 X+ 5.2 kWh-এর দাম S1 X পেজের তুলনার টেবিল থেকে নেওয়া; সঙ্গের কম দামটা Autocar India-র দেওয়া দিল্লির এক্স-শোরুম দাম। S1 X 3 kWh আর 4 kWh-এর দাম আমরা দিইনি, কারণ Ola-র নিজের পেজগুলোতেই আলাদা দাম: S1 X পেজে ₹1,07,999 আর ₹1,22,999, অথচ দিল্লির পেজে ₹1,03,999 আর ₹1,19,999। দিল্লির পেজে আরও দুটো ভ্যারিয়েন্টের দামও কম: S1 X 2 kWh ₹89,999 আর S1 X+ 4 kWh ₹1,24,999। Ola-র হোম পেজে লেখা আছে দাম শিগগিরই বদলাবে, তাই লিখিত কোটেশন চেয়ে নিন।"
+  },
+  "headline": {
+    "cc": null,
+    "power_ps": 9.5,
+    "torque_nm": null,
+    "kerb_kg": 105,
+    "seat_mm": 791,
+    "tank_l": null,
+    "mileage_kmpl": null,
+    "battery_kwh": 2,
+    "range_km": 108
+  },
+  "headline_source": "s2",
+  "headline_for": "S1 X 2 kWh",
+  "mileage": {
+    "text": {
+      "en": "108 km (S1 X 2 kWh), 176 km (S1 X 3 kWh), 242 km (S1 X 4 kWh and S1 X+ 4 kWh) or 320 km (S1 X+ 5.2 kWh), IDC figures",
+      "hi": "108 km (S1 X 2 kWh), 176 km (S1 X 3 kWh), 242 km (S1 X 4 kWh और S1 X+ 4 kWh) या 320 km (S1 X+ 5.2 kWh), ये IDC के आँकड़े हैं",
+      "bn": "108 km (S1 X 2 kWh), 176 km (S1 X 3 kWh), 242 km (S1 X 4 kWh ও S1 X+ 4 kWh) বা 320 km (S1 X+ 5.2 kWh), IDC রেঞ্জ"
+    },
+    "kind": "claimed",
+    "source": "s2"
+  },
+  "specs": [
+    {
+      "key": "battery",
+      "value": {
+        "en": "S1 X: 2, 3 or 4 kWh; S1 X+: 4 or 5.2 kWh",
+        "hi": "S1 X: 2, 3 या 4 kWh; S1 X+: 4 या 5.2 kWh",
+        "bn": "S1 X: 2, 3 বা 4 kWh; S1 X+: 4 বা 5.2 kWh"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "motor",
+      "value": {
+        "en": "Mid-drive motor with chain drive",
+        "hi": "चेन ड्राइव के साथ मिड-ड्राइव मोटर",
+        "bn": "চেন ড্রাইভ সহ মিড-ড্রাইভ মোটর"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "7 kW peak (about 9.5 PS) on the S1 X; 11 kW peak (about 15 PS) on the S1 X+",
+        "hi": "S1 X में 7 kW पीक (करीब 9.5 PS); S1 X+ में 11 kW पीक (करीब 15 PS)",
+        "bn": "S1 X-এ পিক পাওয়ার 7 kW (প্রায় 9.5 PS); S1 X+-এ 11 kW (প্রায় 15 PS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "range_claimed",
+      "value": {
+        "en": "IDC: 108 km (S1 X 2 kWh), 176 km (S1 X 3 kWh), 242 km (S1 X 4 kWh and S1 X+ 4 kWh), 320 km (S1 X+ 5.2 kWh)",
+        "hi": "IDC: 108 km (S1 X 2 kWh), 176 km (S1 X 3 kWh), 242 km (S1 X 4 kWh और S1 X+ 4 kWh), 320 km (S1 X+ 5.2 kWh)",
+        "bn": "IDC: 108 km (S1 X 2 kWh), 176 km (S1 X 3 kWh), 242 km (S1 X 4 kWh ও S1 X+ 4 kWh), 320 km (S1 X+ 5.2 kWh)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "charging",
+      "value": {
+        "en": "0 to 80%: 4 h 50 min (S1 X 2 kWh, S1 X 4 kWh and S1 X+ 4 kWh); 7 h 15 min (S1 X 3 kWh); 4 h 30 min (S1 X+ 5.2 kWh)",
+        "hi": "0 से 80%: 4 घंटे 50 मिनट (S1 X 2 kWh, S1 X 4 kWh और S1 X+ 4 kWh); 7 घंटे 15 मिनट (S1 X 3 kWh); 4 घंटे 30 मिनट (S1 X+ 5.2 kWh)",
+        "bn": "0 থেকে 80%: 4 ঘণ্টা 50 মিনিট (S1 X 2 kWh, S1 X 4 kWh ও S1 X+ 4 kWh); 7 ঘণ্টা 15 মিনিট (S1 X 3 kWh); 4 ঘণ্টা 30 মিনিট (S1 X+ 5.2 kWh)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "101 km/h (S1 X 2 kWh); 115 km/h (S1 X 3 kWh); 123 km/h (S1 X 4 kWh); 125 km/h (S1 X+ 4 kWh and 5.2 kWh)",
+        "hi": "101 km/h (S1 X 2 kWh); 115 km/h (S1 X 3 kWh); 123 km/h (S1 X 4 kWh); 125 km/h (S1 X+ 4 kWh और 5.2 kWh)",
+        "bn": "101 km/h (S1 X 2 kWh); 115 km/h (S1 X 3 kWh); 123 km/h (S1 X 4 kWh); 125 km/h (S1 X+ 4 kWh ও 5.2 kWh)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "105 kg (S1 X 2 kWh); 109 kg (S1 X 3 kWh); 113 kg (S1 X 4 kWh, S1 X+ 4 kWh and S1 X+ 5.2 kWh). The figure for the S1 X+ 5.2 kWh is from Autocar India",
+        "hi": "105 kg (S1 X 2 kWh); 109 kg (S1 X 3 kWh); 113 kg (S1 X 4 kWh, S1 X+ 4 kWh और S1 X+ 5.2 kWh)। S1 X+ 5.2 kWh का आँकड़ा Autocar India से है",
+        "bn": "105 kg (S1 X 2 kWh); 109 kg (S1 X 3 kWh); 113 kg (S1 X 4 kWh, S1 X+ 4 kWh ও S1 X+ 5.2 kWh)। S1 X+ 5.2 kWh-এর ওজন Autocar India থেকে নেওয়া"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "791 mm",
+        "hi": "791 mm",
+        "bn": "791 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "160 mm",
+        "hi": "160 mm",
+        "bn": "160 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,359 mm",
+        "hi": "1,359 mm",
+        "bn": "1,359 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,900 mm long, 820 mm wide, 1,272 mm high",
+        "hi": "1,900 mm लंबा, 820 mm चौड़ा, 1,272 mm ऊँचा",
+        "bn": "লম্বায় 1,900 mm, চওড়ায় 820 mm, উচ্চতায় 1,272 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "Drum on the S1 X 2, 3 and 4 kWh; disc on the S1 X+ 4 kWh and 5.2 kWh, according to Ola. ZigWheels lists a front disc on the S1 X too",
+        "hi": "Ola के मुताबिक S1 X 2, 3 और 4 kWh में ड्रम; S1 X+ 4 kWh और 5.2 kWh में डिस्क। ZigWheels पर S1 X में भी आगे डिस्क बताई गई है",
+        "bn": "Ola-র তথ্য অনুযায়ী S1 X 2, 3 ও 4 kWh-এ ড্রাম; S1 X+ 4 kWh ও 5.2 kWh-এ ডিস্ক। ZigWheels-এ S1 X-এও সামনে ডিস্ক লেখা আছে"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "Drum on every version",
+        "hi": "सभी वेरिएंट में ड्रम",
+        "bn": "সব ভ্যারিয়েন্টেই ড্রাম"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS; combined braking system (CBS)",
+        "hi": "ABS नहीं; कंबाइंड ब्रेकिंग सिस्टम (CBS)",
+        "bn": "ABS নেই; কম্বাইন্ড ব্রেকিং সিস্টেম (CBS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Twin telescopic",
+        "hi": "ट्विन टेलिस्कोपिक",
+        "bn": "টুইন টেলিস্কোপিক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Monoshock",
+        "hi": "मोनोशॉक",
+        "bn": "মনোশক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12",
+        "hi": "90/90-12",
+        "bn": "90/90-12"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "90/90-12",
+        "hi": "90/90-12",
+        "bn": "90/90-12"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "All versions: 4.3 inch segmented colour LCD; Eco, Normal and Sports modes. Ola's specification sheet, which leaves out the S1 X+ 5.2 kWh, also lists a physical key, 34 litre boot, LED lights, reverse mode, navigation and cruise control",
+        "hi": "सभी वेरिएंट में: 4.3 इंच का सेगमेंटेड कलर LCD; Eco, Normal और Sports मोड। Ola की स्पेसिफ़िकेशन शीट में फ़िज़िकल चाबी, 34 लीटर का बूट स्पेस, LED लाइट, रिवर्स मोड, नेविगेशन और क्रूज़ कंट्रोल भी हैं, लेकिन उसमें S1 X+ 5.2 kWh शामिल नहीं है",
+        "bn": "সব ভ্যারিয়েন্টে: 4.3 ইঞ্চির সেগমেন্টেড কালার LCD; Eco, Normal ও Sports মোড। Ola-র স্পেসিফিকেশন শিটে সাধারণ চাবি, 34 লিটারের বুট, LED লাইট, রিভার্স মোড, নেভিগেশন আর ক্রুজ কন্ট্রোলও আছে, তবে সেখানে S1 X+ 5.2 kWh-এর কথা নেই"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 40,000 km for the scooter. For the battery, Ola's comparison table says 3 years or 40,000 km, while the answers on the same page say 3 years or 50,000 km",
+        "hi": "स्कूटर पर 3 साल या 40,000 km। बैटरी के लिए Ola की तुलना वाली टेबल में 3 साल या 40,000 km है, जबकि उसी पेज के सवाल-जवाब में 3 साल या 50,000 km लिखा है",
+        "bn": "স্কুটারে 3 বছর বা 40,000 km। ব্যাটারির জন্য Ola-র তুলনার টেবিলে 3 বছর বা 40,000 km, অথচ একই পেজের প্রশ্নোত্তরে 3 বছর বা 50,000 km লেখা"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Porcelain White",
+      "Jet Black",
+      "Silver",
+      "Passion Red",
+      "Midnight Blue"
+    ],
+    "source": "s2"
+  },
+  "summary": {
+    "en": "The S1 X is Ola's simpler electric scooter, sold with a 2, 3 or 4 kWh battery. The S1 X+ is the stronger version of the same scooter, with 11 kW of peak power, a front disc brake and a 4 or 5.2 kWh battery. It suits daily city riders who can do without the touchscreen of the S1 Pro.",
+    "hi": "S1 X, Ola का सीधा-सादा इलेक्ट्रिक स्कूटर है, जो 2, 3 या 4 kWh की बैटरी के साथ आता है। S1 X+ इसी स्कूटर का ज़्यादा दमदार वर्शन है, जिसमें 11 kW की पीक पावर, आगे डिस्क ब्रेक और 4 या 5.2 kWh की बैटरी है। यह शहर में रोज़ चलाने वाले उन लोगों के लिए ठीक है जिन्हें S1 Pro जैसी टचस्क्रीन की ज़रूरत नहीं है।",
+    "bn": "S1 X হল Ola-র সাদামাটা ইলেকট্রিক স্কুটার, 2, 3 বা 4 kWh ব্যাটারিতে পাওয়া যায়। S1 X+ এই স্কুটারেরই বেশি শক্তিশালী ভার্সন, তাতে আছে 11 kW পিক পাওয়ার, সামনে ডিস্ক ব্রেক আর 4 বা 5.2 kWh ব্যাটারি। যাঁরা শহরে রোজ চালান আর যাঁদের S1 Pro-র মতো টাচস্ক্রিন না হলেও চলে, এটা তাঁদের জন্য।"
+  },
+  "suits": {
+    "en": [
+      "Daily city riders with short trips, who can look at the 2 kWh version",
+      "Riders who want to pick the battery size to match their daily distance",
+      "Riders who want a front disc brake and more power, who can look at the S1 X+"
+    ],
+    "hi": [
+      "शहर में रोज़ कम दूरी चलने वाले, जो 2 kWh वाला वेरिएंट देख सकते हैं",
+      "जो अपनी रोज़ की दूरी के हिसाब से बैटरी साइज़ चुनना चाहते हैं",
+      "जिन्हें आगे डिस्क ब्रेक और ज़्यादा पावर चाहिए, वे S1 X+ देख सकते हैं"
+    ],
+    "bn": [
+      "যাঁরা শহরে রোজ অল্প পথ চালান, তাঁরা 2 kWh ভ্যারিয়েন্ট দেখতে পারেন",
+      "যাঁরা রোজের দূরত্ব বুঝে ব্যাটারির সাইজ বেছে নিতে চান",
+      "যাঁরা সামনে ডিস্ক ব্রেক আর বেশি পাওয়ার চান, তাঁরা S1 X+ দেখতে পারেন"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Five versions, with claimed range from 108 km to 320 km",
+      "The 2 kWh version weighs 105 kg",
+      "Reverse mode and navigation are listed even for the 2 kWh version",
+      "34 litre boot on the S1 X"
+    ],
+    "hi": [
+      "पाँच वेरिएंट, कंपनी के दावे के हिसाब से रेंज 108 km से 320 km तक",
+      "2 kWh वाले वेरिएंट का वज़न 105 kg है",
+      "2 kWh वाले वेरिएंट में भी रिवर्स मोड और नेविगेशन दिया गया है",
+      "S1 X में 34 लीटर का बूट स्पेस"
+    ],
+    "bn": [
+      "পাঁচটা ভ্যারিয়েন্ট, কোম্পানির দাবি অনুযায়ী রেঞ্জ 108 km থেকে 320 km",
+      "2 kWh ভ্যারিয়েন্টের ওজন 105 kg",
+      "2 kWh ভ্যারিয়েন্টেও রিভার্স মোড আর নেভিগেশন আছে",
+      "S1 X-এ 34 লিটারের বুট"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Ola lists drum brakes at both ends on the S1 X; only the S1 X+ has a front disc",
+      "The 3 kWh version takes 7 h 15 min to reach 80%",
+      "No version has ABS or a touchscreen"
+    ],
+    "hi": [
+      "Ola के मुताबिक S1 X में आगे-पीछे दोनों तरफ़ ड्रम ब्रेक हैं; आगे डिस्क सिर्फ़ S1 X+ में है",
+      "3 kWh वाले वेरिएंट को 80% तक चार्ज होने में 7 घंटे 15 मिनट लगते हैं",
+      "किसी भी वेरिएंट में ABS या टचस्क्रीन नहीं है"
+    ],
+    "bn": [
+      "Ola-র তালিকায় S1 X-এর সামনে-পিছনে দুটোতেই ড্রাম ব্রেক; সামনে ডিস্ক শুধু S1 X+-এ",
+      "3 kWh ভ্যারিয়েন্টের 80% চার্জ হতে 7 ঘণ্টা 15 মিনিট লাগে",
+      "কোনও ভ্যারিয়েন্টেই ABS বা টাচস্ক্রিন নেই"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the S1 X and the S1 X+?",
+        "hi": "S1 X और S1 X+ में क्या फ़र्क है?",
+        "bn": "S1 X আর S1 X+-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The S1 X has 7 kW of peak power, drum brakes and a 2, 3 or 4 kWh battery. The S1 X+ has 11 kW, a front disc brake and a 4 or 5.2 kWh battery. Both have the same 4.3 inch display and a combined braking system.",
+        "hi": "S1 X में 7 kW की पीक पावर, ड्रम ब्रेक और 2, 3 या 4 kWh की बैटरी है। S1 X+ में 11 kW, आगे डिस्क ब्रेक और 4 या 5.2 kWh की बैटरी है। दोनों में 4.3 इंच का एक जैसा डिस्प्ले और कंबाइंड ब्रेकिंग सिस्टम है।",
+        "bn": "S1 X-এর পিক পাওয়ার 7 kW, ব্রেক ড্রাম, ব্যাটারি 2, 3 বা 4 kWh। S1 X+-এ 11 kW, সামনে ডিস্ক ব্রেক আর 4 বা 5.2 kWh ব্যাটারি। দুটোতেই একই 4.3 ইঞ্চির ডিসপ্লে আর কম্বাইন্ড ব্রেকিং সিস্টেম আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "How long does the Ola S1 X take to charge?",
+        "hi": "Ola S1 X को चार्ज होने में कितना समय लगता है?",
+        "bn": "Ola S1 X চার্জ হতে কতক্ষণ লাগে?"
+      },
+      "a": {
+        "en": "From 0 to 80%, Ola lists 4 hours 50 minutes for the 2 kWh and 4 kWh batteries, 7 hours 15 minutes for 3 kWh and 4 hours 30 minutes for the S1 X+ 5.2 kWh. The 2 and 3 kWh versions come with a 350 W charger, and the 4 kWh ones with a 750 W charger.",
+        "hi": "Ola के मुताबिक 0 से 80% तक चार्ज होने में 2 kWh और 4 kWh बैटरी को 4 घंटे 50 मिनट, 3 kWh को 7 घंटे 15 मिनट और S1 X+ 5.2 kWh को 4 घंटे 30 मिनट लगते हैं। 2 और 3 kWh वाले वेरिएंट के साथ 350 W का चार्जर आता है, और 4 kWh वालों के साथ 750 W का।",
+        "bn": "Ola-র হিসেবে 0 থেকে 80% চার্জ হতে 2 kWh আর 4 kWh ব্যাটারিতে 4 ঘণ্টা 50 মিনিট, 3 kWh-এ 7 ঘণ্টা 15 মিনিট আর S1 X+ 5.2 kWh-এ 4 ঘণ্টা 30 মিনিট লাগে। 2 আর 3 kWh ভ্যারিয়েন্টের সঙ্গে 350 W চার্জার দেওয়া হয়, 4 kWh-এর সঙ্গে 750 W।"
+      }
+    },
+    {
+      "q": {
+        "en": "What does IDC range mean?",
+        "hi": "IDC रेंज का क्या मतलब है?",
+        "bn": "IDC রেঞ্জ মানে কী?"
+      },
+      "a": {
+        "en": "It is the range measured in a standard Indian test. Your real range will depend on speed, load, road and weather.",
+        "hi": "यह वह रेंज है जो भारत के एक स्टैंडर्ड टेस्ट में मापी जाती है। आपको असल में कितनी रेंज मिलेगी, यह स्पीड, वज़न, सड़क और मौसम पर निर्भर करेगा।",
+        "bn": "ভারতের একটা স্ট্যান্ডার্ড টেস্টে মাপা রেঞ্জ। আপনি আসলে কত রেঞ্জ পাবেন, তা নির্ভর করবে স্পিড, ওজন, রাস্তা আর আবহাওয়ার উপর।"
+      }
+    },
+    {
+      "q": {
+        "en": "Ola S1 X or S1 Pro?",
+        "hi": "Ola S1 X लें या S1 Pro?",
+        "bn": "Ola S1 X নাকি S1 Pro?"
+      },
+      "a": {
+        "en": "The S1 X has a 4.3 inch LCD, a physical key and a rear drum brake. The S1 Pro has a 7 inch touchscreen, a keyless digital key and disc brakes at both ends. Both have a 34 litre boot.",
+        "hi": "S1 X में 4.3 इंच का LCD, फ़िज़िकल चाबी और पीछे ड्रम ब्रेक है। S1 Pro में 7 इंच की टचस्क्रीन, कीलेस डिजिटल चाबी और आगे-पीछे दोनों तरफ़ डिस्क ब्रेक हैं। दोनों में 34 लीटर का बूट स्पेस है।",
+        "bn": "S1 X-এ আছে 4.3 ইঞ্চির LCD, সাধারণ চাবি আর পিছনে ড্রাম ব্রেক। S1 Pro-তে 7 ইঞ্চির টাচস্ক্রিন, কি-লেস ডিজিটাল চাবি আর সামনে-পিছনে দুটোতেই ডিস্ক ব্রেক। দুটোতেই 34 লিটারের বুট।"
+      }
+    }
+  ],
+  "rivals": [
+    "tvs-iqube",
+    "vida-vx2",
+    "ola-s1-pro"
+  ],
+  "owner_note": "New page. The S1 X+ is included because Ola sells it on the same S1 X Gen 3 page. Prices: 91,999 and 1,29,999 are on Ola's home page and S1 X page and agree with the brand rows. The S1 X page data gives one price for every state, Delhi included: 1,07,999 (3 kWh) and 1,22,999 (4 kWh), and ZigWheels' January 2027 Delhi list is identical for all five versions. Ola's Delhi page is 2 to 4 percent lower (89,999, 1,03,999, 1,19,999, 1,24,999) and Autocar India repeats those figures, so both look older. Under the rule on conflicting official pages the 3 and 4 kWh are null, as on the S1 Pro page; if you accept the S1 X page as current, fill in 1,07,999 and 1,22,999 (source s2). The S1 X+ 5.2 kWh is not on the Delhi page; Ola's table says 1,63,999 and Autocar India 1,49,999, so both are shown. An FAQ on the S1 X page still quotes old 2025 on-road prices; not used. Ola's specification sheet leaves out the S1 X+ 5.2 kWh: its weight and rear drum come from Autocar India, other figures from Ola's comparison table. ZigWheels shows a front disc on the S1 X and 850 x 1,288 mm for width and height (the S1 Pro figures); Ola and Autocar India say drum and 820 x 1,272 mm. Autocar India's text says all versions have 11 kW, but its own table says 7 kW for the S1 X. 9.5 PS is 7 kW converted. Ola claims ten colours; only the five with a named swatch are listed."
+}

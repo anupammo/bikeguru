@@ -102,7 +102,7 @@
     "kerb_kg": 110,
     "seat_mm": 805,
     "tank_l": 9.6,
-    "mileage_kmpl": 68,
+    "mileage_kmpl": null,
     "battery_kwh": null,
     "range_km": null
   },

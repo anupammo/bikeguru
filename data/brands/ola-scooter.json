@@ -47,7 +47,7 @@
       "price_from": 91999,
       "city": "India (Ola states no city)",
       "source": "s1",
-      "model": null
+      "model": "ola-s1-x"
     },
     {
       "name": "Ola S1 X+",
@@ -57,7 +57,7 @@
       "price_from": 129999,
       "city": "India (Ola states no city)",
       "source": "s1",
-      "model": null
+      "model": "ola-s1-x"
     },
     {
       "name": "Ola S1 Pro",

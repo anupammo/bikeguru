@@ -380,9 +380,9 @@
         "bn": "Activa 110-এ কি ডিস্ক ব্রেক আছে?"
       },
       "a": {
-        "en": "No. Honda lists 130 mm drum brakes at the front and rear on all four versions.",
-        "hi": "नहीं। Honda ने चारों वेरिएंट में आगे और पीछे 130 mm के ड्रम ब्रेक बताए हैं।",
-        "bn": "না। Honda-র তালিকায় চারটে ভ্যারিয়েন্টেই সামনে-পিছনে 130 mm ড্রাম ব্রেক।"
+        "en": "No. Honda lists 130 mm drum brakes at the front and rear on all four versions. The Activa 125 has a 190 mm front disc on all three of its versions.",
+        "hi": "नहीं। Honda ने चारों वेरिएंट में आगे और पीछे 130 mm के ड्रम ब्रेक बताए हैं। Activa 125 के तीनों वेरिएंट में आगे 190 mm की डिस्क मिलती है।",
+        "bn": "না। Honda-র তালিকায় চারটে ভ্যারিয়েন্টেই সামনে-পিছনে 130 mm ড্রাম ব্রেক। Activa 125-এর তিনটে ভ্যারিয়েন্টেই সামনে 190 mm ডিস্ক আছে।"
       }
     },
     {
@@ -412,7 +412,8 @@
   ],
   "rivals": [
     "tvs-jupiter",
-    "suzuki-access-125"
+    "suzuki-access-125",
+    "honda-activa-125"
   ],
   "owner_note": "New page. STD 76,940, DLX 87,620 and Smart 91,490 read by choosing each variant in Honda's price box (Delhi); Anniversary Edition 85,339 on its own Honda page. ZigWheels: 76,358 / 85,339 / 87,011 / 91,482. Autocar India Delhi page: 75,958 / 85,339 / 86,360 / 90,832. All under 5 percent apart, so no second figure. Honda's page gives power in kW; 8 PS is our conversion (ZigWheels says 7.99 PS). Mileage: ZigWheels gives 59.5 km/l as the ARAI figure, but an answer in its own Q&A says 55.9; Autocar India gives only its own test and owner figures, which were not used. The Anniversary Edition page has its own spec table: same engine, drum brakes, LED headlamp, kick and self start, 106 kg. ZigWheels lists 765 mm seat height for the Smart; Honda says 764 mm for all three main versions. Colours are for the main model; the Anniversary Edition comes in Pearl Siren Blue and Mat Steel Black Metallic."
 }

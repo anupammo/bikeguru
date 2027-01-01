@@ -184,9 +184,9 @@
     {
       "key": "rear_brake",
       "value": {
-        "en": "130 mm drum",
-        "hi": "130 mm ड्रम",
-        "bn": "130 mm ড্রাম"
+        "en": "130 mm drum; Honda's specification table does not mention combined braking",
+        "hi": "130 mm ड्रम; Honda की स्पेसिफ़िकेशन टेबल में कंबाइंड ब्रेकिंग का ज़िक्र नहीं है",
+        "bn": "130 mm ড্রাম; Honda-র স্পেসিফিকেশন টেবিলে কম্বাইন্ড ব্রেকিংয়ের উল্লেখ নেই"
       },
       "source": "s1"
     },

@@ -393,9 +393,9 @@
         "bn": "Jupiter আর Jupiter 125-এর মধ্যে তফাত কী?"
       },
       "a": {
-        "en": "They are two separate scooters. This page is about the Jupiter with the 113.3 cc engine, often called the Jupiter 110. The Jupiter 125 has a bigger engine and its own price list.",
-        "hi": "ये दो अलग-अलग स्कूटर हैं। यह पेज 113.3 cc इंजन वाले Jupiter के बारे में है, जिसे अक्सर Jupiter 110 कहा जाता है। Jupiter 125 का इंजन बड़ा है और उसकी कीमतें अलग हैं।",
-        "bn": "দুটো আলাদা স্কুটার। এই পেজটা 113.3 cc ইঞ্জিনের Jupiter নিয়ে, যাকে অনেকে Jupiter 110 বলেন। Jupiter 125-এর ইঞ্জিন আরও বড়, দামের তালিকাও আলাদা।"
+        "en": "They are two separate scooters. This page is about the Jupiter with the 113.3 cc engine, often called the Jupiter 110. The Jupiter 125 has a 124.8 cc engine and its own page here. Both have 33 litres under the seat, but ABS is offered only on the Jupiter 125.",
+        "hi": "ये दो अलग-अलग स्कूटर हैं। यह पेज 113.3 cc इंजन वाले Jupiter के बारे में है, जिसे अक्सर Jupiter 110 कहा जाता है। Jupiter 125 में 124.8 cc का इंजन है और उसका पेज यहाँ अलग है। दोनों में सीट के नीचे 33 लीटर जगह है, लेकिन ABS सिर्फ़ Jupiter 125 में मिलता है।",
+        "bn": "দুটো আলাদা স্কুটার। এই পেজটা 113.3 cc ইঞ্জিনের Jupiter নিয়ে, যাকে অনেকে Jupiter 110 বলেন। Jupiter 125-এ 124.8 cc ইঞ্জিন, এখানে তার আলাদা পেজ আছে। দুটোতেই সিটের নিচে 33 লিটার জায়গা, তবে ABS শুধু Jupiter 125-এ পাওয়া যায়।"
       }
     },
     {
@@ -437,7 +437,8 @@
   ],
   "rivals": [
     "honda-activa-110",
-    "suzuki-access-125"
+    "suzuki-access-125",
+    "tvs-jupiter-125"
   ],
   "owner_note": "New page. All five prices read on TVS's Delhi price page; ZigWheels (January 2027) is identical. TVS's table has a sixth line, 'Base' at 78,238, with no matching variant on the product page: left out. Autocar India (30 December 2026) says 73.40 to 86.90 thousand, under 5 percent lower, so no second figure. ARAI mileage conflict: Autocar India 53.84, ZigWheels 61.2; the lower figure is put first and the headline mileage is left empty. Kerb weight: TVS's spec blocks give 106 kg for the Drum and 105 kg for the rest, but the FAQ on the same pages says 106 kg for the Disc and 105 kg for the others. Headline weight and torque are for the Drum (9.8 Nm needs iGO Assist). TVS gives ground reach 770 mm, not a seat height; 790 mm is from ZigWheels and Autocar India's overview (Autocar India's specification page says 770). TVS's FAQ calls one colour Spectral Bronze, its colour picker and ZigWheels say Spectral Copper. TVS's brochure link gives a 404. PS converted from kW. No warranty figure found on the opened pages."
 }

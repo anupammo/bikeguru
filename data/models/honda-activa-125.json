@@ -1,0 +1,419 @@
+{
+  "slug": "honda-activa-125",
+  "brand": "honda-bikes",
+  "name": "Honda Activa 125",
+  "short": "Activa 125",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "scooter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Honda Motorcycle and Scooter India: Activa 125",
+      "url": "https://www.honda2wheelersindia.com/scooter/activa125",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Honda Motorcycle and Scooter India: Activa 125 Anniversary Edition",
+      "url": "https://www.honda2wheelersindia.com/scooter/activa125-anniversary-edition",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Honda Activa 125",
+      "url": "https://www.zigwheels.com/honda-bikes/activa-125/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Anniversary Edition",
+      "price": 89656,
+      "source": "s2",
+      "note": {
+        "en": "Front disc, TFT meter, special graphics, brown alloy wheels",
+        "hi": "आगे डिस्क, TFT मीटर, खास ग्राफ़िक्स, भूरे अलॉय व्हील",
+        "bn": "সামনে ডিস্ক, TFT মিটার, বিশেষ গ্রাফিক্স, বাদামি অ্যালয় হুইল"
+      }
+    },
+    {
+      "name": "DLX",
+      "price": 92070,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, TFT meter, ordinary key, self and kick start",
+        "hi": "आगे डिस्क, TFT मीटर, साधारण चाबी, सेल्फ़ और किक स्टार्ट",
+        "bn": "সামনে ডিস্ক, TFT মিটার, সাধারণ চাবি, সেলফ ও কিক স্টার্ট"
+      }
+    },
+    {
+      "name": "H-Smart",
+      "price": 96130,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, remote smart key, Bluetooth, self start only",
+        "hi": "आगे डिस्क, रिमोट स्मार्ट चाबी, Bluetooth, सिर्फ़ सेल्फ़ स्टार्ट",
+        "bn": "সামনে ডিস্ক, রিমোট স্মার্ট চাবি, Bluetooth, শুধু সেলফ স্টার্ট"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are the Delhi ex-showroom figures on Honda's own pages on 1 January 2027. ZigWheels lists the same price for the Anniversary Edition and slightly lower ones for the DLX and H-Smart. The Anniversary Edition is the lowest-priced version, but it has its own page on Honda's site, so ask the dealer if it is in stock.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 1 जनवरी 2027 को Honda के अपने पेजों पर दी गई थीं। ZigWheels पर Anniversary Edition की कीमत यही है और DLX व H-Smart की थोड़ी कम। सबसे कम कीमत Anniversary Edition की है, लेकिन Honda की साइट पर उसका पेज अलग है, इसलिए डीलर से पूछ लें कि वह स्टॉक में है या नहीं।",
+    "bn": "দামগুলো 1 জানুয়ারি 2027-এ Honda-র নিজের পেজে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels-এ Anniversary Edition-এর দাম একই, DLX ও H-Smart-এর দাম একটু কম। সবচেয়ে কম দাম Anniversary Edition-এর, তবে Honda-র সাইটে তার পেজ আলাদা, তাই সেটা স্টকে আছে কি না ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 123.92,
+    "power_ps": 8.4,
+    "torque_nm": 10.5,
+    "kerb_kg": 107,
+    "seat_mm": 765,
+    "tank_l": 5.3,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "47 km/l, ARAI figure in the mileage section of ZigWheels. The introduction on the same page says 66.8 km/l. Honda's pages give no mileage figure.",
+      "hi": "47 km/l, ZigWheels के माइलेज वाले हिस्से में दिया गया ARAI का आँकड़ा। उसी पेज की शुरुआत में 66.8 km/l लिखा है। Honda के पेजों पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "47 km/l, ZigWheels-এর মাইলেজ অংশে দেওয়া ARAI মাইলেজ। ওই পেজেরই শুরুতে লেখা আছে 66.8 km/l। Honda-র পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "123.92 cc, 4-stroke petrol engine with PGM-FI fuel injection",
+        "hi": "123.92 cc, PGM-FI फ़्यूल इंजेक्शन वाला 4-स्ट्रोक पेट्रोल इंजन",
+        "bn": "123.92 cc, 4-স্ট্রোক পেট্রোল ইঞ্জিন, সঙ্গে PGM-FI ফুয়েল ইনজেকশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "123.92 cc",
+        "hi": "123.92 cc",
+        "bn": "123.92 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "6.20 kW (about 8.4 PS) at 6,500 rpm",
+        "hi": "6.20 kW (करीब 8.4 PS), 6,500 rpm पर",
+        "bn": "6,500 rpm-এ 6.20 kW (প্রায় 8.4 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "10.5 Nm at 5,000 rpm",
+        "hi": "10.5 Nm, 5,000 rpm पर",
+        "bn": "5,000 rpm-এ 10.5 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "CVT automatic",
+        "hi": "CVT ऑटोमैटिक",
+        "bn": "CVT অটোমেটিক"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "5.3 litres",
+        "hi": "5.3 लीटर",
+        "bn": "5.3 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "90 km/h (claimed, as listed by ZigWheels)",
+        "hi": "90 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "90 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "107 kg (DLX, Anniversary Edition), 106 kg (H-Smart)",
+        "hi": "107 kg (DLX, Anniversary Edition), 106 kg (H-Smart)",
+        "bn": "107 kg (DLX, Anniversary Edition), 106 kg (H-Smart)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "765 mm",
+        "hi": "765 mm",
+        "bn": "765 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "162 mm",
+        "hi": "162 mm",
+        "bn": "162 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,260 mm",
+        "hi": "1,260 mm",
+        "bn": "1,260 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,850 mm long, 707 mm wide, 1,160 mm high",
+        "hi": "1,850 mm लंबा, 707 mm चौड़ा, 1,160 mm ऊँचा",
+        "bn": "লম্বায় 1,850 mm, চওড়ায় 707 mm, উচ্চতায় 1,160 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "190 mm disc on all three versions",
+        "hi": "तीनों वेरिएंट में 190 mm डिस्क",
+        "bn": "তিনটে ভ্যারিয়েন্টেই 190 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS; combined braking",
+        "hi": "ABS नहीं; कंबाइंड ब्रेकिंग",
+        "bn": "ABS নেই; কম্বাইন্ড ব্রেকিং"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic",
+        "hi": "टेलिस्कोपिक",
+        "bn": "টেলিস্কোপিক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Spring-loaded hydraulic, 3-step adjustable",
+        "hi": "स्प्रिंग वाला हाइड्रोलिक, 3-स्टेप एडजस्टेबल",
+        "bn": "স্প্রিং-সহ হাইড্রলিক, 3 ধাপে অ্যাডজাস্ট করা যায়"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12, tubeless",
+        "hi": "90/90-12, ट्यूबलेस",
+        "bn": "90/90-12, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "90/100-10, tubeless",
+        "hi": "90/100-10, ट्यूबलेस",
+        "bn": "90/100-10, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "LED headlamp, 10.67 cm (4.2 inch) TFT meter, 15 W USB-C port, idling stop system, side stand engine cut-off; smart key and Honda RoadSync over Bluetooth on the H-Smart; ZigWheels lists Bluetooth on the Anniversary Edition too, but Honda's page for it does not mention it; self and kick start on the DLX and Anniversary Edition; 18 litre under-seat storage (ZigWheels figure)",
+        "hi": "LED हेडलैंप, 10.67 cm (4.2 इंच) का TFT मीटर, 15 W का USB-C पोर्ट, आइडलिंग स्टॉप सिस्टम, साइड स्टैंड इंजन कट-ऑफ़; H-Smart में स्मार्ट चाबी और Bluetooth से चलने वाला Honda RoadSync; ZigWheels ने Anniversary Edition में भी Bluetooth बताया है, लेकिन Honda के उस पेज पर इसका ज़िक्र नहीं है; DLX और Anniversary Edition में सेल्फ़ और किक स्टार्ट; सीट के नीचे 18 लीटर जगह (ZigWheels का आँकड़ा)",
+        "bn": "LED হেডল্যাম্প, 10.67 cm (4.2 ইঞ্চি) TFT মিটার, 15 W USB-C পোর্ট, আইডলিং স্টপ সিস্টেম, সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ; H-Smart-এ স্মার্ট চাবি আর Bluetooth-এ Honda RoadSync; ZigWheels-এ Anniversary Edition-এও Bluetooth লেখা আছে, কিন্তু Honda-র ওই পেজে তার উল্লেখ নেই; DLX ও Anniversary Edition-এ সেলফ ও কিক স্টার্ট; সিটের নিচে 18 লিটার জায়গা (ZigWheels-এর তথ্য)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 36,000 km, with up to 7 more years at extra cost",
+        "hi": "3 साल या 36,000 km, अलग से पैसे देकर 7 साल तक और बढ़ा सकते हैं",
+        "bn": "3 বছর বা 36,000 km, বাড়তি খরচে আরও 7 বছর পর্যন্ত"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Rebel Red Metallic",
+      "Mat Axis Gray Metallic",
+      "Pearl Deep Ground Gray",
+      "Pearl Igneous Black",
+      "Pearl Precious White",
+      "Pearl Siren Blue",
+      "Mat Steel Black Metallic"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Honda Activa 125 is a 123.92 cc automatic scooter that weighs 106 to 107 kg. All three versions have a front disc brake and a TFT meter. It suits families and daily riders who want a little more engine than the Activa 110 has.",
+    "hi": "Honda Activa 125, 123.92 cc का ऑटोमैटिक स्कूटर है, जिसका वज़न 106 से 107 kg है। तीनों वेरिएंट में आगे डिस्क ब्रेक और TFT मीटर मिलता है। यह उन परिवारों और रोज़ चलाने वालों के लिए ठीक है जिन्हें Activa 110 से थोड़ा बड़ा इंजन चाहिए।",
+    "bn": "Honda Activa 125 একটা 123.92 cc অটোমেটিক স্কুটার, ওজন 106 থেকে 107 kg। তিনটে ভ্যারিয়েন্টেই সামনে ডিস্ক ব্রেক আর TFT মিটার আছে। যেসব পরিবার বা রোজকার রাইডার Activa 110-এর চেয়ে একটু বড় ইঞ্জিন চান, এটা তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Families who share one scooter for daily errands",
+      "Buyers who want a front disc brake without paying for the top version",
+      "Riders who want a smart key on a petrol scooter"
+    ],
+    "hi": [
+      "ऐसे परिवार जहाँ रोज़ के कामों के लिए सब एक ही स्कूटर चलाते हैं",
+      "जिन्हें सबसे महँगा वेरिएंट लिए बिना आगे डिस्क ब्रेक चाहिए",
+      "जिन्हें पेट्रोल स्कूटर में स्मार्ट चाबी चाहिए"
+    ],
+    "bn": [
+      "যেসব পরিবারে রোজকার কাজে একটাই স্কুটার সবাই চালান",
+      "যাঁরা সবচেয়ে দামি ভ্যারিয়েন্ট না কিনেও সামনে ডিস্ক ব্রেক চান",
+      "যাঁরা পেট্রোল স্কুটারে স্মার্ট চাবি চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "A 190 mm front disc comes on every version",
+      "Idling stop system switches the engine off when you halt",
+      "3-year standard warranty that can be extended to 10 years",
+      "Weighs 106 to 107 kg, about the same as the Activa 110"
+    ],
+    "hi": [
+      "हर वेरिएंट में आगे 190 mm की डिस्क मिलती है",
+      "रुकने पर आइडलिंग स्टॉप सिस्टम इंजन बंद कर देता है",
+      "3 साल की स्टैंडर्ड वारंटी, जिसे 10 साल तक बढ़ाया जा सकता है",
+      "वज़न 106 से 107 kg, यानी Activa 110 के लगभग बराबर"
+    ],
+    "bn": [
+      "সব ভ্যারিয়েন্টেই সামনে 190 mm ডিস্ক",
+      "থামলে আইডলিং স্টপ সিস্টেম ইঞ্জিন বন্ধ করে দেয়",
+      "3 বছরের স্ট্যান্ডার্ড ওয়ারেন্টি, যা 10 বছর পর্যন্ত বাড়ানো যায়",
+      "ওজন 106 থেকে 107 kg, Activa 110-এর প্রায় সমান"
+    ]
+  },
+  "cons": {
+    "en": [
+      "No version has ABS",
+      "18 litres under the seat is less than the 33 litres of the TVS Jupiter 125",
+      "The H-Smart has no kick starter"
+    ],
+    "hi": [
+      "किसी भी वेरिएंट में ABS नहीं है",
+      "सीट के नीचे 18 लीटर जगह है, जबकि TVS Jupiter 125 में 33 लीटर मिलती है",
+      "H-Smart में किक स्टार्ट नहीं है"
+    ],
+    "bn": [
+      "কোনও ভ্যারিয়েন্টেই ABS নেই",
+      "সিটের নিচে 18 লিটার জায়গা, TVS Jupiter 125-এ সেটা 33 লিটার",
+      "H-Smart-এ কিক স্টার্ট নেই"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Activa 125 DLX and H-Smart?",
+        "hi": "Activa 125 के DLX और H-Smart में क्या फ़र्क है?",
+        "bn": "Activa 125 DLX আর H-Smart-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine and brakes are the same. The H-Smart has a remote smart key and Bluetooth, and starts only with the button. The DLX has an ordinary key and a kick starter as well.",
+        "hi": "इंजन और ब्रेक एक जैसे हैं। H-Smart में रिमोट स्मार्ट चाबी और Bluetooth है, और वह सिर्फ़ बटन से स्टार्ट होता है। DLX में साधारण चाबी है और किक स्टार्ट भी मिलता है।",
+        "bn": "ইঞ্জিন আর ব্রেক একই। H-Smart-এ রিমোট স্মার্ট চাবি আর Bluetooth আছে, তবে সেটা শুধু বোতাম টিপে স্টার্ট হয়। DLX-এ সাধারণ চাবি, সঙ্গে কিক স্টার্টও আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Activa 125 have a disc brake?",
+        "hi": "क्या Activa 125 में डिस्क ब्रेक है?",
+        "bn": "Activa 125-এ কি ডিস্ক ব্রেক আছে?"
+      },
+      "a": {
+        "en": "Yes. All three versions have a 190 mm disc at the front and a 130 mm drum at the rear. No variant has ABS.",
+        "hi": "हाँ। तीनों वेरिएंट में आगे 190 mm की डिस्क और पीछे 130 mm का ड्रम है। ABS किसी में नहीं है।",
+        "bn": "হ্যাঁ। তিনটে ভ্যারিয়েন্টেই সামনে 190 mm ডিস্ক আর পিছনে 130 mm ড্রাম। ABS কোনওটাতেই নেই।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is different in the Activa 125 Anniversary Edition?",
+        "hi": "Activa 125 Anniversary Edition में क्या अलग है?",
+        "bn": "Activa 125 Anniversary Edition-এ আলাদা কী আছে?"
+      },
+      "a": {
+        "en": "It has special graphics, a 25-year logo at the front and brown alloy wheels. Honda lists the same engine, brakes and weight as the DLX. It comes in Pearl Siren Blue and Mat Steel Black Metallic.",
+        "hi": "इसमें खास ग्राफ़िक्स, आगे 25 साल वाला लोगो और भूरे अलॉय व्हील हैं। Honda के मुताबिक इंजन, ब्रेक और वज़न DLX जैसे ही हैं। यह Pearl Siren Blue और Mat Steel Black Metallic रंग में आता है।",
+        "bn": "এতে বিশেষ গ্রাফিক্স, সামনে 25 বছরের লোগো আর বাদামি অ্যালয় হুইল আছে। Honda-র তথ্য অনুযায়ী ইঞ্জিন, ব্রেক আর ওজন DLX-এর মতোই। রং দুটো: Pearl Siren Blue আর Mat Steel Black Metallic।"
+      }
+    },
+    {
+      "q": {
+        "en": "How is the Activa 125 different from the Activa 110?",
+        "hi": "Activa 125 और Activa 110 में क्या फ़र्क है?",
+        "bn": "Activa 125 আর Activa 110-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The Activa 125 has a 123.92 cc engine and a front disc brake. The Activa 110 has a 109.51 cc engine and drum brakes at both ends. Their weight is nearly the same.",
+        "hi": "Activa 125 में 123.92 cc का इंजन और आगे डिस्क ब्रेक है। Activa 110 में 109.51 cc का इंजन है और दोनों तरफ़ ड्रम ब्रेक हैं। दोनों का वज़न लगभग बराबर है।",
+        "bn": "Activa 125-এ 123.92 cc ইঞ্জিন আর সামনে ডিস্ক ব্রেক। Activa 110-এ 109.51 cc ইঞ্জিন, সামনে-পিছনে ড্রাম ব্রেক। দুটোর ওজন প্রায় সমান।"
+      }
+    }
+  ],
+  "rivals": [
+    "tvs-jupiter-125",
+    "suzuki-access-125",
+    "honda-activa-110"
+  ],
+  "owner_note": "New page. All three Delhi prices read on Honda's own pages opened in a browser: DLX 92,070 and H-Smart 96,130 on the Activa 125 page, Anniversary Edition 89,656 on its own page. ZigWheels (January 2027): 89,656 / 91,679 / 96,122. Autocar India Delhi page: 89,656 / 90,803 / 95,247. All under 5 percent apart, so no second figure. The Honda brand row now starts at 89,656, the Anniversary Edition; before this page it showed the DLX price, 92,070. Mileage: ZigWheels gives 47 km/l as the ARAI figure in its mileage section and specification page but 66.8 in its introduction, so the headline is empty; Autocar India has only user figures, not used. Bluetooth: ZigWheels lists it for the Anniversary Edition too, but Honda's page for that edition does not mention it, so only the H-Smart is named. Autocar India describes the TFT meter as an H-Smart feature; ZigWheels lists it on every version and Honda shows it on the Anniversary Edition as well. Headline weight is for the DLX and Anniversary Edition (H-Smart 106 kg). The Anniversary Edition page gives no seat height. Colours are for the main model. Honda's brochure could not be opened. PS converted from kW."
+}

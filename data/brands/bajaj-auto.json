@@ -250,7 +250,7 @@
       "price_from": 122106,
       "city": "Delhi",
       "source": "s11",
-      "model": null
+      "model": "bajaj-pulsar-n160"
     },
     {
       "name": "Pulsar NS160",
@@ -350,7 +350,7 @@
       "price_from": 134609,
       "city": "Delhi",
       "source": "n1",
-      "model": null
+      "model": "bajaj-pulsar-n160"
     },
     {
       "name": "Chetak C2501",

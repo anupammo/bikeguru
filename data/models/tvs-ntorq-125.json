@@ -1,0 +1,458 @@
+{
+  "slug": "tvs-ntorq-125",
+  "brand": "tvs-bikes",
+  "name": "TVS Ntorq 125",
+  "short": "Ntorq 125",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "scooter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "TVS: Ntorq 125 variant comparison with Delhi prices",
+      "url": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125/compare-tvs-ntorq-125-variants",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "TVS: Ntorq 125 Disc",
+      "url": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125/disc",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "TVS: Ntorq 125 Race XP",
+      "url": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125/race-xp",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "TVS: Ntorq 125 XT",
+      "url": "https://www.tvsmotor.com/commuter/tvs-ntorq/ntorq-125/xt",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: TVS Ntorq 125",
+      "url": "https://www.zigwheels.com/tvs-bikes/ntorq-125/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: TVS Ntorq 125",
+      "url": "https://www.autocarindia.com/bikes/tvs/ntorq-125",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Disc",
+      "price": 84850,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, digital meter with Bluetooth",
+        "hi": "आगे डिस्क, Bluetooth वाला डिजिटल मीटर",
+        "bn": "সামনে ডিস্ক, Bluetooth সহ ডিজিটাল মিটার"
+      }
+    },
+    {
+      "name": "Race Edition",
+      "price": 90300,
+      "source": "s1",
+      "note": {
+        "en": "Same engine as the Disc, race-style graphics",
+        "hi": "Disc वाला ही इंजन, रेसिंग स्टाइल ग्राफ़िक्स",
+        "bn": "Disc-এর মতোই ইঞ্জিন, রেসিং স্টাইলের গ্রাফিক্স"
+      }
+    },
+    {
+      "name": "Super Squad Edition",
+      "price": 94400,
+      "source": "s1",
+      "note": {
+        "en": "Same engine as the Disc, Marvel-themed graphics",
+        "hi": "Disc वाला ही इंजन, Marvel थीम के ग्राफ़िक्स",
+        "bn": "Disc-এর মতোই ইঞ্জিন, Marvel থিমের গ্রাফিক্স"
+      }
+    },
+    {
+      "name": "Race XP",
+      "price": 96023,
+      "source": "s1",
+      "note": {
+        "en": "More power (7.5 kW), claimed top speed 98 km/h",
+        "hi": "ज़्यादा पावर (7.5 kW), 98 km/h की टॉप स्पीड का दावा",
+        "bn": "বেশি পাওয়ার (7.5 kW), দাবি করা টপ স্পিড 98 km/h"
+      }
+    },
+    {
+      "name": "XT",
+      "price": 103000,
+      "source": "s1",
+      "note": {
+        "en": "Colour TFT and LCD meter, 109 kg",
+        "hi": "कलर TFT और LCD वाला मीटर, 109 kg",
+        "bn": "কালার TFT ও LCD মিটার, 109 kg"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are the Delhi ex-showroom figures on TVS's variant comparison page on 1 January 2027, and ZigWheels shows the same ones. The question-and-answer text on some of TVS's variant pages still has older, lower prices, so those are not used. Autocar India's prices are slightly lower. The Ntorq 150 is a separate scooter and is not covered here.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 1 जनवरी 2027 को TVS के वेरिएंट तुलना वाले पेज पर दी गई थीं। ZigWheels पर भी यही कीमतें हैं। TVS के कुछ वेरिएंट पेजों पर सवाल-जवाब वाले हिस्से में अब भी पुरानी, कम कीमतें लिखी हैं, इसलिए वे यहाँ नहीं ली गई हैं। Autocar India पर कीमतें थोड़ी कम हैं। Ntorq 150 अलग स्कूटर है और इस पेज में शामिल नहीं है।",
+    "bn": "দামগুলো 1 জানুয়ারি 2027-এ TVS-এর ভ্যারিয়েন্ট তুলনার পেজে দেওয়া দিল্লির এক্স-শোরুম দাম, ZigWheels-এও একই দাম দেখাচ্ছে। TVS-এর কয়েকটা ভ্যারিয়েন্ট পেজের প্রশ্নোত্তর অংশে এখনও পুরনো, কম দাম লেখা আছে, তাই সেগুলো নেওয়া হয়নি। Autocar India-তে দাম একটু কম। Ntorq 150 আলাদা স্কুটার, এই পেজে সেটা নেই।"
+  },
+  "headline": {
+    "cc": 124.8,
+    "power_ps": 9.5,
+    "torque_nm": 10.6,
+    "kerb_kg": 111,
+    "seat_mm": 770,
+    "tank_l": 5.8,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "z1",
+  "headline_for": "Disc",
+  "mileage": {
+    "text": {
+      "en": "48.5 km/l, ARAI figure as listed by Autocar India. ZigWheels lists 53.4 km/l as the ARAI figure. TVS's pages give no km/l figure.",
+      "hi": "48.5 km/l, Autocar India पर दिया गया ARAI का आँकड़ा। ZigWheels पर ARAI का आँकड़ा 53.4 km/l दिया है। TVS के पेजों पर km/l में कोई आँकड़ा नहीं है।",
+      "bn": "48.5 km/l, Autocar India-তে দেওয়া ARAI মাইলেজ। ZigWheels-এ ARAI মাইলেজ লেখা আছে 53.4 km/l। TVS-এর পেজে km/l-এ কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "a1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "124.8 cc, single cylinder, air-cooled, 4-stroke, 3 valves, fuel injection",
+        "hi": "124.8 cc, सिंगल सिलेंडर, एयर कूल्ड, 4-स्ट्रोक, 3 वाल्व, फ़्यूल इंजेक्शन",
+        "bn": "124.8 cc, সিঙ্গল সিলিন্ডার, এয়ার কুলড, 4-স্ট্রোক, 3 ভালভ, ফুয়েল ইনজেকশন"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "124.8 cc",
+        "hi": "124.8 cc",
+        "bn": "124.8 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "7 kW (about 9.5 PS) at 7,000 rpm; 7.5 kW (about 10.2 PS) on the Race XP, for which TVS also lists a 6.6 kW figure",
+        "hi": "7 kW (करीब 9.5 PS), 7,000 rpm पर; Race XP में 7.5 kW (करीब 10.2 PS), जिसके लिए TVS ने 6.6 kW का आँकड़ा भी दिया है",
+        "bn": "7,000 rpm-এ 7 kW (প্রায় 9.5 PS); Race XP-তে 7.5 kW (প্রায় 10.2 PS), এর জন্য TVS 6.6 kW-ও লিখেছে"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "10.6 Nm at 5,500 rpm; on the Race XP, 10.9 Nm on TVS's comparison page and 11.5 Nm on its Race XP page, each with a second figure of 10.0 Nm",
+        "hi": "10.6 Nm, 5,500 rpm पर; Race XP के लिए TVS के तुलना वाले पेज पर 10.9 Nm और Race XP वाले पेज पर 11.5 Nm लिखा है, दोनों जगह 10.0 Nm का दूसरा आँकड़ा भी है",
+        "bn": "5,500 rpm-এ 10.6 Nm; Race XP-র জন্য TVS-এর তুলনার পেজে 10.9 Nm আর Race XP পেজে 11.5 Nm লেখা, দুই জায়গাতেই 10.0 Nm-ও দেওয়া আছে"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "Automatic",
+        "hi": "ऑटोमैटिक",
+        "bn": "অটোমেটিক"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "5.8 litres",
+        "hi": "5.8 लीटर",
+        "bn": "5.8 লিটার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "94 km/h; 98 km/h on the Race XP (claimed)",
+        "hi": "94 km/h; Race XP में 98 km/h (कंपनी का दावा)",
+        "bn": "94 km/h; Race XP-তে 98 km/h (কোম্পানির দাবি)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "109 kg (XT); 111 kg (Disc, Race Edition, Super Squad Edition, Race XP)",
+        "hi": "109 kg (XT); 111 kg (Disc, Race Edition, Super Squad Edition, Race XP)",
+        "bn": "109 kg (XT); 111 kg (Disc, Race Edition, Super Squad Edition, Race XP)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "770 mm",
+        "hi": "770 mm",
+        "bn": "770 mm"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "155 mm",
+        "hi": "155 mm",
+        "bn": "155 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,285 mm",
+        "hi": "1,285 mm",
+        "bn": "1,285 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,861 mm long, 710 mm wide, 1,164 mm high",
+        "hi": "1,861 mm लंबा, 710 mm चौड़ा, 1,164 mm ऊँचा",
+        "bn": "লম্বায় 1,861 mm, চওড়ায় 710 mm, উচ্চতায় 1,164 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "220 mm disc on all five variants",
+        "hi": "पाँचों वेरिएंट में 220 mm डिस्क",
+        "bn": "পাঁচটা ভ্যারিয়েন্টেই 220 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS; synchronised braking system",
+        "hi": "ABS नहीं; सिंक्रोनाइज़्ड ब्रेकिंग सिस्टम",
+        "bn": "ABS নেই; সিঙ্ক্রোনাইজড ব্রেকিং সিস্টেম"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic with hydraulic dampers",
+        "hi": "हाइड्रोलिक डैंपर वाला टेलिस्कोपिक",
+        "bn": "হাইড্রলিক ড্যাম্পার সহ টেলিস্কোপিক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Coil spring with hydraulic dampers",
+        "hi": "हाइड्रोलिक डैंपर वाली कॉइल स्प्रिंग",
+        "bn": "হাইড্রলিক ড্যাম্পার সহ কয়েল স্প্রিং"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "100/80-12, tubeless",
+        "hi": "100/80-12, ट्यूबलेस",
+        "bn": "100/80-12, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "110/80-12, tubeless",
+        "hi": "110/80-12, ट्यूबलेस",
+        "bn": "110/80-12, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Bluetooth, navigation and call alerts, LED headlamp and two riding modes on every variant; distance-to-empty and live mileage on the Race XP and XT; 21 litre under-seat storage (TVS's page description says 22 litres)",
+        "hi": "हर वेरिएंट में Bluetooth, नेविगेशन और कॉल अलर्ट, LED हेडलैंप और दो राइडिंग मोड; Race XP और XT का मीटर यह भी दिखाता है कि बचे पेट्रोल में स्कूटर कितनी दूर जाएगा और लाइव माइलेज कितना है; सीट के नीचे 21 लीटर जगह (TVS के पेज के विवरण में 22 लीटर लिखा है)",
+        "bn": "সব ভ্যারিয়েন্টে Bluetooth, নেভিগেশন ও কল অ্যালার্ট, LED হেডল্যাম্প আর দুটো রাইডিং মোড; Race XP ও XT-তে বাকি তেলে কত দূর যাবে আর লাইভ মাইলেজ কত, দুটোই দেখা যায়; সিটের নিচে 21 লিটার জায়গা (TVS-এর পেজের বিবরণে লেখা 22 লিটার)"
+      },
+      "source": "z1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Midnight Black",
+      "Spiti White",
+      "Nardo Grey",
+      "Inferno Red",
+      "Drift Blue",
+      "Rush Green",
+      "Black Panther",
+      "Thor",
+      "Iron Man",
+      "Race Red",
+      "Dark Black",
+      "Blaze Blue",
+      "Neon"
+    ],
+    "source": "z1"
+  },
+  "summary": {
+    "en": "The TVS Ntorq 125 is a sporty 124.8 cc automatic scooter with a 3-valve engine and a front disc brake on all five variants. The Race XP makes more power than the rest, and the XT has a colour TFT meter. It suits riders who want a livelier scooter for city use.",
+    "hi": "TVS Ntorq 125, 124.8 cc का स्पोर्टी ऑटोमैटिक स्कूटर है, जिसमें 3 वाल्व वाला इंजन है और पाँचों वेरिएंट में आगे डिस्क ब्रेक मिलता है। Race XP की पावर बाकी से ज़्यादा है, और XT में कलर TFT मीटर है। यह उनके लिए ठीक है जिन्हें शहर में चलाने के लिए थोड़ा फुर्तीला स्कूटर चाहिए।",
+    "bn": "TVS Ntorq 125 একটা স্পোর্টি 124.8 cc অটোমেটিক স্কুটার, এতে আছে 3 ভালভের ইঞ্জিন, আর পাঁচটা ভ্যারিয়েন্টেই সামনে ডিস্ক ব্রেক। Race XP-র পাওয়ার বাকিগুলোর চেয়ে বেশি, আর XT-তে কালার TFT মিটার। শহরে চালানোর জন্য যাঁরা একটু চটপটে স্কুটার চান, তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Younger riders who want a sporty-looking scooter",
+      "Buyers who want Bluetooth and navigation even on the base variant",
+      "Riders who like riding modes"
+    ],
+    "hi": [
+      "युवा राइडर, जिन्हें स्पोर्टी दिखने वाला स्कूटर चाहिए",
+      "जिन्हें सबसे सस्ते वेरिएंट में भी Bluetooth और नेविगेशन चाहिए",
+      "जिन्हें राइडिंग मोड पसंद हैं"
+    ],
+    "bn": [
+      "কমবয়সি রাইডার, যাঁরা স্পোর্টি চেহারার স্কুটার চান",
+      "যাঁরা সবচেয়ে কম দামের ভ্যারিয়েন্টেও Bluetooth আর নেভিগেশন চান",
+      "যাঁরা রাইডিং মোড পছন্দ করেন"
+    ]
+  },
+  "pros": {
+    "en": [
+      "A 220 mm front disc comes on every variant",
+      "The Race XP makes 7.5 kW, against 7 kW on the other four",
+      "Bluetooth, navigation and call alerts are on all variants",
+      "Wide 12 inch tyres at both ends"
+    ],
+    "hi": [
+      "हर वेरिएंट में आगे 220 mm की डिस्क मिलती है",
+      "Race XP में 7.5 kW पावर है, जबकि बाकी चार में 7 kW",
+      "Bluetooth, नेविगेशन और कॉल अलर्ट सभी वेरिएंट में हैं",
+      "आगे और पीछे दोनों तरफ़ 12 इंच के चौड़े टायर"
+    ],
+    "bn": [
+      "সব ভ্যারিয়েন্টেই সামনে 220 mm ডিস্ক",
+      "Race XP-র পাওয়ার 7.5 kW, বাকি চারটের 7 kW",
+      "Bluetooth, নেভিগেশন আর কল অ্যালার্ট সব ভ্যারিয়েন্টেই আছে",
+      "সামনে-পিছনে দুদিকেই 12 ইঞ্চির চওড়া টায়ার"
+    ]
+  },
+  "cons": {
+    "en": [
+      "No variant has ABS",
+      "Under-seat space of 21 to 22 litres is less than the 33 litres of the TVS Jupiter 125",
+      "At 109 to 111 kg it is heavier than the Suzuki Access 125"
+    ],
+    "hi": [
+      "किसी भी वेरिएंट में ABS नहीं है",
+      "सीट के नीचे 21 से 22 लीटर जगह है, जबकि TVS Jupiter 125 में 33 लीटर मिलती है",
+      "109 से 111 kg वज़न के साथ यह Suzuki Access 125 से भारी है"
+    ],
+    "bn": [
+      "কোনও ভ্যারিয়েন্টেই ABS নেই",
+      "সিটের নিচে 21 থেকে 22 লিটার জায়গা, TVS Jupiter 125-এ সেটা 33 লিটার",
+      "ওজন 109 থেকে 111 kg, Suzuki Access 125-এর চেয়ে বেশি"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Ntorq 125 Race XP and XT?",
+        "hi": "Ntorq 125 Race XP और XT में क्या फ़र्क है?",
+        "bn": "Ntorq 125 Race XP আর XT-র মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The Race XP is about power: 7.5 kW and a claimed 98 km/h. The XT makes 7 kW but has a meter that joins a colour TFT with an LCD, and it is 2 kg lighter.",
+        "hi": "Race XP में ज़ोर पावर पर है: 7.5 kW और 98 km/h की टॉप स्पीड का दावा। XT में 7 kW पावर है, लेकिन इसके मीटर में कलर TFT और LCD दोनों हैं, और यह 2 kg हल्का है।",
+        "bn": "Race XP-তে জোর পাওয়ারে: 7.5 kW, আর টপ স্পিডের দাবি 98 km/h। XT-র পাওয়ার 7 kW, তবে এর মিটারে কালার TFT আর LCD দুটোই আছে, ওজনও 2 kg কম।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Ntorq 125 have ABS?",
+        "hi": "क्या Ntorq 125 में ABS है?",
+        "bn": "Ntorq 125-এ কি ABS আছে?"
+      },
+      "a": {
+        "en": "No. All five variants have a 220 mm front disc, a 130 mm rear drum and synchronised braking, which shares the braking between the two wheels.",
+        "hi": "नहीं। पाँचों वेरिएंट में आगे 220 mm की डिस्क, पीछे 130 mm का ड्रम और सिंक्रोनाइज़्ड ब्रेकिंग है, जो ब्रेक का ज़ोर दोनों पहियों में बाँटती है।",
+        "bn": "না। পাঁচটা ভ্যারিয়েন্টেই সামনে 220 mm ডিস্ক, পিছনে 130 mm ড্রাম আর সিঙ্ক্রোনাইজড ব্রেকিং, যা দুই চাকায় ব্রেকের জোর ভাগ করে দেয়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Race Edition faster than the Disc?",
+        "hi": "क्या Race Edition, Disc से तेज़ है?",
+        "bn": "Race Edition কি Disc-এর চেয়ে জোরে চলে?"
+      },
+      "a": {
+        "en": "No. TVS lists the same 7 kW, 10.6 Nm and 94 km/h for the Disc, Race Edition and Super Squad Edition. They differ in graphics and colours. Only the Race XP has more power.",
+        "hi": "नहीं। TVS ने Disc, Race Edition और Super Squad Edition के लिए एक जैसे आँकड़े दिए हैं: 7 kW, 10.6 Nm और 94 km/h। फ़र्क ग्राफ़िक्स और रंगों का है। ज़्यादा पावर सिर्फ़ Race XP में है।",
+        "bn": "না। Disc, Race Edition আর Super Squad Edition-এর জন্য TVS একই তথ্য দিয়েছে: 7 kW, 10.6 Nm আর 94 km/h। তফাত গ্রাফিক্স আর রঙে। বেশি পাওয়ার শুধু Race XP-তে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Ntorq 125 the same as the Ntorq 150?",
+        "hi": "क्या Ntorq 125 और Ntorq 150 एक ही स्कूटर हैं?",
+        "bn": "Ntorq 125 আর Ntorq 150 কি একই স্কুটার?"
+      },
+      "a": {
+        "en": "No. They are two models with different engines and separate price lists. This page covers only the 124.8 cc Ntorq 125.",
+        "hi": "नहीं। ये दो अलग मॉडल हैं, जिनके इंजन और कीमतें अलग हैं। यह पेज सिर्फ़ 124.8 cc वाले Ntorq 125 के बारे में है।",
+        "bn": "না। দুটো আলাদা মডেল, ইঞ্জিন আর দামের তালিকাও আলাদা। এই পেজটা শুধু 124.8 cc Ntorq 125 নিয়ে।"
+      }
+    }
+  ],
+  "rivals": [
+    "suzuki-access-125",
+    "honda-activa-125",
+    "tvs-jupiter-125"
+  ],
+  "owner_note": "New page. All five prices read on TVS's variant comparison page with Delhi selected, each variant chosen in turn; the lowest agrees with the brand row (84,850) and with TVS's Delhi price page. ZigWheels (January 2027) is identical. Autocar India (26 December 2026): Disc 83,350, Race Edition 88,800, Super Squad 92,400, XT about 1.01 lakh, all about 2 percent lower, so no second figure. Old prices in TVS's own FAQs (Disc and Super Squad 81,250, Race Edition 85,550) are not used. Mileage conflict: Autocar India 48.5, ZigWheels 53.4, both called ARAI; lower first, headline empty. Headline figures are for the Disc and come from ZigWheels because TVS gives no seat height; TVS's Disc page agrees on the rest (7 kW, 10.6 Nm, 111 kg, 5.8 litres). TVS's Race XP page lists two power and torque pairs (6.6 kW and 10.0 Nm, 7.5 kW and 11.5 Nm) without saying which mode each belongs to. TVS's comparison page gives 10.9 Nm instead of 11.5 for the same scooter, so the torque row shows both; ZigWheels has 11.5 in its table and 10.9 in its review text. An answer on ZigWheels' specification page also says 50 km/l ARAI. 0 to 60 left out: TVS's Race XP page says both 7.9 and 8.3 seconds. XT weight is 109 kg on TVS and ZigWheels, 111 on Autocar India. Autocar India lists traction control on the XT, which TVS and ZigWheels do not mention: left out. TVS's Disc FAQ names Harlequin Blue and Turquoise Blue, which its colour picker and ZigWheels do not show. No warranty figure found on the opened pages. PS converted from kW."
+}

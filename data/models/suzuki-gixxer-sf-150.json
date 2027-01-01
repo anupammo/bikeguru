@@ -366,7 +366,8 @@
   "rivals": [
     "yamaha-r-15",
     "yamaha-mt-15",
-    "tvs-rtr"
+    "tvs-rtr",
+    "bajaj-pulsar-n160"
   ],
   "owner_note": "Rebuilt from Suzuki's page. Removed the TVS brand in the schema, the 80/100 front tyre, the liquid-cooled wording, the 13.6 Nm torque and unsourced ratings. Suzuki's hidden page data says 6-speed but its visible specification table and answers both say 5-speed, so 5-speed is used."
 }

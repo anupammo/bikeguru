@@ -34,7 +34,7 @@ EVA = [b for b in BR if b not in EVB and any(r['fuel'] == 'electric' for r in BR
 UP = json.loads((ROOT / 'data/upcoming.json').read_text(encoding='utf-8'))
 BY_NAME = {d['name'].lower(): b for b, d in BRANDS.items()}
 
-def bn_gen(x): return re.sub(r'\b(Honda|Hero|Ola|Yamaha|Suzuki|Jawa|Yezdi|Rizta|BMW|S1 Pro|Vida|Vespa|Aprilia|Ducati|Kawasaki|Benelli|Husqvarna|Keeway|Simple Energy|BSA|VX2)-এর', r'\1-র', x)   # Bengali: -র after a vowel sound
+def bn_gen(x): return re.sub(r'\b(Honda|Hero|Ola|Yamaha|Suzuki|Jawa|Yezdi|Rizta|BMW|S1 Pro|Vida|Vespa|Aprilia|Ducati|Kawasaki|Benelli|Husqvarna|Keeway|Simple Energy|BSA|VX2|N160)-এর', r'\1-র', x)   # Bengali: -র after a vowel sound
 class L:
     """Text in one language. Missing translations stop the build unless --draft is given."""
     def __init__(s, lang): s.l, s.i = lang, LANGS.index(lang)
@@ -237,6 +237,7 @@ def rows_all():
 def also(m):
     """Second price source: its name, lowest and highest price, and the name of the main source."""
     a = sorted((v['also']['price'], src(m, v['also']['source'])['title'].split(':')[0]) for v in m['variants'] if v.get('also'))
+    if 2 * len(a) < len(prices(m)): return {}   # only a version or two: the table shows it, the page does not speak for the whole range
     return {'w2': a[0][1], 'q': inr(a[0][0]), 'q2': inr(a[-1][0]), 'w1': src(m, m['variants'][0]['source'])['title'].split(':')[0]} if a else {}
 def second(m, v): return f'<br><span class="alt">{e(src(m, v["also"]["source"])["title"].split(":")[0])}: {inr(v["also"]["price"])}</span>' if v.get('also') else ''
 def price_table(t, rows, cc_only=False):   # cc_only: the heading already names the type
@@ -272,6 +273,7 @@ def model(t, s):
         it = ([t('i_var', v=len(m['variants']))] if len(m['variants']) > 1 else []) + ([t('i_range') if ev else t('i_mil')] if m['mileage'] else []) + [t('i_specs')] + ([t('i_col')] if m.get('colours') else []) + [t('i_riv')]
         while True:
             desc = t('desc_also' if al else 'desc' if p[0] != p[-1] else 'desc1', n=tn, **al, p=inr(p[0]), c=city, d=chk, list=it[0] if len(it) == 1 else ', '.join(it[:-1]) + t('and') + it[-1])
+            if t.l == 'bn' and m['city'].startswith('India'): desc = desc.replace('ভারতে ', '', 1)   # the place in brackets is already India
             if len(desc) <= 155 or len(it) == 1: break
             it.pop()
     else: desc = t('d_desc', n=tn, c=city, d=chk)
@@ -302,9 +304,10 @@ def model(t, s):
         x = MODELS[r]; H = x['headline']; kl = sorted(float(k) for k in re.findall(r'([\d.]+) km/l', x['mileage']['text']['en'])) if x['mileage'] else []
         a = f'{num(H["battery_kwh"])} kWh' if H['battery_kwh'] else x['battery_text'] if x.get('battery_text') else f'{num(H["cc"])} cc' if H['cc'] else '–'
         c = f'{num(H["range_km"])} km' if H['range_km'] else f'{num(H["mileage_kmpl"])} km/l' if H['mileage_kmpl'] else f'{num(kl[0])}–{num(kl[-1])} km/l' if len(kl) > 1 else '–'
-        nm = f'<b>{e(x["short"])}</b>' if r == s else f'<a href="{t.url(r)}">{e(x["short"])}</a>'
-        return f'<tr><th scope="row">{nm}</th><td class="num">{inr(low(x)) if low(x) else t("tbc") if on_sale(x) else t("discontinued")}{f"<br><span class='muted small' style='font-weight:400'>{e(t.city(x['city']))}</span>" if x["city"] != m["city"] else ""}{f"<br><span class='alt'>{e(also(x)['w2'])}: {also(x)['q']}</span>" if also(x) else ""}</td><td>{a}</td><td>{num(H["power_ps"]) + " PS" if H["power_ps"] else "–"}</td><td>{c}</td></tr>'
-    o += sec(t('h_rivals'), f'<div class="tbl"><table><thead><tr><th scope="col">{t("model")}</th><th scope="col">{t("start_price")}</th><th scope="col">{t("spec_kwh") if ev else t("spec_cc")}</th><th scope="col">{t.t(SPEC["power"])}</th><th scope="col">{t("spec_range") if ev else t("spec_kmpl")}</th></tr></thead><tbody>' + ''.join(map(cell, rv)) + '</tbody></table></div>' + (f'<p class="src">{t("rv_note")}</p>' if ev else '') + links(t, [(cmp_url(t, s, r), t('vs', a=m['short'], b=MODELS[r]['short'])) for r in rv[1:]]), 'rivals')
+        rtr = r == 'tvs-rtr'; sh = 'Apache RTR 160 4V' if rtr else x['short']; lo = next(v['price'] for v in x['variants'] if v['name'] == sh) if rtr else low(x)   # the RTR headline figures are for the 160 4V only
+        nm = f'<b>{e(sh)}</b>' if r == s else f'<a href="{t.url(r)}">{e(sh)}</a>'
+        return f'<tr><th scope="row">{nm}</th><td class="num">{inr(lo) if lo else t("tbc") if on_sale(x) else t("discontinued")}{f"<br><span class='muted small' style='font-weight:400'>{e(t.city(x['city']))}</span>" if x["city"] != m["city"] else ""}{f"<br><span class='alt'>{e(also(x)['w2'])}: {also(x)['q']}</span>" if also(x) else ""}</td><td>{a}</td><td>{num(H["power_ps"]) + " PS" if H["power_ps"] else "–"}</td><td>{c}</td></tr>'
+    o += sec(t('h_rivals'), f'<div class="tbl"><table><thead><tr><th scope="col">{t("model")}</th><th scope="col">{t("start_price")}</th><th scope="col">{t("spec_kwh") if ev else t("spec_cc")}</th><th scope="col">{t.t(SPEC["power"])}</th><th scope="col">{t("spec_range") if ev else t("spec_kmpl")}</th></tr></thead><tbody>' + ''.join(map(cell, rv)) + '</tbody></table></div>' + (f'<p class="src">{t("rv_note")}{" " + t("rv_also") if any(also(MODELS[r]) for r in rv) else ""}</p>' if ev else '') + links(t, [(cmp_url(t, s, r), t('vs', a=m['short'], b=MODELS[r]['short'])) for r in rv[1:]]), 'rivals')
     faqs = []
     if p:
         P = p[0]; d = round(P * .2); l = P - d; i = .105 / 12; em = l * i * (1 + i) ** 36 / ((1 + i) ** 36 - 1)
@@ -422,7 +425,7 @@ def versus(t, slug):
     if auto and pa != pb:
         lo, hi = ((na, pa), (nb, pb)) if pa < pb else ((nb, pb), (na, pa)); fq.append((t('v_q1', a=na, b=nb), t('v_a1', lo=lo[0], pl=inr(lo[1]), hi=hi[0], ph=inr(hi[1]))))
     ha, hb = ma['headline']['seat_mm'], mb['headline']['seat_mm']
-    if auto and ha and hb and ha != hb:
+    if auto and ha and hb and abs(ha - hb) > 2:
         lo, hi = ((na, ha), (nb, hb)) if ha < hb else ((nb, hb), (na, ha)); fq.append((t('v_q2', a=na, b=nb), t('v_a2', lo=lo[0], sl=num(lo[1]), hi=hi[0], sh=num(hi[1]))))
     o += faq_html(t, fq) + sec(t('h_popular'), pop_links(t, skip=slug) + f'<div class="btns"><a class="btn alt" href="{t.url("compare-bikes")}?a={a}&amp;b={b}">{t("v_more")}</a></div>')
     title = t.t(x['title']).format(a=na, b=nb)

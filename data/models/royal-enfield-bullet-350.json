@@ -1,0 +1,443 @@
+{
+  "slug": "royal-enfield-bullet-350",
+  "brand": "royal-enfield",
+  "name": "Royal Enfield Bullet 350",
+  "short": "Bullet 350",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "roadster",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Royal Enfield India: Bullet 350",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/bullet-350/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Royal Enfield India: Bullet 350 price in Chennai",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/bullet-350/prices-in-chennai/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Royal Enfield Bullet 350",
+      "url": "https://www.zigwheels.com/royal-enfield-bikes/bullet-350/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Royal Enfield Bullet 350",
+      "url": "https://www.autocarindia.com/bikes/royal-enfield/2023-bullet-350",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Chennai",
+  "variants": [
+    {
+      "name": "Military Black",
+      "price": 169068,
+      "source": "s2",
+      "note": {
+        "en": "Single-channel ABS, rear drum brake",
+        "hi": "सिंगल-चैनल ABS, पीछे ड्रम ब्रेक",
+        "bn": "সিঙ্গল-চ্যানেল ABS, পিছনে ড্রাম ব্রেক"
+      }
+    },
+    {
+      "name": "Battalion Black",
+      "price": 171358,
+      "source": "s2",
+      "note": {
+        "en": "Single-channel ABS, rear drum brake",
+        "hi": "सिंगल-चैनल ABS, पीछे ड्रम ब्रेक",
+        "bn": "সিঙ্গল-চ্যানেল ABS, পিছনে ড্রাম ব্রেক"
+      }
+    },
+    {
+      "name": "Standard Black",
+      "price": 195690,
+      "source": "s2",
+      "note": {
+        "en": "Dual-channel ABS, rear disc brake",
+        "hi": "डुअल-चैनल ABS, पीछे डिस्क ब्रेक",
+        "bn": "ডুয়াল-চ্যানেল ABS, পিছনে ডিস্ক ব্রেক"
+      }
+    },
+    {
+      "name": "Standard Maroon",
+      "price": 195690,
+      "source": "s2",
+      "note": {
+        "en": "Dual-channel ABS, rear disc brake",
+        "hi": "डुअल-चैनल ABS, पीछे डिस्क ब्रेक",
+        "bn": "ডুয়াল-চ্যানেল ABS, পিছনে ডিস্ক ব্রেক"
+      }
+    },
+    {
+      "name": "Black Gold",
+      "price": 213890,
+      "source": "s2",
+      "note": {
+        "en": "Dual-channel ABS, rear disc brake",
+        "hi": "डुअल-चैनल ABS, पीछे डिस्क ब्रेक",
+        "bn": "ডুয়াল-চ্যানেল ABS, পিছনে ডিস্ক ব্রেক"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Royal Enfield labels these prices ex-showroom Chennai, and its model page shows the same figures. They are a little higher than the Delhi prices on ZigWheels and Autocar India, so confirm with the dealer.",
+    "hi": "Royal Enfield इन कीमतों को एक्स-शोरूम चेन्नई की कीमत बताती है, और उसके मॉडल पेज पर भी यही कीमतें हैं। ये ZigWheels और Autocar India पर दी गई दिल्ली की कीमतों से थोड़ी ज़्यादा हैं, इसलिए डीलर से पक्का कर लें।",
+    "bn": "Royal Enfield এই দামগুলোকে চেন্নাইয়ের এক্স-শোরুম দাম বলে দেখায়, মডেল পেজেও একই দাম আছে। ZigWheels আর Autocar India-তে দেওয়া দিল্লির দামের চেয়ে এগুলো একটু বেশি, তাই ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 349,
+    "power_ps": 20.2,
+    "torque_nm": 27,
+    "kerb_kg": 195,
+    "seat_mm": 805,
+    "tank_l": 13,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s2",
+  "mileage": {
+    "text": {
+      "en": "36.2 km/l in ideal conditions, according to Royal Enfield. ZigWheels lists 37 km/l as the ARAI figure.",
+      "hi": "Royal Enfield के मुताबिक आइडियल कंडीशन में 36.2 km/l। ZigWheels पर ARAI का आँकड़ा 37 km/l दिया है।",
+      "bn": "Royal Enfield-এর হিসেবে আদর্শ পরিস্থিতিতে 36.2 km/l। ZigWheels-এ ARAI মাইলেজ লেখা আছে 37 km/l।"
+    },
+    "kind": "claimed",
+    "source": "s1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4-stroke, fuel injection",
+        "hi": "सिंगल सिलेंडर, 4-स्ट्रोक, फ़्यूल इंजेक्शन",
+        "bn": "সিঙ্গল সিলিন্ডার, 4-স্ট্রোক, ফুয়েল ইনজেকশন"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "349 cc",
+        "hi": "349 cc",
+        "bn": "349 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "14.87 kW (20.2 PS) at 6,100 rpm",
+        "hi": "14.87 kW (20.2 PS), 6,100 rpm पर",
+        "bn": "6,100 rpm-এ 14.87 kW (20.2 PS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "27 Nm at 4,000 rpm",
+        "hi": "27 Nm, 4,000 rpm पर",
+        "bn": "4,000 rpm-এ 27 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed, wet multi-plate clutch; Autocar India says there is no assist and slipper clutch",
+        "hi": "5-स्पीड, वेट मल्टी-प्लेट क्लच; Autocar India के मुताबिक इसमें असिस्ट और स्लिपर क्लच नहीं है",
+        "bn": "5-স্পিড, ওয়েট মাল্টি-প্লেট ক্লাচ; Autocar India জানিয়েছে, এতে অ্যাসিস্ট ও স্লিপার ক্লাচ নেই"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air and oil cooled",
+        "hi": "एयर और ऑयल कूल्ड",
+        "bn": "এয়ার ও অয়েল কুলড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "13 litres",
+        "hi": "13 लीटर",
+        "bn": "13 লিটার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "110 km/h, indicative figure from Royal Enfield",
+        "hi": "110 km/h, Royal Enfield का बताया अनुमानित आँकड़ा",
+        "bn": "110 km/h, Royal Enfield-এর দেওয়া আনুমানিক স্পিড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "195 kg",
+        "hi": "195 kg",
+        "bn": "195 kg"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "805 mm",
+        "hi": "805 mm",
+        "bn": "805 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "170 mm according to Royal Enfield; ZigWheels lists 160 mm for Military Black and Battalion Black",
+        "hi": "Royal Enfield के मुताबिक 170 mm; ZigWheels पर Military Black और Battalion Black के लिए 160 mm दिया है",
+        "bn": "Royal Enfield-এর হিসেবে 170 mm; ZigWheels-এ Military Black ও Battalion Black-এর জন্য 160 mm লেখা"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,390 mm",
+        "hi": "1,390 mm",
+        "bn": "1,390 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,110 mm long, 785 mm wide without mirrors",
+        "hi": "2,110 mm लंबी, मिरर के बिना 785 mm चौड़ी",
+        "bn": "লম্বায় 2,110 mm, মিরর ছাড়া চওড়ায় 785 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "300 mm disc, twin-piston caliper",
+        "hi": "300 mm डिस्क, ट्विन-पिस्टन कैलिपर",
+        "bn": "300 mm ডিস্ক, টুইন-পিস্টন ক্যালিপার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "270 mm disc on Standard Black, Standard Maroon and Black Gold; 153 mm drum on Military Black and Battalion Black",
+        "hi": "Standard Black, Standard Maroon और Black Gold में 270 mm डिस्क; Military Black और Battalion Black में 153 mm ड्रम",
+        "bn": "Standard Black, Standard Maroon ও Black Gold-এ 270 mm ডিস্ক; Military Black ও Battalion Black-এ 153 mm ড্রাম"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel on Standard Black, Standard Maroon and Black Gold; single-channel on Military Black and Battalion Black",
+        "hi": "Standard Black, Standard Maroon और Black Gold में डुअल-चैनल; Military Black और Battalion Black में सिंगल-चैनल",
+        "bn": "Standard Black, Standard Maroon ও Black Gold-এ ডুয়াল-চ্যানেল; Military Black ও Battalion Black-এ সিঙ্গল-চ্যানেল"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "41 mm telescopic forks, 130 mm travel",
+        "hi": "41 mm टेलिस्कोपिक फ़ोर्क, 130 mm ट्रैवल",
+        "bn": "41 mm টেলিস্কোপিক ফর্ক, 130 mm ট্র্যাভেল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Twin shock absorbers, 6-step preload",
+        "hi": "ट्विन शॉक एब्ज़ॉर्बर, 6-स्टेप प्रीलोड",
+        "bn": "টুইন শক অ্যাবজর্বার, 6-স্টেপ প্রিলোড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "100/90-19, tube type, on spoke wheels",
+        "hi": "100/90-19, ट्यूब वाला, स्पोक व्हील पर",
+        "bn": "100/90-19, টিউব টায়ার, স্পোক হুইলে"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "120/80-18, tube type, on spoke wheels",
+        "hi": "120/80-18, ट्यूब वाला, स्पोक व्हील पर",
+        "bn": "120/80-18, টিউব টায়ার, স্পোক হুইলে"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Halogen headlamp, and a digital and analogue instrument cluster, on every variant; single-piece seat; USB port. The Tripper navigation pod is an accessory",
+        "hi": "सभी वेरिएंट में हैलोजन हेडलैंप और डिजिटल-एनालॉग मीटर; एक ही पीस की सीट; USB पोर्ट। Tripper नेविगेशन पॉड एक्सेसरी के तौर पर मिलता है",
+        "bn": "সব ভ্যারিয়েন্টে হ্যালোজেন হেডল্যাম্প আর ডিজিটাল-অ্যানালগ মিটার; একটানা সিট; USB পোর্ট। Tripper নেভিগেশন পড অ্যাকসেসরি হিসেবে পাওয়া যায়"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "36 months or 30,000 km, whichever is earlier",
+        "hi": "36 महीने या 30,000 km, जो भी पहले हो",
+        "bn": "36 মাস বা 30,000 km, যেটা আগে হয়"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Military Black",
+      "Battalion Black",
+      "Standard Black",
+      "Standard Maroon",
+      "Black Gold"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Bullet 350 is Royal Enfield's traditional roadster with a single-piece seat, a 349 cc air and oil cooled engine and a 5-speed gearbox. It makes 27 Nm at 4,000 rpm, so it suits relaxed riding more than high speed. All five colours share the same engine; the brakes, ABS and finish change with the price.",
+    "hi": "Bullet 350, Royal Enfield की पारंपरिक, एक ही पीस की सीट वाली रोडस्टर है, जिसमें 349 cc का एयर और ऑयल कूल्ड इंजन और 5-स्पीड गियरबॉक्स है। यह 4,000 rpm पर 27 Nm टॉर्क देती है, इसलिए यह तेज़ भगाने के बजाय आराम से चलाने के लिए ज़्यादा ठीक है। पाँचों रंगों में इंजन एक ही है; कीमत के साथ ब्रेक, ABS और फ़िनिश बदलते हैं।",
+    "bn": "Bullet 350 হল Royal Enfield-এর সাবেকি ধাঁচের রোডস্টার, সিট একটানা, সঙ্গে 349 cc এয়ার ও অয়েল কুলড ইঞ্জিন আর 5-স্পিড গিয়ারবক্স। এটা 4,000 rpm-এ 27 Nm টর্ক দেয়, তাই খুব জোরে চালানোর চেয়ে আরামে চালানোর জন্যই বেশি মানানসই। পাঁচটা রঙেই ইঞ্জিন এক; দামের সঙ্গে ব্রেক, ABS আর ফিনিশ বদলায়।"
+  },
+  "suits": {
+    "en": [
+      "Riders who want the traditional Bullet look with a single-piece seat",
+      "Riders who want a bike for daily use and calm highway trips",
+      "Riders who like strong pull at low engine speed"
+    ],
+    "hi": [
+      "जिन्हें एक ही पीस की सीट वाला पारंपरिक Bullet लुक चाहिए",
+      "रोज़ चलाने और हाईवे पर आराम से सफ़र करने वाले",
+      "जिन्हें कम इंजन स्पीड पर दमदार खिंचाव पसंद है"
+    ],
+    "bn": [
+      "যাঁরা একটানা সিট সহ সাবেকি Bullet লুক চান",
+      "যাঁরা রোজ যাতায়াত করেন আর হাইওয়েতে ধীরেসুস্থে ঘুরতে ভালোবাসেন",
+      "যাঁরা কম rpm-এ ইঞ্জিনের জোরালো টান পছন্দ করেন"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Full torque of 27 Nm arrives at a low 4,000 rpm",
+      "300 mm front disc brake on every variant",
+      "Dual-channel ABS and a rear disc on Standard Black, Standard Maroon and Black Gold",
+      "Rear shock absorbers adjust in 6 steps for a pillion or luggage"
+    ],
+    "hi": [
+      "27 Nm का पूरा टॉर्क सिर्फ़ 4,000 rpm पर मिल जाता है",
+      "हर वेरिएंट में आगे 300 mm का डिस्क ब्रेक",
+      "Standard Black, Standard Maroon और Black Gold में डुअल-चैनल ABS और पीछे डिस्क ब्रेक",
+      "पीछे के शॉक एब्ज़ॉर्बर 6 स्टेप में एडजस्ट होते हैं, जो पीछे सवारी या सामान होने पर काम आता है"
+    ],
+    "bn": [
+      "মাত্র 4,000 rpm-এই পুরো 27 Nm টর্ক পাওয়া যায়",
+      "সব ভ্যারিয়েন্টেই সামনে 300 mm ডিস্ক ব্রেক",
+      "Standard Black, Standard Maroon ও Black Gold-এ ডুয়াল-চ্যানেল ABS আর পিছনে ডিস্ক ব্রেক",
+      "পিছনের শক অ্যাবজর্বার 6 ধাপে অ্যাডজাস্ট করা যায়, পিছনে যাত্রী বা মালপত্র থাকলে কাজে লাগে"
+    ]
+  },
+  "cons": {
+    "en": [
+      "At 195 kg it is heavy to push and park",
+      "Military Black and Battalion Black have a rear drum brake and single-channel ABS",
+      "Halogen headlamp and tube-type tyres on every variant"
+    ],
+    "hi": [
+      "195 kg की होने से यह धकेलने और पार्क करने में भारी लगती है",
+      "Military Black और Battalion Black में पीछे ड्रम ब्रेक और सिंगल-चैनल ABS है",
+      "हर वेरिएंट में हैलोजन हेडलैंप और ट्यूब वाले टायर हैं"
+    ],
+    "bn": [
+      "ওজন 195 kg, তাই ঠেলতে ও পার্ক করতে ভারী লাগে",
+      "Military Black ও Battalion Black-এ পিছনে ড্রাম ব্রেক আর সিঙ্গল-চ্যানেল ABS",
+      "সব ভ্যারিয়েন্টেই হ্যালোজেন হেডল্যাম্প আর টিউব টায়ার"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Bullet 350 variants?",
+        "hi": "Bullet 350 के वेरिएंट में क्या फ़र्क है?",
+        "bn": "Bullet 350-এর ভ্যারিয়েন্টগুলোর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine is the same. Military Black and Battalion Black have a rear drum brake and single-channel ABS. Standard Black, Standard Maroon and Black Gold have a rear disc and dual-channel ABS. Black Gold also has a blacked-out engine, exhaust and wheel rims.",
+        "hi": "इंजन एक ही है। Military Black और Battalion Black में पीछे ड्रम ब्रेक और सिंगल-चैनल ABS है। Standard Black, Standard Maroon और Black Gold में पीछे डिस्क और डुअल-चैनल ABS है। Black Gold में इंजन, एग्ज़ॉस्ट और व्हील रिम भी काले रंग के हैं।",
+        "bn": "ইঞ্জিন একই। Military Black ও Battalion Black-এ পিছনে ড্রাম ব্রেক আর সিঙ্গল-চ্যানেল ABS। Standard Black, Standard Maroon ও Black Gold-এ পিছনে ডিস্ক আর ডুয়াল-চ্যানেল ABS। Black Gold-এ ইঞ্জিন, এগজস্ট আর চাকার রিমও কালো।"
+      }
+    },
+    {
+      "q": {
+        "en": "Bullet 350 or Classic 350?",
+        "hi": "Bullet 350 लें या Classic 350?",
+        "bn": "Bullet 350 নাকি Classic 350?"
+      },
+      "a": {
+        "en": "Both have a 349 cc engine with the same power and torque, a 195 kg weight and an 805 mm seat height. The Bullet has a single-piece seat and a halogen headlamp. The Classic has an LED headlamp, and an assist and slipper clutch on all colours except Redditch Red.",
+        "hi": "दोनों में बराबर पावर और टॉर्क वाला 349 cc इंजन है, वज़न 195 kg और सीट की ऊँचाई 805 mm है। Bullet में एक ही पीस की सीट और हैलोजन हेडलैंप है। Classic में LED हेडलैंप है, और Redditch Red को छोड़कर सभी रंगों में असिस्ट और स्लिपर क्लच मिलता है।",
+        "bn": "দুটোতেই 349 cc ইঞ্জিন, পাওয়ার আর টর্কও সমান, ওজন 195 kg আর সিটের উচ্চতা 805 mm। Bullet-এ একটানা সিট আর হ্যালোজেন হেডল্যাম্প। Classic-এ LED হেডল্যাম্প, আর Redditch Red ছাড়া সব রঙে অ্যাসিস্ট ও স্লিপার ক্লাচ আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Bullet 350 have tubeless tyres?",
+        "hi": "क्या Bullet 350 में ट्यूबलेस टायर आते हैं?",
+        "bn": "Bullet 350-এ কি টিউবলেস টায়ার আছে?"
+      },
+      "a": {
+        "en": "No. Every variant has spoke wheels with tube-type tyres.",
+        "hi": "नहीं। हर वेरिएंट में स्पोक व्हील और ट्यूब वाले टायर हैं।",
+        "bn": "না। সব ভ্যারিয়েন্টেই স্পোক হুইল আর টিউব টায়ার।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the top speed of the Bullet 350?",
+        "hi": "Bullet 350 की टॉप स्पीड कितनी है?",
+        "bn": "Bullet 350-এর টপ স্পিড কত?"
+      },
+      "a": {
+        "en": "Royal Enfield gives an indicative top speed of 110 km/h.",
+        "hi": "Royal Enfield इसकी अनुमानित टॉप स्पीड 110 km/h बताती है।",
+        "bn": "Royal Enfield-এর হিসেবে টপ স্পিড আনুমানিক 110 km/h।"
+      }
+    }
+  ],
+  "rivals": [
+    "royal-enfield-classic-350",
+    "royal-enfield-hunter-350"
+  ],
+  "owner_note": "New page. Lowest price agrees with the brand row (1,69,068). Royal Enfield's Delhi and Chennai price pages show the same five prices, both headed ex-showroom Chennai, and the model page lists the same amounts. As with the Classic 350, they are about 1.25 percent above ZigWheels' January 2027 Delhi list (1,66,981, 1,68,177, 1,93,273, 2,11,250) and the older figure still in the model page's own meta text and structured data, which points to a new-year rise. CONFLICT on mileage: Royal Enfield and Autocar India 36.2 km/l, ZigWheels 37 (ARAI), so the headline mileage is empty. CONFLICT on ground clearance: Royal Enfield gives one figure, 170 mm; ZigWheels says 160 mm for Military and Battalion. Height left out: ZigWheels 1,125 mm, Autocar India 1,225 mm, Royal Enfield gives none. The official specification table shows only the dual-channel version; the 153 mm rear drum on Military and Battalion is from ZigWheels, and Autocar India also says drum. 14.87 kW is 20.2 PS. Royal Enfield's answers page talks about Tripper as if it were fitted, but Autocar India and ZigWheels call it an accessory. Jawa Perak left out of rivals: it is a bobber that costs more than every Bullet 350. Autocar India also lists a sixth colour, Military Red; Royal Enfield's page and price table do not show it, so it is left out."
+}

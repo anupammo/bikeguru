@@ -301,9 +301,9 @@
     {
       "key": "features",
       "value": {
-        "en": "Analogue meter, halogen headlamp, side stand engine cut-off; i3S stop-start on some versions",
-        "hi": "एनालॉग मीटर, हैलोजन हेडलैंप, साइड स्टैंड इंजन कट-ऑफ़; कुछ मॉडल में i3S स्टॉप-स्टार्ट",
-        "bn": "অ্যানালগ মিটার, হ্যালোজেন হেডল্যাম্প, সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ; কিছু ভার্সনে i3S স্টপ-স্টার্ট"
+        "en": "Analogue meter and halogen headlamp on the standard version, digital meter on the XTEC versions, LED headlamp on the XTEC 2.0; side stand engine cut-off; i3S stop-start on some versions",
+        "hi": "स्टैंडर्ड मॉडल में एनालॉग मीटर और हैलोजन हेडलैंप, XTEC मॉडल में डिजिटल मीटर, XTEC 2.0 में LED हेडलैंप; साइड स्टैंड इंजन कट-ऑफ़; कुछ मॉडल में i3S स्टॉप-स्टार्ट",
+        "bn": "স্ট্যান্ডার্ড ভার্সনে অ্যানালগ মিটার ও হ্যালোজেন হেডল্যাম্প, XTEC ভার্সনগুলোতে ডিজিটাল মিটার, XTEC 2.0-তে LED হেডল্যাম্প; সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ; কিছু ভার্সনে i3S স্টপ-স্টার্ট"
       },
       "source": "s2"
     },

@@ -289,11 +289,11 @@
       "name": "TVS Jupiter 125",
       "segment": "scooter",
       "fuel": "petrol",
-      "cc": 124.76,
+      "cc": 124.8,
       "price_from": 83000,
       "city": "Delhi",
       "source": "s13",
-      "model": null
+      "model": "tvs-jupiter-125"
     },
     {
       "name": "TVS Ntorq 125",
@@ -303,7 +303,7 @@
       "price_from": 84850,
       "city": "Delhi",
       "source": "s11",
-      "model": null
+      "model": "tvs-ntorq-125"
     },
     {
       "name": "Apache RTX",

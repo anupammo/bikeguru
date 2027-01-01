@@ -1,0 +1,449 @@
+{
+  "slug": "bajaj-pulsar-n160",
+  "brand": "bajaj-auto",
+  "name": "Bajaj Pulsar N160",
+  "short": "Pulsar N160",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "naked",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Bajaj Auto: Pulsar N160",
+      "url": "https://www.bajajauto.com/bikes/pulsar/pulsar-n160",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Bajaj Pulsar N160",
+      "url": "https://www.zigwheels.com/bajaj-bikes/pulsar-n160/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Bajaj Pulsar N160 specifications",
+      "url": "https://www.zigwheels.com/bajaj-bikes/pulsar-n160/specifications/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z3",
+      "title": "ZigWheels: Bajaj Pulsar N160 S",
+      "url": "https://www.zigwheels.com/bajaj-bikes/pulsar-n160-s/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z4",
+      "title": "ZigWheels: Bajaj Pulsar N160 S specifications",
+      "url": "https://www.zigwheels.com/bajaj-bikes/pulsar-n160-s/specifications/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Bajaj Pulsar N160",
+      "url": "https://www.autocarindia.com/bikes/bajaj/pulsar-n160",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "N160 SD Single Seat",
+      "price": 122106,
+      "source": "s1",
+      "note": {
+        "en": "16 PS 2-valve engine, rear drum brake, single-channel ABS",
+        "hi": "16 PS वाला 2-वाल्व इंजन, पीछे ड्रम ब्रेक, सिंगल-चैनल ABS",
+        "bn": "16 PS-এর 2-ভালভ ইঞ্জিন, পিছনে ড্রাম ব্রেক, সিঙ্গল-চ্যানেল ABS"
+      }
+    },
+    {
+      "name": "N160 TD Single Seat",
+      "price": 125104,
+      "source": "s1",
+      "note": {
+        "en": "16 PS 2-valve engine, rear disc brake",
+        "hi": "16 PS वाला 2-वाल्व इंजन, पीछे डिस्क ब्रेक",
+        "bn": "16 PS-এর 2-ভালভ ইঞ্জিন, পিছনে ডিস্ক ব্রেক"
+      }
+    },
+    {
+      "name": "N160 TD Split Seat",
+      "price": 131771,
+      "source": "s1",
+      "note": {
+        "en": "16 PS 2-valve engine, 300 mm front disc, dual-channel ABS",
+        "hi": "16 PS वाला 2-वाल्व इंजन, आगे 300 mm डिस्क, डुअल-चैनल ABS",
+        "bn": "16 PS-এর 2-ভালভ ইঞ্জিন, সামনে 300 mm ডিস্ক, ডুয়াল-চ্যানেল ABS"
+      }
+    },
+    {
+      "name": "N160 S Single Seat",
+      "price": 134609,
+      "source": "s1",
+      "note": {
+        "en": "18.5 PS 4-valve engine, single-channel ABS",
+        "hi": "18.5 PS वाला 4-वाल्व इंजन, सिंगल-चैनल ABS",
+        "bn": "18.5 PS-এর 4-ভালভ ইঞ্জিন, সিঙ্গল-চ্যানেল ABS"
+      }
+    },
+    {
+      "name": "N160 SS Split Seat",
+      "price": 143765,
+      "source": "s1",
+      "note": {
+        "en": "18.5 PS 4-valve engine, dual-channel ABS, 5 inch TFT meter",
+        "hi": "18.5 PS वाला 4-वाल्व इंजन, डुअल-चैनल ABS, 5 इंच का TFT मीटर",
+        "bn": "18.5 PS-এর 4-ভালভ ইঞ্জিন, ডুয়াল-চ্যানেল ABS, 5 ইঞ্চির TFT মিটার"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are the Delhi ex-showroom figures on Bajaj's own page on 1 January 2027. ZigWheels shows the same ones. Autocar India matches them for the three 2-valve versions and is slightly lower for the S and SS.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 1 जनवरी 2027 को Bajaj के अपने पेज पर दी गई थीं। ZigWheels पर भी यही कीमतें हैं। Autocar India पर तीनों 2-वाल्व वेरिएंट की कीमतें यही हैं, और S और SS की थोड़ी कम हैं।",
+    "bn": "দামগুলো 1 জানুয়ারি 2027-এ Bajaj-এর নিজের পেজে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels-এও একই দাম। Autocar India-তে তিনটে 2-ভালভ ভ্যারিয়েন্টের দাম একই, S আর SS-এর দাম একটু কম।"
+  },
+  "headline": {
+    "cc": 164.82,
+    "power_ps": 16,
+    "torque_nm": 14.65,
+    "kerb_kg": null,
+    "seat_mm": null,
+    "tank_l": 14,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "headline_for": "N160 SD Single Seat",
+  "mileage": {
+    "text": {
+      "en": "47 km/l (2-valve versions) and 44 km/l (S and SS), ARAI figures as listed by ZigWheels. Autocar India lists 51.6 km/l for both engines. Bajaj's page gives no mileage figure.",
+      "hi": "47 km/l (2-वाल्व वेरिएंट) और 44 km/l (S और SS), ZigWheels पर दिए गए ARAI के आँकड़े। Autocar India पर दोनों इंजन के लिए 51.6 km/l दिया है। Bajaj के पेज पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "47 km/l (2-ভালভ ভ্যারিয়েন্ট) আর 44 km/l (S ও SS), ZigWheels-এ দেওয়া ARAI মাইলেজ। Autocar India-তে দুটো ইঞ্জিনের জন্যই 51.6 km/l লেখা। Bajaj-এর পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z3"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder; 2 valves on the SD and TD versions, 4 valves on the S and SS",
+        "hi": "सिंगल सिलेंडर; SD और TD वेरिएंट में 2 वाल्व, S और SS में 4 वाल्व",
+        "bn": "সিঙ্গল সিলিন্ডার; SD ও TD ভ্যারিয়েন্টে 2 ভালভ, S ও SS-এ 4 ভালভ"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "164.82 cc (SD and TD); 164.9 cc (S and SS)",
+        "hi": "164.82 cc (SD और TD); 164.9 cc (S और SS)",
+        "bn": "164.82 cc (SD ও TD); 164.9 cc (S ও SS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "16 PS at 8,750 rpm (SD and TD); 18.5 PS at 9,500 rpm (S and SS)",
+        "hi": "16 PS, 8,750 rpm पर (SD और TD); 18.5 PS, 9,500 rpm पर (S और SS)",
+        "bn": "8,750 rpm-এ 16 PS (SD ও TD); 9,500 rpm-এ 18.5 PS (S ও SS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "14.65 Nm at 6,000 rpm (SD and TD; ZigWheels and Autocar India say 6,750 rpm); 14.4 Nm at 8,000 rpm (S and SS)",
+        "hi": "14.65 Nm, 6,000 rpm पर (SD और TD; ZigWheels और Autocar India के मुताबिक 6,750 rpm पर); 14.4 Nm, 8,000 rpm पर (S और SS)",
+        "bn": "6,000 rpm-এ 14.65 Nm (SD ও TD; ZigWheels ও Autocar India বলছে 6,750 rpm-এ); 8,000 rpm-এ 14.4 Nm (S ও SS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed",
+        "hi": "5-स्पीड",
+        "bn": "5-স্পিড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air cooled (SD and TD); oil cooled (S and SS)",
+        "hi": "एयर कूल्ड (SD और TD); ऑयल कूल्ड (S और SS)",
+        "bn": "এয়ার কুলড (SD ও TD); অয়েল কুলড (S ও SS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "14 litres",
+        "hi": "14 लीटर",
+        "bn": "14 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "Bajaj's table: 149 kg (SD Single Seat), 148 kg (TD Single Seat and TD Split Seat), 151 kg (S and SS). ZigWheels says 151 kg for every version; Autocar India says 148 kg for the SD and 152 kg for the TD Split Seat",
+        "hi": "Bajaj की टेबल में: 149 kg (SD Single Seat), 148 kg (TD Single Seat और TD Split Seat), 151 kg (S और SS)। ZigWheels हर वेरिएंट का वज़न 151 kg बताता है; Autocar India के मुताबिक SD का 148 kg और TD Split Seat का 152 kg है",
+        "bn": "Bajaj-এর টেবিলে: 149 kg (SD Single Seat), 148 kg (TD Single Seat ও TD Split Seat), 151 kg (S ও SS)। ZigWheels সব ভ্যারিয়েন্টের ওজন বলছে 151 kg; Autocar India-র হিসেবে SD 148 kg আর TD Split Seat 152 kg"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "790 mm in Bajaj's table; ZigWheels and Autocar India say 795 mm",
+        "hi": "Bajaj की टेबल में 790 mm; ZigWheels और Autocar India के मुताबिक 795 mm",
+        "bn": "Bajaj-এর টেবিলে 790 mm; ZigWheels ও Autocar India বলছে 795 mm"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "165 mm",
+        "hi": "165 mm",
+        "bn": "165 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,348 mm according to Bajaj; ZigWheels lists 1,358 mm for the 2-valve single-seat versions",
+        "hi": "Bajaj के मुताबिक 1,348 mm; ZigWheels पर 2-वाल्व वाले सिंगल सीट वेरिएंट के लिए 1,358 mm दिया है",
+        "bn": "Bajaj-এর হিসেবে 1,348 mm; ZigWheels-এ 2-ভালভ সিঙ্গল সিট ভ্যারিয়েন্টের জন্য 1,358 mm লেখা"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,989 mm long, 743 mm wide, 1,050 mm high",
+        "hi": "1,989 mm लंबी, 743 mm चौड़ी, 1,050 mm ऊँची",
+        "bn": "লম্বায় 1,989 mm, চওড়ায় 743 mm, উচ্চতায় 1,050 mm"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "280 mm disc (SD, TD Single Seat and S); 300 mm disc (TD Split Seat and SS). ZigWheels lists 280 mm for the TD Split Seat too",
+        "hi": "280 mm डिस्क (SD, TD Single Seat और S); 300 mm डिस्क (TD Split Seat और SS)। ZigWheels पर TD Split Seat के लिए भी 280 mm दिया है",
+        "bn": "280 mm ডিস্ক (SD, TD Single Seat ও S); 300 mm ডিস্ক (TD Split Seat ও SS)। ZigWheels-এ TD Split Seat-এর জন্যও 280 mm লেখা"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum (SD); 230 mm disc (TD Single Seat, TD Split Seat, S and SS)",
+        "hi": "130 mm ड्रम (SD); 230 mm डिस्क (TD Single Seat, TD Split Seat, S और SS)",
+        "bn": "130 mm ড্রাম (SD); 230 mm ডিস্ক (TD Single Seat, TD Split Seat, S ও SS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Bajaj's table: dual-channel on the TD Split Seat and SS, single-channel on the SD, TD Single Seat and S. ZigWheels lists dual-channel ABS on the TD Single Seat too",
+        "hi": "Bajaj की टेबल में: TD Split Seat और SS में डुअल-चैनल, SD, TD Single Seat और S में सिंगल-चैनल। ZigWheels पर TD Single Seat में भी डुअल-चैनल ABS बताया गया है",
+        "bn": "Bajaj-এর টেবিলে: TD Split Seat ও SS-এ ডুয়াল-চ্যানেল, SD, TD Single Seat ও S-এ সিঙ্গল-চ্যানেল। ZigWheels-এ TD Single Seat-এও ডুয়াল-চ্যানেল ABS লেখা আছে"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Upside-down forks, 33 mm (SD and TD) or 37 mm (S and SS) in Bajaj's table; ZigWheels lists 37 mm forks on every version, telescopic on the SD and TD Single Seat",
+        "hi": "Bajaj की टेबल में अपसाइड-डाउन फ़ोर्क, 33 mm (SD और TD) या 37 mm (S और SS); ZigWheels पर हर वेरिएंट में 37 mm के फ़ोर्क हैं, और SD और TD Single Seat में टेलिस्कोपिक",
+        "bn": "Bajaj-এর টেবিলে আপসাইড-ডাউন ফর্ক, 33 mm (SD ও TD) বা 37 mm (S ও SS); ZigWheels-এ সব ভ্যারিয়েন্টেই 37 mm ফর্ক, SD ও TD Single Seat-এ টেলিস্কোপিক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Monoshock",
+        "hi": "मोनोशॉक",
+        "bn": "মনোশক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "100/80-17, tubeless",
+        "hi": "100/80-17, ट्यूबलेस",
+        "bn": "100/80-17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "130/70-17, tubeless",
+        "hi": "130/70-17, ट्यूबलेस",
+        "bn": "130/70-17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "LED headlamp, LED tail lamp and USB charging, as listed by ZigWheels. LCD meter on the SD and TD, colour LCD on the S, 5 inch TFT with Google Maps mirroring on the SS (Bajaj's table shows a TFT for the S too, but its answers say colour LCD). Bajaj's table lists ABS with ride modes on every version; electronic throttle, four ride modes linked to it and Crawl Tech on the S and SS. Traction control on the TD Split Seat and SS",
+        "hi": "ZigWheels के मुताबिक LED हेडलैंप, LED टेललैंप और USB चार्जिंग। SD और TD में LCD मीटर, S में कलर LCD, SS में Google Maps मिररिंग के साथ 5 इंच का TFT (Bajaj की टेबल में S में भी TFT है, लेकिन उसके सवाल-जवाब में कलर LCD लिखा है)। Bajaj की टेबल में हर वेरिएंट में राइड मोड वाला ABS है; इलेक्ट्रॉनिक थ्रॉटल, उससे जुड़े चार राइड मोड और Crawl Tech S और SS में हैं। ट्रैक्शन कंट्रोल TD Split Seat और SS में",
+        "bn": "ZigWheels-এর তথ্য অনুযায়ী LED হেডল্যাম্প, LED টেলল্যাম্প আর USB চার্জিং। SD ও TD-তে LCD মিটার, S-এ কালার LCD, SS-এ Google Maps মিররিং সহ 5 ইঞ্চির TFT (Bajaj-এর টেবিলে S-এও TFT দেখানো, কিন্তু প্রশ্নোত্তরে কালার LCD লেখা)। Bajaj-এর টেবিলে সব ভ্যারিয়েন্টেই রাইড মোড সহ ABS; ইলেকট্রনিক থ্রটল, তার সঙ্গে যুক্ত চারটে রাইড মোড আর Crawl Tech আছে S ও SS-এ। ট্র্যাকশন কন্ট্রোল TD Split Seat ও SS-এ"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "5 years or 75,000 km",
+        "hi": "5 साल या 75,000 km",
+        "bn": "5 বছর বা 75,000 km"
+      },
+      "source": "z4"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Brooklyn Black",
+      "Pearl Metallic White",
+      "Polar Sky Blue",
+      "Racing Red"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Pulsar N160 is Bajaj's 165 cc naked bike, sold in five versions with two engines. The SD and TD use a 2-valve engine with 16 PS, and the S and SS use a 4-valve engine with 18.5 PS. It suits riders who want more power than a 125 cc commuter for city use.",
+    "hi": "Pulsar N160, Bajaj की 165 cc की नेकेड बाइक है, जो दो इंजन और पाँच वेरिएंट में आती है। SD और TD में 16 PS वाला 2-वाल्व इंजन है, और S और SS में 18.5 PS वाला 4-वाल्व इंजन। यह उनके लिए ठीक है जिन्हें शहर में चलाने के लिए 125 cc कम्यूटर से ज़्यादा पावर चाहिए।",
+    "bn": "Pulsar N160 হল Bajaj-এর 165 cc নেকেড বাইক, দুটো ইঞ্জিন আর পাঁচটা ভ্যারিয়েন্টে পাওয়া যায়। SD ও TD-তে 16 PS-এর 2-ভালভ ইঞ্জিন, S ও SS-এ 18.5 PS-এর 4-ভালভ ইঞ্জিন। যাঁরা শহরে চালানোর জন্য 125 cc কমিউটারের চেয়ে বেশি পাওয়ার চান, এটা তাঁদের জন্য।"
+  },
+  "suits": {
+    "en": [
+      "Daily riders moving up from a 125 cc bike",
+      "Riders who want dual-channel ABS, who can look at the TD Split Seat or SS",
+      "Riders who want more power and Crawl Tech for slow traffic, who can look at the S or SS"
+    ],
+    "hi": [
+      "125 cc बाइक से आगे बढ़ने वाले, जो रोज़ बाइक चलाते हैं",
+      "जिन्हें डुअल-चैनल ABS चाहिए, वे TD Split Seat या SS देख सकते हैं",
+      "जिन्हें ज़्यादा पावर और धीमे ट्रैफ़िक के लिए Crawl Tech चाहिए, वे S या SS देख सकते हैं"
+    ],
+    "bn": [
+      "যাঁরা রোজ চালান আর 125 cc বাইক থেকে বড় বাইকে যেতে চান",
+      "যাঁরা ডুয়াল-চ্যানেল ABS চান, তাঁরা TD Split Seat বা SS দেখতে পারেন",
+      "যাঁরা বেশি পাওয়ার আর ধীর ট্র্যাফিকের জন্য Crawl Tech চান, তাঁরা S বা SS দেখতে পারেন"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Choice of two engines, with 16 PS or 18.5 PS",
+      "14 litre fuel tank on every version",
+      "300 mm front disc on the TD Split Seat and SS in Bajaj's table",
+      "5-year or 75,000 km warranty, as listed by ZigWheels"
+    ],
+    "hi": [
+      "दो इंजन में से चुन सकते हैं, 16 PS या 18.5 PS",
+      "हर वेरिएंट में 14 लीटर का फ़्यूल टैंक",
+      "Bajaj की टेबल के मुताबिक TD Split Seat और SS में आगे 300 mm की डिस्क",
+      "ZigWheels के मुताबिक 5 साल या 75,000 km की वारंटी"
+    ],
+    "bn": [
+      "দুটো ইঞ্জিন থেকে বেছে নেওয়া যায়, 16 PS বা 18.5 PS",
+      "সব ভ্যারিয়েন্টেই 14 লিটারের ফুয়েল ট্যাঙ্ক",
+      "Bajaj-এর টেবিল অনুযায়ী TD Split Seat ও SS-এ সামনে 300 mm ডিস্ক",
+      "ZigWheels-এর তথ্য অনুযায়ী 5 বছর বা 75,000 km ওয়ারেন্টি"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The SD Single Seat has a rear drum brake and single-channel ABS",
+      "The S has the stronger engine but only single-channel ABS in Bajaj's table",
+      "Bajaj mentions traction control only for the TD Split Seat and SS, and Google Maps mirroring only for the SS"
+    ],
+    "hi": [
+      "SD Single Seat में पीछे ड्रम ब्रेक और सिंगल-चैनल ABS है",
+      "S में ज़्यादा दमदार इंजन है, लेकिन Bajaj की टेबल के मुताबिक ABS सिंगल-चैनल ही है",
+      "Bajaj के मुताबिक ट्रैक्शन कंट्रोल सिर्फ़ TD Split Seat और SS में है, और Google Maps मिररिंग सिर्फ़ SS में"
+    ],
+    "bn": [
+      "SD Single Seat-এ পিছনে ড্রাম ব্রেক আর সিঙ্গল-চ্যানেল ABS",
+      "S-এর ইঞ্জিন বেশি শক্তিশালী, কিন্তু Bajaj-এর টেবিল অনুযায়ী ABS সিঙ্গল-চ্যানেল",
+      "Bajaj-এর তথ্য অনুযায়ী ট্র্যাকশন কন্ট্রোল শুধু TD Split Seat ও SS-এ, আর Google Maps মিররিং শুধু SS-এ আছে"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Pulsar N160 and the N160 S and SS?",
+        "hi": "Pulsar N160 और N160 S, SS में क्या फ़र्क है?",
+        "bn": "Pulsar N160 আর N160 S, SS-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The SD and TD versions have an air cooled 2-valve engine with 16 PS. The S and SS have an oil cooled 4-valve engine with 18.5 PS, an electronic throttle, four ride modes and Crawl Tech for slow traffic. The SS also has a TFT meter. Traction control comes on the TD Split Seat and the SS.",
+        "hi": "SD और TD वेरिएंट में 16 PS वाला एयर कूल्ड 2-वाल्व इंजन है। S और SS में 18.5 PS वाला ऑयल कूल्ड 4-वाल्व इंजन, इलेक्ट्रॉनिक थ्रॉटल, चार राइड मोड और धीमे ट्रैफ़िक के लिए Crawl Tech है। SS में TFT मीटर भी मिलता है। ट्रैक्शन कंट्रोल TD Split Seat और SS में है।",
+        "bn": "SD ও TD ভ্যারিয়েন্টে 16 PS-এর এয়ার কুলড 2-ভালভ ইঞ্জিন। S ও SS-এ 18.5 PS-এর অয়েল কুলড 4-ভালভ ইঞ্জিন, ইলেকট্রনিক থ্রটল, চারটে রাইড মোড আর ধীর ট্র্যাফিকের জন্য Crawl Tech আছে। SS-এ TFT মিটারও আছে। ট্র্যাকশন কন্ট্রোল পাওয়া যায় TD Split Seat ও SS-এ।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Pulsar N160 has dual-channel ABS?",
+        "hi": "किस Pulsar N160 में डुअल-चैनल ABS है?",
+        "bn": "কোন Pulsar N160-তে ডুয়াল-চ্যানেল ABS আছে?"
+      },
+      "a": {
+        "en": "Bajaj's table shows it on the TD Split Seat and the SS Split Seat. ZigWheels also lists it for the TD Single Seat, so check that one with the dealer. The SD and S have single-channel ABS.",
+        "hi": "Bajaj की टेबल के मुताबिक यह TD Split Seat और SS Split Seat में है। ZigWheels पर TD Single Seat में भी बताया गया है, इसलिए उसके बारे में डीलर से पूछ लें। SD और S में सिंगल-चैनल ABS है।",
+        "bn": "Bajaj-এর টেবিল অনুযায়ী TD Split Seat আর SS Split Seat-এ আছে। ZigWheels-এ TD Single Seat-এও আছে বলে লেখা, তাই সেটার ব্যাপারে ডিলারের কাছে জেনে নিন। SD ও S-এ সিঙ্গল-চ্যানেল ABS।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Pulsar N160 has a TFT meter?",
+        "hi": "किस Pulsar N160 में TFT मीटर है?",
+        "bn": "কোন Pulsar N160-তে TFT মিটার আছে?"
+      },
+      "a": {
+        "en": "The SS has a 5 inch TFT that can mirror Google Maps. The answers on Bajaj's page say the S has a colour LCD, although its comparison table shows a TFT for the S as well. Check the S at the showroom.",
+        "hi": "SS में 5 इंच का TFT है, जिस पर Google Maps मिरर हो सकता है। Bajaj के सवाल-जवाब के मुताबिक S में कलर LCD है, हालाँकि उसकी तुलना वाली टेबल में S में भी TFT दिखाया गया है। शोरूम में S का मीटर देख लें।",
+        "bn": "SS-এ 5 ইঞ্চির TFT আছে, তাতে Google Maps মিরর করা যায়। Bajaj-এর প্রশ্নোত্তর অনুযায়ী S-এ কালার LCD, যদিও তুলনার টেবিলে S-এও TFT দেখানো আছে। শোরুমে গিয়ে S-এর মিটারটা দেখে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "How much does the Pulsar N160 weigh?",
+        "hi": "Pulsar N160 का वज़न कितना है?",
+        "bn": "Pulsar N160-র ওজন কত?"
+      },
+      "a": {
+        "en": "Between 148 kg and 152 kg, depending on the version and the source. Bajaj's table says 148 to 149 kg for the 2-valve versions and 151 kg for the S and SS.",
+        "hi": "वेरिएंट और सोर्स के हिसाब से 148 kg से 152 kg तक। Bajaj की टेबल में 2-वाल्व वेरिएंट का वज़न 148 से 149 kg और S और SS का 151 kg है।",
+        "bn": "ভ্যারিয়েন্ট আর সূত্র অনুযায়ী 148 kg থেকে 152 kg। Bajaj-এর টেবিলে 2-ভালভ ভ্যারিয়েন্টের ওজন 148 থেকে 149 kg, S ও SS-এর 151 kg।"
+      }
+    }
+  ],
+  "rivals": [
+    "tvs-rtr",
+    "yamaha-mt-15",
+    "suzuki-gixxer-sf-150"
+  ],
+  "owner_note": "New page. Bajaj sells the 2-valve N160 and the 4-valve N160 S and SS as five versions on one page, so all are here; the brand file's N160 and N160 S rows can both link to it. All five prices read on the rendered Bajaj page (Delhi) and identical on ZigWheels; the lowest agrees with the brand row (1,22,106), and the S and SS agree with the brand row and note. Autocar India has 1,33,511 for the S and 1,42,585 for the SS, under 1 percent lower. CONFLICTS shown in the text: mileage (ZigWheels 47 and 44, Autocar India 51.6; Bajaj none), seat height (790 or 795 mm), weight, 2-valve torque rpm, wheelbase, fork size, and ABS on the TD Single Seat. Mileage, weight and seat height are empty in the headline. An answer on ZigWheels' mileage page also quotes 44.38 and 59.11; not used. Top speed left out: ZigWheels 113 and 114 km/h, Autocar India 120. Autocar India lists an assist and slipper clutch, which Bajaj's page does not mention, so it is left out. Warranty, length, width and height are not on Bajaj's page. Colours are the ones Bajaj's page offers: SD and TD in all four, S only in Brooklyn Black and Pearl Metallic White, SS in those two and Polar Sky Blue. ZigWheels and Autocar India also list Grey and Glossy Racing Red, which Bajaj's page does not offer for the N160. Traction control on the TD Split Seat is from Bajaj's own description of that version (shown when it is selected); Autocar India mentions it only for the SS. ZigWheels gives 280 mm for the TD Split Seat front disc, Bajaj 300 mm."
+}
