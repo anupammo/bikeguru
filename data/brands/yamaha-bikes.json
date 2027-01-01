@@ -1,0 +1,258 @@
+{
+  "slug": "yamaha-bikes",
+  "name": "Yamaha",
+  "site": "https://www.yamaha-motor-india.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Yamaha India: FZ-Fi",
+      "url": "https://www.yamaha-motor-india.com/yamaha-fz-fi.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Yamaha India: FZ-X",
+      "url": "https://www.yamaha-motor-india.com/yamaha-fzx.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Yamaha India: FZ Rave",
+      "url": "https://www.yamaha-motor-india.com/yamaha-fz-rave.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Yamaha India: FZ-S Fi",
+      "url": "https://www.yamaha-motor-india.com/yamaha-fzs-fi-2025.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "Yamaha India: XSR155",
+      "url": "https://www.yamaha-motor-india.com/yamaha-xsr155.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "Yamaha India: R15S",
+      "url": "https://www.yamaha-motor-india.com/yamaha-r15s.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "Yamaha India: MT-15 Version 2.0",
+      "url": "https://www.yamaha-motor-india.com/yamaha-mt-15-v2.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s8",
+      "title": "Yamaha India: R15 V4",
+      "url": "https://www.yamaha-motor-india.com/yamaha-r15v4.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s9",
+      "title": "Yamaha India: R2",
+      "url": "https://www.yamaha-motor-india.com/yamaha-r2.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s10",
+      "title": "Yamaha India: Fascino 125 Fi",
+      "url": "https://www.yamaha-motor-india.com/yamaha-newfascino125fi.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s11",
+      "title": "Yamaha India: RayZR 125 Fi",
+      "url": "https://www.yamaha-motor-india.com/yamaha-ray-zr125fihybrid.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s12",
+      "title": "Yamaha India: Aerox 155",
+      "url": "https://www.yamaha-motor-india.com/yamaha-aerox.html",
+      "official": true,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Yamaha sells 125 cc to 204 cc petrol models in India. The bikes cover the FZ street range, the naked MT-15, the retro XSR155 and the faired R15 and R2. Its petrol scooters are the Fascino, RayZR and Aerox.",
+    "hi": "Yamaha भारत में 125 cc से 204 cc तक के पेट्रोल मॉडल बेचती है। बाइकों में FZ स्ट्रीट रेंज, नेकेड MT-15, रेट्रो XSR155 और फ़ेयरिंग वाली R15 और R2 हैं। इसके पेट्रोल स्कूटर Fascino, RayZR और Aerox हैं।",
+    "bn": "Yamaha ভারতে 125 cc থেকে 204 cc-র পেট্রোল মডেল বিক্রি করে। বাইকের মধ্যে আছে FZ স্ট্রিট রেঞ্জ, নেকেড MT-15, রেট্রো XSR155 আর ফেয়ারিং দেওয়া R15 ও R2। পেট্রোল স্কুটার হল Fascino, RayZR আর Aerox।"
+  },
+  "range": [
+    {
+      "name": "FZ-Fi",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 149,
+      "price_from": 119930,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "FZ-X",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 149,
+      "price_from": 128100,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    },
+    {
+      "name": "FZ Rave",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 149,
+      "price_from": 128340,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null
+    },
+    {
+      "name": "FZ-S Fi",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 149,
+      "price_from": 134200,
+      "city": "Delhi",
+      "source": "s4",
+      "model": null
+    },
+    {
+      "name": "XSR155",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 155,
+      "price_from": 150760,
+      "city": "Delhi",
+      "source": "s5",
+      "model": null
+    },
+    {
+      "name": "R15S",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 155,
+      "price_from": 162690,
+      "city": "Delhi",
+      "source": "s6",
+      "model": null
+    },
+    {
+      "name": "MT-15 Version 2.0",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 155,
+      "price_from": 169380,
+      "city": "Delhi",
+      "source": "s7",
+      "model": "yamaha-mt-15"
+    },
+    {
+      "name": "R15 V4",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 155,
+      "price_from": 178550,
+      "city": "Delhi",
+      "source": "s8",
+      "model": "yamaha-r-15"
+    },
+    {
+      "name": "R2",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 204,
+      "price_from": 233470,
+      "city": "Delhi",
+      "source": "s9",
+      "model": null
+    },
+    {
+      "name": "Fascino 125 Fi",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 125,
+      "price_from": 81730,
+      "city": "Delhi",
+      "source": "s10",
+      "model": null
+    },
+    {
+      "name": "RayZR 125 Fi",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 125,
+      "price_from": 83140,
+      "city": "Delhi",
+      "source": "s11",
+      "model": null
+    },
+    {
+      "name": "Aerox 155",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 155,
+      "price_from": 149020,
+      "city": "Delhi",
+      "source": "s12",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Which Yamaha bike is good for a beginner?",
+        "hi": "नए राइडर के लिए कौन सी Yamaha बाइक ठीक है?",
+        "bn": "নতুন রাইডারদের জন্য কোন Yamaha বাইক ভালো?"
+      },
+      "a": {
+        "en": "The FZ-Fi and FZ-S Fi use an air-cooled 149 cc engine and have a 790 mm seat. The R15 V4 and MT-15 make more power and have taller seats, at 815 mm and 810 mm.",
+        "hi": "FZ-Fi और FZ-S Fi में 149 cc का एयर कूल्ड इंजन है और इनकी सीट 790 mm की है। R15 V4 और MT-15 ज़्यादा पावर देती हैं और इनकी सीट ज़्यादा ऊँची है, 815 mm और 810 mm।",
+        "bn": "FZ-Fi আর FZ-S Fi-তে 149 cc এয়ার কুলড ইঞ্জিন, সিট 790 mm উঁচু। R15 V4 আর MT-15-এর পাওয়ার বেশি, সিটও বেশি উঁচু, 815 mm আর 810 mm।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the difference between the R15 V4 and the MT-15?",
+        "hi": "R15 V4 और MT-15 में क्या फ़र्क है?",
+        "bn": "R15 V4 আর MT-15-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "They share a 155 cc engine with 18.4 PS. The R15 V4 is a faired sports bike and the MT-15 is a naked street bike.",
+        "hi": "दोनों में 18.4 PS वाला एक ही 155 cc का इंजन है। R15 V4 फ़ेयरिंग वाली स्पोर्ट्स बाइक है और MT-15 नेकेड स्ट्रीट बाइक है।",
+        "bn": "দুটোতেই 18.4 PS-এর একই 155 cc ইঞ্জিন। R15 V4 ফেয়ারিং দেওয়া স্পোর্টস বাইক, আর MT-15 নেকেড স্ট্রিট বাইক।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does Yamaha sell electric scooters in India?",
+        "hi": "क्या Yamaha भारत में इलेक्ट्रिक स्कूटर बेचती है?",
+        "bn": "Yamaha কি ভারতে ইলেকট্রিক স্কুটার বিক্রি করে?"
+      },
+      "a": {
+        "en": "Yes. Yamaha's site lists the EC-06 and the Aerox E. They are not in our table because we could not confirm a price on the pages we opened.",
+        "hi": "हाँ। Yamaha की वेबसाइट पर EC-06 और Aerox E दिए गए हैं। ये हमारी टेबल में नहीं हैं, क्योंकि हमने जो पेज खोले, उनसे हम कीमत की पुष्टि नहीं कर पाए।",
+        "bn": "হ্যাঁ। Yamaha-র সাইটে EC-06 আর Aerox E আছে। আমরা যে পেজগুলো খুলেছি সেখানে এগুলোর দাম নিশ্চিত করতে পারিনি, তাই আমাদের টেবিলে এগুলো নেই।"
+      }
+    }
+  ],
+  "owner_note": "Old hub had no visible prices, a Royal Enfield section and global models not sold here. All prices are the lowest Delhi figure served by the price box on each model page. The XSR155 starting price applies to the blue colour only; the other colours cost more. Not in the table: R15M, FZ-S Fi Hybrid, FZ-X Hybrid, FZ Blue Flex, Aerox 155 Version S, RayZR Street Rally and the two electric scooters."
+}

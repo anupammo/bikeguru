@@ -1,0 +1,299 @@
+{
+  "slug": "tvs-bikes",
+  "name": "TVS",
+  "site": "https://www.tvsmotor.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "TVS: Raider price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-raider/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "TVS: Apache RTR 160 price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-2v/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "TVS: Apache RTR 160 4V price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-4v/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "TVS: Apache RTR 180 price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-apache/apache-rtr-180/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "TVS: Apache RTR 200 4V price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-apache/apache-rtr-200-4v/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "TVS: Apache RTR 310 price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-apache/apache-rtr-310/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "TVS: Apache RR 310 price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-apache/rr-310/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s8",
+      "title": "TVS: Ronin price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-ronin/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s9",
+      "title": "TVS: Radeon price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs_radeon/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s10",
+      "title": "TVS: Sport price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-sport/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s11",
+      "title": "TVS: Ntorq price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-ntorq/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s12",
+      "title": "TVS: Jupiter price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-jupiter/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s13",
+      "title": "TVS: Jupiter 125 price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-jupiter-125/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s14",
+      "title": "TVS: XL100 price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-xl100/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s15",
+      "title": "TVS: all vehicles (engine sizes)",
+      "url": "https://www.tvsmotor.com/our-products/vehicles",
+      "official": true,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "TVS Motor Company sells motorcycles, scooters, electric scooters and a moped in India. Its motorcycles run from the 110 cc Sport and Radeon to the 312 cc Apache RTR 310 and RR 310. Its petrol scooters include the Jupiter and Ntorq families, and its electric scooters include the iQube and Orbiter.",
+    "hi": "TVS Motor Company भारत में बाइक, स्कूटर, इलेक्ट्रिक स्कूटर और एक मोपेड बेचती है। इसकी बाइकें 110 cc की Sport और Radeon से लेकर 312 cc की Apache RTR 310 और RR 310 तक हैं। इसके पेट्रोल स्कूटरों में Jupiter और Ntorq फ़ैमिली शामिल हैं, और इलेक्ट्रिक स्कूटरों में iQube और Orbiter।",
+    "bn": "TVS Motor Company ভারতে মোটরসাইকেল, স্কুটার, ইলেকট্রিক স্কুটার আর একটা মোপেড বিক্রি করে। মোটরসাইকেলের রেঞ্জ 110 cc-র Sport ও Radeon থেকে 312 cc-র Apache RTR 310 ও RR 310 পর্যন্ত। পেট্রোল স্কুটারের মধ্যে আছে Jupiter ও Ntorq ফ্যামিলি, আর ইলেকট্রিক স্কুটারের মধ্যে iQube ও Orbiter।"
+  },
+  "range": [
+    {
+      "name": "TVS Sport",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 109.7,
+      "price_from": 59100,
+      "city": "Delhi",
+      "source": "s10",
+      "model": null
+    },
+    {
+      "name": "TVS Radeon",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 109.7,
+      "price_from": 59950,
+      "city": "Delhi",
+      "source": "s9",
+      "model": null
+    },
+    {
+      "name": "TVS Raider 125",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 124.8,
+      "price_from": 84990,
+      "city": "Delhi",
+      "source": "s1",
+      "model": "tvs-raider-125"
+    },
+    {
+      "name": "Apache RTR 160",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 159.7,
+      "price_from": 113890,
+      "city": "Delhi",
+      "source": "s2",
+      "model": "tvs-rtr"
+    },
+    {
+      "name": "Apache RTR 160 4V",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 159.7,
+      "price_from": 120190,
+      "city": "Delhi",
+      "source": "s3",
+      "model": "tvs-rtr"
+    },
+    {
+      "name": "Apache RTR 180",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 177.4,
+      "price_from": 127940,
+      "city": "Delhi",
+      "source": "s4",
+      "model": "tvs-rtr"
+    },
+    {
+      "name": "TVS Ronin",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 225.9,
+      "price_from": 131540,
+      "city": "Delhi",
+      "source": "s8",
+      "model": null
+    },
+    {
+      "name": "Apache RTR 200 4V",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 197.75,
+      "price_from": 148240,
+      "city": "Delhi",
+      "source": "s5",
+      "model": "tvs-rtr"
+    },
+    {
+      "name": "Apache RTR 310",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 312.2,
+      "price_from": 229990,
+      "city": "Delhi",
+      "source": "s6",
+      "model": "tvs-rtr"
+    },
+    {
+      "name": "Apache RR 310",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 312.2,
+      "price_from": 267190,
+      "city": "Delhi",
+      "source": "s7",
+      "model": null
+    },
+    {
+      "name": "TVS XL100",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 99.7,
+      "price_from": 48600,
+      "city": "Delhi",
+      "source": "s14",
+      "model": null
+    },
+    {
+      "name": "TVS Jupiter",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 113.3,
+      "price_from": 75250,
+      "city": "Delhi",
+      "source": "s12",
+      "model": null
+    },
+    {
+      "name": "TVS Jupiter 125",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 124.76,
+      "price_from": 83000,
+      "city": "Delhi",
+      "source": "s13",
+      "model": null
+    },
+    {
+      "name": "TVS Ntorq 125",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 124.8,
+      "price_from": 84850,
+      "city": "Delhi",
+      "source": "s11",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Apache RTR and the Apache RR?",
+        "hi": "Apache RTR और Apache RR में क्या फ़र्क है?",
+        "bn": "Apache RTR আর Apache RR-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The RTR bikes are naked street motorcycles. The RR 310 is a fully faired sports bike. The RTR 310 and RR 310 both have 312.2 cc engines.",
+        "hi": "RTR बाइकें नेकेड स्ट्रीट बाइक हैं। RR 310 फ़ुल फ़ेयरिंग वाली स्पोर्ट्स बाइक है। RTR 310 और RR 310 दोनों में 312.2 cc का इंजन है।",
+        "bn": "RTR বাইকগুলো নেকেড স্ট্রিট মোটরসাইকেল। RR 310 ফুল ফেয়ারিং দেওয়া স্পোর্টস বাইক। RTR 310 আর RR 310, দুটোতেই 312.2 cc ইঞ্জিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does TVS make electric scooters?",
+        "hi": "क्या TVS इलेक्ट्रिक स्कूटर बनाती है?",
+        "bn": "TVS কি ইলেকট্রিক স্কুটার তৈরি করে?"
+      },
+      "a": {
+        "en": "Yes. TVS sells the iQube, Orbiter and X electric scooters in India.",
+        "hi": "हाँ। TVS भारत में iQube, Orbiter और X इलेक्ट्रिक स्कूटर बेचती है।",
+        "bn": "হ্যাঁ। TVS ভারতে iQube, Orbiter আর X ইলেকট্রিক স্কুটার বিক্রি করে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which TVS motorcycle has the smallest engine?",
+        "hi": "TVS की किस बाइक में सबसे छोटा इंजन है?",
+        "bn": "কোন TVS মোটরসাইকেলের ইঞ্জিন সবচেয়ে ছোট?"
+      },
+      "a": {
+        "en": "The TVS Sport and TVS Radeon, both with engines of about 110 cc.",
+        "hi": "TVS Sport और TVS Radeon में, दोनों का इंजन करीब 110 cc का है।",
+        "bn": "TVS Sport আর TVS Radeon-এর, দুটোরই ইঞ্জিন প্রায় 110 cc।"
+      }
+    }
+  ],
+  "owner_note": "Old grid had duplicate RR 310 cards, a Bajaj N250 card and wrong engine sizes. All prices are 'Starting From' figures on TVS's Delhi price pages. Left out because no Delhi ex-showroom price could be read on a TVS price page: iQube, Orbiter and X (pages default to Karnataka or show effective prices). Also left out: Apache RTX (TVS overview page says 1,99,000 but its price service says 1,99,500), Ntorq 150 and Zest 110 (no working Delhi page; price service gives 1,13,400 and 71,350), and StaR City+ (not in TVS's current product menu). Checker: engine sizes are from TVS's all-vehicles page (s15) and its Apache page. TVS's Delhi tables for the Sport, Ronin and XL100 also list cheaper old entries (57,500; 1,24,453; 46,841); TVS's own 'Starting From' figure is higher in each case and ZigWheels agrees with it, so that figure is used."
+}

@@ -1,0 +1,440 @@
+{
+  "slug": "hero-xtreme-125r",
+  "brand": "hero-bikes",
+  "name": "Hero Xtreme 125R",
+  "short": "Xtreme 125R",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "commuter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Hero MotoCorp: Xtreme 125R price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-125r-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Hero MotoCorp: Xtreme 125R product page",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-125r.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Hero MotoCorp: Xtreme 125R brochure, April 2026 (PDF)",
+      "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/content-fragments/xtreme-125r/assets/specifications/xtreme-125-brochure.pdf",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "ZigWheels: Hero Xtreme 125R",
+      "url": "https://www.zigwheels.com/hero-bikes/xtreme-125r/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "IBS OBD2B",
+      "price": 91500,
+      "source": "s1",
+      "note": {
+        "en": "No ABS. Smaller 240 mm front disc and combined braking.",
+        "hi": "ABS नहीं है। आगे 240 mm की छोटी डिस्क और कंबाइंड ब्रेकिंग।",
+        "bn": "ABS নেই। সামনে 240 mm-এর ছোট ডিস্ক আর কম্বাইন্ড ব্রেকিং।"
+      }
+    },
+    {
+      "name": "ABS OBD2B",
+      "price": 96700,
+      "source": "s1",
+      "note": {
+        "en": "Single-channel ABS, split seat.",
+        "hi": "सिंगल-चैनल ABS, स्प्लिट सीट।",
+        "bn": "সিঙ্গল-চ্যানেল ABS, স্প্লিট সিট।"
+      }
+    },
+    {
+      "name": "ABS Single Seat",
+      "price": 96700,
+      "source": "s1",
+      "note": {
+        "en": "Single-channel ABS, one-piece seat.",
+        "hi": "सिंगल-चैनल ABS, वन-पीस सीट।",
+        "bn": "সিঙ্গল-চ্যানেল ABS, সিঙ্গল-পিস সিট।"
+      }
+    },
+    {
+      "name": "Dual Channel ABS",
+      "price": 109550,
+      "source": "s1",
+      "note": {
+        "en": "Front and rear discs, both with ABS.",
+        "hi": "आगे और पीछे डिस्क, दोनों पर ABS।",
+        "bn": "সামনে ও পিছনে ডিস্ক, দুটোতেই ABS।"
+      }
+    },
+    {
+      "name": "Stealth Edition",
+      "price": 116250,
+      "source": "s1",
+      "note": {
+        "en": "Sold in Stealth Black only.",
+        "hi": "सिर्फ़ Stealth Black रंग में आती है।",
+        "bn": "শুধু Stealth Black রঙে পাওয়া যায়।"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are from Hero's Delhi price page, which carries no effective date. ZigWheels shows the same prices but does not list the IBS version, so ask the dealer if it is in stock.",
+    "hi": "ये कीमतें Hero के दिल्ली वाले प्राइस पेज से ली गई हैं, जिस पर यह नहीं लिखा कि कीमतें किस तारीख से लागू हैं। ZigWheels भी यही कीमतें दिखाती है, लेकिन उसकी लिस्ट में IBS मॉडल नहीं है, इसलिए डीलर से पूछ लें कि वह स्टॉक में है या नहीं।",
+    "bn": "দামগুলো Hero-র দিল্লির দামের পেজ থেকে নেওয়া, সেখানে কবে থেকে এই দাম চালু তা লেখা নেই। ZigWheels একই দাম দেখাচ্ছে, কিন্তু তাদের তালিকায় IBS ভার্সন নেই, তাই সেটা স্টকে আছে কি না ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 124.7,
+    "power_ps": 11.6,
+    "torque_nm": 10.5,
+    "kerb_kg": 136,
+    "seat_mm": 790,
+    "tank_l": 10,
+    "mileage_kmpl": 66,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s2",
+  "mileage": {
+    "text": {
+      "en": "66 km/l (Hero's specification table also gives 63 km/l on the WMTC cycle)",
+      "hi": "66 km/l (Hero की स्पेसिफ़िकेशन टेबल में WMTC साइकल पर 63 km/l भी दिया गया है)",
+      "bn": "66 km/l (Hero-র স্পেসিফিকেশন টেবিলে WMTC টেস্ট সাইকেলে 63 km/l-ও দেওয়া আছে)"
+    },
+    "kind": "claimed",
+    "source": "s2"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "124.7 cc, single cylinder, air-cooled, 4-stroke, fuel injection",
+        "hi": "124.7 cc, सिंगल सिलेंडर, एयर कूल्ड, 4-स्ट्रोक, फ़्यूल इंजेक्शन",
+        "bn": "124.7 cc, সিঙ্গল সিলিন্ডার, এয়ার কুলড, 4-স্ট্রোক, ফুয়েল ইনজেকশন"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "124.7 cc",
+        "hi": "124.7 cc",
+        "bn": "124.7 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "11.4 bhp (about 11.6 PS) at 8,250 rpm",
+        "hi": "11.4 bhp (करीब 11.6 PS), 8,250 rpm पर",
+        "bn": "8,250 rpm-এ 11.4 bhp (প্রায় 11.6 PS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "10.5 Nm at 6,500 rpm",
+        "hi": "10.5 Nm, 6,500 rpm पर",
+        "bn": "6,500 rpm-এ 10.5 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed",
+        "hi": "5-स्पीड",
+        "bn": "5-স্পিড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "10 litres",
+        "hi": "10 लीटर",
+        "bn": "10 লিটার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "136 kg (137 kg in the dual-channel ABS brochure)",
+        "hi": "136 kg (डुअल-चैनल ABS वाले ब्रोशर में 137 kg)",
+        "bn": "136 kg (ডুয়াল-চ্যানেল ABS ভার্সনের ব্রোশিওরে 137 kg)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "790 mm (794 mm in the dual-channel ABS brochure)",
+        "hi": "790 mm (डुअल-चैनल ABS वाले ब्रोशर में 794 mm)",
+        "bn": "790 mm (ডুয়াল-চ্যানেল ABS ভার্সনের ব্রোশিওরে 794 mm)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "180 mm",
+        "hi": "180 mm",
+        "bn": "180 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,319 mm",
+        "hi": "1,319 mm",
+        "bn": "1,319 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,009 mm long, 793 mm wide, 1,051 mm high",
+        "hi": "2,009 mm लंबी, 793 mm चौड़ी, 1,051 mm ऊँची",
+        "bn": "লম্বায় 2,009 mm, চওড়ায় 793 mm, উচ্চতায় 1,051 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "276 mm disc on ABS versions, 240 mm disc on the IBS version",
+        "hi": "ABS वाले मॉडल में 276 mm डिस्क, IBS मॉडल में 240 mm डिस्क",
+        "bn": "ABS ভার্সনগুলোতে 276 mm ডিস্ক, IBS ভার্সনে 240 mm ডিস্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "220 mm disc with dual-channel ABS; 130 mm drum on lower versions",
+        "hi": "डुअल-चैनल ABS के साथ 220 mm डिस्क; निचले मॉडल में 130 mm ड्रम",
+        "bn": "ডুয়াল-চ্যানেল ABS-এর সঙ্গে 220 mm ডিস্ক; নিচের দিকের ভার্সনগুলোতে 130 mm ড্রাম"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel or single-channel by version; the IBS version has none",
+        "hi": "मॉडल के हिसाब से डुअल-चैनल या सिंगल-चैनल; IBS मॉडल में ABS नहीं है",
+        "bn": "ভার্সন অনুযায়ী ডুয়াল-চ্যানেল বা সিঙ্গল-চ্যানেল; IBS ভার্সনে ABS নেই"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "37 mm conventional fork",
+        "hi": "37 mm कन्वेंशनल फ़ोर्क",
+        "bn": "37 mm সাধারণ ফর্ক"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Monoshock, 7-step adjustable",
+        "hi": "मोनोशॉक, 7-स्टेप एडजस्टेबल",
+        "bn": "মনোশক, 7-স্টেপ অ্যাডজাস্টেবল"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-17, tubeless",
+        "hi": "90/90-17, ट्यूबलेस",
+        "bn": "90/90-17, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "120/80-17, tubeless",
+        "hi": "120/80-17, ट्यूबलेस",
+        "bn": "120/80-17, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "On the dual-channel ABS version: 3 ride modes, cruise control, ride-by-wire, 4.2-inch colour LCD and panic brake alert",
+        "hi": "डुअल-चैनल ABS मॉडल में: 3 राइड मोड, क्रूज़ कंट्रोल, राइड-बाय-वायर, 4.2 इंच का कलर LCD और पैनिक ब्रेक अलर्ट",
+        "bn": "ডুয়াল-চ্যানেল ABS ভার্সনে: 3টে রাইড মোড, ক্রুজ কন্ট্রোল, রাইড-বাই-ওয়্যার, 4.2 ইঞ্চির রঙিন LCD আর প্যানিক ব্রেক অ্যালার্ট"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "5 years or 70,000 km, whichever comes first",
+        "hi": "5 साल या 70,000 km, जो भी पहले हो",
+        "bn": "5 বছর বা 70,000 km, যেটা আগে হয়"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Firestorm Red",
+      "Cobalt Blue",
+      "Stallion Black",
+      "Abrax Orange",
+      "Black Moon Yellow",
+      "Black Cocktail Blue",
+      "Black Leaf Green",
+      "Black Pearl Red",
+      "Black Matt Shadow Grey",
+      "Stealth Black"
+    ],
+    "source": "s2"
+  },
+  "summary": {
+    "en": "The Hero Xtreme 125R is a sporty-looking 124.7 cc commuter with a 5-speed gearbox and a rear monoshock. It is sold in several versions, from a basic one without ABS to one with dual-channel ABS, ride modes and cruise control. It suits riders who want more equipment than a basic 125 offers.",
+    "hi": "Hero Xtreme 125R स्पोर्टी दिखने वाली 124.7 cc की कम्यूटर बाइक है, जिसमें 5-स्पीड गियरबॉक्स और पीछे मोनोशॉक है। यह कई मॉडल में आती है, बिना ABS वाले बेसिक मॉडल से लेकर डुअल-चैनल ABS, राइड मोड और क्रूज़ कंट्रोल वाले मॉडल तक। यह उनके लिए ठीक है जिन्हें बेसिक 125 से ज़्यादा फ़ीचर चाहिए।",
+    "bn": "Hero Xtreme 125R স্পোর্টি চেহারার একটা 124.7 cc কমিউটার, এতে আছে 5-স্পিড গিয়ারবক্স আর পিছনে মনোশক। কয়েকটা ভার্সনে পাওয়া যায়, ABS ছাড়া বেসিক ভার্সন থেকে শুরু করে ডুয়াল-চ্যানেল ABS, রাইড মোড আর ক্রুজ কন্ট্রোল দেওয়া ভার্সন পর্যন্ত। বেসিক 125-এর চেয়ে বেশি ইকুইপমেন্ট যাঁরা চান, এটা তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "College and office riders who want a 125 cc bike with a sporty shape",
+      "Buyers who want dual-channel ABS on a 125",
+      "Daily riders who still care about fuel use"
+    ],
+    "hi": [
+      "कॉलेज और ऑफ़िस जाने वाले, जिन्हें स्पोर्टी शेप वाली 125 cc बाइक चाहिए",
+      "जिन्हें 125 में डुअल-चैनल ABS चाहिए",
+      "रोज़ चलाने वाले, जिनके लिए फ़्यूल खर्च भी मायने रखता है"
+    ],
+    "bn": [
+      "কলেজ ও অফিসে যাতায়াতের জন্য যাঁরা স্পোর্টি চেহারার 125 cc বাইক চান",
+      "যাঁরা 125-এ ডুয়াল-চ্যানেল ABS চান",
+      "যাঁরা রোজ চালান আর তেলের খরচের কথাও ভাবেন"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Hero claims 66 km/l, or 63 km/l on the WMTC test cycle",
+      "Dual-channel ABS is offered",
+      "Wide 120/80-17 rear tyre and an adjustable monoshock",
+      "Ride modes and cruise control on the dual-channel ABS version"
+    ],
+    "hi": [
+      "Hero का दावा 66 km/l का है, और WMTC टेस्ट साइकल पर 63 km/l का",
+      "डुअल-चैनल ABS का विकल्प मिलता है",
+      "पीछे 120/80-17 का चौड़ा टायर और एडजस्टेबल मोनोशॉक",
+      "डुअल-चैनल ABS मॉडल में राइड मोड और क्रूज़ कंट्रोल"
+    ],
+    "bn": [
+      "Hero-র দাবি 66 km/l, আর WMTC টেস্ট সাইকেলে 63 km/l",
+      "ডুয়াল-চ্যানেল ABS পাওয়া যায়",
+      "পিছনে চওড়া 120/80-17 টায়ার আর অ্যাডজাস্টেবল মনোশক",
+      "ডুয়াল-চ্যানেল ABS ভার্সনে রাইড মোড আর ক্রুজ কন্ট্রোল"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The IBS version has no ABS",
+      "Ride modes, cruise control and the rear disc are kept for the costlier versions",
+      "At 136 kg it is heavier than a basic commuter such as the Splendor+"
+    ],
+    "hi": [
+      "IBS मॉडल में ABS नहीं है",
+      "राइड मोड, क्रूज़ कंट्रोल और पीछे की डिस्क सिर्फ़ महंगे मॉडल में मिलती हैं",
+      "136 kg की होने से यह Splendor+ जैसी बेसिक कम्यूटर बाइक से भारी है"
+    ],
+    "bn": [
+      "IBS ভার্সনে ABS নেই",
+      "রাইড মোড, ক্রুজ কন্ট্রোল আর পিছনের ডিস্ক শুধু বেশি দামের ভার্সনে",
+      "ওজন 136 kg, Splendor+-এর মতো বেসিক কমিউটারের চেয়ে ভারী"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Does the Hero Xtreme 125R have ABS?",
+        "hi": "क्या Hero Xtreme 125R में ABS है?",
+        "bn": "Hero Xtreme 125R-এ কি ABS আছে?"
+      },
+      "a": {
+        "en": "Yes, on most versions. You can choose single-channel or dual-channel ABS. The IBS version has combined braking and no ABS.",
+        "hi": "हाँ, ज़्यादातर मॉडल में। आप सिंगल-चैनल या डुअल-चैनल ABS चुन सकते हैं। IBS मॉडल में कंबाइंड ब्रेकिंग है, ABS नहीं।",
+        "bn": "হ্যাঁ, বেশিরভাগ ভার্সনে আছে। সিঙ্গল-চ্যানেল বা ডুয়াল-চ্যানেল ABS বেছে নিতে পারেন। IBS ভার্সনে কম্বাইন্ড ব্রেকিং আছে, ABS নেই।"
+      }
+    },
+    {
+      "q": {
+        "en": "How quick is the Hero Xtreme 125R?",
+        "hi": "Hero Xtreme 125R कितनी तेज़ है?",
+        "bn": "Hero Xtreme 125R কত তাড়াতাড়ি স্পিড তোলে?"
+      },
+      "a": {
+        "en": "Hero claims 0 to 60 km/h in 5.7 seconds. This is the maker's figure.",
+        "hi": "Hero का दावा है कि यह 0 से 60 km/h तक 5.7 सेकंड में पहुँचती है। यह कंपनी का अपना आंकड़ा है।",
+        "bn": "Hero-র দাবি, 0 থেকে 60 km/h উঠতে 5.7 সেকেন্ড লাগে। এটা কোম্পানির দেওয়া হিসেব।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Xtreme 125R have cruise control?",
+        "hi": "क्या Xtreme 125R में क्रूज़ कंट्रोल है?",
+        "bn": "Xtreme 125R-এ কি ক্রুজ কন্ট্রোল আছে?"
+      },
+      "a": {
+        "en": "Hero's brochure for the dual-channel ABS version lists cruise control along with three ride modes: City, Rain and Sport.",
+        "hi": "डुअल-चैनल ABS मॉडल के Hero ब्रोशर में क्रूज़ कंट्रोल के साथ तीन राइड मोड दिए गए हैं: City, Rain और Sport।",
+        "bn": "ডুয়াল-চ্যানেল ABS ভার্সনের জন্য Hero-র ব্রোশিওরে ক্রুজ কন্ট্রোলের উল্লেখ আছে, সঙ্গে তিনটে রাইড মোড: City, Rain আর Sport।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the seat height of the Xtreme 125R?",
+        "hi": "Xtreme 125R की सीट की ऊँचाई कितनी है?",
+        "bn": "Xtreme 125R-এর সিটের উচ্চতা কত?"
+      },
+      "a": {
+        "en": "Hero's product page lists 790 mm. Its brochure for the dual-channel ABS version lists 794 mm.",
+        "hi": "Hero के प्रोडक्ट पेज पर 790 mm लिखी है। डुअल-चैनल ABS मॉडल के ब्रोशर में 794 mm लिखी है।",
+        "bn": "Hero-র প্রোডাক্ট পেজে 790 mm লেখা আছে। ডুয়াল-চ্যানেল ABS ভার্সনের ব্রোশিওরে লেখা আছে 794 mm।"
+      }
+    }
+  ],
+  "rivals": [
+    "tvs-raider-125",
+    "honda-sp-125",
+    "hero-splendor-plus"
+  ],
+  "owner_note": "Removed TVS Raider variant text and copied first-person road-test claims. New variant list and prices from Hero. Hero's own page also quotes 63 km/l on the WMTC cycle; its FAQ and brochure quote 66 km/l. The product page shows both 790 mm and older 794 mm data. Rear brake: the 220 mm disc is in the brochure (s3); the 130 mm drum is in Hero's page table (s2, listed with CBS) and ZigWheels (s4). Checker, 1 January 2027: all five prices re-read on Hero's Delhi page, and Hero's range page shows the same starting price, so the note about a different figure was removed. The 63 km/l WMTC figure is now shown beside 66."
+}

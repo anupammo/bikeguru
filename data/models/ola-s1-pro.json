@@ -1,0 +1,399 @@
+{
+  "slug": "ola-s1-pro",
+  "brand": "ola-scooter",
+  "name": "Ola S1 Pro Gen 3",
+  "short": "S1 Pro",
+  "status": "on-sale",
+  "fuel": "electric",
+  "segment": "scooter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ola Electric: home page with current starting prices",
+      "url": "https://www.olaelectric.com/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Ola Electric: S1 Pro and S1 Pro+ Gen 3",
+      "url": "https://www.olaelectric.com/s1pro-gen3",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Ola Electric: scooter prices in Delhi",
+      "url": "https://www.olaelectric.com/electric-scooter-price/delhi/delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Ola Electric: S1 Z",
+      "url": "https://www.olaelectric.com/s1-z",
+      "official": true,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "India (Ola states no city)",
+  "variants": [
+    {
+      "name": "S1 Pro 3 kWh",
+      "price": 139999,
+      "source": "s1",
+      "note": {
+        "en": "Starting price. 11 kW peak power",
+        "hi": "शुरुआती कीमत। 11 kW पीक पावर",
+        "bn": "শুরুর দাম। পিক পাওয়ার 11 kW"
+      }
+    },
+    {
+      "name": "S1 Pro 4 kWh",
+      "price": null,
+      "source": "s2",
+      "note": {
+        "en": "11 kW peak power",
+        "hi": "11 kW पीक पावर",
+        "bn": "পিক পাওয়ার 11 kW"
+      }
+    },
+    {
+      "name": "S1 Pro+ 4 kWh",
+      "price": 158999,
+      "source": "s1",
+      "note": {
+        "en": "Starting price of the S1 Pro+. 13 kW peak power, ABS",
+        "hi": "S1 Pro+ की शुरुआती कीमत। 13 kW पीक पावर, ABS",
+        "bn": "S1 Pro+-এর শুরুর দাম। পিক পাওয়ার 13 kW, ABS"
+      }
+    },
+    {
+      "name": "S1 Pro+ 5.2 kWh",
+      "price": null,
+      "source": "s2",
+      "note": {
+        "en": "13 kW peak power, ABS",
+        "hi": "13 kW पीक पावर, ABS",
+        "bn": "পিক পাওয়ার 13 kW, ABS"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "The two prices are the starting prices on Ola's home page, and its S1 Pro page shows the same. Ola's home page also says prices will reset soon, so check again before you book. We give no price for the other two because Ola's own pages disagree. For the S1 Pro 4 kWh, the comparison table on the S1 Pro page first shows ₹1,43,999 and changes to ₹1,53,999 once you pick a model, while the Delhi page shows ₹1,49,999. For the S1 Pro+ 5.2 kWh the same three figures are ₹1,70,499, ₹1,79,999 and ₹1,74,999. Ask for a written quote.",
+    "hi": "दोनों कीमतें Ola के होम पेज पर दी गई शुरुआती कीमतें हैं, और उसका S1 Pro पेज भी यही दिखाता है। Ola के होम पेज पर यह भी लिखा है कि कीमतें जल्द रीसेट होंगी, इसलिए बुक करने से पहले दोबारा देख लें। बाकी दो की कीमत हम नहीं दे रहे, क्योंकि Ola के अपने ही पेजों पर अलग-अलग कीमतें हैं। S1 Pro 4 kWh के लिए S1 Pro पेज की तुलना वाली टेबल पहले ₹1,43,999 दिखाती है और मॉडल चुनने पर यह ₹1,53,999 हो जाती है, जबकि दिल्ली वाला पेज ₹1,49,999 दिखाता है। S1 Pro+ 5.2 kWh के लिए इन्हीं तीनों जगहों पर कीमतें ₹1,70,499, ₹1,79,999 और ₹1,74,999 हैं। लिखित कोटेशन माँगें।",
+    "bn": "দুটো দামই Ola-র হোম পেজে দেওয়া শুরুর দাম, আর S1 Pro পেজেও একই দাম আছে। Ola-র হোম পেজে এটাও লেখা আছে যে দাম শিগগিরই বদলাবে, তাই বুক করার আগে আবার দেখে নিন। বাকি দুটোর দাম আমরা দিইনি, কারণ Ola-র নিজের পেজগুলোতেই আলাদা আলাদা দাম। S1 Pro 4 kWh-এর জন্য S1 Pro পেজের তুলনার টেবিলে প্রথমে ₹1,43,999 দেখায়, আর মডেল বাছলে সেটা বদলে ₹1,53,999 হয়ে যায়, অথচ দিল্লির পেজে দেখায় ₹1,49,999। S1 Pro+ 5.2 kWh-এর ক্ষেত্রে ওই তিনটে দাম হল ₹1,70,499, ₹1,79,999 আর ₹1,74,999। লিখিত কোটেশন চেয়ে নিন।"
+  },
+  "headline": {
+    "cc": null,
+    "power_ps": 15,
+    "torque_nm": null,
+    "kerb_kg": 109,
+    "seat_mm": 791,
+    "tank_l": null,
+    "mileage_kmpl": null,
+    "battery_kwh": 3,
+    "range_km": 176
+  },
+  "headline_source": "s2",
+  "mileage": null,
+  "specs": [
+    {
+      "key": "battery",
+      "value": {
+        "en": "S1 Pro: 3 or 4 kWh; S1 Pro+: 4 or 5.2 kWh",
+        "hi": "S1 Pro: 3 या 4 kWh; S1 Pro+: 4 या 5.2 kWh",
+        "bn": "S1 Pro: 3 বা 4 kWh; S1 Pro+: 4 বা 5.2 kWh"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "motor",
+      "value": {
+        "en": "Mid-drive motor with chain drive; 11 kW peak (S1 Pro), 13 kW peak (S1 Pro+)",
+        "hi": "चेन ड्राइव के साथ मिड-ड्राइव मोटर; 11 kW पीक (S1 Pro), 13 kW पीक (S1 Pro+)",
+        "bn": "চেন ড্রাইভ সহ মিড-ড্রাইভ মোটর; পিক পাওয়ার 11 kW (S1 Pro), 13 kW (S1 Pro+)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "range_claimed",
+      "value": {
+        "en": "IDC: 176 km (S1 Pro 3 kWh), 242 km (S1 Pro 4 kWh and S1 Pro+ 4 kWh), 320 km (S1 Pro+ 5.2 kWh)",
+        "hi": "IDC: 176 km (S1 Pro 3 kWh), 242 km (S1 Pro 4 kWh और S1 Pro+ 4 kWh), 320 km (S1 Pro+ 5.2 kWh)",
+        "bn": "IDC: 176 km (S1 Pro 3 kWh), 242 km (S1 Pro 4 kWh ও S1 Pro+ 4 kWh), 320 km (S1 Pro+ 5.2 kWh)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "charging",
+      "value": {
+        "en": "0 to 80% at home: 7 h 15 min (3 kWh); 4 h 50 min (4 kWh); 4 h 30 min (5.2 kWh)",
+        "hi": "घर पर 0 से 80%: 7 घंटे 15 मिनट (3 kWh); 4 घंटे 50 मिनट (4 kWh); 4 घंटे 30 मिनट (5.2 kWh)",
+        "bn": "বাড়িতে 0 থেকে 80%: 7 ঘণ্টা 15 মিনিট (3 kWh); 4 ঘণ্টা 50 মিনিট (4 kWh); 4 ঘণ্টা 30 মিনিট (5.2 kWh)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "117 km/h (S1 Pro 3 kWh); 125 km/h (S1 Pro 4 kWh); 128 km/h (S1 Pro+ 4 kWh); 130 km/h (S1 Pro+ 5.2 kWh)",
+        "hi": "117 km/h (S1 Pro 3 kWh); 125 km/h (S1 Pro 4 kWh); 128 km/h (S1 Pro+ 4 kWh); 130 km/h (S1 Pro+ 5.2 kWh)",
+        "bn": "117 km/h (S1 Pro 3 kWh); 125 km/h (S1 Pro 4 kWh); 128 km/h (S1 Pro+ 4 kWh); 130 km/h (S1 Pro+ 5.2 kWh)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "109 kg (S1 Pro 3 kWh); 113 kg (S1 Pro 4 kWh); 116 kg (S1 Pro+ 4 kWh); 118 kg (S1 Pro+ 5.2 kWh)",
+        "hi": "109 kg (S1 Pro 3 kWh); 113 kg (S1 Pro 4 kWh); 116 kg (S1 Pro+ 4 kWh); 118 kg (S1 Pro+ 5.2 kWh)",
+        "bn": "109 kg (S1 Pro 3 kWh); 113 kg (S1 Pro 4 kWh); 116 kg (S1 Pro+ 4 kWh); 118 kg (S1 Pro+ 5.2 kWh)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "791 mm",
+        "hi": "791 mm",
+        "bn": "791 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "160 mm",
+        "hi": "160 mm",
+        "bn": "160 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,359 mm",
+        "hi": "1,359 mm",
+        "bn": "1,359 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "S1 Pro 4 kWh: 1,900 mm long, 850 mm wide, 1,288 mm high",
+        "hi": "S1 Pro 4 kWh: 1,900 mm लंबाई, 850 mm चौड़ाई, 1,288 mm ऊँचाई",
+        "bn": "S1 Pro 4 kWh: লম্বা 1,900 mm, চওড়া 850 mm, উঁচু 1,288 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "Disc",
+        "hi": "डिस्क",
+        "bn": "ডিস্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "Disc",
+        "hi": "डिस्क",
+        "bn": "ডিস্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "ABS on S1 Pro+; combined braking (CBS) on S1 Pro",
+        "hi": "S1 Pro+ में ABS; S1 Pro में कंबाइंड ब्रेकिंग (CBS)",
+        "bn": "S1 Pro+-এ ABS; S1 Pro-তে কম্বাইন্ড ব্রেকিং (CBS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Twin telescopic",
+        "hi": "ट्विन टेलिस्कोपिक",
+        "bn": "টুইন টেলিস্কোপিক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Monoshock",
+        "hi": "मोनोशॉक",
+        "bn": "মনোশক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12 (S1 Pro); 110/70-12 (S1 Pro+)",
+        "hi": "90/90-12 (S1 Pro); 110/70-12 (S1 Pro+)",
+        "bn": "90/90-12 (S1 Pro); 110/70-12 (S1 Pro+)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "90/90-12 (S1 Pro); 110/70-12 (S1 Pro+)",
+        "hi": "90/90-12 (S1 Pro); 110/70-12 (S1 Pro+)",
+        "bn": "90/90-12 (S1 Pro); 110/70-12 (S1 Pro+)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "7-inch touchscreen, 34-litre boot, Eco, Normal and Sports modes (plus Hyper, except on the S1 Pro 3 kWh), keyless digital key, reverse mode",
+        "hi": "7 इंच की टचस्क्रीन, 34 लीटर का बूट स्पेस, Eco, Normal और Sports मोड (साथ में Hyper भी, S1 Pro 3 kWh को छोड़कर), कीलेस डिजिटल चाबी, रिवर्स मोड",
+        "bn": "7 ইঞ্চির টাচস্ক্রিন, 34 লিটারের বুট, Eco, Normal ও Sports মোড (সঙ্গে Hyper, তবে S1 Pro 3 kWh-এ নেই), কি-লেস ডিজিটাল চাবি, রিভার্স মোড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 40,000 km (scooter and battery)",
+        "hi": "3 साल या 40,000 km (स्कूटर और बैटरी)",
+        "bn": "3 বছর বা 40,000 km (স্কুটার ও ব্যাটারি)"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Porcelain White",
+      "Jet Black",
+      "Silver",
+      "Stellar Blue",
+      "Midnight Blue",
+      "Passion Red"
+    ],
+    "source": "s2"
+  },
+  "summary": {
+    "en": "The Ola S1 Pro is an electric scooter, now in its third generation. The S1 Pro comes with a 3 or 4 kWh battery, and the S1 Pro+ with 4 or 5.2 kWh. It is for riders who want long claimed range and high speed from a scooter.",
+    "hi": "Ola S1 Pro एक इलेक्ट्रिक स्कूटर है, जो अब अपनी तीसरी जनरेशन में है। S1 Pro में 3 या 4 kWh की बैटरी आती है, और S1 Pro+ में 4 या 5.2 kWh की। यह उनके लिए है जिन्हें स्कूटर में ज़्यादा स्पीड और कंपनी के दावे के हिसाब से लंबी रेंज चाहिए।",
+    "bn": "Ola S1 Pro একটা ইলেকট্রিক স্কুটার, এখন এর তৃতীয় জেনারেশন চলছে। S1 Pro-তে 3 বা 4 kWh ব্যাটারি পাওয়া যায়, আর S1 Pro+-এ 4 বা 5.2 kWh। যাঁরা স্কুটারে কোম্পানির দাবি অনুযায়ী লম্বা রেঞ্জ আর বেশি স্পিড চান, এটা তাঁদের জন্য।"
+  },
+  "suits": {
+    "en": [
+      "Daily city commuters who can charge at home",
+      "Riders who cover long distances each day",
+      "Riders who want a touchscreen and app features"
+    ],
+    "hi": [
+      "शहर में रोज़ आने-जाने वाले, जो घर पर चार्ज कर सकते हैं",
+      "जो हर दिन लंबी दूरी तय करते हैं",
+      "जिन्हें टचस्क्रीन और ऐप वाले फ़ीचर चाहिए"
+    ],
+    "bn": [
+      "যাঁরা শহরে রোজ যাতায়াত করেন আর বাড়িতে চার্জ দিতে পারেন",
+      "যাঁরা রোজ অনেকটা পথ চালান",
+      "যাঁরা টাচস্ক্রিন আর অ্যাপের ফিচার চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Claimed range of 176 km with the 3 kWh battery and 242 km with the 4 kWh battery",
+      "Disc brakes at the front and rear",
+      "34-litre boot under the seat",
+      "A choice of three battery sizes across the S1 Pro and S1 Pro+"
+    ],
+    "hi": [
+      "कंपनी का दावा है कि 3 kWh बैटरी से 176 km और 4 kWh बैटरी से 242 km की रेंज मिलती है",
+      "आगे और पीछे डिस्क ब्रेक",
+      "सीट के नीचे 34 लीटर का बूट स्पेस",
+      "S1 Pro और S1 Pro+ को मिलाकर तीन बैटरी साइज़ में से चुन सकते हैं"
+    ],
+    "bn": [
+      "কোম্পানির দাবি অনুযায়ী রেঞ্জ 3 kWh ব্যাটারিতে 176 km আর 4 kWh ব্যাটারিতে 242 km",
+      "সামনে-পিছনে ডিস্ক ব্রেক",
+      "সিটের নিচে 34 লিটারের বুট",
+      "S1 Pro আর S1 Pro+ মিলিয়ে তিন রকম সাইজের ব্যাটারি বেছে নেওয়া যায়"
+    ]
+  },
+  "cons": {
+    "en": [
+      "A home charge to 80% takes four and a half hours or more, and over seven hours on the S1 Pro 3 kWh",
+      "The S1 Pro has combined braking, not ABS",
+      "Ola's own pages show different prices for the same battery"
+    ],
+    "hi": [
+      "घर पर 80% तक चार्ज होने में साढ़े चार घंटे या उससे ज़्यादा लगते हैं, और S1 Pro 3 kWh में सात घंटे से ज़्यादा",
+      "S1 Pro में कंबाइंड ब्रेकिंग है, ABS नहीं",
+      "Ola के अपने ही पेजों पर एक ही बैटरी की अलग-अलग कीमतें दिखती हैं"
+    ],
+    "bn": [
+      "বাড়িতে 80% চার্জ হতে সাড়ে চার ঘণ্টা বা তার বেশি লাগে, আর S1 Pro 3 kWh-এ সাত ঘণ্টারও বেশি",
+      "S1 Pro-তে কম্বাইন্ড ব্রেকিং আছে, ABS নেই",
+      "একই ব্যাটারির জন্য Ola-র নিজের পেজগুলোতেই আলাদা আলাদা দাম দেখাচ্ছে"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the S1 Pro and the S1 Pro+?",
+        "hi": "S1 Pro और S1 Pro+ में क्या फ़र्क है?",
+        "bn": "S1 Pro আর S1 Pro+-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The S1 Pro has 11 kW of peak power and a 3 or 4 kWh battery. The S1 Pro+ has 13 kW, a 4 or 5.2 kWh battery, wider tyres and ABS.",
+        "hi": "S1 Pro में 11 kW की पीक पावर और 3 या 4 kWh की बैटरी है। S1 Pro+ में 13 kW, 4 या 5.2 kWh की बैटरी, ज़्यादा चौड़े टायर और ABS है।",
+        "bn": "S1 Pro-র পিক পাওয়ার 11 kW, ব্যাটারি 3 বা 4 kWh। S1 Pro+-এর পিক পাওয়ার 13 kW, ব্যাটারি 4 বা 5.2 kWh, সঙ্গে আরও চওড়া টায়ার আর ABS।"
+      }
+    },
+    {
+      "q": {
+        "en": "What does IDC range mean?",
+        "hi": "IDC रेंज का क्या मतलब है?",
+        "bn": "IDC রেঞ্জ মানে কী?"
+      },
+      "a": {
+        "en": "It is the range measured in a standard Indian test. Your real range will depend on speed, load, road and weather.",
+        "hi": "यह वह रेंज है जो भारत के एक स्टैंडर्ड टेस्ट में मापी जाती है। आपको असल में कितनी रेंज मिलेगी, यह स्पीड, वज़न, सड़क और मौसम पर निर्भर करेगा।",
+        "bn": "ভারতের একটা স্ট্যান্ডার্ড টেস্টে মাপা রেঞ্জ। আপনি আসলে কত রেঞ্জ পাবেন, তা নির্ভর করবে স্পিড, ওজন, রাস্তা আর আবহাওয়ার উপর।"
+      }
+    },
+    {
+      "q": {
+        "en": "How long does the Ola S1 Pro take to charge?",
+        "hi": "Ola S1 Pro को चार्ज होने में कितना समय लगता है?",
+        "bn": "Ola S1 Pro চার্জ হতে কতক্ষণ লাগে?"
+      },
+      "a": {
+        "en": "At home, from 0 to 80%, Ola says 7 hours 15 minutes for the 3 kWh battery, 4 hours 50 minutes for 4 kWh and 4 hours 30 minutes for 5.2 kWh.",
+        "hi": "Ola के मुताबिक घर पर 0 से 80% तक चार्ज होने में 3 kWh बैटरी को 7 घंटे 15 मिनट, 4 kWh को 4 घंटे 50 मिनट और 5.2 kWh को 4 घंटे 30 मिनट लगते हैं।",
+        "bn": "Ola বলছে, বাড়িতে 0 থেকে 80% চার্জ হতে 3 kWh ব্যাটারিতে 7 ঘণ্টা 15 মিনিট, 4 kWh-এ 4 ঘণ্টা 50 মিনিট আর 5.2 kWh-এ 4 ঘণ্টা 30 মিনিট লাগে।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the warranty on the S1 Pro?",
+        "hi": "S1 Pro पर कितनी वारंटी है?",
+        "bn": "S1 Pro-র ওয়ারেন্টি কত?"
+      },
+      "a": {
+        "en": "Ola's S1 Pro page lists 3 years or 40,000 km for the scooter and the battery. A longer warranty is sold separately.",
+        "hi": "Ola के S1 Pro पेज पर स्कूटर और बैटरी की वारंटी 3 साल या 40,000 km बताई गई है। इससे लंबी वारंटी अलग से बिकती है।",
+        "bn": "Ola-র S1 Pro পেজে স্কুটার আর ব্যাটারির জন্য 3 বছর বা 40,000 km ওয়ারেন্টির উল্লেখ আছে। আরও লম্বা ওয়ারেন্টি আলাদা করে কিনতে হয়।"
+      }
+    }
+  ],
+  "rivals": [
+    "ather-450x",
+    "ather-rizta"
+  ],
+  "owner_note": "Old page described Gen 2, with a petrol motorcycle spec sheet and ride-rental text. All replaced. Checker: the two starting prices match on Ola's home page, its S1 Pro page and ZigWheels' rounded list. The comparison table on the S1 Pro page opens with old figures; when a model is picked every column changes to 1,39,999 (Pro 3 kWh), 1,53,999 (Pro 4 kWh), 1,58,999 (Pro+ 4 kWh) and 1,79,999 (Pro+ 5.2 kWh). The first and third equal the home page starting prices, so that set is probably current, but 4 kWh and 5.2 kWh stay null because the pages conflict. The 31 December 2026 date on the home page belongs to the Ola Shakti power backup, not the scooters. Headline is now the S1 Pro 3 kWh, so that the lowest price, range and battery belong to the same scooter; 15 PS is 11 kW converted. Ola's home page FAQ says the battery warranty is 3 years or 50,000 km, against 40,000 km on the S1 Pro page. The menu also lists an 'S1 Pro Sport'; not covered. Ola claims ten colours; only the six with a named swatch are listed."
+}

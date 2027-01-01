@@ -1,0 +1,372 @@
+{
+  "slug": "suzuki-gixxer-sf-150",
+  "brand": "suzuki-bikes",
+  "name": "Suzuki Gixxer SF",
+  "short": "Gixxer SF",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "sports",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Suzuki Motorcycle India: Gixxer SF and Gixxer",
+      "url": "https://www.suzukimotorcycle.co.in/product-details/gixxer-sf",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Suzuki Gixxer SF",
+      "url": "https://www.zigwheels.com/suzuki-bikes/gixxer-sf/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Gixxer SF",
+      "price": 140729,
+      "source": "s1"
+    },
+    {
+      "name": "Gixxer SF Special Edition",
+      "price": 141190,
+      "source": "s1"
+    }
+  ],
+  "price_note": {
+    "en": "Prices are from the Delhi price table on Suzuki's page on 1 January 2027, and ZigWheels shows the same figures. Suzuki's question-and-answer text on that page also gives a higher top price that matches no variant in the table, so we did not use it.",
+    "hi": "कीमतें 1 जनवरी 2027 को Suzuki के पेज पर दी गई दिल्ली की प्राइस टेबल से हैं, और ZigWheels भी यही कीमतें दिखाती है। उसी पेज पर Suzuki के सवाल-जवाब वाले हिस्से में एक और टॉप कीमत दी है, जो इससे ज़्यादा है और टेबल के किसी वेरिएंट से मेल नहीं खाती, इसलिए हमने उसे नहीं लिया।",
+    "bn": "দামগুলো 1 জানুয়ারি 2027-এ Suzuki-র পেজের দিল্লির দামের টেবিল থেকে নেওয়া, ZigWheels-ও একই দাম দেখাচ্ছে। ওই পেজের প্রশ্নোত্তর অংশে সর্বোচ্চ দাম আরও বেশি লেখা আছে, কিন্তু টেবিলের কোনও ভ্যারিয়েন্টের দামের সঙ্গে তা মেলে না, তাই আমরা সেটা নিইনি।"
+  },
+  "headline": {
+    "cc": 155,
+    "power_ps": 13.6,
+    "torque_nm": 13.8,
+    "kerb_kg": 148,
+    "seat_mm": 795,
+    "tank_l": 12,
+    "mileage_kmpl": 45,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "45 km/l, ARAI figure as listed by ZigWheels. Suzuki's page gives no mileage.",
+      "hi": "45 km/l, ZigWheels पर दिया गया ARAI का आंकड़ा। Suzuki के पेज पर माइलेज नहीं दिया गया है।",
+      "bn": "45 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ। Suzuki-র পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "s2"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4-stroke, SOHC, fuel injection",
+        "hi": "सिंगल सिलेंडर, 4-स्ट्रोक, SOHC, फ़्यूल इंजेक्शन",
+        "bn": "সিঙ্গল সিলিন্ডার, 4-স্ট্রোক, SOHC, ফুয়েল ইনজেকশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "155 cc",
+        "hi": "155 cc",
+        "bn": "155 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "13.6 PS at 8,000 rpm",
+        "hi": "13.6 PS, 8,000 rpm पर",
+        "bn": "8,000 rpm-এ 13.6 PS"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "13.8 Nm at 6,000 rpm",
+        "hi": "13.8 Nm, 6,000 rpm पर",
+        "bn": "6,000 rpm-এ 13.8 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed",
+        "hi": "5-स्पीड",
+        "bn": "5-স্পিড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air cooled",
+        "hi": "एयर कूल्ड",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "12 litres",
+        "hi": "12 लीटर",
+        "bn": "12 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "148 kg",
+        "hi": "148 kg",
+        "bn": "148 kg"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "795 mm",
+        "hi": "795 mm",
+        "bn": "795 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "165 mm",
+        "hi": "165 mm",
+        "bn": "165 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,340 mm",
+        "hi": "1,340 mm",
+        "bn": "1,340 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,025 x 715 x 1,035 mm",
+        "hi": "2,025 x 715 x 1,035 mm",
+        "bn": "2,025 x 715 x 1,035 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "Disc",
+        "hi": "डिस्क",
+        "bn": "ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "Disc",
+        "hi": "डिस्क",
+        "bn": "ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Single-channel",
+        "hi": "सिंगल-चैनल",
+        "bn": "সিঙ্গল-চ্যানেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic forks",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Swingarm",
+        "hi": "स्विंगआर्म",
+        "bn": "সুইংআর্ম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "100/80-17",
+        "hi": "100/80-17",
+        "bn": "100/80-17"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "140/60 R17",
+        "hi": "140/60 R17",
+        "bn": "140/60 R17"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Bluetooth digital console with turn-by-turn navigation and call alerts, LED headlamp and tail lamp, clip-on handlebar, split seat",
+        "hi": "टर्न-बाय-टर्न नेविगेशन और कॉल अलर्ट वाला Bluetooth डिजिटल कंसोल, LED हेडलैंप और टेल लैंप, क्लिप-ऑन हैंडलबार, स्प्लिट सीट",
+        "bn": "Bluetooth ডিজিটাল কনসোল, সঙ্গে টার্ন-বাই-টার্ন নেভিগেশন ও কল অ্যালার্ট, LED হেডল্যাম্প ও টেল ল্যাম্প, ক্লিপ-অন হ্যান্ডেলবার, স্প্লিট সিট"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Metallic Oort Gray and Pearl Mira Red",
+      "Glass Sparkle Black and Metallic Oort Gray",
+      "Metallic Triton Blue and Pearl Glacier White",
+      "Metallic Oort Gray and Metallic Lush Green",
+      "Glass Sparkle Black"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Gixxer SF is a fully faired 155 cc bike with an air-cooled engine and a 5-speed gearbox. It suits riders who want sports-bike looks with a 795 mm seat for daily use. The naked Gixxer uses the same engine.",
+    "hi": "Gixxer SF फ़ुल फ़ेयरिंग वाली 155 cc की बाइक है, जिसमें एयर कूल्ड इंजन और 5-स्पीड गियरबॉक्स है। यह उनके लिए ठीक है जिन्हें रोज़ चलाने के लिए स्पोर्ट्स बाइक वाला लुक और 795 mm की सीट चाहिए। नेकेड Gixxer में भी यही इंजन है।",
+    "bn": "Gixxer SF একটা ফুল ফেয়ারিং দেওয়া 155 cc বাইক, এতে আছে এয়ার কুলড ইঞ্জিন আর 5-স্পিড গিয়ারবক্স। যাঁরা রোজ চালানোর জন্য স্পোর্টস বাইকের লুক আর 795 mm উঁচু সিট চান, এটা তাঁদের জন্য মানানসই। নেকেড Gixxer-এও একই ইঞ্জিন।"
+  },
+  "suits": {
+    "en": [
+      "Daily riders who like a faired look",
+      "Riders who want a seat below 800 mm",
+      "Riders who do some highway travel"
+    ],
+    "hi": [
+      "रोज़ चलाने वाले, जिन्हें फ़ेयरिंग वाला लुक पसंद है",
+      "जिन्हें 800 mm से कम ऊँची सीट चाहिए",
+      "जो थोड़ा-बहुत हाईवे पर भी चलते हैं"
+    ],
+    "bn": [
+      "যাঁরা রোজ বাইক চালান আর ফেয়ারিং দেওয়া লুক পছন্দ করেন",
+      "যাঁরা 800 mm-এর কম উঁচু সিট চান",
+      "যাঁরা মাঝেমধ্যে হাইওয়েতে চালান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "795 mm seat, which is 20 mm lower than on the Yamaha R15 V4",
+      "12 litre fuel tank",
+      "Disc brakes at both ends",
+      "Bluetooth console with turn-by-turn navigation"
+    ],
+    "hi": [
+      "795 mm ऊँची सीट, जो Yamaha R15 V4 से 20 mm नीची है",
+      "12 लीटर का फ़्यूल टैंक",
+      "आगे और पीछे डिस्क ब्रेक",
+      "टर्न-बाय-टर्न नेविगेशन वाला Bluetooth कंसोल"
+    ],
+    "bn": [
+      "795 mm উঁচু সিট, Yamaha R15 V4-এর চেয়ে 20 mm নিচু",
+      "12 লিটারের তেলের ট্যাঙ্ক",
+      "সামনে-পিছনে ডিস্ক ব্রেক",
+      "Bluetooth কনসোল, সঙ্গে টার্ন-বাই-টার্ন নেভিগেশন"
+    ]
+  },
+  "cons": {
+    "en": [
+      "ABS is single-channel, so it does not work on the rear wheel",
+      "5-speed gearbox, with no sixth gear",
+      "13.6 PS is less than the 18.4 PS of the Yamaha R15 V4"
+    ],
+    "hi": [
+      "ABS सिंगल-चैनल है, इसलिए पिछले पहिये पर काम नहीं करता",
+      "5-स्पीड गियरबॉक्स है, छठा गियर नहीं है",
+      "13.6 PS की पावर Yamaha R15 V4 के 18.4 PS से कम है"
+    ],
+    "bn": [
+      "ABS সিঙ্গল-চ্যানেল, তাই পিছনের চাকায় কাজ করে না",
+      "5-স্পিড গিয়ারবক্স, ষষ্ঠ গিয়ার নেই",
+      "পাওয়ার 13.6 PS, Yamaha R15 V4-এর 18.4 PS-এর চেয়ে কম"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Gixxer and the Gixxer SF?",
+        "hi": "Gixxer और Gixxer SF में क्या फ़र्क है?",
+        "bn": "Gixxer আর Gixxer SF-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The Gixxer SF has a full fairing and a clip-on handlebar. The Gixxer is a naked bike and weighs 141 kg against 148 kg for the SF. Both share the same 155 cc engine.",
+        "hi": "Gixxer SF में फ़ुल फ़ेयरिंग और क्लिप-ऑन हैंडलबार है। Gixxer नेकेड बाइक है और इसका वज़न 141 kg है, जबकि SF का 148 kg है। दोनों में एक ही 155 cc का इंजन है।",
+        "bn": "Gixxer SF-এ ফুল ফেয়ারিং আর ক্লিপ-অন হ্যান্ডেলবার আছে। Gixxer নেকেড বাইক, এর ওজন 141 kg, আর SF-এর 148 kg। দুটোতেই একই 155 cc ইঞ্জিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Gixxer SF have dual-channel ABS?",
+        "hi": "क्या Gixxer SF में डुअल-चैनल ABS है?",
+        "bn": "Gixxer SF-এ কি ডুয়াল-চ্যানেল ABS আছে?"
+      },
+      "a": {
+        "en": "No. Suzuki lists single-channel ABS, with disc brakes at the front and rear.",
+        "hi": "नहीं। Suzuki ने सिंगल-चैनल ABS बताया है, साथ में आगे और पीछे डिस्क ब्रेक हैं।",
+        "bn": "না। Suzuki-র তালিকায় সিঙ্গল-চ্যানেল ABS আছে, সঙ্গে সামনে-পিছনে ডিস্ক ব্রেক।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Gixxer SF liquid cooled?",
+        "hi": "क्या Gixxer SF लिक्विड कूल्ड है?",
+        "bn": "Gixxer SF কি লিকুইড কুলড?"
+      },
+      "a": {
+        "en": "No. The 155 cc engine is air cooled and makes 13.6 PS.",
+        "hi": "नहीं। इसका 155 cc इंजन एयर कूल्ड है और 13.6 PS की पावर देता है।",
+        "bn": "না। এর 155 cc ইঞ্জিন এয়ার কুলড, পাওয়ার 13.6 PS।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is it ready for E20 petrol?",
+        "hi": "क्या यह E20 पेट्रोल के लिए तैयार है?",
+        "bn": "এটা কি E20 পেট্রোলের উপযোগী?"
+      },
+      "a": {
+        "en": "Yes. Suzuki says the Gixxer and Gixxer SF range is E20 compliant.",
+        "hi": "हाँ। Suzuki के मुताबिक Gixxer और Gixxer SF रेंज E20 पेट्रोल के लिए तैयार है।",
+        "bn": "হ্যাঁ। Suzuki বলছে, Gixxer আর Gixxer SF রেঞ্জ E20 পেট্রোলের উপযোগী।"
+      }
+    }
+  ],
+  "rivals": [
+    "yamaha-r-15",
+    "yamaha-mt-15",
+    "tvs-rtr"
+  ],
+  "owner_note": "Rebuilt from Suzuki's page. Removed the TVS brand in the schema, the 80/100 front tyre, the liquid-cooled wording, the 13.6 Nm torque and unsourced ratings. Suzuki's hidden page data says 6-speed but its visible specification table and answers both say 5-speed, so 5-speed is used."
+}

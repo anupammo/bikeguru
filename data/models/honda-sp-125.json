@@ -1,0 +1,370 @@
+{
+  "slug": "honda-sp-125",
+  "brand": "honda-bikes",
+  "name": "Honda SP125",
+  "short": "SP125",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "commuter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Honda Motorcycle and Scooter India: SP125",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/sp-125",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Honda SP125",
+      "url": "https://www.zigwheels.com/honda-bikes/sp125/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "STD",
+      "price": 91070,
+      "source": "s1",
+      "note": {
+        "en": "Drum brakes, digital meter",
+        "hi": "ड्रम ब्रेक, डिजिटल मीटर",
+        "bn": "ড্রাম ব্রেক, ডিজিটাল মিটার"
+      }
+    },
+    {
+      "name": "DLX",
+      "price": 98650,
+      "source": "s1",
+      "note": {
+        "en": "Front disc brake, TFT meter",
+        "hi": "आगे डिस्क ब्रेक, TFT मीटर",
+        "bn": "সামনে ডিস্ক ব্রেক, TFT মিটার"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are the Delhi ex-showroom figures on Honda's own page on 1 January 2027. ZigWheels lists slightly lower figures for the same two variants.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 1 जनवरी 2027 को Honda के अपने पेज पर दी गई थीं। ZigWheels पर इन्हीं दोनों वेरिएंट की थोड़ी कम कीमतें दी हैं।",
+    "bn": "দামগুলো 1 জানুয়ারি 2027-এ Honda-র নিজের পেজে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels-এ ওই দুটো ভ্যারিয়েন্টেরই একটু কম দাম দেখাচ্ছে।"
+  },
+  "headline": {
+    "cc": 124,
+    "power_ps": 10.9,
+    "torque_nm": 10.9,
+    "kerb_kg": 116,
+    "seat_mm": 790,
+    "tank_l": 11,
+    "mileage_kmpl": 63,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "63 km/l, ARAI figure as listed by ZigWheels. Honda's page gives no mileage figure.",
+      "hi": "63 km/l, ZigWheels पर दिया गया ARAI का आंकड़ा। Honda के पेज पर माइलेज का कोई आंकड़ा नहीं दिया गया है।",
+      "bn": "63 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ। Honda-র পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "s2"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "4-stroke petrol engine with PGM-FI fuel injection and silent start",
+        "hi": "PGM-FI फ़्यूल इंजेक्शन और साइलेंट स्टार्ट वाला 4-स्ट्रोक पेट्रोल इंजन",
+        "bn": "4-স্ট্রোক পেট্রোল ইঞ্জিন, সঙ্গে PGM-FI ফুয়েল ইনজেকশন ও সাইলেন্ট স্টার্ট"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "123.94 cc",
+        "hi": "123.94 cc",
+        "bn": "123.94 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "8 kW (about 10.9 PS) at 7,500 rpm",
+        "hi": "8 kW (करीब 10.9 PS), 7,500 rpm पर",
+        "bn": "7,500 rpm-এ 8 kW (প্রায় 10.9 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "10.9 Nm at 6,000 rpm",
+        "hi": "10.9 Nm, 6,000 rpm पर",
+        "bn": "6,000 rpm-এ 10.9 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed",
+        "hi": "5-स्पीड",
+        "bn": "5-স্পিড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "11 litres",
+        "hi": "11 लीटर",
+        "bn": "11 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "116 kg (STD), 117 kg (DLX)",
+        "hi": "116 kg (STD), 117 kg (DLX)",
+        "bn": "116 kg (STD), 117 kg (DLX)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "790 mm",
+        "hi": "790 mm",
+        "bn": "790 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "160 mm",
+        "hi": "160 mm",
+        "bn": "160 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,285 mm",
+        "hi": "1,285 mm",
+        "bn": "1,285 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,027 x 785 x 1,091 mm",
+        "hi": "2,027 x 785 x 1,091 mm",
+        "bn": "2,027 x 785 x 1,091 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "130 mm drum (STD), 240 mm disc (DLX)",
+        "hi": "130 mm ड्रम (STD), 240 mm डिस्क (DLX)",
+        "bn": "130 mm ড্রাম (STD), 240 mm ডিস্ক (DLX)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic forks",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Hydraulic, 5-step adjustable",
+        "hi": "हाइड्रोलिक, 5-स्टेप एडजस्टेबल",
+        "bn": "হাইড্রলিক, 5 ধাপে অ্যাডজাস্ট করা যায়"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "80/100-18, tubeless",
+        "hi": "80/100-18, ट्यूबलेस",
+        "bn": "80/100-18, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "100/80-18, tubeless",
+        "hi": "100/80-18, ट्यूबलेस",
+        "bn": "100/80-18, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "LED headlamp, USB-C port, idling stop system, side-stand engine cut-off; TFT meter on the DLX",
+        "hi": "LED हेडलैंप, USB-C पोर्ट, आइडलिंग स्टॉप सिस्टम, साइड-स्टैंड इंजन कट-ऑफ़; DLX में TFT मीटर",
+        "bn": "LED হেডল্যাম্প, USB-C পোর্ট, আইডলিং স্টপ সিস্টেম, সাইড স্ট্যান্ড নামানো থাকলে ইঞ্জিন বন্ধ; DLX-এ TFT মিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 42,000 km, with up to 7 more years at extra cost",
+        "hi": "3 साल या 42,000 km, अलग से पैसे देकर 7 साल तक और बढ़ा सकते हैं",
+        "bn": "3 বছর বা 42,000 km, বাড়তি খরচে আরও 7 বছর পর্যন্ত"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Pearl Siren Blue",
+      "Imperial Red Metallic",
+      "Matte Axis Gray Metallic",
+      "Matte Marvel Blue Metallic",
+      "Pearl Igneous Black"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The SP125 is a 125 cc commuter bike from Honda. It has a 5-speed gearbox, an LED headlamp and a choice of a simple drum-brake version or a DLX with a front disc and TFT meter. It suits daily office and college use.",
+    "hi": "SP125, Honda की 125 cc कम्यूटर बाइक है। इसमें 5-स्पीड गियरबॉक्स और LED हेडलैंप है। आप ड्रम ब्रेक वाला सिंपल मॉडल या आगे डिस्क ब्रेक और TFT मीटर वाला DLX चुन सकते हैं। यह रोज़ ऑफ़िस और कॉलेज आने-जाने के लिए ठीक है।",
+    "bn": "SP125 হল Honda-র 125 cc কমিউটার বাইক। এতে আছে 5-স্পিড গিয়ারবক্স আর LED হেডল্যাম্প। ড্রাম ব্রেকের সাধারণ ভার্সন, অথবা সামনে ডিস্ক আর TFT মিটার দেওয়া DLX, দুটোর মধ্যে বেছে নেওয়া যায়। রোজ অফিস বা কলেজ যাতায়াতের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Daily commuters who want a light 125 cc bike",
+      "Riders who want a modern meter on a commuter"
+    ],
+    "hi": [
+      "रोज़ आने-जाने वाले, जिन्हें हल्की 125 cc बाइक चाहिए",
+      "जिन्हें कम्यूटर बाइक में मॉडर्न मीटर चाहिए"
+    ],
+    "bn": [
+      "রোজ যাতায়াতের জন্য যাঁরা হালকা 125 cc বাইক চান",
+      "যাঁরা কমিউটার বাইকে আধুনিক মিটার চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Weighs 116 kg (STD) or 117 kg (DLX)",
+      "11 litre fuel tank",
+      "Idling stop system cuts the engine at short halts",
+      "3-year standard warranty that can be extended to 10 years"
+    ],
+    "hi": [
+      "वज़न 116 kg (STD) या 117 kg (DLX)",
+      "11 लीटर का फ़्यूल टैंक",
+      "थोड़ी देर रुकने पर आइडलिंग स्टॉप सिस्टम इंजन बंद कर देता है",
+      "3 साल की स्टैंडर्ड वारंटी, जिसे 10 साल तक बढ़ाया जा सकता है"
+    ],
+    "bn": [
+      "ওজন 116 kg (STD) বা 117 kg (DLX)",
+      "11 লিটারের তেলের ট্যাঙ্ক",
+      "অল্পক্ষণ থামলে আইডলিং স্টপ সিস্টেম ইঞ্জিন বন্ধ করে দেয়",
+      "3 বছরের স্ট্যান্ডার্ড ওয়ারেন্টি, যা 10 বছর পর্যন্ত বাড়ানো যায়"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The STD has drum brakes at both ends",
+      "The TFT meter is only on the DLX",
+      "The rear brake is a drum on both variants"
+    ],
+    "hi": [
+      "STD में आगे और पीछे दोनों ड्रम ब्रेक हैं",
+      "TFT मीटर सिर्फ़ DLX में है",
+      "दोनों वेरिएंट में पीछे ड्रम ब्रेक ही है"
+    ],
+    "bn": [
+      "STD-তে সামনে-পিছনে ড্রাম ব্রেক",
+      "TFT মিটার শুধু DLX-এ আছে",
+      "দুটো ভ্যারিয়েন্টেই পিছনে ড্রাম ব্রেক"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the SP125 STD and DLX?",
+        "hi": "SP125 के STD और DLX में क्या फ़र्क है?",
+        "bn": "SP125 STD আর DLX-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The STD has a front drum brake and a digital meter. The DLX has a 240 mm front disc and a TFT meter, and weighs 1 kg more.",
+        "hi": "STD में आगे ड्रम ब्रेक और डिजिटल मीटर है। DLX में आगे 240 mm की डिस्क और TFT मीटर है, और इसका वज़न 1 kg ज़्यादा है।",
+        "bn": "STD-তে সামনে ড্রাম ব্রেক আর ডিজিটাল মিটার। DLX-এ সামনে 240 mm ডিস্ক আর TFT মিটার, ওজনও 1 kg বেশি।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the SP125 the same as the Honda Shine 125?",
+        "hi": "क्या SP125 और Honda Shine 125 एक ही बाइक हैं?",
+        "bn": "SP125 আর Honda Shine 125 কি একই বাইক?"
+      },
+      "a": {
+        "en": "No. Honda sells them as two separate models.",
+        "hi": "नहीं। Honda इन्हें दो अलग-अलग मॉडल के तौर पर बेचती है।",
+        "bn": "না। Honda দুটোকে আলাদা মডেল হিসেবে বিক্রি করে।"
+      }
+    },
+    {
+      "q": {
+        "en": "What warranty does the SP125 have?",
+        "hi": "SP125 पर कितनी वारंटी है?",
+        "bn": "SP125-এর ওয়ারেন্টি কত?"
+      },
+      "a": {
+        "en": "Honda gives 3 years or 42,000 km, whichever comes first. You can buy up to 7 more years.",
+        "hi": "Honda 3 साल या 42,000 km की वारंटी देती है, जो भी पहले पूरा हो। आप 7 साल तक की और वारंटी खरीद सकते हैं।",
+        "bn": "Honda 3 বছর বা 42,000 km ওয়ারেন্টি দেয়, যেটা আগে হয়। আপনি চাইলে আরও 7 বছর পর্যন্ত ওয়ারেন্টি কিনে নিতে পারেন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the SP125 have a 5-speed gearbox?",
+        "hi": "क्या SP125 में 5-स्पीड गियरबॉक्स है?",
+        "bn": "SP125-এ কি 5-স্পিড গিয়ারবক্স আছে?"
+      },
+      "a": {
+        "en": "Yes. Honda lists a 5-speed gearbox for both variants.",
+        "hi": "हाँ। Honda ने दोनों वेरिएंट में 5-स्पीड गियरबॉक्स बताया है।",
+        "bn": "হ্যাঁ। Honda-র তালিকায় দুটো ভ্যারিয়েন্টেই 5-স্পিড গিয়ারবক্স আছে।"
+      }
+    }
+  ],
+  "rivals": [
+    "tvs-raider-125",
+    "hero-xtreme-125r",
+    "hero-splendor-plus"
+  ],
+  "owner_note": "Rebuilt as an SP125-only page. Removed Shine SP text, the Shine image, the 2006 launch claim, the TVS engine oil, 17 inch wheels, old weights and seven-colour claim. Price is from the live price table on Honda's page (Delhi, STD and DLX). Honda gives power in kW; 10.9 PS is our conversion. ABS or combined braking is not stated on Honda's spec table, so it is left out."
+}

@@ -1,0 +1,193 @@
+{
+  "slug": "suzuki-bikes",
+  "name": "Suzuki",
+  "site": "https://www.suzukimotorcycle.co.in",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Suzuki Motorcycle India: Gixxer SF and Gixxer",
+      "url": "https://www.suzukimotorcycle.co.in/product-details/gixxer-sf",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Suzuki Motorcycle India: Gixxer SF 250 and Gixxer 250",
+      "url": "https://www.suzukimotorcycle.co.in/product-details/gixxer-sf-250",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Suzuki Motorcycle India: V-Strom SX",
+      "url": "https://www.suzukimotorcycle.co.in/product-details/v-strom-sx",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Suzuki Motorcycle India: Access 125",
+      "url": "https://www.suzukimotorcycle.co.in/product-details/all-new-access-125-bluetooth-enabled",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "Suzuki Motorcycle India: Avenis",
+      "url": "https://www.suzukimotorcycle.co.in/product-details/avenis",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "Suzuki Motorcycle India: Burgman Street",
+      "url": "https://www.suzukimotorcycle.co.in/product-details/burgman-street",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "Suzuki Motorcycle India: Burgman Street EX",
+      "url": "https://www.suzukimotorcycle.co.in/product-details/burgman-street-ex",
+      "official": true,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Suzuki's India range has 125 cc scooters such as the Access and Burgman Street, and 155 cc and 249 cc Gixxer bikes. The V-Strom SX is its 249 cc adventure bike. Suzuki also lists the e-Access electric scooter and three big bikes: the GSX-8R, V-Strom 800DE and Hayabusa.",
+    "hi": "भारत में Suzuki की रेंज में Access और Burgman Street जैसे 125 cc स्कूटर हैं, और 155 cc और 249 cc की Gixxer बाइक हैं। V-Strom SX इसकी 249 cc की एडवेंचर बाइक है। Suzuki की लिस्ट में e-Access इलेक्ट्रिक स्कूटर और तीन बड़ी बाइक भी हैं: GSX-8R, V-Strom 800DE और Hayabusa।",
+    "bn": "ভারতে Suzuki-র রেঞ্জে আছে Access আর Burgman Street-এর মতো 125 cc স্কুটার, আর 155 cc ও 249 cc-র Gixxer বাইক। V-Strom SX হল Suzuki-র 249 cc অ্যাডভেঞ্চার বাইক। Suzuki-র তালিকায় e-Access ইলেকট্রিক স্কুটার আর তিনটে বড় বাইকও আছে: GSX-8R, V-Strom 800DE আর Hayabusa।"
+  },
+  "range": [
+    {
+      "name": "Gixxer",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 155,
+      "price_from": 137221,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "Gixxer SF",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 155,
+      "price_from": 140729,
+      "city": "Delhi",
+      "source": "s1",
+      "model": "suzuki-gixxer-sf-150"
+    },
+    {
+      "name": "Gixxer 250",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 249,
+      "price_from": 184517,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    },
+    {
+      "name": "Gixxer SF 250",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 249,
+      "price_from": 192768,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    },
+    {
+      "name": "V-Strom SX",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 249,
+      "price_from": 202619,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null
+    },
+    {
+      "name": "Access 125",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 124,
+      "price_from": 83086,
+      "city": "Delhi",
+      "source": "s4",
+      "model": null
+    },
+    {
+      "name": "Avenis",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 124,
+      "price_from": 91894,
+      "city": "Delhi",
+      "source": "s5",
+      "model": null
+    },
+    {
+      "name": "Burgman Street",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 124,
+      "price_from": 105444,
+      "city": "Delhi",
+      "source": "s6",
+      "model": null
+    },
+    {
+      "name": "Burgman Street EX",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 124,
+      "price_from": 114703,
+      "city": "Delhi",
+      "source": "s7",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Gixxer and the Gixxer SF?",
+        "hi": "Gixxer और Gixxer SF में क्या फ़र्क है?",
+        "bn": "Gixxer আর Gixxer SF-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The Gixxer is a naked bike. The Gixxer SF has the same 155 cc engine with a full fairing and a clip-on handlebar.",
+        "hi": "Gixxer नेकेड बाइक है। Gixxer SF में वही 155 cc का इंजन है, साथ में फ़ुल फ़ेयरिंग और क्लिप-ऑन हैंडलबार है।",
+        "bn": "Gixxer নেকেড বাইক। Gixxer SF-এও একই 155 cc ইঞ্জিন, সঙ্গে ফুল ফেয়ারিং আর ক্লিপ-অন হ্যান্ডেলবার।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Suzuki scooters are sold in India?",
+        "hi": "भारत में Suzuki के कौन-कौन से स्कूटर बिकते हैं?",
+        "bn": "ভারতে Suzuki-র কোন কোন স্কুটার পাওয়া যায়?"
+      },
+      "a": {
+        "en": "The petrol scooters are the Access 125, Avenis, Burgman Street and Burgman Street EX. The e-Access is electric.",
+        "hi": "पेट्रोल स्कूटर Access 125, Avenis, Burgman Street और Burgman Street EX हैं। e-Access इलेक्ट्रिक है।",
+        "bn": "পেট্রোল স্কুটার হল Access 125, Avenis, Burgman Street আর Burgman Street EX। e-Access ইলেকট্রিক।"
+      }
+    },
+    {
+      "q": {
+        "en": "Why are the big Suzuki bikes missing from the price table?",
+        "hi": "Suzuki की बड़ी बाइक प्राइस टेबल में क्यों नहीं हैं?",
+        "bn": "দামের টেবিলে Suzuki-র বড় বাইকগুলো নেই কেন?"
+      },
+      "a": {
+        "en": "Suzuki's Delhi price table had no figure for the GSX-8R, V-Strom 800DE, Hayabusa or e-Access when we checked, so we left them out.",
+        "hi": "जब हमने देखा, तब Suzuki की दिल्ली वाली प्राइस टेबल में GSX-8R, V-Strom 800DE, Hayabusa और e-Access की कीमत नहीं थी, इसलिए हमने इन्हें शामिल नहीं किया।",
+        "bn": "আমরা যখন দেখেছি, তখন Suzuki-র দিল্লির দামের টেবিলে GSX-8R, V-Strom 800DE, Hayabusa বা e-Access-এর কোনও দাম ছিল না, তাই এগুলো বাদ রেখেছি।"
+      }
+    }
+  ],
+  "owner_note": "Old hub was global content with no prices and out-of-date racing claims. Every price is from the Delhi price table on Suzuki's model pages. The Access answer text on Suzuki's site is slightly lower than its own price table; the table was used."
+}

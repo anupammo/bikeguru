@@ -153,7 +153,7 @@ def page(t, slug, title, desc, body, kind='page', crumbs=(), extra_ld=(), og=Non
 <a class="brand" href="{t.url('')}">{mark()}<span>{NAME}</span></a>
 <nav class="links" aria-label="{t('menu')}"><details class="drop"><summary>{t('brands')}</summary><div>{bl}</div></details><a href="{t.url('electric-scooters')}">{t('ev_nav')}</a><a href="{t.url('compare-bikes')}">{t('compare')}</a><details class="drop"><summary>{t('tools')}</summary><div>{tl}</div></details></nav>
 <button type="button" class="ib" data-search aria-label="{t('search')}">{I['search']}</button>
-<details class="drop lang"><summary class="ib" aria-label="{t('language')}: {LANG_NAME[lang]}"><span aria-hidden="true">{LANG_SHORT[lang]}</span></summary><div>{langm}</div></details>
+<details class="drop lang"><summary class="ib" aria-label="{LANG_SHORT[lang]}, {t('language')}: {LANG_NAME[lang]}"><span aria-hidden="true">{LANG_SHORT[lang]}</span></summary><div>{langm}</div></details>
 <div class="slot"><button type="button" class="ib install" hidden aria-label="{t('install')}">{I['install']}</button><button type="button" class="ib theme" aria-label="{t('theme')}">{I['moon']}{I['sun']}</button></div>
 <button type="button" class="ib menu" aria-label="{t('menu')}" aria-expanded="false" aria-controls="menu">{I['menu']}</button>
 </div></header>
@@ -182,15 +182,17 @@ def tile(t, slug):
     m = MODELS[slug]; ev = m['fuel'] == 'electric'
     return f'<li><a class="card tile" href="{t.url(slug)}"><span class="ic">{art(m["segment"], ev)}</span><h3>{e(m["name"])}</h3><span class="muted small">{t("electric") if ev else t("seg_" + m["segment"])}{" · " + num(m["headline"]["cc"]) + " cc" if m["headline"]["cc"] else ""}</span><span class="amt">{price_text(m, t)}</span></a></li>'
 def grid(t, slugs): return '<ul class="grid">' + ''.join(tile(t, s) for s in slugs) + '</ul>'
+def src_official(m, i): return next(x['official'] for x in m['sources'] if x['id'] == i)
 def rows_all():
     """Every model we have a checked starting price for: our pages plus the brand price lists."""
     out = []
     for b in BR:
-        linked = {r.get('model') for r in BRANDS[b]['range'] if r.get('model')}
+        links_ = [r['model'] for r in BRANDS[b]['range'] if r.get('model')]; linked = set(links_)
         for r in BRANDS[b]['range']:
-            s = r.get('model'); m = MODELS.get(s) if s else None
+            s = r.get('model'); page_ = s if s in MODELS else None
+            m = MODELS[s] if page_ and links_.count(s) == 1 else None  # one page for a whole series: keep each row's own name and price
             p = low(m) if m else r['price_from']
-            if p: out.append({'name': m['name'] if m else (r['name'] if r['name'].startswith(BRANDS[b]['name']) else f"{BRANDS[b]['name']} {r['name']}"), 'slug': s if m else None, 'brand': b, 'seg': r['segment'], 'ev': r['fuel'] == 'electric', 'cc': (m['headline']['cc'] if m else r.get('cc')), 'price': p, 'city': m['city'] if m else r['city'], 'checked': (m or BRANDS[b])['checked']})
+            if p: out.append({'name': m['name'] if m else (r['name'] if r['name'].startswith(BRANDS[b]['name'].split()[0]) else f"{BRANDS[b]['name']} {r['name']}"), 'slug': page_, 'brand': b, 'seg': r['segment'], 'ev': r['fuel'] == 'electric', 'cc': (m['headline']['cc'] if m else r.get('cc')), 'price': p, 'city': m['city'] if m else r['city'], 'checked': (m or BRANDS[b])['checked']})
         for s, m in MODELS.items():
             if m['brand'] == b and s not in linked and low(m):
                 out.append({'name': m['name'], 'slug': s, 'brand': b, 'seg': m['segment'], 'ev': m['fuel'] == 'electric', 'cc': m['headline']['cc'], 'price': low(m), 'city': m['city'], 'checked': m['checked']})
@@ -230,7 +232,7 @@ def model(t, s):
         o += sec(t('h_price'), tb + f'<p class="note">{t("onroad_note")}</p>', 'price')
     elif m.get('price_note'): o += sec(t('h_price'), f'<p class="note warn" style="margin:0">{e(t.t(m["price_note"]))}</p>', 'price')
     mi = m['mileage']
-    o += sec(t('h_range') if ev else t('h_mileage'), '<div class="card">' + (f'<p class="big">{e(t.t(mi["text"]))}</p><p class="muted">{t("claimed")}. {t("claimed_note")}</p>' if mi else f'<p>{t("no_range") if ev else t("no_mileage")}</p>') + f'<div class="btns"><a class="btn alt" href="{t.url("ev-vs-petrol-calculator" if ev else "fuel-cost-calculator")}">{t("ev_cta") if ev else t("fuel_cta")}</a></div></div>', 'mileage')
+    o += sec(t('h_range') if ev else t('h_mileage'), '<div class="card">' + (f'<p class="big">{e(t.t(mi["text"]))}</p><p class="muted">{t("claimed") if src_official(m, mi["source"]) else t("arai_note")}. {t("claimed_note")}</p>' if mi else f'<p>{t("no_range") if ev else t("no_mileage")}</p>') + f'<div class="btns"><a class="btn alt" href="{t.url("ev-vs-petrol-calculator" if ev else "fuel-cost-calculator")}">{t("ev_cta") if ev else t("fuel_cta")}</a></div></div>', 'mileage')
     o += sec(t('h_specs'), '<div class="tbl"><table class="specs"><tbody>' + ''.join(f'<tr><th scope="row">{t.t(SPEC[x["key"]])}</th><td>{e(t.t(x["value"]))}</td></tr>' for x in m['specs']) + '</tbody></table></div>', 'specs')
     if m.get('colours'): o += sec(t('h_colours'), '<ul class="chips" style="margin:0">' + ''.join(f'<li class="chip">{e(c)}</li>' for c in m['colours']['names']) + f'</ul><p class="src">{t("colours_note")}</p>', 'colours')
     o += sec(t('h_suits'), '<div class="card">' + bullets(t, m['suits']) + '</div>', 'suits')
@@ -247,7 +249,7 @@ def model(t, s):
         P = p[0]; d = round(P * .2); l = P - d; i = .105 / 12; em = l * i * (1 + i) ** 36 / ((1 + i) ** 36 - 1)
         o += sec(t('h_emi'), f'<div class="card"><p>{t("emi_text", p=inr(P), d=inr(d), l=inr(l), e=inr(em))}</p><p class="muted small">{t("emi_note")}</p><div class="btns"><a class="btn alt" href="{t.url("bike-loan-emi-calculator")}">{t("emi_cta")}</a></div></div>', 'emi')
         faqs.append((t('fq_price', n=n), t('fa_price1', n=n, a=inr(p[0]), c=city, d=chk) if p[0] == p[-1] else t('fa_price2', n=n, a=inr(p[0]), b=inr(p[-1]), c=city, d=chk)))
-    if mi: faqs.append((t('fq_range' if ev else 'fq_mil', n=n), t('fa_mil', v=t.t(mi['text']))))
+    if mi: faqs.append((t('fq_range' if ev else 'fq_mil', n=n), t('fa_mil', v=t.t(mi['text']).rstrip('.।'))))
     faqs += [(t.t(f['q']), t.t(f['a'])) for f in m['faqs']]
     o += faq_html(t, faqs) + sources(t, m)
     same = [x for x in MODELS if x != s and x not in rv and MODELS[x]['brand'] == b]

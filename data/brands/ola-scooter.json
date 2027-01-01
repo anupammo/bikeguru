@@ -1,0 +1,142 @@
+{
+  "slug": "ola-scooter",
+  "name": "Ola Electric",
+  "site": "https://www.olaelectric.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ola Electric: home page with current starting prices",
+      "url": "https://www.olaelectric.com/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Ola Electric: S1 Z",
+      "url": "https://www.olaelectric.com/s1-z",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Ola Electric: S1 Pro and S1 Pro+ Gen 3",
+      "url": "https://www.olaelectric.com/s1pro-gen3",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Ola Electric: S1 X Gen 3",
+      "url": "https://www.olaelectric.com/s1x-gen3",
+      "official": true,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Ola Electric makes electric scooters and motorcycles in India. Its S1 scooters on sale are the S1 X, S1 X+, S1 Pro and S1 Pro+, and the S1 Z can be reserved. Its Roadster X and Roadster X+ are electric motorcycles.",
+    "hi": "Ola Electric भारत में इलेक्ट्रिक स्कूटर और बाइक बनाती है। इसके S1 स्कूटरों में अभी S1 X, S1 X+, S1 Pro और S1 Pro+ बिक रहे हैं, और S1 Z को रिज़र्व किया जा सकता है। इसकी Roadster X और Roadster X+ इलेक्ट्रिक बाइक हैं।",
+    "bn": "Ola Electric ভারতে ইলেকট্রিক স্কুটার আর মোটরসাইকেল তৈরি করে। S1 স্কুটারের মধ্যে এখন বিক্রি হচ্ছে S1 X, S1 X+, S1 Pro আর S1 Pro+, আর S1 Z রিজার্ভ করা যায়। Roadster X আর Roadster X+ হল ইলেকট্রিক মোটরসাইকেল।"
+  },
+  "range": [
+    {
+      "name": "Ola S1 X",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 91999,
+      "city": "India (Ola states no city)",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "Ola S1 X+",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 129999,
+      "city": "India (Ola states no city)",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "Ola S1 Pro",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 139999,
+      "city": "India (Ola states no city)",
+      "source": "s1",
+      "model": "ola-s1-pro"
+    },
+    {
+      "name": "Ola S1 Pro+",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 158999,
+      "city": "India (Ola states no city)",
+      "source": "s1",
+      "model": "ola-s1-pro"
+    },
+    {
+      "name": "Ola Roadster X",
+      "segment": "commuter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 105280,
+      "city": "India (Ola states no city)",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "Ola Roadster X+",
+      "segment": "naked",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 138999,
+      "city": "India (Ola states no city)",
+      "source": "s1",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Is Ola Electric the same as the Ola cab app?",
+        "hi": "क्या Ola Electric और Ola कैब ऐप एक ही हैं?",
+        "bn": "Ola Electric আর Ola ক্যাব অ্যাপ কি একই?"
+      },
+      "a": {
+        "en": "No. This page is about Ola Electric, which makes electric scooters and motorcycles. It does not cover cab booking.",
+        "hi": "नहीं। यह पेज Ola Electric के बारे में है, जो इलेक्ट्रिक स्कूटर और बाइक बनाती है। इसमें कैब बुकिंग की जानकारी नहीं है।",
+        "bn": "না। এই পেজ Ola Electric নিয়ে, যারা ইলেকট্রিক স্কুটার আর মোটরসাইকেল তৈরি করে। এখানে ক্যাব বুকিং নিয়ে কিছু নেই।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Ola scooter has the longest claimed range?",
+        "hi": "कंपनी के दावे के हिसाब से Ola के किस स्कूटर की रेंज सबसे लंबी है?",
+        "bn": "কোম্পানির দাবি অনুযায়ী কোন Ola স্কুটারের রেঞ্জ সবচেয়ে বেশি?"
+      },
+      "a": {
+        "en": "Ola lists 320 km (IDC) for the S1 Pro+ and the S1 X+ with the 5.2 kWh battery. Real range will depend on how and where you ride.",
+        "hi": "Ola 5.2 kWh बैटरी वाले S1 Pro+ और S1 X+ की रेंज 320 km (IDC) बताती है। असल रेंज इस पर निर्भर करेगी कि आप कैसे और कहाँ चलाते हैं।",
+        "bn": "Ola-র হিসেবে 5.2 kWh ব্যাটারির S1 Pro+ আর S1 X+-এর রেঞ্জ 320 km (IDC)। আসলে কত রেঞ্জ পাবেন, তা নির্ভর করবে আপনি কীভাবে আর কোথায় চালাচ্ছেন তার উপর।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can I get the Ola S1 Z now?",
+        "hi": "क्या Ola S1 Z अभी मिल सकता है?",
+        "bn": "Ola S1 Z কি এখন পাওয়া যাবে?"
+      },
+      "a": {
+        "en": "You can reserve one, but not ride it home yet. Ola's S1 Z page gives April 2027 as the delivery month for both battery sizes.",
+        "hi": "आप इसे रिज़र्व कर सकते हैं, लेकिन अभी घर नहीं ला सकते। Ola के S1 Z पेज पर दोनों बैटरी साइज़ के लिए डिलीवरी का महीना अप्रैल 2027 दिया गया है।",
+        "bn": "রিজার্ভ করতে পারেন, তবে এখনই বাড়ি নিয়ে যেতে পারবেন না। Ola-র S1 Z পেজে দুটো ব্যাটারি সাইজের জন্যই ডেলিভারির মাস এপ্রিল 2027 দেওয়া আছে।"
+      }
+    }
+  ],
+  "owner_note": "Old page mixed in the Ola cab business and had no prices. Starting prices are from Ola's home page, which names no city. Recheck early in January: its banner says prices reset soon. (The 31 December 2026 date there is for the Ola Shakti power backup.) Checker: S1 Z removed from the range because it is reservation only, with delivery in April 2027; its introductory starting price is 79,999. Ola's own pages conflict: its Delhi page lists the S1 X 2 kWh at 89,999, and a table on its Roadster X page opens with 94,999, 1,04,999 and 1,54,999. Roadster Pro and S1 Pro Sport left out (no clear sale status)."
+}

@@ -1,0 +1,388 @@
+{
+  "slug": "yamaha-r-15",
+  "brand": "yamaha-bikes",
+  "name": "Yamaha R15 V4",
+  "short": "R15 V4",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "sports",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Yamaha India: R15 V4",
+      "url": "https://www.yamaha-motor-india.com/yamaha-r15v4.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Yamaha R15 V4",
+      "url": "https://www.zigwheels.com/yamaha-bikes/r15-v4/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Without quickshifter",
+      "price": 178550,
+      "source": "s1",
+      "note": {
+        "en": "Metallic Black and Dark Knight, or Racing Blue, Intensity White and Matte Pearl White without the quickshifter",
+        "hi": "Metallic Black और Dark Knight, या फिर बिना क्विकशिफ़्टर वाले Racing Blue, Intensity White और Matte Pearl White",
+        "bn": "Metallic Black ও Dark Knight, অথবা কুইকশিফটার ছাড়া Racing Blue, Intensity White ও Matte Pearl White"
+      }
+    },
+    {
+      "name": "Monster Energy Yamaha MotoGP Edition",
+      "price": 179750,
+      "source": "s1"
+    },
+    {
+      "name": "With quickshifter",
+      "price": 183200,
+      "source": "s1",
+      "note": {
+        "en": "Racing Blue, Intensity White or Matte Pearl White",
+        "hi": "Racing Blue, Intensity White या Matte Pearl White",
+        "bn": "Racing Blue, Intensity White বা Matte Pearl White"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are the Delhi ex-showroom figures shown by the price box on Yamaha's own model page on 1 January 2027. ZigWheels lists slightly lower figures. Yamaha says prices may change without notice, so confirm with the dealer.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 1 जनवरी 2027 को Yamaha के अपने मॉडल पेज के प्राइस बॉक्स में दिख रही थीं। ZigWheels पर थोड़ी कम कीमतें दी हैं। Yamaha का कहना है कि कीमतें बिना सूचना के बदल सकती हैं, इसलिए डीलर से पक्का कर लें।",
+    "bn": "এগুলো দিল্লির এক্স-শোরুম দাম, 1 জানুয়ারি 2027-এ Yamaha-র নিজের মডেল পেজের দামের বক্সে যেমন দেখানো ছিল। ZigWheels-এ একটু কম দাম দেওয়া আছে। Yamaha বলছে, না জানিয়েই দাম বদলাতে পারে, তাই ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 155,
+    "power_ps": 18.4,
+    "torque_nm": 14.2,
+    "kerb_kg": 141,
+    "seat_mm": 815,
+    "tank_l": 11,
+    "mileage_kmpl": 45,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "45 km/l, ARAI figure as listed by ZigWheels. Yamaha's page gives no mileage.",
+      "hi": "45 km/l, ZigWheels पर दिया गया ARAI का आंकड़ा। Yamaha के पेज पर माइलेज नहीं दिया गया है।",
+      "bn": "45 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ। Yamaha-র পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "s2"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4-stroke, SOHC, 4 valves, fuel injection, variable valve actuation (VVA)",
+        "hi": "सिंगल सिलेंडर, 4-स्ट्रोक, SOHC, 4 वाल्व, फ़्यूल इंजेक्शन, वेरिएबल वाल्व एक्चुएशन (VVA)",
+        "bn": "সিঙ্গল সিলিন্ডার, 4-স্ট্রোক, SOHC, 4 ভালভ, ফুয়েল ইনজেকশন, ভেরিয়েবল ভালভ অ্যাকচুয়েশন (VVA)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "155 cc",
+        "hi": "155 cc",
+        "bn": "155 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "18.4 PS (13.5 kW) at 10,000 rpm",
+        "hi": "18.4 PS (13.5 kW), 10,000 rpm पर",
+        "bn": "10,000 rpm-এ 18.4 PS (13.5 kW)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "14.2 Nm at 7,500 rpm",
+        "hi": "14.2 Nm, 7,500 rpm पर",
+        "bn": "7,500 rpm-এ 14.2 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed, assist and slipper clutch",
+        "hi": "6-स्पीड, असिस्ट और स्लिपर क्लच",
+        "bn": "6-স্পিড, অ্যাসিস্ট ও স্লিপার ক্লাচ"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Liquid cooled",
+        "hi": "लिक्विड कूल्ड",
+        "bn": "লিকুইড কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "11 litres",
+        "hi": "11 लीटर",
+        "bn": "11 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "141 kg with oil and a full tank",
+        "hi": "141 kg, ऑयल और फ़ुल टैंक के साथ",
+        "bn": "141 kg, ইঞ্জিন অয়েল ও ফুল ট্যাঙ্ক তেল সহ"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "815 mm",
+        "hi": "815 mm",
+        "bn": "815 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "170 mm",
+        "hi": "170 mm",
+        "bn": "170 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,325 mm",
+        "hi": "1,325 mm",
+        "bn": "1,325 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,990 x 725 x 1,135 mm",
+        "hi": "1,990 x 725 x 1,135 mm",
+        "bn": "1,990 x 725 x 1,135 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "282 mm disc",
+        "hi": "282 mm डिस्क",
+        "bn": "282 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "220 mm disc",
+        "hi": "220 mm डिस्क",
+        "bn": "220 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel",
+        "hi": "डुअल-चैनल",
+        "bn": "ডুয়াল-চ্যানেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Upside-down telescopic forks, 37 mm inner tubes",
+        "hi": "अपसाइड-डाउन टेलिस्कोपिक फ़ोर्क, 37 mm इनर ट्यूब",
+        "bn": "আপসাইড-ডাউন টেলিস্কোপিক ফর্ক, 37 mm ইনার টিউব"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Linked-type Monocross",
+        "hi": "लिंक्ड टाइप Monocross",
+        "bn": "লিঙ্কড-টাইপ Monocross"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "100/80-17, tubeless",
+        "hi": "100/80-17, ट्यूबलेस",
+        "bn": "100/80-17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "140/70 R17 radial, tubeless",
+        "hi": "140/70 R17 रेडियल, ट्यूबलेस",
+        "bn": "140/70 R17 রেডিয়াল, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Traction control, Track and Street modes, LED lights, digital meter; quickshifter and Y-Connect Bluetooth on select variants",
+        "hi": "ट्रैक्शन कंट्रोल, Track और Street मोड, LED लाइटें, डिजिटल मीटर; कुछ चुनिंदा वेरिएंट में क्विकशिफ़्टर और Y-Connect Bluetooth",
+        "bn": "ট্র্যাকশন কন্ট্রোল, Track ও Street মোড, LED লাইট, ডিজিটাল মিটার; বাছাই করা কিছু ভ্যারিয়েন্টে কুইকশিফটার ও Y-Connect Bluetooth"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Metallic Black",
+      "Matte Pearl White",
+      "Racing Blue",
+      "Intensity White",
+      "Dark Knight",
+      "Monster Energy Yamaha MotoGP Edition"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The R15 V4 is a fully faired 155 cc sports bike with a 6-speed gearbox and a liquid-cooled engine. It is for riders who want sports-bike looks and equipment in a small bike, and who are comfortable with an 815 mm seat.",
+    "hi": "R15 V4 फ़ुल फ़ेयरिंग वाली 155 cc की स्पोर्ट्स बाइक है, जिसमें 6-स्पीड गियरबॉक्स और लिक्विड कूल्ड इंजन है। यह उनके लिए है जिन्हें छोटी बाइक में स्पोर्ट्स बाइक वाला लुक और फ़ीचर चाहिए और जिन्हें 815 mm की सीट से दिक्कत नहीं है।",
+    "bn": "R15 V4 একটা ফুল ফেয়ারিং দেওয়া 155 cc স্পোর্টস বাইক, এতে আছে 6-স্পিড গিয়ারবক্স আর লিকুইড কুলড ইঞ্জিন। যাঁরা ছোট বাইকেই স্পোর্টস বাইকের লুক আর ইকুইপমেন্ট চান, আর 815 mm উঁচু সিটে যাঁদের অসুবিধা নেই, এটা তাঁদের জন্য।"
+  },
+  "suits": {
+    "en": [
+      "Riders moving up to a first faired sports bike",
+      "Solo riders who enjoy winding roads",
+      "Riders who want traction control on a small bike"
+    ],
+    "hi": [
+      "पहली बार फ़ेयरिंग वाली स्पोर्ट्स बाइक लेने वाले राइडर",
+      "अकेले चलाने वाले, जिन्हें घुमावदार सड़कें पसंद हैं",
+      "जिन्हें छोटी बाइक में ट्रैक्शन कंट्रोल चाहिए"
+    ],
+    "bn": [
+      "যাঁরা প্রথমবার ফেয়ারিং দেওয়া স্পোর্টস বাইক নিতে চান",
+      "যাঁরা একা চালান আর আঁকাবাঁকা রাস্তা ভালোবাসেন",
+      "যাঁরা ছোট বাইকে ট্র্যাকশন কন্ট্রোল চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "18.4 PS from a 155 cc engine, in a bike that weighs 141 kg with a full tank",
+      "Dual-channel ABS and traction control",
+      "Upside-down front forks and a 140-section radial rear tyre",
+      "6-speed gearbox with an assist and slipper clutch"
+    ],
+    "hi": [
+      "155 cc इंजन से 18.4 PS की पावर, और फ़ुल टैंक के साथ बाइक का वज़न 141 kg",
+      "डुअल-चैनल ABS और ट्रैक्शन कंट्रोल",
+      "आगे अपसाइड-डाउन फ़ोर्क और पीछे 140 सेक्शन का रेडियल टायर",
+      "असिस्ट और स्लिपर क्लच के साथ 6-स्पीड गियरबॉक्स"
+    ],
+    "bn": [
+      "155 cc ইঞ্জিন থেকে 18.4 PS, আর ফুল ট্যাঙ্ক সহ বাইকের ওজন 141 kg",
+      "ডুয়াল-চ্যানেল ABS আর ট্র্যাকশন কন্ট্রোল",
+      "সামনে আপসাইড-ডাউন ফর্ক আর পিছনে 140-সেকশন রেডিয়াল টায়ার",
+      "6-স্পিড গিয়ারবক্স, সঙ্গে অ্যাসিস্ট ও স্লিপার ক্লাচ"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The 815 mm seat may feel tall for shorter riders",
+      "The quickshifter is not fitted to every variant",
+      "The 11 litre tank is modest for long trips"
+    ],
+    "hi": [
+      "815 mm की सीट कम कद वाले राइडर को ऊँची लग सकती है",
+      "क्विकशिफ़्टर हर वेरिएंट में नहीं मिलता",
+      "लंबे सफ़र के लिए 11 लीटर का टैंक बहुत बड़ा नहीं है"
+    ],
+    "bn": [
+      "815 mm-এর সিট কম উচ্চতার রাইডারদের উঁচু লাগতে পারে",
+      "সব ভ্যারিয়েন্টে কুইকশিফটার নেই",
+      "লম্বা সফরের জন্য 11 লিটারের ট্যাঙ্ক খুব বড় নয়"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Which R15 V4 colours come with a quickshifter?",
+        "hi": "R15 V4 के किन रंगों में क्विकशिफ़्टर मिलता है?",
+        "bn": "R15 V4-এর কোন কোন রঙে কুইকশিফটার পাওয়া যায়?"
+      },
+      "a": {
+        "en": "Racing Blue, Intensity White and Matte Pearl White can be bought with or without it. Yamaha offers it as an accessory for Dark Knight. It works for upshifts only.",
+        "hi": "Racing Blue, Intensity White और Matte Pearl White क्विकशिफ़्टर के साथ या उसके बिना, दोनों तरह से मिलते हैं। Dark Knight के लिए Yamaha इसे एक्सेसरी के तौर पर देती है। यह सिर्फ़ गियर बढ़ाते समय काम करता है।",
+        "bn": "Racing Blue, Intensity White আর Matte Pearl White কুইকশিফটার সহ বা ছাড়া, দুভাবেই কেনা যায়। Dark Knight-এর জন্য Yamaha এটা অ্যাকসেসরি হিসেবে দেয়। এটা শুধু গিয়ার বাড়ানোর সময় কাজ করে।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the difference between the R15 V4 and the MT-15?",
+        "hi": "R15 V4 और MT-15 में क्या फ़र्क है?",
+        "bn": "R15 V4 আর MT-15-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Both use a 155 cc engine with 18.4 PS and a 6-speed gearbox. The R15 V4 has a full fairing, an 815 mm seat and an 11 litre tank. The MT-15 is a naked bike with an upright riding position, an 810 mm seat and a 10 litre tank.",
+        "hi": "दोनों में 18.4 PS वाला 155 cc का इंजन और 6-स्पीड गियरबॉक्स है। R15 V4 में फ़ुल फ़ेयरिंग, 815 mm की सीट और 11 लीटर का टैंक है। MT-15 नेकेड बाइक है, जिसमें सीधे बैठकर चलाते हैं। इसकी सीट 810 mm की और टैंक 10 लीटर का है।",
+        "bn": "দুটোতেই 18.4 PS-এর 155 cc ইঞ্জিন আর 6-স্পিড গিয়ারবক্স। R15 V4-এ আছে ফুল ফেয়ারিং, 815 mm উঁচু সিট আর 11 লিটারের ট্যাঙ্ক। MT-15 নেকেড বাইক, সোজা হয়ে বসে চালানো যায়, সিট 810 mm উঁচু আর ট্যাঙ্ক 10 লিটারের।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the R15 V4 have dual-channel ABS?",
+        "hi": "क्या R15 V4 में डुअल-चैनल ABS है?",
+        "bn": "R15 V4-এ কি ডুয়াল-চ্যানেল ABS আছে?"
+      },
+      "a": {
+        "en": "Yes. It has dual-channel ABS with a 282 mm front disc and a 220 mm rear disc.",
+        "hi": "हाँ। इसमें डुअल-चैनल ABS है, साथ में आगे 282 mm और पीछे 220 mm की डिस्क है।",
+        "bn": "হ্যাঁ। এতে ডুয়াল-চ্যানেল ABS আছে, সঙ্গে সামনে 282 mm আর পিছনে 220 mm ডিস্ক।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can it run on E20 petrol?",
+        "hi": "क्या यह E20 पेट्रोल पर चल सकती है?",
+        "bn": "এটা কি E20 পেট্রোলে চলে?"
+      },
+      "a": {
+        "en": "Yes. Yamaha lists the R15 V4 as E20 compatible.",
+        "hi": "हाँ। Yamaha के मुताबिक R15 V4 E20 पेट्रोल पर चल सकती है।",
+        "bn": "হ্যাঁ। Yamaha-র তালিকা অনুযায়ী R15 V4 E20 পেট্রোলে চলার উপযোগী।"
+      }
+    }
+  ],
+  "rivals": [
+    "yamaha-mt-15",
+    "suzuki-gixxer-sf-150",
+    "ktm-duke-200"
+  ],
+  "owner_note": "Rebuilt from Yamaha's live page. Removed MT-15 text, the wrong product name in the schema, the V3 image reference, a 13 litre tank, 155 mm clearance and other conflicting figures. Price now comes from the state price box (Delhi). The same Yamaha page still has older prices in its hidden description text; those were ignored."
+}

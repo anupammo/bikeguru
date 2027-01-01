@@ -1,0 +1,68 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": null,
+  "installCommand": null,
+  "outputDirectory": "public",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/ather-450x-colors",
+      "destination": "/ather-450x#colours",
+      "permanent": true
+    },
+    {
+      "source": "/ola-s1-pro-colors",
+      "destination": "/ola-s1-pro#colours",
+      "permanent": true
+    },
+    {
+      "source": "/raider-125-mileage-per-liter",
+      "destination": "/tvs-raider-125#mileage",
+      "permanent": true
+    },
+    {
+      "source": "/suzuki-gixxer-sf-150-price",
+      "destination": "/suzuki-gixxer-sf-150#price",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/serviceWorker.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    }
+  ]
+}

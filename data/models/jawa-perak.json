@@ -1,0 +1,361 @@
+{
+  "slug": "jawa-perak",
+  "brand": "jawa-bikes",
+  "name": "Jawa Perak",
+  "short": "Perak",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "cruiser",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Autocar India: Jawa Perak price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/jawa/perak/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Autocar India: Jawa Perak",
+      "url": "https://www.autocarindia.com/bikes/jawa/perak",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: Jawa Perak",
+      "url": "https://www.zigwheels.com/jawa-bikes/jawa-perak/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Perak",
+      "price": 219950,
+      "source": "s1",
+      "note": {
+        "en": "One variant, in Stealth Matte Black and Matte Grey",
+        "hi": "एक ही वेरिएंट, Stealth Matte Black and Matte Grey रंग में",
+        "bn": "একটাই ভ্যারিয়েন্ট, Stealth Matte Black and Matte Grey রঙে"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Jawa's own site could not be opened, so this price comes from the trade press. Autocar India updated it on 3 December 2026 and ZigWheels shows the same figure for January 2027. Confirm with a Jawa dealer.",
+    "hi": "Jawa की अपनी वेबसाइट नहीं खुल पाई, इसलिए यह कीमत ऑटो मीडिया से ली गई है। Autocar India ने इसे 3 दिसंबर 2026 को अपडेट किया था और ZigWheels जनवरी 2027 के लिए यही कीमत दिखाती है। Jawa डीलर से पक्का कर लें।",
+    "bn": "Jawa-র নিজের সাইট খোলা যায়নি, তাই এই দাম অটো মিডিয়া থেকে নেওয়া। Autocar India এটা 3 ডিসেম্বর 2026-এ আপডেট করেছে, আর ZigWheels জানুয়ারি 2027-এর জন্য একই দাম দেখাচ্ছে। Jawa ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 334,
+    "power_ps": 29.9,
+    "torque_nm": 30.01,
+    "kerb_kg": 187,
+    "seat_mm": 750,
+    "tank_l": 13.2,
+    "mileage_kmpl": 34.05,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s3",
+  "mileage": {
+    "text": {
+      "en": "34.05 km/l, ARAI figure as listed by ZigWheels",
+      "hi": "34.05 km/l, ZigWheels पर दिया गया ARAI का आंकड़ा",
+      "bn": "34.05 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ"
+    },
+    "kind": "claimed",
+    "source": "s3"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4-stroke, DOHC, fuel injection",
+        "hi": "सिंगल सिलेंडर, 4-स्ट्रोक, DOHC, फ़्यूल इंजेक्शन",
+        "bn": "সিঙ্গল সিলিন্ডার, 4-স্ট্রোক, DOHC, ফুয়েল ইনজেকশন"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "334 cc",
+        "hi": "334 cc",
+        "bn": "334 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "29.9 PS at 7,500 rpm",
+        "hi": "29.9 PS, 7,500 rpm पर",
+        "bn": "7,500 rpm-এ 29.9 PS"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "30.01 Nm at 5,500 rpm",
+        "hi": "30.01 Nm, 5,500 rpm पर",
+        "bn": "5,500 rpm-এ 30.01 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed",
+        "hi": "6-स्पीड",
+        "bn": "6-স্পিড"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Liquid cooled",
+        "hi": "लिक्विड कूल्ड",
+        "bn": "লিকুইড কুলড"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "13.2 litres, including 2.8 litres reserve",
+        "hi": "13.2 लीटर, जिसमें 2.8 लीटर रिज़र्व शामिल है",
+        "bn": "13.2 লিটার, এর মধ্যে 2.8 লিটার রিজার্ভ"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "187 kg",
+        "hi": "187 kg",
+        "bn": "187 kg"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "750 mm",
+        "hi": "750 mm",
+        "bn": "750 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "145 mm",
+        "hi": "145 mm",
+        "bn": "145 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,485 mm",
+        "hi": "1,485 mm",
+        "bn": "1,485 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "280 mm disc, twin-piston caliper",
+        "hi": "280 mm डिस्क, ट्विन-पिस्टन कैलिपर",
+        "bn": "280 mm ডিস্ক, টুইন-পিস্টন ক্যালিপার"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "240 mm disc, single-piston caliper",
+        "hi": "240 mm डिस्क, सिंगल-पिस्टन कैलिपर",
+        "bn": "240 mm ডিস্ক, সিঙ্গল-পিস্টন ক্যালিপার"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel",
+        "hi": "डुअल-चैनल",
+        "bn": "ডুয়াল-চ্যানেল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "35 mm telescopic forks",
+        "hi": "35 mm टेलिस्कोपिक फ़ोर्क",
+        "bn": "35 mm টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Gas-filled monoshock, 7-step preload",
+        "hi": "गैस-फ़िल्ड मोनोशॉक, 7-स्टेप प्रीलोड",
+        "bn": "গ্যাস-ভরা মনোশক, 7-স্টেপ প্রিলোড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "100/90-18, tube type",
+        "hi": "100/90-18, ट्यूब वाला",
+        "bn": "100/90-18, টিউব টায়ার"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "140/70-17, tube type",
+        "hi": "140/70-17, ट्यूब वाला",
+        "bn": "140/70-17, টিউব টায়ার"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Halogen headlamp, LED tail lamp, analogue speedometer with a small digital display",
+        "hi": "हैलोजन हेडलैंप, LED टेल लैंप, छोटे डिजिटल डिस्प्ले के साथ एनालॉग स्पीडोमीटर",
+        "bn": "হ্যালোজেন হেডল্যাম্প, LED টেল ল্যাম্প, ছোট ডিজিটাল ডিসপ্লে সহ অ্যানালগ স্পিডোমিটার"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "4 years or 50,000 km",
+        "hi": "4 साल या 50,000 km",
+        "bn": "4 বছর বা 50,000 km"
+      },
+      "source": "s3"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Stealth Matte Black and Matte Grey"
+    ],
+    "source": "s2"
+  },
+  "summary": {
+    "en": "The Perak is a factory-built bobber with a single floating seat, a long wheelbase and a dark finish. It has a 334 cc liquid-cooled engine and a 6-speed gearbox. It is meant for people who ride alone and care about style.",
+    "hi": "Perak कंपनी से ही बनकर आने वाली बॉबर है, जिसमें एक फ़्लोटिंग सीट, लंबा व्हीलबेस और डार्क फ़िनिश है। इसमें 334 cc का लिक्विड कूल्ड इंजन और 6-स्पीड गियरबॉक्स है। यह उन लोगों के लिए है जो अकेले चलाते हैं और जिनके लिए स्टाइल मायने रखता है।",
+    "bn": "Perak কারখানা থেকেই ববার হিসেবে তৈরি বাইক, এতে আছে একটাই ফ্লোটিং সিট, লম্বা হুইলবেস আর গাঢ় রঙের ফিনিশ। ইঞ্জিন 334 cc লিকুইড কুলড, সঙ্গে 6-স্পিড গিয়ারবক্স। যাঁরা একা চালান আর স্টাইলকে গুরুত্ব দেন, এটা তাঁদের জন্য।"
+  },
+  "suits": {
+    "en": [
+      "Solo riders who like the bobber look",
+      "Shorter riders, as the seat is 750 mm high"
+    ],
+    "hi": [
+      "अकेले चलाने वाले, जिन्हें बॉबर लुक पसंद है",
+      "कम कद वाले राइडर, क्योंकि सीट 750 mm ऊँची है"
+    ],
+    "bn": [
+      "যাঁরা একা চালান আর ববার লুক পছন্দ করেন",
+      "কম উচ্চতার রাইডার, কারণ সিটের উচ্চতা 750 mm"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Low 750 mm seat height",
+      "Liquid-cooled engine with 29.9 PS and a 6-speed gearbox",
+      "Disc brakes at both ends with dual-channel ABS",
+      "Warranty listed as 4 years or 50,000 km"
+    ],
+    "hi": [
+      "750 mm की कम सीट की ऊँचाई",
+      "29.9 PS वाला लिक्विड कूल्ड इंजन और 6-स्पीड गियरबॉक्स",
+      "आगे और पीछे दोनों तरफ़ डिस्क ब्रेक, साथ में डुअल-चैनल ABS",
+      "वारंटी 4 साल या 50,000 km बताई गई है"
+    ],
+    "bn": [
+      "সিট নিচু, উচ্চতা 750 mm",
+      "29.9 PS-এর লিকুইড কুলড ইঞ্জিন আর 6-স্পিড গিয়ারবক্স",
+      "সামনে-পিছনে দুদিকেই ডিস্ক ব্রেক, সঙ্গে ডুয়াল-চ্যানেল ABS",
+      "ওয়ারেন্টি 4 বছর বা 50,000 km বলে উল্লেখ আছে"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Single seat, so no pillion",
+      "Ground clearance is only 145 mm, so take care on tall speed breakers",
+      "Spoke wheels with tube-type tyres"
+    ],
+    "hi": [
+      "एक ही सीट है, इसलिए पीछे कोई नहीं बैठ सकता",
+      "ग्राउंड क्लीयरेंस सिर्फ़ 145 mm है, इसलिए ऊँचे स्पीड ब्रेकर पर ध्यान रखें",
+      "स्पोक व्हील के साथ ट्यूब वाले टायर"
+    ],
+    "bn": [
+      "একটাই সিট, তাই পিছনে কাউকে বসানো যায় না",
+      "গ্রাউন্ড ক্লিয়ারেন্স মাত্র 145 mm, তাই উঁচু স্পিড ব্রেকারে সাবধানে চালান",
+      "স্পোক হুইলে টিউব টায়ার"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Can I carry a pillion on the Jawa Perak?",
+        "hi": "क्या Jawa Perak पर पीछे किसी को बैठा सकते हैं?",
+        "bn": "Jawa Perak-এ কি পিছনে কাউকে বসানো যায়?"
+      },
+      "a": {
+        "en": "No. The Perak is a single-seat bike. If you need a rear seat, look at the Jawa 350 or Jawa 42.",
+        "hi": "नहीं। Perak सिंगल-सीट बाइक है। अगर आपको पीछे की सीट चाहिए, तो Jawa 350 या Jawa 42 देखें।",
+        "bn": "না। Perak এক সিটের বাইক। পিছনের সিট দরকার হলে Jawa 350 বা Jawa 42 দেখুন।"
+      }
+    },
+    {
+      "q": {
+        "en": "What engine does the Jawa Perak use?",
+        "hi": "Jawa Perak में कौन सा इंजन है?",
+        "bn": "Jawa Perak-এ কোন ইঞ্জিন আছে?"
+      },
+      "a": {
+        "en": "A 334 cc liquid-cooled single. It is listed at 29.9 PS and 30.01 Nm, with a 6-speed gearbox.",
+        "hi": "334 cc का लिक्विड कूल्ड सिंगल सिलेंडर इंजन। इसकी पावर 29.9 PS और टॉर्क 30.01 Nm बताया गया है, और साथ में 6-स्पीड गियरबॉक्स है।",
+        "bn": "334 cc লিকুইড কুলড সিঙ্গল সিলিন্ডার ইঞ্জিন। এর পাওয়ার 29.9 PS আর টর্ক 30.01 Nm বলে উল্লেখ আছে, সঙ্গে 6-স্পিড গিয়ারবক্স।"
+      }
+    },
+    {
+      "q": {
+        "en": "How many colours does the Perak come in?",
+        "hi": "Perak कितने रंगों में आती है?",
+        "bn": "Perak কটা রঙে পাওয়া যায়?"
+      },
+      "a": {
+        "en": "One: Stealth Matte Black and Matte Grey.",
+        "hi": "एक: Stealth Matte Black and Matte Grey।",
+        "bn": "একটাই: Stealth Matte Black and Matte Grey।"
+      }
+    }
+  ],
+  "rivals": [
+    "royal-enfield-classic-350",
+    "royal-enfield-hunter-350",
+    "harley-davidson-x440",
+    "hero-mevaric-440"
+  ],
+  "owner_note": "Removed Yamaha R15, MT-15 and TVS oil text. All facts are from Autocar India and ZigWheels because jawayezdimotorcycles.com refuses automated visits; every source is marked not official. The two agree on price, torque, weight, seat, wheelbase and tank. Top speed is left out because they differ (130 and 140 km/h). Earlier search results suggested Jawa's own page shows two power figures; ask Jawa to confirm 29.9 PS."
+}

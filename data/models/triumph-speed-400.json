@@ -1,0 +1,370 @@
+{
+  "slug": "triumph-speed-400",
+  "brand": "bajaj-auto",
+  "name": "Triumph Speed 400",
+  "short": "Speed 400",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "roadster",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Triumph Motorcycles India: price page",
+      "url": "https://www.triumphmotorcyclesindia.com/on-road-price",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Triumph India: Speed 400 specification",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/classic/speed-400/specification",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Triumph India: Speed 400",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/classic/speed-400",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Bajaj Auto press release, 1 July 2024: Triumph 400cc motorcycles",
+      "url": "https://www.bajajauto.com/news-media/press-releases/50000-triumph-400cc-motorcycles-sold-across-50-countries-within-one-year-of-launch",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "ZigWheels: Triumph Speed 400",
+      "url": "https://www.zigwheels.com/triumph-bikes/speed-400/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "Autocar India: Triumph Speed 400 (349 cc and earlier 398 cc versions)",
+      "url": "https://www.autocarindia.com/bikes/triumph/speed-400",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Speed 400",
+      "price": 235327,
+      "source": "s1"
+    }
+  ],
+  "price_note": {
+    "en": "Triumph's Delhi price list and its Speed 400 page show the same figure, and ZigWheels matches it. The pages do not say when the price took effect.",
+    "hi": "Triumph की दिल्ली वाली प्राइस लिस्ट और उसके Speed 400 पेज पर एक ही कीमत है, और ZigWheels पर भी यही है। इन पेजों पर यह नहीं लिखा कि यह कीमत कब से लागू हुई।",
+    "bn": "Triumph-এর দিল্লির দামের তালিকা আর Speed 400-এর পেজে একই দাম আছে, ZigWheels-এর দামও তার সঙ্গে মেলে। দামটা কবে থেকে চালু হয়েছে, তা পেজগুলোতে লেখা নেই।"
+  },
+  "headline": {
+    "cc": 349,
+    "power_ps": 37,
+    "torque_nm": 32,
+    "kerb_kg": 179,
+    "seat_mm": 803,
+    "tank_l": 13,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s2",
+  "mileage": null,
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4 valves, DOHC, fuel injection",
+        "hi": "सिंगल सिलेंडर, 4 वाल्व, DOHC, फ़्यूल इंजेक्शन",
+        "bn": "সিঙ্গল সিলিন্ডার, 4 ভালভ, DOHC, ফুয়েল ইনজেকশন"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "349.0 cc",
+        "hi": "349.0 cc",
+        "bn": "349.0 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "37 PS (27.21 kW) at 8,500 rpm",
+        "hi": "37 PS (27.21 kW), 8,500 rpm पर",
+        "bn": "8,500 rpm-এ 37 PS (27.21 kW)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "32 Nm at 7,000 rpm",
+        "hi": "32 Nm, 7,000 rpm पर",
+        "bn": "7,000 rpm-এ 32 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed, assist and slipper clutch",
+        "hi": "6-स्पीड, असिस्ट और स्लिपर क्लच",
+        "bn": "6-স্পিড, অ্যাসিস্ট ও স্লিপার ক্লাচ"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Liquid cooled",
+        "hi": "लिक्विड कूल्ड",
+        "bn": "লিকুইড কুলড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "13 litres",
+        "hi": "13 लीटर",
+        "bn": "13 লিটার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "179 kg (wet)",
+        "hi": "179 kg (फ़्यूल और ऑयल के साथ)",
+        "bn": "179 kg (তেল ভরা অবস্থায়)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "803 mm",
+        "hi": "803 mm",
+        "bn": "803 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,386 mm",
+        "hi": "1,386 mm",
+        "bn": "1,386 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "829 mm wide at the handlebar, 1,096 mm high without mirrors",
+        "hi": "हैंडलबार पर 829 mm चौड़ाई, मिरर के बिना 1,096 mm ऊँचाई",
+        "bn": "হ্যান্ডেলবারে 829 mm চওড়া, মিরর ছাড়া 1,096 mm উঁচু"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "300 mm disc, four-piston radial caliper",
+        "hi": "300 mm डिस्क, फ़ोर-पिस्टन रेडियल कैलिपर",
+        "bn": "300 mm ডিস্ক, ফোর-পিস্টন রেডিয়াল ক্যালিপার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "230 mm disc, single-piston caliper",
+        "hi": "230 mm डिस्क, सिंगल-पिस्टन कैलिपर",
+        "bn": "230 mm ডিস্ক, সিঙ্গল-পিস্টন ক্যালিপার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "ABS on both front and rear brakes",
+        "hi": "आगे और पीछे दोनों ब्रेक पर ABS",
+        "bn": "সামনে-পিছনে দুটো ব্রেকেই ABS"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "43 mm upside-down fork, 130 mm travel",
+        "hi": "43 mm अपसाइड-डाउन फ़ोर्क, 130 mm ट्रैवल",
+        "bn": "43 mm আপসাইড-ডাউন ফর্ক, 130 mm ট্র্যাভেল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Gas monoshock with pre-load adjustment, 120 mm travel",
+        "hi": "गैस मोनोशॉक, प्रीलोड एडजस्टमेंट के साथ, 120 mm ट्रैवल",
+        "bn": "প্রিলোড অ্যাডজাস্টমেন্ট সহ গ্যাস মনোশক, 120 mm ট্র্যাভেল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "110/80 R17",
+        "hi": "110/80 R17",
+        "bn": "110/80 R17"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "150/70 R17",
+        "hi": "150/70 R17",
+        "bn": "150/70 R17"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Electronic throttle, cast alloy wheels, part-analogue and part-digital display",
+        "hi": "इलेक्ट्रॉनिक थ्रॉटल, कास्ट अलॉय व्हील, एनालॉग और डिजिटल का मिला-जुला डिस्प्ले",
+        "bn": "ইলেকট্রনিক থ্রটল, কাস্ট অ্যালয় হুইল, কিছুটা অ্যানালগ আর কিছুটা ডিজিটাল ডিসপ্লে"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": null,
+  "summary": {
+    "en": "The Triumph Speed 400 is a modern-classic roadster built in India by Bajaj Auto for Triumph. The current bike has a 349 cc liquid-cooled engine, which replaced the earlier 398 cc one. It is for riders who want classic looks with modern parts for city and highway use.",
+    "hi": "Triumph Speed 400 एक मॉडर्न-क्लासिक रोडस्टर है, जिसे Bajaj Auto भारत में Triumph के लिए बनाती है। मौजूदा बाइक में 349 cc का लिक्विड कूल्ड इंजन है, जो पहले वाले 398 cc इंजन की जगह आया है। यह उनके लिए है जिन्हें शहर और हाईवे पर चलाने के लिए क्लासिक लुक के साथ मॉडर्न पार्ट्स चाहिए।",
+    "bn": "Triumph Speed 400 একটা মডার্ন-ক্লাসিক রোডস্টার, Triumph-এর জন্য ভারতে এটা তৈরি করে Bajaj Auto। এখনকার বাইকে আছে 349 cc লিকুইড কুলড ইঞ্জিন, যা আগের 398 cc ইঞ্জিনের জায়গায় এসেছে। যাঁরা শহরে আর হাইওয়েতে চালানোর জন্য ক্লাসিক লুকের সঙ্গে আধুনিক পার্টস চান, এটা তাঁদের জন্য।"
+  },
+  "suits": {
+    "en": [
+      "Riders who like classic styling with modern parts",
+      "City rides and weekend highway trips",
+      "Riders moving up from a smaller bike"
+    ],
+    "hi": [
+      "जिन्हें मॉडर्न पार्ट्स के साथ क्लासिक स्टाइल पसंद है",
+      "शहर में चलाना और वीकेंड पर हाईवे ट्रिप",
+      "छोटी बाइक से बड़ी बाइक पर आने वाले"
+    ],
+    "bn": [
+      "যাঁরা ক্লাসিক স্টাইলের সঙ্গে আধুনিক পার্টস পছন্দ করেন",
+      "শহরে চালানো আর উইকএন্ডে হাইওয়ে ট্রিপ",
+      "যাঁরা ছোট বাইক ছেড়ে বড় বাইকে যেতে চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "37 PS and 32 Nm from a liquid-cooled 349 cc engine",
+      "6-speed gearbox with an assist and slipper clutch",
+      "Service interval is listed as 16,000 km or 12 months",
+      "ABS on both wheels, with a four-piston front caliper"
+    ],
+    "hi": [
+      "349 cc के लिक्विड कूल्ड इंजन से 37 PS और 32 Nm",
+      "6-स्पीड गियरबॉक्स, असिस्ट और स्लिपर क्लच के साथ",
+      "सर्विस इंटरवल 16,000 km या 12 महीने बताया गया है",
+      "दोनों व्हील पर ABS, और आगे फ़ोर-पिस्टन कैलिपर"
+    ],
+    "bn": [
+      "349 cc লিকুইড কুলড ইঞ্জিন থেকে 37 PS আর 32 Nm",
+      "6-স্পিড গিয়ারবক্স, সঙ্গে অ্যাসিস্ট ও স্লিপার ক্লাচ",
+      "সার্ভিসের ব্যবধান 16,000 km বা 12 মাস বলে উল্লেখ আছে",
+      "দুই চাকাতেই ABS, সামনে ফোর-পিস্টন ক্যালিপার"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Weighs 179 kg when wet",
+      "The 803 mm seat may feel tall for shorter riders",
+      "The display is part analogue, not a full colour screen"
+    ],
+    "hi": [
+      "फ़्यूल और ऑयल के साथ वज़न 179 kg है",
+      "803 mm की सीट कम कद वाले राइडर को ऊँची लग सकती है",
+      "डिस्प्ले का एक हिस्सा एनालॉग है, यह पूरी कलर स्क्रीन नहीं है"
+    ],
+    "bn": [
+      "তেল ভরা অবস্থায় ওজন 179 kg",
+      "803 mm উঁচু সিট কম উচ্চতার রাইডারদের উঁচু লাগতে পারে",
+      "ডিসপ্লের কিছুটা অ্যানালগ, পুরোটা রঙিন স্ক্রিন নয়"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Who makes the Triumph Speed 400?",
+        "hi": "Triumph Speed 400 कौन बनाता है?",
+        "bn": "Triumph Speed 400 কে তৈরি করে?"
+      },
+      "a": {
+        "en": "Bajaj Auto builds it at its Chakan plant in Pune for Triumph. It is sold through Triumph showrooms, a network that Bajaj Auto expanded.",
+        "hi": "Bajaj Auto इसे पुणे के अपने चाकन प्लांट में Triumph के लिए बनाती है। यह Triumph के शोरूम से बिकती है, और इस नेटवर्क को Bajaj Auto ने बढ़ाया है।",
+        "bn": "Triumph-এর জন্য এটা তৈরি করে Bajaj Auto, পুনের চাকান কারখানায়। বিক্রি হয় Triumph শোরুমে, আর এই শোরুমের নেটওয়ার্ক বাড়িয়েছে Bajaj Auto।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Speed 400 still a 398 cc bike?",
+        "hi": "क्या Speed 400 अब भी 398 cc की बाइक है?",
+        "bn": "Speed 400 কি এখনও 398 cc বাইক?"
+      },
+      "a": {
+        "en": "No. Triumph India's specification page lists a 349.0 cc engine, with 37 PS at 8,500 rpm and 32 Nm at 7,000 rpm.",
+        "hi": "नहीं। Triumph India के स्पेसिफ़िकेशन पेज पर 349.0 cc का इंजन दिया गया है, जो 8,500 rpm पर 37 PS और 7,000 rpm पर 32 Nm देता है।",
+        "bn": "না। Triumph India-র স্পেসিফিকেশন পেজে 349.0 cc ইঞ্জিনের উল্লেখ আছে, 8,500 rpm-এ 37 PS আর 7,000 rpm-এ 32 Nm।"
+      }
+    },
+    {
+      "q": {
+        "en": "How often does the Speed 400 need a service?",
+        "hi": "Speed 400 की सर्विस कितने समय में करानी होती है?",
+        "bn": "Speed 400-এর সার্ভিস কত দিন পরপর করাতে হয়?"
+      },
+      "a": {
+        "en": "Triumph lists an interval of 16,000 km or 12 months, whichever comes first.",
+        "hi": "Triumph के मुताबिक हर 16,000 km या 12 महीने पर, जो भी पहले हो।",
+        "bn": "Triumph-এর হিসেবে 16,000 km বা 12 মাস পরপর, যেটা আগে হয়।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the seat height of the Speed 400?",
+        "hi": "Speed 400 की सीट की ऊँचाई कितनी है?",
+        "bn": "Speed 400-এর সিটের উচ্চতা কত?"
+      },
+      "a": {
+        "en": "803 mm.",
+        "hi": "803 mm।",
+        "bn": "803 mm।"
+      }
+    }
+  ],
+  "rivals": [
+    "royal-enfield-hunter-350",
+    "royal-enfield-classic-350",
+    "bajaj-ns-400z",
+    "harley-davidson-x440"
+  ],
+  "owner_note": "Old page claimed 45 hp, listed Hunter 350 accessories, twin rear shocks and the 398 cc engine, plus an unsourced named review. All replaced. Checked that Bajaj manufactures the bike and runs the Triumph dealer expansion (Bajaj press release, July 2024). Colours left out: Triumph's page does not list them in readable text. Mileage left empty: Triumph gives only a CO2 figure (79.8 g/km). Checker: the earlier 398 cc engine is confirmed by Autocar India (s6)."
+}

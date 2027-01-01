@@ -1,0 +1,447 @@
+{
+  "slug": "tvs-raider-125",
+  "brand": "tvs-bikes",
+  "name": "TVS Raider 125",
+  "short": "Raider 125",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "commuter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "TVS: Raider price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-raider/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "TVS: Raider specifications",
+      "url": "https://www.tvsmotor.com/tvs-raider/specifications",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "TVS: Raider 125",
+      "url": "https://www.tvsmotor.com/tvs-raider",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "ZigWheels: TVS Raider",
+      "url": "https://www.zigwheels.com/tvs-bikes/raider/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Drum",
+      "price": 84990,
+      "source": "s1",
+      "note": {
+        "en": "Drum brakes front and rear, single seat",
+        "hi": "आगे और पीछे ड्रम ब्रेक, सिंगल सीट",
+        "bn": "সামনে-পিছনে ড্রাম ব্রেক, সিঙ্গল সিট"
+      }
+    },
+    {
+      "name": "Single Seat",
+      "price": 90800,
+      "source": "s1",
+      "note": {
+        "en": "Front disc",
+        "hi": "आगे डिस्क",
+        "bn": "সামনে ডিস্ক"
+      }
+    },
+    {
+      "name": "iGO",
+      "price": 95350,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, split seat",
+        "hi": "आगे डिस्क, स्प्लिट सीट",
+        "bn": "সামনে ডিস্ক, স্প্লিট সিট"
+      }
+    },
+    {
+      "name": "Split Seat",
+      "price": 95350,
+      "source": "s1",
+      "note": {
+        "en": "Front disc",
+        "hi": "आगे डिस्क",
+        "bn": "সামনে ডিস্ক"
+      }
+    },
+    {
+      "name": "SSE (Super Squad Edition)",
+      "price": 97250,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, character-themed graphics",
+        "hi": "आगे डिस्क, कैरेक्टर थीम वाले ग्राफ़िक्स",
+        "bn": "সামনে ডিস্ক, ক্যারেক্টার থিমের গ্রাফিক্স"
+      }
+    },
+    {
+      "name": "SXC DD",
+      "price": 101050,
+      "source": "s1",
+      "note": {
+        "en": "Two discs with ABS, LCD display",
+        "hi": "दो डिस्क और ABS, LCD डिस्प्ले",
+        "bn": "ABS সহ দুটো ডিস্ক, LCD ডিসপ্লে"
+      }
+    },
+    {
+      "name": "TFT DD",
+      "price": 103900,
+      "source": "s1",
+      "note": {
+        "en": "Two discs with ABS, TFT display",
+        "hi": "दो डिस्क और ABS, TFT डिस्प्ले",
+        "bn": "ABS সহ দুটো ডিস্ক, TFT ডিসপ্লে"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Variant prices are the Delhi ex-showroom figures that TVS's website loads for the Raider. The search description of the TVS Delhi page still carries an older starting price of ₹96,955.",
+    "hi": "वेरिएंट की कीमतें दिल्ली की एक्स-शोरूम कीमतें हैं, जो TVS की वेबसाइट Raider के लिए दिखाती है। TVS के दिल्ली वाले पेज के सर्च डिस्क्रिप्शन में अब भी ₹96,955 की पुरानी शुरुआती कीमत लिखी है।",
+    "bn": "ভ্যারিয়েন্টের দামগুলো দিল্লির এক্স-শোরুম দাম, যা TVS-এর ওয়েবসাইট Raider-এর জন্য দেখায়। TVS-এর দিল্লি পেজের সার্চ ডেসক্রিপশনে এখনও পুরনো শুরুর দাম ₹96,955 লেখা আছে।"
+  },
+  "headline": {
+    "cc": 124.8,
+    "power_ps": 11.4,
+    "torque_nm": 11.2,
+    "kerb_kg": 123,
+    "seat_mm": 780,
+    "tank_l": 10,
+    "mileage_kmpl": 67,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s2",
+  "mileage": {
+    "text": {
+      "en": "67 km/l",
+      "hi": "67 km/l",
+      "bn": "67 km/l"
+    },
+    "kind": "claimed",
+    "source": "s2"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 3 valves",
+        "hi": "सिंगल सिलेंडर, 3 वाल्व",
+        "bn": "সিঙ্গল সিলিন্ডার, 3 ভালভ"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "124.8 cc",
+        "hi": "124.8 cc",
+        "bn": "124.8 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "8.37 kW (about 11.4 PS) at 7,500 rpm",
+        "hi": "8.37 kW (करीब 11.4 PS), 7,500 rpm पर",
+        "bn": "7,500 rpm-এ 8.37 kW (প্রায় 11.4 PS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "11.2 Nm at 6,000 rpm; 11.75 Nm with iGO Assist (not on Drum and Single Seat)",
+        "hi": "11.2 Nm, 6,000 rpm पर; iGO Assist के साथ 11.75 Nm (Drum और Single Seat में नहीं)",
+        "bn": "6,000 rpm-এ 11.2 Nm; iGO Assist সহ 11.75 Nm (Drum ও Single Seat-এ নেই)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed",
+        "hi": "5-स्पीड",
+        "bn": "5-স্পিড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air and oil cooled",
+        "hi": "एयर और ऑयल कूल्ड",
+        "bn": "এয়ার ও অয়েল কুলড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "10 litres",
+        "hi": "10 लीटर",
+        "bn": "10 লিটার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "123 kg (SSE, iGO, Split Seat); 124 kg (Single Seat, Drum); 127 kg (TFT DD, SXC DD)",
+        "hi": "123 kg (SSE, iGO, Split Seat); 124 kg (Single Seat, Drum); 127 kg (TFT DD, SXC DD)",
+        "bn": "123 kg (SSE, iGO, Split Seat); 124 kg (Single Seat, Drum); 127 kg (TFT DD, SXC DD)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "780 mm",
+        "hi": "780 mm",
+        "bn": "780 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "180 mm (unladen)",
+        "hi": "180 mm (बिना लोड के)",
+        "bn": "180 mm (খালি অবস্থায়)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,326 mm",
+        "hi": "1,326 mm",
+        "bn": "1,326 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,070 mm long, 785 mm wide, 1,028 mm high",
+        "hi": "2,070 mm लंबाई, 785 mm चौड़ाई, 1,028 mm ऊँचाई",
+        "bn": "লম্বা 2,070 mm, চওড়া 785 mm, উঁচু 1,028 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "240 mm disc; 130 mm drum on the Drum variant",
+        "hi": "240 mm डिस्क; Drum वेरिएंट में 130 mm ड्रम",
+        "bn": "240 mm ডিস্ক; Drum ভ্যারিয়েন্টে 130 mm ড্রাম"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum; 240 mm disc on TFT DD and SXC DD",
+        "hi": "130 mm ड्रम; TFT DD और SXC DD में 240 mm डिस्क",
+        "bn": "130 mm ড্রাম; TFT DD ও SXC DD-তে 240 mm ডিস্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "On TFT DD and SXC DD only; the others use synchronised braking (SBT)",
+        "hi": "सिर्फ़ TFT DD और SXC DD में; बाकी में सिंक्रोनाइज़्ड ब्रेकिंग (SBT)",
+        "bn": "শুধু TFT DD ও SXC DD-তে; বাকিগুলোতে সিঙ্ক্রোনাইজড ব্রেকিং (SBT)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Gas-charged monoshock, 5-step adjustable",
+        "hi": "गैस-चार्ज्ड मोनोशॉक, 5-स्टेप एडजस्टेबल",
+        "bn": "গ্যাস-চার্জড মনোশক, 5-স্টেপ অ্যাডজাস্টেবল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "80/100-17 tubeless; 90/90-17 on TFT DD and SXC DD",
+        "hi": "80/100-17 ट्यूबलेस; TFT DD और SXC DD में 90/90-17",
+        "bn": "80/100-17 টিউবলেস; TFT DD ও SXC DD-তে 90/90-17"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "100/90-17 tubeless; 120/70-17 on TFT DD and SXC DD",
+        "hi": "100/90-17 ट्यूबलेस; TFT DD और SXC DD में 120/70-17",
+        "bn": "100/90-17 টিউবলেস; TFT DD ও SXC DD-তে 120/70-17"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "LED headlamp, riding modes, silent start, side-stand engine cut-off; traction control on TFT DD and SXC DD",
+        "hi": "LED हेडलैंप, राइडिंग मोड, साइलेंट स्टार्ट, साइड-स्टैंड इंजन कट-ऑफ़; TFT DD और SXC DD में ट्रैक्शन कंट्रोल",
+        "bn": "LED হেডল্যাম্প, রাইডিং মোড, সাইলেন্ট স্টার্ট, সাইড স্ট্যান্ড নামানো থাকলে ইঞ্জিন বন্ধ; TFT DD ও SXC DD-তে ট্র্যাকশন কন্ট্রোল"
+      },
+      "source": "s3"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Nitro Green",
+      "Striking Red",
+      "Metallic Blue",
+      "Wicked Black",
+      "Blazing Blue",
+      "Mercury Grey"
+    ],
+    "source": "s3"
+  },
+  "summary": {
+    "en": "The TVS Raider 125 is a 125 cc commuter motorcycle with naked-bike styling. It comes in seven variants, from a simple drum-brake version to one with two disc brakes, ABS and a TFT display. It is aimed at daily riders who want more features than a basic commuter offers.",
+    "hi": "TVS Raider 125 नेकेड बाइक जैसे लुक वाली 125 cc की कम्यूटर बाइक है। यह सात वेरिएंट में आती है, ड्रम ब्रेक वाले सादे मॉडल से लेकर दो डिस्क ब्रेक, ABS और TFT डिस्प्ले वाले मॉडल तक। यह रोज़ चलाने वाले उन लोगों के लिए है जिन्हें आम कम्यूटर बाइक से ज़्यादा फ़ीचर चाहिए।",
+    "bn": "TVS Raider 125 একটা 125 cc কমিউটার মোটরসাইকেল, যার স্টাইল নেকেড বাইকের মতো। ভ্যারিয়েন্ট সাতটা, সাধারণ ড্রাম ব্রেকের ভার্সন থেকে শুরু করে দুটো ডিস্ক ব্রেক, ABS আর TFT ডিসপ্লে দেওয়া ভার্সন পর্যন্ত। যাঁরা রোজ চালান আর সাধারণ কমিউটারের চেয়ে বেশি ফিচার চান, এটা তাঁদের কথা ভেবে তৈরি।"
+  },
+  "suits": {
+    "en": [
+      "Daily office and college rides in the city",
+      "Riders who want phone connectivity on a 125 cc bike (not on the Drum and Single Seat variants)",
+      "Riders who prefer a light bike with a low seat"
+    ],
+    "hi": [
+      "शहर में रोज़ ऑफ़िस और कॉलेज आना-जाना",
+      "जिन्हें 125 cc की बाइक में फ़ोन कनेक्टिविटी चाहिए (Drum और Single Seat वेरिएंट में नहीं)",
+      "जिन्हें कम ऊँची सीट वाली हल्की बाइक पसंद है"
+    ],
+    "bn": [
+      "শহরে রোজ অফিস বা কলেজ যাতায়াত",
+      "যাঁরা 125 cc বাইকে ফোন কানেক্টিভিটি চান (Drum ও Single Seat ভ্যারিয়েন্টে নেই)",
+      "যাঁরা নিচু সিটের হালকা বাইক পছন্দ করেন"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Light at 123 to 127 kg, depending on the variant",
+      "Seat height of 780 mm is easy for many riders to reach the ground",
+      "180 mm of ground clearance helps over speed breakers",
+      "Two disc brakes, ABS and traction control are offered on the DD variants"
+    ],
+    "hi": [
+      "हल्की है, वेरिएंट के हिसाब से 123 से 127 kg",
+      "सीट की ऊँचाई 780 mm है, जिससे कई राइडर के पैर आसानी से ज़मीन तक पहुँच जाते हैं",
+      "180 mm का ग्राउंड क्लीयरेंस स्पीड ब्रेकर पर काम आता है",
+      "DD वेरिएंट में दो डिस्क ब्रेक, ABS और ट्रैक्शन कंट्रोल मिलता है"
+    ],
+    "bn": [
+      "হালকা, ভ্যারিয়েন্ট অনুযায়ী ওজন 123 থেকে 127 kg",
+      "সিটের উচ্চতা 780 mm, তাই অনেক রাইডারেরই সহজে মাটিতে পা পৌঁছয়",
+      "180 mm গ্রাউন্ড ক্লিয়ারেন্স স্পিড ব্রেকারে কাজে দেয়",
+      "DD ভ্যারিয়েন্টগুলোতে দুটো ডিস্ক ব্রেক, ABS আর ট্র্যাকশন কন্ট্রোল পাওয়া যায়"
+    ]
+  },
+  "cons": {
+    "en": [
+      "ABS comes only on the two DD variants",
+      "Most variants have a drum brake at the rear",
+      "The Drum and Single Seat variants do without iGO Assist and phone connectivity"
+    ],
+    "hi": [
+      "ABS सिर्फ़ दो DD वेरिएंट में मिलता है",
+      "ज़्यादातर वेरिएंट में पीछे ड्रम ब्रेक है",
+      "Drum और Single Seat वेरिएंट में iGO Assist और फ़ोन कनेक्टिविटी नहीं है"
+    ],
+    "bn": [
+      "ABS শুধু দুটো DD ভ্যারিয়েন্টে আছে",
+      "বেশিরভাগ ভ্যারিয়েন্টে পিছনে ড্রাম ব্রেক",
+      "Drum ও Single Seat ভ্যারিয়েন্টে iGO Assist আর ফোন কানেক্টিভিটি নেই"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Is the TVS Raider different from the TVS Raider 125?",
+        "hi": "क्या TVS Raider और TVS Raider 125 अलग-अलग बाइक हैं?",
+        "bn": "TVS Raider আর TVS Raider 125 কি আলাদা বাইক?"
+      },
+      "a": {
+        "en": "No. They are the same motorcycle. TVS sells one Raider in India, with a 124.8 cc engine and seven variants.",
+        "hi": "नहीं। दोनों एक ही बाइक हैं। TVS भारत में एक ही Raider बेचती है, जिसमें 124.8 cc का इंजन है और सात वेरिएंट हैं।",
+        "bn": "না। দুটো একই মোটরসাইকেল। TVS ভারতে একটাই Raider বিক্রি করে, 124.8 cc ইঞ্জিন আর সাতটা ভ্যারিয়েন্টে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Raider variants have ABS?",
+        "hi": "Raider के किन वेरिएंट में ABS है?",
+        "bn": "Raider-এর কোন কোন ভ্যারিয়েন্টে ABS আছে?"
+      },
+      "a": {
+        "en": "The SXC DD and TFT DD. Both have 240 mm discs at the front and rear. The other variants use synchronised braking instead.",
+        "hi": "SXC DD और TFT DD में। दोनों में आगे और पीछे 240 mm डिस्क हैं। बाकी वेरिएंट में इसकी जगह सिंक्रोनाइज़्ड ब्रेकिंग है।",
+        "bn": "SXC DD আর TFT DD-তে। দুটোতেই সামনে-পিছনে 240 mm ডিস্ক। বাকি ভ্যারিয়েন্টগুলোতে তার বদলে সিঙ্ক্রোনাইজড ব্রেকিং থাকে।"
+      }
+    },
+    {
+      "q": {
+        "en": "What does iGO Assist do?",
+        "hi": "iGO Assist क्या करता है?",
+        "bn": "iGO Assist-এর কাজ কী?"
+      },
+      "a": {
+        "en": "It adds a short boost. TVS lists 11.2 Nm of torque normally and 11.75 Nm with iGO Assist, both at 6,000 rpm. The Drum and Single Seat variants do not have it.",
+        "hi": "यह थोड़ी देर के लिए बूस्ट देता है। TVS के मुताबिक टॉर्क आम तौर पर 11.2 Nm और iGO Assist के साथ 11.75 Nm है, दोनों 6,000 rpm पर। Drum और Single Seat वेरिएंट में यह नहीं मिलता।",
+        "bn": "এটা অল্প সময়ের জন্য বাড়তি জোর দেয়। TVS-এর হিসেবে এমনিতে টর্ক 11.2 Nm আর iGO Assist সহ 11.75 Nm, দুটোই 6,000 rpm-এ। Drum ও Single Seat ভ্যারিয়েন্টে এটা নেই।"
+      }
+    },
+    {
+      "q": {
+        "en": "How much does the Raider 125 weigh?",
+        "hi": "Raider 125 का वज़न कितना है?",
+        "bn": "Raider 125-এর ওজন কত?"
+      },
+      "a": {
+        "en": "123 kg for the SSE, iGO and Split Seat variants, 124 kg for the Single Seat and Drum, and 127 kg for the TFT DD and SXC DD.",
+        "hi": "SSE, iGO और Split Seat वेरिएंट का 123 kg, Single Seat और Drum का 124 kg, और TFT DD और SXC DD का 127 kg।",
+        "bn": "SSE, iGO ও Split Seat ভ্যারিয়েন্টের ওজন 123 kg, Single Seat ও Drum-এর 124 kg, আর TFT DD ও SXC DD-র 127 kg।"
+      }
+    }
+  ],
+  "rivals": [
+    "hero-xtreme-125r",
+    "honda-sp-125",
+    "hero-splendor-plus"
+  ],
+  "owner_note": "Old page had stale prices, a Triumph accessory paragraph, a wrong torque unit, a wrong 1377 mm wheelbase and a false 'Raider vs Raider 125' comparison. All replaced. Variant prices come from TVS's own price service (GetVehicleDetails, Delhi), which the Delhi page calls; ZigWheels shows the same seven figures. 67 km/l and 780 mm are in the page description of the official specification page, not in its table. Colours are the plain ones; SSE themes (Deadpool, Wolverine, Iron Man, Black Panther, Doomsday) and the iGO Nardo Grey are not listed as colours. PS converted from kW. Checker: headline torque is 11.2 Nm, which every variant makes; 11.75 Nm needs iGO Assist, which TVS lists for five of the seven variants and ZigWheels confirms is missing on Drum and Single Seat."
+}

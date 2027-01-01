@@ -1,0 +1,417 @@
+{
+  "slug": "royal-enfield-hunter-350",
+  "brand": "royal-enfield",
+  "name": "Royal Enfield Hunter 350",
+  "short": "Hunter 350",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "roadster",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Royal Enfield India: Hunter 350",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/hunter-350/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Royal Enfield India: Hunter 350 price in Delhi",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/hunter-350/prices-in-delhi/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: Hunter 350",
+      "url": "https://www.zigwheels.com/royal-enfield-bikes/hunter/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Chennai",
+  "variants": [
+    {
+      "name": "Factory Black",
+      "price": 139705,
+      "source": "s1"
+    },
+    {
+      "name": "Tarmac Black",
+      "price": 154138,
+      "source": "s1"
+    },
+    {
+      "name": "Dapper Grey",
+      "price": 169800,
+      "source": "s1"
+    },
+    {
+      "name": "Graphite Grey",
+      "price": 169800,
+      "source": "s1"
+    },
+    {
+      "name": "Rio White",
+      "price": 169800,
+      "source": "s1"
+    },
+    {
+      "name": "London Red",
+      "price": 174600,
+      "source": "s1"
+    },
+    {
+      "name": "Moonshot White",
+      "price": 174600,
+      "source": "s1"
+    },
+    {
+      "name": "Mumbai Yellow",
+      "price": 174600,
+      "source": "s1"
+    },
+    {
+      "name": "Rebel Blue",
+      "price": 174600,
+      "source": "s1"
+    },
+    {
+      "name": "Tokyo Black",
+      "price": 174600,
+      "source": "s1"
+    }
+  ],
+  "price_note": {
+    "en": "Royal Enfield labels these prices ex-showroom Chennai; the data on its model page gives the same figures for Delhi. Its separate city price pages still show slightly lower figures. Those pages look older: they carry a 2026 footer, while the model page carries a 2027 footer. Confirm with the dealer.",
+    "hi": "Royal Enfield इन कीमतों को एक्स-शोरूम चेन्नई की कीमत बताती है; उसके मॉडल पेज के डेटा में दिल्ली के लिए भी यही कीमतें हैं। शहरों के लिए बने उसके अलग प्राइस पेज पर अब भी थोड़ी कम कीमतें दिखती हैं। वे पेज पुराने लगते हैं: उनके फ़ुटर में 2026 लिखा है, जबकि मॉडल पेज के फ़ुटर में 2027 है। डीलर से पक्का कर लें।",
+    "bn": "Royal Enfield এই দামগুলোকে চেন্নাইয়ের এক্স-শোরুম দাম বলে দেখায়; মডেল পেজের ডেটায় দিল্লির জন্যও একই দাম আছে। তাদের আলাদা শহরভিত্তিক দামের পেজে এখনও একটু কম দাম দেখাচ্ছে। ওই পেজগুলো পুরনো মনে হয়: সেগুলোর ফুটারে 2026 লেখা, আর মডেল পেজের ফুটারে 2027। ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 349,
+    "power_ps": 20.2,
+    "torque_nm": 27,
+    "kerb_kg": 181,
+    "seat_mm": 790,
+    "tank_l": 13,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": null,
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4-stroke, fuel injection",
+        "hi": "सिंगल सिलेंडर, 4-स्ट्रोक, फ़्यूल इंजेक्शन",
+        "bn": "সিঙ্গল সিলিন্ডার, 4-স্ট্রোক, ফুয়েল ইনজেকশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "349 cc",
+        "hi": "349 cc",
+        "bn": "349 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "14.87 kW (20.2 PS) at 6,100 rpm",
+        "hi": "14.87 kW (20.2 PS), 6,100 rpm पर",
+        "bn": "6,100 rpm-এ 14.87 kW (20.2 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "27 Nm at 4,000 rpm",
+        "hi": "27 Nm, 4,000 rpm पर",
+        "bn": "4,000 rpm-এ 27 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed, assist and slip clutch",
+        "hi": "5-स्पीड, असिस्ट और स्लिप क्लच",
+        "bn": "5-স্পিড, অ্যাসিস্ট ও স্লিপার ক্লাচ"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air and oil cooled",
+        "hi": "एयर और ऑयल कूल्ड",
+        "bn": "এয়ার ও অয়েল কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "13 litres",
+        "hi": "13 लीटर",
+        "bn": "13 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "177 kg (Base, Base Premium); 181 kg (Mid, Top)",
+        "hi": "177 kg (Base, Base Premium); 181 kg (Mid, Top)",
+        "bn": "177 kg (Base, Base Premium); 181 kg (Mid, Top)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "790 mm",
+        "hi": "790 mm",
+        "bn": "790 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "160 mm",
+        "hi": "160 mm",
+        "bn": "160 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,370 mm",
+        "hi": "1,370 mm",
+        "bn": "1,370 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,055 x 810 x 1,070 mm, without mirrors",
+        "hi": "2,055 x 810 x 1,070 mm, मिरर के बिना",
+        "bn": "2,055 x 810 x 1,070 mm, মিরর ছাড়া"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "300 mm disc, twin-piston caliper",
+        "hi": "300 mm डिस्क, ट्विन-पिस्टन कैलिपर",
+        "bn": "300 mm ডিস্ক, টুইন-পিস্টন ক্যালিপার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "270 mm disc (Mid, Top); 153 mm drum (Base, Base Premium)",
+        "hi": "270 mm डिस्क (Mid, Top); 153 mm ड्रम (Base, Base Premium)",
+        "bn": "270 mm ডিস্ক (Mid, Top); 153 mm ড্রাম (Base, Base Premium)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel (Mid, Top); single-channel (Base, Base Premium)",
+        "hi": "डुअल-चैनल (Mid, Top); सिंगल-चैनल (Base, Base Premium)",
+        "bn": "ডুয়াল-চ্যানেল (Mid, Top); সিঙ্গল-চ্যানেল (Base, Base Premium)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "41 mm telescopic forks",
+        "hi": "41 mm टेलिस्कोपिक फ़ोर्क",
+        "bn": "41 mm টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Twin shock absorbers, 6-step preload",
+        "hi": "ट्विन शॉक एब्ज़ॉर्बर, 6-स्टेप प्रीलोड",
+        "bn": "টুইন শক অ্যাবজর্বার, 6-স্টেপ প্রিলোড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "110/70-17 tubeless on Mid and Top; a narrower tyre on Base and Base Premium",
+        "hi": "Mid और Top में 110/70-17 ट्यूबलेस; Base और Base Premium में इससे पतला टायर",
+        "bn": "Mid ও Top-এ 110/70-17 টিউবলেস; Base ও Base Premium-এ আরও সরু টায়ার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "140/70-17 tubeless on Mid and Top; a narrower tyre on Base and Base Premium",
+        "hi": "Mid और Top में 140/70-17 ट्यूबलेस; Base और Base Premium में इससे पतला टायर",
+        "bn": "Mid ও Top-এ 140/70-17 টিউবলেস; Base ও Base Premium-এ আরও সরু টায়ার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Mid and Top: LED headlamp, digital and analogue display with Tripper navigation, USB Type-C fast charging",
+        "hi": "Mid और Top: LED हेडलैंप, Tripper नेविगेशन के साथ डिजिटल और एनालॉग डिस्प्ले, USB Type-C फ़ास्ट चार्जिंग",
+        "bn": "Mid ও Top: LED হেডল্যাম্প, Tripper নেভিগেশন সহ ডিজিটাল ও অ্যানালগ ডিসপ্লে, USB Type-C ফাস্ট চার্জিং"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Factory Black",
+      "Tarmac Black",
+      "Dapper Grey",
+      "Graphite Grey",
+      "Rio White",
+      "London Red",
+      "Moonshot White",
+      "Mumbai Yellow",
+      "Rebel Blue",
+      "Tokyo Black"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Hunter 350 is a compact city roadster and the lowest-priced Royal Enfield petrol bike. It uses the brand's 349 cc engine with a short 1,370 mm wheelbase and 17 inch wheels. There are four trim levels, and brakes, ABS and tyres differ between them.",
+    "hi": "Hunter 350 शहर के लिए बनी कॉम्पैक्ट रोडस्टर है और Royal Enfield की सबसे कम कीमत वाली पेट्रोल बाइक है। इसमें कंपनी का 349 cc इंजन, 1,370 mm का छोटा व्हीलबेस और 17 इंच के व्हील हैं। इसके चार वेरिएंट हैं, और उनमें ब्रेक, ABS और टायर अलग-अलग हैं।",
+    "bn": "Hunter 350 একটা ছোটখাটো সিটি রোডস্টার, আর Royal Enfield-এর সবচেয়ে কম দামের পেট্রোল বাইক। এতে কোম্পানির 349 cc ইঞ্জিন, 1,370 mm-এর ছোট হুইলবেস আর 17 ইঞ্চির চাকা আছে। ভ্যারিয়েন্ট চারটে, আর সেগুলোর ব্রেক, ABS ও টায়ার আলাদা।"
+  },
+  "suits": {
+    "en": [
+      "City riders who want an easy-to-turn 350 cc bike",
+      "New riders who want smooth, gentle power",
+      "Shorter riders who find the Classic 350 tall"
+    ],
+    "hi": [
+      "शहर में चलाने वाले, जिन्हें आसानी से मुड़ने वाली 350 cc बाइक चाहिए",
+      "नए राइडर, जिन्हें स्मूद और आराम से आने वाली पावर चाहिए",
+      "कम कद वाले राइडर, जिन्हें Classic 350 ऊँची लगती है"
+    ],
+    "bn": [
+      "শহরে চালানোর জন্য যাঁরা সহজে ঘোরানো যায় এমন 350 cc বাইক চান",
+      "নতুন রাইডার, যাঁরা স্মুথ আর মোলায়েম পাওয়ার চান",
+      "কম উচ্চতার রাইডার, যাঁদের Classic 350 উঁচু লাগে"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Seat height of 790 mm is easy to reach",
+      "Short 1,370 mm wheelbase helps in traffic",
+      "Assist and slip clutch on a 27 Nm engine",
+      "Mid and Top trims add a rear disc and dual-channel ABS"
+    ],
+    "hi": [
+      "790 mm की सीट की ऊँचाई, जिस पर बैठना आसान है",
+      "1,370 mm का छोटा व्हीलबेस ट्रैफ़िक में काम आता है",
+      "27 Nm वाले इंजन के साथ असिस्ट और स्लिप क्लच",
+      "Mid और Top वेरिएंट में पीछे डिस्क और डुअल-चैनल ABS भी मिलता है"
+    ],
+    "bn": [
+      "সিটের উচ্চতা 790 mm, সহজেই পা পৌঁছয়",
+      "1,370 mm-এর ছোট হুইলবেস ট্র্যাফিকে কাজে দেয়",
+      "27 Nm ইঞ্জিনের সঙ্গে অ্যাসিস্ট ও স্লিপার ক্লাচ",
+      "Mid ও Top ভ্যারিয়েন্টে পিছনে ডিস্ক আর ডুয়াল-চ্যানেল ABS পাওয়া যায়"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Base and Base Premium trims have a rear drum brake and single-channel ABS",
+      "The Base trim uses tube-type tyres",
+      "Royal Enfield says legroom can feel short for tall riders on long trips"
+    ],
+    "hi": [
+      "Base और Base Premium वेरिएंट में पीछे ड्रम ब्रेक और सिंगल-चैनल ABS है",
+      "Base वेरिएंट में ट्यूब वाले टायर हैं",
+      "Royal Enfield का कहना है कि लंबे सफ़र में लंबे कद वाले राइडर को पैरों की जगह कम लग सकती है"
+    ],
+    "bn": [
+      "Base ও Base Premium ভ্যারিয়েন্টে পিছনে ড্রাম ব্রেক আর সিঙ্গল-চ্যানেল ABS",
+      "Base ভ্যারিয়েন্টে টিউব টায়ার",
+      "Royal Enfield বলছে, লম্বা সফরে লম্বা রাইডারদের পা রাখার জায়গা কম মনে হতে পারে"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Hunter 350 trims?",
+        "hi": "Hunter 350 के वेरिएंट में क्या फ़र्क है?",
+        "bn": "Hunter 350-এর ভ্যারিয়েন্টগুলোর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Base has spoke wheels, tube-type tyres, a rear drum brake and single-channel ABS. Base Premium adds alloy wheels with tubeless tyres. Mid and Top add wider tyres, a rear disc, dual-channel ABS, an LED headlamp and Tripper navigation.",
+        "hi": "Base में स्पोक व्हील, ट्यूब वाले टायर, पीछे ड्रम ब्रेक और सिंगल-चैनल ABS है। Base Premium में अलॉय व्हील और ट्यूबलेस टायर मिलते हैं। Mid और Top में ज़्यादा चौड़े टायर, पीछे डिस्क, डुअल-चैनल ABS, LED हेडलैंप और Tripper नेविगेशन भी मिलता है।",
+        "bn": "Base-এ আছে স্পোক হুইল, টিউব টায়ার, পিছনে ড্রাম ব্রেক আর সিঙ্গল-চ্যানেল ABS। Base Premium-এ যোগ হয় অ্যালয় হুইল আর টিউবলেস টায়ার। Mid ও Top-এ যোগ হয় আরও চওড়া টায়ার, পিছনে ডিস্ক, ডুয়াল-চ্যানেল ABS, LED হেডল্যাম্প আর Tripper নেভিগেশন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Hunter 350 good for a new rider?",
+        "hi": "क्या Hunter 350 नए राइडर के लिए अच्छी है?",
+        "bn": "নতুন রাইডারের জন্য Hunter 350 কি ভালো?"
+      },
+      "a": {
+        "en": "Its power is gentle, the clutch is light and the seat is 790 mm high. It still weighs 177 kg or more, so take a test ride first.",
+        "hi": "इसकी पावर आराम से आती है, क्लच हल्का है और सीट 790 mm ऊँची है। फिर भी इसका वज़न 177 kg या उससे ज़्यादा है, इसलिए पहले टेस्ट राइड ले लें।",
+        "bn": "এর পাওয়ার মোলায়েম, ক্লাচ হালকা আর সিটের উচ্চতা 790 mm। তবু ওজন 177 kg বা তার বেশি, তাই আগে একটা টেস্ট রাইড নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "How much does the Hunter 350 weigh?",
+        "hi": "Hunter 350 का वज़न कितना है?",
+        "bn": "Hunter 350-এর ওজন কত?"
+      },
+      "a": {
+        "en": "Royal Enfield lists 177 kg for Base and Base Premium and 181 kg for Mid and Top, with 90% fuel and oil.",
+        "hi": "Royal Enfield 90% फ़्यूल और ऑयल के साथ Base और Base Premium का वज़न 177 kg और Mid और Top का 181 kg बताती है।",
+        "bn": "Royal Enfield-এর হিসেবে Base ও Base Premium-এর ওজন 177 kg, আর Mid ও Top-এর 181 kg, 90% পেট্রোল ও ইঞ্জিন অয়েল সহ।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does Royal Enfield give a mileage figure for the Hunter 350?",
+        "hi": "क्या Royal Enfield ने Hunter 350 का माइलेज बताया है?",
+        "bn": "Royal Enfield কি Hunter 350-এর মাইলেজ জানায়?"
+      },
+      "a": {
+        "en": "We did not find one on its Hunter 350 page, so we do not show a claimed figure.",
+        "hi": "हमें उसके Hunter 350 पेज पर माइलेज का आंकड़ा नहीं मिला, इसलिए हम कंपनी के दावे वाला कोई आंकड़ा नहीं दिखाते।",
+        "bn": "Hunter 350-এর পেজে আমরা মাইলেজের কোনও হিসেব পাইনি, তাই কোম্পানির দাবি করা মাইলেজ দেখাচ্ছি না।"
+      }
+    }
+  ],
+  "rivals": [
+    "royal-enfield-classic-350",
+    "triumph-speed-400",
+    "hero-mevaric-440",
+    "jawa-perak"
+  ],
+  "owner_note": "Rebuilt from Royal Enfield's own page. The old tabs repeated Classic 350 numbers (19 inch wheel, 1,390 mm wheelbase, 6-speed, monoshock). Price conflict on the official site: the model page shows prices about 1.5% (Base) and 1.25% (others) above the Delhi price page and ZigWheels. The model page is treated as current because the Classic 350 and Bullet 350 city price pages have the new, higher prices and a 2027 footer, while the Hunter city pages (Chennai, Delhi, Mumbai, Pune) have the old prices and a 2026 footer. This is strong evidence, not proof: no dated notice was found. Re-check soon. The official page does not say in words which colour is which trim; by price, Factory Black looks like Base and Tarmac Black looks like Base Premium, and this is not stated in the page text. ZigWheels gives an ARAI figure of 36.2 km/l; not used, as the official page states none."
+}

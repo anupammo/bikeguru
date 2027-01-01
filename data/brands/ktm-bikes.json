@@ -1,0 +1,299 @@
+{
+  "slug": "ktm-bikes",
+  "name": "KTM",
+  "site": "https://www.ktmindia.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "KTM India: 160 Duke",
+      "url": "https://www.ktm.com/en-in/models/naked/ktm-160-duke",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "KTM India: 200 Duke",
+      "url": "https://www.ktm.com/en-in/models/naked/ktm-200-duke",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "KTM India: 250 Duke",
+      "url": "https://www.ktm.com/en-in/models/naked/ktm-250-duke",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "KTM India: 390 Duke",
+      "url": "https://www.ktm.com/en-in/models/naked/ktm-390-duke",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "KTM India: 390 Duke R",
+      "url": "https://www.ktm.com/en-in/models/naked/ktm-390-duke-r",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "KTM India: RC 160",
+      "url": "https://www.ktm.com/en-in/models/supersport/ktm-rc-160",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "KTM India: RC 200",
+      "url": "https://www.ktm.com/en-in/models/supersport/ktm-rc-200",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s8",
+      "title": "KTM India: RC 390",
+      "url": "https://www.ktm.com/en-in/models/supersport/ktm-rc-390",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s9",
+      "title": "KTM India: 250 Adventure",
+      "url": "https://www.ktm.com/en-in/models/adventure/ktm-250-adventure",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s10",
+      "title": "KTM India: 390 Adventure",
+      "url": "https://www.ktm.com/en-in/models/adventure/ktm-390-adventure",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s11",
+      "title": "KTM India: 390 Adventure X",
+      "url": "https://www.ktm.com/en-in/models/adventure/ktm-390-adventure-x",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s12",
+      "title": "KTM India: 390 Adventure R",
+      "url": "https://www.ktm.com/en-in/models/adventure/ktm-390-adventure-r",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s13",
+      "title": "KTM India: 390 Adventure S",
+      "url": "https://www.ktm.com/en-in/models/adventure/ktm-390-adventure-s",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s14",
+      "title": "KTM India: 390 Enduro R",
+      "url": "https://www.ktm.com/en-in/models/enduro/ktm-390-enduro-r",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s15",
+      "title": "ZigWheels: KTM bikes",
+      "url": "https://www.zigwheels.com/ktm-bikes/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "KTM sells naked Duke bikes, faired RC sports bikes and Adventure and Enduro models in India. The bikes listed here run from 164 cc to 399 cc. The number in the name is not always the engine size: the current 390 Duke and 390 Adventure use a 349 cc engine.",
+    "hi": "KTM भारत में नेकेड Duke बाइक, फ़ेयरिंग वाली RC स्पोर्ट्स बाइक, और साथ में Adventure और Enduro मॉडल बेचती है। यहाँ दी गई बाइकें 164 cc से 399 cc तक की हैं। नाम में लिखा नंबर हमेशा इंजन का साइज़ नहीं होता: मौजूदा 390 Duke और 390 Adventure में 349 cc का इंजन है।",
+    "bn": "KTM ভারতে নেকেড Duke বাইক, ফেয়ারিং দেওয়া RC স্পোর্টস বাইক আর Adventure ও Enduro মডেল বিক্রি করে। এখানে দেওয়া বাইকগুলো 164 cc থেকে 399 cc-র মধ্যে। নামের সংখ্যাটা সবসময় ইঞ্জিনের সাইজ বোঝায় না: এখনকার 390 Duke আর 390 Adventure-এ 349 cc ইঞ্জিন আছে।"
+  },
+  "range": [
+    {
+      "name": "160 Duke",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 164,
+      "price_from": 191390,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "200 Duke",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 199,
+      "price_from": 207140,
+      "city": "Delhi",
+      "source": "s2",
+      "model": "ktm-duke-200"
+    },
+    {
+      "name": "250 Duke",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 249,
+      "price_from": 227623,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null
+    },
+    {
+      "name": "390 Duke",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 349,
+      "price_from": 286924,
+      "city": "Delhi",
+      "source": "s4",
+      "model": "ktm-duke-390"
+    },
+    {
+      "name": "390 Duke R",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 399,
+      "price_from": 348674,
+      "city": "Delhi",
+      "source": "s5",
+      "model": "ktm-duke-390"
+    },
+    {
+      "name": "RC 160",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 164,
+      "price_from": 201381,
+      "city": "Delhi",
+      "source": "s6",
+      "model": null
+    },
+    {
+      "name": "RC 200",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 199,
+      "price_from": 232507,
+      "city": "Delhi",
+      "source": "s7",
+      "model": null
+    },
+    {
+      "name": "RC 390",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 373,
+      "price_from": 333393,
+      "city": "Delhi",
+      "source": "s8",
+      "model": null
+    },
+    {
+      "name": "250 Adventure",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 249,
+      "price_from": 253496,
+      "city": "Delhi",
+      "source": "s9",
+      "model": null
+    },
+    {
+      "name": "390 Adventure",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 349,
+      "price_from": 289080,
+      "city": "Delhi",
+      "source": "s10",
+      "model": null
+    },
+    {
+      "name": "390 Adventure X",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 399,
+      "price_from": 351142,
+      "city": "Delhi",
+      "source": "s11",
+      "model": null
+    },
+    {
+      "name": "390 Adventure R",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 399,
+      "price_from": 387699,
+      "city": "Delhi",
+      "source": "s12",
+      "model": null
+    },
+    {
+      "name": "390 Adventure S",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 399,
+      "price_from": 406643,
+      "city": "Delhi",
+      "source": "s13",
+      "model": null
+    },
+    {
+      "name": "390 Enduro R",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 399,
+      "price_from": 339227,
+      "city": "Delhi",
+      "source": "s14",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Which is the smallest KTM Duke sold in India now?",
+        "hi": "भारत में अभी बिकने वाली सबसे छोटी KTM Duke कौन सी है?",
+        "bn": "ভারতে এখন সবচেয়ে ছোট KTM Duke কোনটা?"
+      },
+      "a": {
+        "en": "It is the 160 Duke, with a 164 cc engine and 20 PS. The 125 Duke is not in KTM India's current range.",
+        "hi": "160 Duke, जिसमें 164 cc का इंजन और 20 PS की पावर है। 125 Duke, KTM India की मौजूदा रेंज में नहीं है।",
+        "bn": "160 Duke, এতে আছে 164 cc ইঞ্জিন আর 20 PS পাওয়ার। KTM India-র এখনকার রেঞ্জে 125 Duke নেই।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the difference between the KTM 390 Duke and 390 Duke R?",
+        "hi": "KTM 390 Duke और 390 Duke R में क्या फ़र्क है?",
+        "bn": "KTM 390 Duke আর 390 Duke R-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The 390 Duke has a 349 cc engine with 41.5 PS. The 390 Duke R has a 399 cc engine with 46 PS.",
+        "hi": "390 Duke में 41.5 PS वाला 349 cc का इंजन है। 390 Duke R में 46 PS वाला 399 cc का इंजन है।",
+        "bn": "390 Duke-এ আছে 349 cc ইঞ্জিন, পাওয়ার 41.5 PS। 390 Duke R-এ আছে 399 cc ইঞ্জিন, পাওয়ার 46 PS।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the difference between KTM Duke and RC bikes?",
+        "hi": "KTM Duke और RC बाइक में क्या फ़र्क है?",
+        "bn": "KTM Duke আর RC বাইকের মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Duke models are naked street bikes without a full fairing. RC models have a full fairing, and KTM India lists them under Supersport.",
+        "hi": "Duke मॉडल नेकेड स्ट्रीट बाइक हैं, जिनमें फ़ुल फ़ेयरिंग नहीं होती। RC मॉडल में फ़ुल फ़ेयरिंग होती है, और KTM India उन्हें Supersport में रखती है।",
+        "bn": "Duke মডেলগুলো নেকেড স্ট্রিট বাইক, ফুল ফেয়ারিং নেই। RC মডেলগুলোতে ফুল ফেয়ারিং আছে, আর KTM India সেগুলোকে Supersport বিভাগে রাখে।"
+      }
+    }
+  ],
+  "owner_note": "Removed the 125 Duke and RC 125, which KTM India no longer lists. Added 160 Duke, RC 160, 390 Duke R and the 390 Adventure and Enduro models. All prices are the Delhi starting figures on KTM India's model pages. The RC GP and imported big bikes are left out. Checker, 1 January 2027: all 14 prices re-read on KTM India. ZigWheels shows 1,92,653 for the 160 Duke TFT version; KTM's page shows 1,91,390 as the 160 Duke starting price, which is used."
+}

@@ -1,0 +1,409 @@
+{
+  "slug": "ather-rizta",
+  "brand": "ather-scooter",
+  "name": "Ather Rizta",
+  "short": "Rizta",
+  "status": "on-sale",
+  "fuel": "electric",
+  "segment": "scooter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ather Energy: Rizta configurator (Bengaluru)",
+      "url": "https://www.atherenergy.com/rizta/configurator",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Ather Energy: Rizta specifications",
+      "url": "https://www.atherenergy.com/rizta/specifications",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Ather Energy: Rizta",
+      "url": "https://www.atherenergy.com/rizta",
+      "official": true,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Bengaluru",
+  "variants": [
+    {
+      "name": "Rizta S, smaller battery",
+      "price": 121999,
+      "source": "s1",
+      "note": {
+        "en": "123 km IDC range",
+        "hi": "123 km की IDC रेंज",
+        "bn": "IDC রেঞ্জ 123 km"
+      }
+    },
+    {
+      "name": "Rizta Z, smaller battery",
+      "price": 136999,
+      "source": "s1",
+      "note": {
+        "en": "123 km IDC range",
+        "hi": "123 km की IDC रेंज",
+        "bn": "IDC রেঞ্জ 123 km"
+      }
+    },
+    {
+      "name": "Rizta S 3.5 kWh",
+      "price": 144999,
+      "source": "s1",
+      "note": {
+        "en": "161 km IDC range",
+        "hi": "161 km की IDC रेंज",
+        "bn": "IDC রেঞ্জ 161 km"
+      }
+    },
+    {
+      "name": "Rizta Z 3.5 kWh",
+      "price": 156999,
+      "source": "s1",
+      "note": {
+        "en": "161 km IDC range",
+        "hi": "161 km की IDC रेंज",
+        "bn": "IDC রেঞ্জ 161 km"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "These are Ather's effective ex-showroom prices for Bengaluru on 1 January 2027. They already take off the PM E-Drive incentive and Ather's own price benefit, so they can rise when an offer ends. The AtherStack Pro software pack and some colours cost extra. In Delhi, Ather also takes off a state subsidy, so the price there is lower.",
+    "hi": "ये 1 जनवरी 2027 को बेंगलुरु के लिए Ather की इफ़ेक्टिव एक्स-शोरूम कीमतें हैं। इनमें से PM E-Drive इंसेंटिव और Ather की अपनी छूट पहले ही घटा दी गई है, इसलिए ऑफ़र खत्म होने पर कीमतें बढ़ सकती हैं। AtherStack Pro सॉफ़्टवेयर पैक और कुछ रंगों के लिए अलग से पैसे देने होते हैं। दिल्ली में Ather राज्य की सब्सिडी भी घटाती है, इसलिए वहाँ कीमत कम है।",
+    "bn": "এগুলো 1 জানুয়ারি 2027-এ বেঙ্গালুরুতে Ather-এর এফেক্টিভ এক্স-শোরুম দাম। এতে PM E-Drive ইনসেনটিভ আর Ather-এর নিজের দামের ছাড় আগেই বাদ দেওয়া আছে, তাই অফার শেষ হলে দাম বাড়তে পারে। AtherStack Pro সফটওয়্যার প্যাক আর কিছু রঙের জন্য বাড়তি খরচ লাগে। দিল্লিতে Ather দাম থেকে রাজ্যের ভর্তুকির টাকাও কমিয়ে দেয়, তাই সেখানে দাম কম।"
+  },
+  "headline": {
+    "cc": null,
+    "power_ps": 5.8,
+    "torque_nm": 22,
+    "kerb_kg": 125,
+    "seat_mm": 780,
+    "tank_l": null,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": 123
+  },
+  "headline_source": "s2",
+  "mileage": {
+    "text": {
+      "en": "123 km or 161 km, IDC figures, depending on the battery. Ather's own TrueRange estimate is 100 km or 125 km.",
+      "hi": "बैटरी के हिसाब से 123 km या 161 km, ये IDC के आंकड़े हैं। Ather का अपना TrueRange अनुमान 100 km या 125 km है।",
+      "bn": "ব্যাটারি অনুযায়ী 123 km বা 161 km, IDC রেঞ্জ। Ather-এর নিজের TrueRange হিসেবে আনুমানিক 100 km বা 125 km।"
+    },
+    "kind": "claimed",
+    "source": "s2"
+  },
+  "specs": [
+    {
+      "key": "battery",
+      "value": {
+        "en": "Smaller pack listed as 2.7 kWh / 2.9 kWh, or 3.5 kWh; aluminium casing",
+        "hi": "छोटी बैटरी, जिसे 2.7 kWh / 2.9 kWh बताया गया है, या 3.5 kWh; एल्युमिनियम केसिंग",
+        "bn": "ছোট ব্যাটারি, তালিকায় 2.7 kWh / 2.9 kWh লেখা, অথবা 3.5 kWh; অ্যালুমিনিয়াম কেসিং"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "motor",
+      "value": {
+        "en": "PMSM motor, belt drive",
+        "hi": "PMSM मोटर, बेल्ट ड्राइव",
+        "bn": "PMSM মোটর, বেল্ট ড্রাইভ"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "4.3 kW peak (about 5.8 PS)",
+        "hi": "4.3 kW पीक (करीब 5.8 PS)",
+        "bn": "পিক পাওয়ার 4.3 kW (প্রায় 5.8 PS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "22 Nm",
+        "hi": "22 Nm",
+        "bn": "22 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "range_claimed",
+      "value": {
+        "en": "123 km or 161 km (IDC); 100 km or 125 km (Ather TrueRange)",
+        "hi": "123 km या 161 km (IDC); 100 km या 125 km (Ather TrueRange)",
+        "bn": "123 km বা 161 km (IDC); 100 km বা 125 km (Ather TrueRange)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "charging",
+      "value": {
+        "en": "0 to 100% at home in 7 hr 25 min (smaller battery) or 4 hr 30 min (3.5 kWh); works with Ather Grid fast chargers",
+        "hi": "घर पर 0 से 100%: 7 घंटे 25 मिनट (छोटी बैटरी) या 4 घंटे 30 मिनट (3.5 kWh); Ather Grid फ़ास्ट चार्जर पर भी चार्ज होता है",
+        "bn": "বাড়িতে 0 থেকে 100%: 7 ঘণ্টা 25 মিনিট (ছোট ব্যাটারি) বা 4 ঘণ্টা 30 মিনিট (3.5 kWh); Ather Grid ফাস্ট চার্জারেও চার্জ দেওয়া যায়"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "80 km/h",
+        "hi": "80 km/h",
+        "bn": "80 km/h"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "125 kg",
+        "hi": "125 kg",
+        "bn": "125 kg"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "780 mm",
+        "hi": "780 mm",
+        "bn": "780 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "150 mm",
+        "hi": "150 mm",
+        "bn": "150 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,285 mm",
+        "hi": "1,285 mm",
+        "bn": "1,285 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "200 mm disc",
+        "hi": "200 mm डिस्क",
+        "bn": "200 mm ডিস্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS listed; combined braking and regenerative braking",
+        "hi": "ABS का ज़िक्र नहीं है; कंबाइंड ब्रेकिंग और रीजनरेटिव ब्रेकिंग",
+        "bn": "তালিকায় ABS নেই; কম্বাইন্ড ব্রেকিং ও রিজেনারেটিভ ব্রেকিং"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic forks",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Monoshock",
+        "hi": "मोनोशॉक",
+        "bn": "মনোশক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12, tubeless",
+        "hi": "90/90-12, ट्यूबलेस",
+        "bn": "90/90-12, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "100/80-12, tubeless",
+        "hi": "100/80-12, ट्यूबलेस",
+        "bn": "100/80-12, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "34 litre boot, pillion backrest, 7 inch display (touchscreen on the Rizta Z); AutoHold on both, and Google Maps and Magic Twist on the Z, listed with AtherStack Pro",
+        "hi": "34 लीटर का बूट स्पेस, पीछे बैठने वाले के लिए बैकरेस्ट, 7 इंच का डिस्प्ले (Rizta Z में टचस्क्रीन); दोनों में AutoHold, और Z में Google Maps और Magic Twist, जो AtherStack Pro के साथ बताए गए हैं",
+        "bn": "34 লিটারের বুট, পিছনে বসা যাত্রীর ব্যাকরেস্ট, 7 ইঞ্চির ডিসপ্লে (Rizta Z-এ টাচস্ক্রিন); দুটোতেই AutoHold, আর Z-এ Google Maps ও Magic Twist, এগুলো AtherStack Pro-র সঙ্গে বলে উল্লেখ আছে"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "Vehicle and battery: 3 years or 30,000 km; battery cover can be extended at extra cost",
+        "hi": "स्कूटर और बैटरी: 3 साल या 30,000 km; अलग से पैसे देकर बैटरी की वारंटी बढ़ाई जा सकती है",
+        "bn": "স্কুটার ও ব্যাটারি: 3 বছর বা 30,000 km; বাড়তি খরচে ব্যাটারির ওয়ারেন্টি বাড়ানো যায়"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Terracotta Red (Super Matte)",
+      "Pangong Blue (Super Matte)",
+      "Terracotta Red Duo",
+      "Pangong Blue Duo",
+      "Alphonso Yellow Duo",
+      "Cardamom Green Duo",
+      "Deccan Grey Duo",
+      "Deccan Grey Mono",
+      "Siachen White Mono"
+    ],
+    "source": "s3"
+  },
+  "summary": {
+    "en": "The Rizta is Ather's family electric scooter, with a long seat, a pillion backrest and a 34 litre boot. It comes as the simpler S and the better-equipped Z, each with two battery choices. Top speed is 80 km/h.",
+    "hi": "Rizta, Ather का फ़ैमिली इलेक्ट्रिक स्कूटर है, जिसमें लंबी सीट, पीछे बैठने वाले के लिए बैकरेस्ट और 34 लीटर का बूट स्पेस है। यह दो मॉडल में आता है: सिंपल S और ज़्यादा फ़ीचर वाला Z। दोनों में बैटरी के दो विकल्प हैं। टॉप स्पीड 80 km/h है।",
+    "bn": "Rizta হল Ather-এর ফ্যামিলি ইলেকট্রিক স্কুটার, এতে আছে লম্বা সিট, পিছনে বসা যাত্রীর ব্যাকরেস্ট আর 34 লিটারের বুট। S ভার্সনটা সাদামাটা, Z-এ ফিচার বেশি, আর দুটোতেই দু'রকম ব্যাটারি থেকে বেছে নেওয়া যায়। টপ স্পিড 80 km/h।"
+  },
+  "suits": {
+    "en": [
+      "Families who often carry a pillion and shopping",
+      "Daily city riders who want storage over speed"
+    ],
+    "hi": [
+      "ऐसे परिवार जो अक्सर पीछे किसी को बैठाते हैं और सामान भी ले जाते हैं",
+      "शहर में रोज़ चलाने वाले, जिन्हें स्पीड से ज़्यादा सामान की जगह चाहिए"
+    ],
+    "bn": [
+      "যেসব পরিবারে প্রায়ই পিছনে কাউকে বসিয়ে আর কেনাকাটার জিনিস নিয়ে যাতায়াত করতে হয়",
+      "যাঁরা শহরে রোজ চালান আর স্পিডের চেয়ে জিনিস রাখার জায়গা বেশি চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "34 litre boot under the seat",
+      "Large seat with a pillion backrest",
+      "Choice of two battery sizes on both S and Z",
+      "AutoHold can stop it rolling back on slopes, with the AtherStack Pro pack"
+    ],
+    "hi": [
+      "सीट के नीचे 34 लीटर का बूट स्पेस",
+      "बड़ी सीट, पीछे बैठने वाले के लिए बैकरेस्ट के साथ",
+      "S और Z दोनों में दो बैटरी साइज़ में से चुन सकते हैं",
+      "AtherStack Pro पैक के साथ AutoHold इसे ढलान पर पीछे लुढ़कने से रोक सकता है"
+    ],
+    "bn": [
+      "সিটের নিচে 34 লিটারের বুট",
+      "বড় সিট, সঙ্গে পিছনে বসা যাত্রীর ব্যাকরেস্ট",
+      "S আর Z দুটোতেই দুই সাইজের ব্যাটারি থেকে বেছে নেওয়া যায়",
+      "AtherStack Pro প্যাক নিলে ঢালু রাস্তায় AutoHold স্কুটারের পিছনে গড়ানো আটকাতে পারে"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The smaller battery takes 7 hr 25 min for a full charge at home",
+      "The touchscreen is only on the Rizta Z, and Google Maps also needs the paid AtherStack Pro pack",
+      "The rear brake is a drum, while the 450X has a rear disc"
+    ],
+    "hi": [
+      "छोटी बैटरी को घर पर फ़ुल चार्ज होने में 7 घंटे 25 मिनट लगते हैं",
+      "टचस्क्रीन सिर्फ़ Rizta Z में है, और Google Maps के लिए पैसे देकर AtherStack Pro पैक भी लेना पड़ता है",
+      "पीछे ड्रम ब्रेक है, जबकि 450X में पीछे डिस्क है"
+    ],
+    "bn": [
+      "বাড়িতে ছোট ব্যাটারি ফুল চার্জ হতে 7 ঘণ্টা 25 মিনিট লাগে",
+      "টাচস্ক্রিন শুধু Rizta Z-এ আছে, আর Google Maps-এর জন্য টাকা দিয়ে AtherStack Pro প্যাকও নিতে হয়",
+      "পিছনে ড্রাম ব্রেক, অথচ 450X-এ পিছনে ডিস্ক আছে"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Rizta S and Rizta Z?",
+        "hi": "Rizta S और Rizta Z में क्या फ़र्क है?",
+        "bn": "Rizta S আর Rizta Z-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Both have the same 4.3 kW motor, 80 km/h top speed and battery choices. The Z adds a touchscreen and more colours. It can also use Google Maps and Magic Twist with the AtherStack Pro pack, which costs extra.",
+        "hi": "दोनों में एक जैसी 4.3 kW की मोटर, 80 km/h की टॉप स्पीड और बैटरी के एक जैसे विकल्प हैं। Z में टचस्क्रीन और ज़्यादा रंग मिलते हैं। AtherStack Pro पैक के साथ इसमें Google Maps और Magic Twist भी चल सकते हैं, लेकिन इस पैक के पैसे अलग से लगते हैं।",
+        "bn": "দুটোতেই একই 4.3 kW মোটর, 80 km/h টপ স্পিড আর একই ব্যাটারির অপশন। Z-এ বাড়তি আছে টাচস্ক্রিন আর আরও বেশি রঙ। AtherStack Pro প্যাক নিলে এতে Google Maps আর Magic Twist-ও ব্যবহার করা যায়, তবে প্যাকের দাম আলাদা।"
+      }
+    },
+    {
+      "q": {
+        "en": "How far does the Rizta go on a full charge?",
+        "hi": "फ़ुल चार्ज पर Rizta कितनी दूर चलता है?",
+        "bn": "ফুল চার্জে Rizta কত দূর চলে?"
+      },
+      "a": {
+        "en": "The IDC range is 123 km with the smaller battery and 161 km with the 3.5 kWh battery. Ather's own TrueRange estimates are 100 km and 125 km.",
+        "hi": "छोटी बैटरी के साथ IDC रेंज 123 km है और 3.5 kWh बैटरी के साथ 161 km। Ather का अपना TrueRange अनुमान 100 km और 125 km है।",
+        "bn": "IDC রেঞ্জ ছোট ব্যাটারিতে 123 km আর 3.5 kWh ব্যাটারিতে 161 km। Ather-এর নিজের TrueRange হিসেবে আনুমানিক 100 km আর 125 km।"
+      }
+    },
+    {
+      "q": {
+        "en": "How much storage does the Rizta have?",
+        "hi": "Rizta में सामान रखने की कितनी जगह है?",
+        "bn": "Rizta-তে জিনিস রাখার জায়গা কতটা?"
+      },
+      "a": {
+        "en": "The boot holds 34 litres. Ather also offers a 22 litre front storage box, sold separately as an accessory.",
+        "hi": "बूट स्पेस 34 लीटर का है। Ather आगे के लिए 22 लीटर का स्टोरेज बॉक्स भी देती है, जो एक्सेसरी के तौर पर अलग से मिलता है।",
+        "bn": "বুটে 34 লিটার জায়গা আছে। Ather সামনের জন্য 22 লিটারের একটা স্টোরেজ বক্সও দেয়, সেটা অ্যাকসেসরি হিসেবে আলাদা কিনতে হয়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Should I buy the Rizta or the 450X?",
+        "hi": "Rizta लें या 450X?",
+        "bn": "Rizta কিনব, না 450X?"
+      },
+      "a": {
+        "en": "Choose the Rizta for its bigger seat and boot. Choose the 450X for faster pick-up and a 90 km/h top speed.",
+        "hi": "बड़ी सीट और बड़ा बूट स्पेस चाहिए तो Rizta लें। ज़्यादा तेज़ पिकअप और 90 km/h की टॉप स्पीड चाहिए तो 450X लें।",
+        "bn": "বড় সিট আর বুট চাইলে Rizta নিন। আরও চটপটে পিকআপ আর 90 km/h টপ স্পিড চাইলে 450X নিন।"
+      }
+    }
+  ],
+  "rivals": [
+    "ather-450x",
+    "ola-s1-pro"
+  ],
+  "owner_note": "Rebuilt from Ather's live pages. City is Bengaluru because that is what Ather shows by default. Ather's specification sheet writes the smaller pack as 2.7 kWh / 2.9 kWh without saying which version has which, so the headline battery size is left empty. Question-and-answer text on the Rizta page still has older, conflicting prices and was not used. PS is converted from kW."
+}

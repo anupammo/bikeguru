@@ -1,0 +1,396 @@
+{
+  "slug": "yamaha-mt-15",
+  "brand": "yamaha-bikes",
+  "name": "Yamaha MT-15 Version 2.0",
+  "short": "MT-15 V2",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "naked",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Yamaha India: MT-15 Ver 2.0",
+      "url": "https://www.yamaha-motor-india.com/yamaha-mt-15-v2.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Yamaha MT 15 Version 2.0",
+      "url": "https://www.zigwheels.com/yamaha-bikes/mt-15/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Standard, Metallic Black",
+      "price": 169380,
+      "source": "s1",
+      "note": {
+        "en": "No Y-Connect or LED flashers",
+        "hi": "Y-Connect और LED इंडिकेटर नहीं",
+        "bn": "Y-Connect বা LED ইন্ডিকেটর নেই"
+      }
+    },
+    {
+      "name": "Standard, Metallic Silver Cyan",
+      "price": 170280,
+      "source": "s1",
+      "note": {
+        "en": "No Y-Connect or LED flashers",
+        "hi": "Y-Connect और LED इंडिकेटर नहीं",
+        "bn": "Y-Connect বা LED ইন্ডিকেটর নেই"
+      }
+    },
+    {
+      "name": "Monster Energy Yamaha MotoGP Edition",
+      "price": 171780,
+      "source": "s1"
+    },
+    {
+      "name": "DLX",
+      "price": 180500,
+      "source": "s1",
+      "note": {
+        "en": "Ice Storm, Vivid Violet Metallic, Metallic Black or Ice Fluo Vermillion",
+        "hi": "Ice Storm, Vivid Violet Metallic, Metallic Black या Ice Fluo Vermillion",
+        "bn": "Ice Storm, Vivid Violet Metallic, Metallic Black বা Ice Fluo Vermillion"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are the Delhi ex-showroom figures shown by the price box on Yamaha's own model page on 1 January 2027. ZigWheels lists slightly lower figures. Yamaha says prices may change without notice, so confirm with the dealer.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 1 जनवरी 2027 को Yamaha के अपने मॉडल पेज के प्राइस बॉक्स में दिख रही थीं। ZigWheels पर थोड़ी कम कीमतें दी हैं। Yamaha का कहना है कि कीमतें बिना सूचना के बदल सकती हैं, इसलिए डीलर से पक्का कर लें।",
+    "bn": "এগুলো দিল্লির এক্স-শোরুম দাম, 1 জানুয়ারি 2027-এ Yamaha-র নিজের মডেল পেজের দামের বক্সে যেমন দেখানো ছিল। ZigWheels-এ একটু কম দাম দেওয়া আছে। Yamaha বলছে, না জানিয়েই দাম বদলাতে পারে, তাই ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 155,
+    "power_ps": 18.4,
+    "torque_nm": 14.1,
+    "kerb_kg": 141,
+    "seat_mm": 810,
+    "tank_l": 10,
+    "mileage_kmpl": 56.87,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "56.87 km/l, ARAI figure as listed by ZigWheels. Yamaha's page gives no mileage.",
+      "hi": "56.87 km/l, ZigWheels पर दिया गया ARAI का आंकड़ा। Yamaha के पेज पर माइलेज नहीं दिया गया है।",
+      "bn": "56.87 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ। Yamaha-র পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "s2"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4-stroke, SOHC, 4 valves, fuel injection, variable valve actuation (VVA)",
+        "hi": "सिंगल सिलेंडर, 4-स्ट्रोक, SOHC, 4 वाल्व, फ़्यूल इंजेक्शन, वेरिएबल वाल्व एक्चुएशन (VVA)",
+        "bn": "সিঙ্গল সিলিন্ডার, 4-স্ট্রোক, SOHC, 4 ভালভ, ফুয়েল ইনজেকশন, ভেরিয়েবল ভালভ অ্যাকচুয়েশন (VVA)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "155 cc",
+        "hi": "155 cc",
+        "bn": "155 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "18.4 PS (13.5 kW) at 10,000 rpm",
+        "hi": "18.4 PS (13.5 kW), 10,000 rpm पर",
+        "bn": "10,000 rpm-এ 18.4 PS (13.5 kW)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "14.1 Nm at 7,500 rpm",
+        "hi": "14.1 Nm, 7,500 rpm पर",
+        "bn": "7,500 rpm-এ 14.1 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed, assist and slipper clutch",
+        "hi": "6-स्पीड, असिस्ट और स्लिपर क्लच",
+        "bn": "6-স্পিড, অ্যাসিস্ট ও স্লিপার ক্লাচ"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Liquid cooled",
+        "hi": "लिक्विड कूल्ड",
+        "bn": "লিকুইড কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "10 litres",
+        "hi": "10 लीटर",
+        "bn": "10 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "141 kg with oil and a full tank",
+        "hi": "141 kg, ऑयल और फ़ुल टैंक के साथ",
+        "bn": "141 kg, ইঞ্জিন অয়েল ও ফুল ট্যাঙ্ক তেল সহ"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "810 mm",
+        "hi": "810 mm",
+        "bn": "810 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "170 mm",
+        "hi": "170 mm",
+        "bn": "170 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,325 mm",
+        "hi": "1,325 mm",
+        "bn": "1,325 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,015 x 800 x 1,070 mm",
+        "hi": "2,015 x 800 x 1,070 mm",
+        "bn": "2,015 x 800 x 1,070 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "282 mm disc",
+        "hi": "282 mm डिस्क",
+        "bn": "282 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "220 mm disc",
+        "hi": "220 mm डिस्क",
+        "bn": "220 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel",
+        "hi": "डुअल-चैनल",
+        "bn": "ডুয়াল-চ্যানেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Upside-down telescopic forks, 37 mm inner tubes",
+        "hi": "अपसाइड-डाउन टेलिस्कोपिक फ़ोर्क, 37 mm इनर ट्यूब",
+        "bn": "আপসাইড-ডাউন টেলিস্কোপিক ফর্ক, 37 mm ইনার টিউব"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Linked-type Monocross",
+        "hi": "लिंक्ड टाइप Monocross",
+        "bn": "লিঙ্কড-টাইপ Monocross"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "100/80-17, tubeless",
+        "hi": "100/80-17, ट्यूबलेस",
+        "bn": "100/80-17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "140/70 R17 radial, tubeless",
+        "hi": "140/70 R17 रेडियल, ट्यूबलेस",
+        "bn": "140/70 R17 রেডিয়াল, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Traction control, LED lights, gear position indicator; colour TFT meter, turn-by-turn navigation and hazard lights on select variants",
+        "hi": "ट्रैक्शन कंट्रोल, LED लाइटें, गियर पोज़िशन इंडिकेटर; कुछ चुनिंदा वेरिएंट में कलर TFT मीटर, टर्न-बाय-टर्न नेविगेशन और हैज़र्ड लाइट",
+        "bn": "ট্র্যাকশন কন্ট্রোল, LED লাইট, গিয়ার পজিশন ইন্ডিকেটর; বাছাই করা কিছু ভ্যারিয়েন্টে কালার TFT মিটার, টার্ন-বাই-টার্ন নেভিগেশন ও হ্যাজার্ড লাইট"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Metallic Black",
+      "Metallic Silver Cyan",
+      "Ice Storm DLX",
+      "Vivid Violet Metallic DLX",
+      "Metallic Black DLX",
+      "Ice Fluo Vermillion DLX",
+      "Monster Energy Yamaha MotoGP Edition"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The MT-15 Version 2.0 is a naked street bike with a 155 cc liquid-cooled engine and a 6-speed gearbox. It suits riders who want a light, lively bike for the city with more power than a commuter.",
+    "hi": "MT-15 Version 2.0 एक नेकेड स्ट्रीट बाइक है, जिसमें 155 cc का लिक्विड कूल्ड इंजन और 6-स्पीड गियरबॉक्स है। यह उनके लिए ठीक है जिन्हें शहर के लिए हल्की, फुर्तीली और कम्यूटर बाइक से ज़्यादा पावर वाली बाइक चाहिए।",
+    "bn": "MT-15 Version 2.0 একটা নেকেড স্ট্রিট বাইক, এতে আছে 155 cc লিকুইড কুলড ইঞ্জিন আর 6-স্পিড গিয়ারবক্স। শহরে চালানোর জন্য যাঁরা হালকা, চনমনে আর কমিউটারের চেয়ে বেশি পাওয়ারের বাইক চান, এটা তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "City riders who want a sporty naked bike",
+      "Riders who prefer an upright handlebar to a faired bike"
+    ],
+    "hi": [
+      "शहर में चलाने वाले, जिन्हें स्पोर्टी नेकेड बाइक चाहिए",
+      "जिन्हें फ़ेयरिंग वाली बाइक के बजाय ऊँचे हैंडलबार वाली बाइक पसंद है"
+    ],
+    "bn": [
+      "শহরে চালানোর জন্য যাঁরা স্পোর্টি নেকেড বাইক চান",
+      "যাঁরা ফেয়ারিং দেওয়া বাইকের বদলে উঁচু হ্যান্ডেলবারের বাইক পছন্দ করেন"
+    ]
+  },
+  "pros": {
+    "en": [
+      "18.4 PS from a 155 cc engine with a 6-speed gearbox",
+      "Dual-channel ABS and traction control",
+      "Upside-down front forks and a radial rear tyre",
+      "170 mm of ground clearance"
+    ],
+    "hi": [
+      "155 cc इंजन से 18.4 PS की पावर और 6-स्पीड गियरबॉक्स",
+      "डुअल-चैनल ABS और ट्रैक्शन कंट्रोल",
+      "आगे अपसाइड-डाउन फ़ोर्क और पीछे रेडियल टायर",
+      "170 mm का ग्राउंड क्लीयरेंस"
+    ],
+    "bn": [
+      "155 cc ইঞ্জিনে 18.4 PS, সঙ্গে 6-স্পিড গিয়ারবক্স",
+      "ডুয়াল-চ্যানেল ABS আর ট্র্যাকশন কন্ট্রোল",
+      "সামনে আপসাইড-ডাউন ফর্ক আর পিছনে রেডিয়াল টায়ার",
+      "170 mm গ্রাউন্ড ক্লিয়ারেন্স"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The 10 litre tank is small",
+      "The standard colours miss Y-Connect and LED flashers",
+      "The 810 mm seat may feel tall for shorter riders"
+    ],
+    "hi": [
+      "10 लीटर का टैंक छोटा है",
+      "स्टैंडर्ड रंगों में Y-Connect और LED इंडिकेटर नहीं मिलते",
+      "810 mm की सीट कम कद वाले राइडर को ऊँची लग सकती है"
+    ],
+    "bn": [
+      "10 লিটারের ট্যাঙ্ক ছোট",
+      "স্ট্যান্ডার্ড রঙগুলোতে Y-Connect আর LED ইন্ডিকেটর নেই",
+      "810 mm-এর সিট কম উচ্চতার রাইডারদের উঁচু লাগতে পারে"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What does the DLX add over the standard MT-15?",
+        "hi": "स्टैंडर्ड MT-15 के मुकाबले DLX में क्या ज़्यादा मिलता है?",
+        "bn": "স্ট্যান্ডার্ড MT-15-এর তুলনায় DLX-এ বাড়তি কী আছে?"
+      },
+      "a": {
+        "en": "ZigWheels lists a colour TFT meter on the DLX and an LCD meter on the other variants. Yamaha's page says the two standard colours do not have Y-Connect or LED flashers. The DLX costs more.",
+        "hi": "ZigWheels के मुताबिक DLX में कलर TFT मीटर है और बाकी वेरिएंट में LCD मीटर। Yamaha के पेज के मुताबिक दोनों स्टैंडर्ड रंगों में Y-Connect और LED इंडिकेटर नहीं हैं। DLX की कीमत ज़्यादा है।",
+        "bn": "ZigWheels-এর তালিকা অনুযায়ী DLX-এ কালার TFT মিটার আর বাকি ভ্যারিয়েন্টে LCD মিটার। Yamaha-র পেজ বলছে, দুটো স্ট্যান্ডার্ড রঙে Y-Connect বা LED ইন্ডিকেটর নেই। DLX-এর দাম বেশি।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the MT-15 have traction control?",
+        "hi": "क्या MT-15 में ट्रैक्शन कंट्रोल है?",
+        "bn": "MT-15-এ কি ট্র্যাকশন কন্ট্রোল আছে?"
+      },
+      "a": {
+        "en": "Yes. Yamaha lists traction control and dual-channel ABS for the MT-15 Version 2.0.",
+        "hi": "हाँ। Yamaha ने MT-15 Version 2.0 में ट्रैक्शन कंट्रोल और डुअल-चैनल ABS बताया है।",
+        "bn": "হ্যাঁ। Yamaha-র তালিকায় MT-15 Version 2.0-তে ট্র্যাকশন কন্ট্রোল আর ডুয়াল-চ্যানেল ABS আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "How big is the fuel tank?",
+        "hi": "फ़्यूल टैंक कितना बड़ा है?",
+        "bn": "তেলের ট্যাঙ্ক কত বড়?"
+      },
+      "a": {
+        "en": "It holds 10 litres, which is 1 litre less than the R15 V4.",
+        "hi": "इसमें 10 लीटर पेट्रोल आता है, जो R15 V4 से 1 लीटर कम है।",
+        "bn": "এতে 10 লিটার তেল ধরে, R15 V4-এর চেয়ে 1 লিটার কম।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can it run on E20 petrol?",
+        "hi": "क्या यह E20 पेट्रोल पर चल सकती है?",
+        "bn": "এটা কি E20 পেট্রোলে চলে?"
+      },
+      "a": {
+        "en": "Yes. Yamaha lists it as E20 compatible.",
+        "hi": "हाँ। Yamaha के मुताबिक यह E20 पेट्रोल पर चल सकती है।",
+        "bn": "হ্যাঁ। Yamaha-র তালিকা অনুযায়ী এটা E20 পেট্রোলে চলার উপযোগী।"
+      }
+    }
+  ],
+  "rivals": [
+    "yamaha-r-15",
+    "ktm-duke-200",
+    "tvs-rtr"
+  ],
+  "owner_note": "Rebuilt from Yamaha's live page. Removed the 25.5 PS claim, 13 litre tank, Triumph dimensions, 155 mm clearance, V3 speculation and the ex-showroom price given as an on-road answer. All four prices are from Yamaha's Delhi price box; older prices in the page's hidden description text were ignored."
+}

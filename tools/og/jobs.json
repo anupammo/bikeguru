@@ -13,6 +13,32 @@
 "hash": "e5d4b5e9ab"
 },
 {
+"name": "en-ather-450x",
+"spec": {
+"title": "Ather 450X",
+"support": "From ₹1,48,998 · ex-showroom Bengaluru",
+"eyebrow": "Checked 1 January 2027",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "88ee128f76"
+},
+{
+"name": "en-ather-rizta",
+"spec": {
+"title": "Ather Rizta",
+"support": "From ₹1,21,999 · ex-showroom Bengaluru",
+"eyebrow": "Checked 1 January 2027",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "eab6cf0d46"
+},
+{
 "name": "en-bajaj-dominar-400",
 "spec": {
 "title": "Bajaj Dominar 400",
@@ -104,6 +130,19 @@
 "hash": "e626cb105a"
 },
 {
+"name": "en-honda-sp-125",
+"spec": {
+"title": "Honda SP125",
+"support": "From ₹91,070 · ex-showroom Delhi",
+"eyebrow": "Checked 1 January 2027",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "9359c7c87b"
+},
+{
 "name": "en-jawa-perak",
 "spec": {
 "title": "Jawa Perak",
@@ -146,14 +185,14 @@
 "name": "en-ola-s1-pro",
 "spec": {
 "title": "Ola S1 Pro Gen 3",
-"support": "From ₹1,39,999 · ex-showroom India (Ola states no city)",
+"support": "From ₹1,39,999 · ex-showroom India",
 "eyebrow": "Checked 1 January 2027",
 "art": "scooter",
 "ev": true,
 "lang": "en",
 "url": "wheelguru.anupammondal.in"
 },
-"hash": "0b075a8bb0"
+"hash": "d9cb82861a"
 },
 {
 "name": "en-royal-enfield-classic-350",
@@ -180,6 +219,19 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "a02be1a0ef"
+},
+{
+"name": "en-suzuki-gixxer-sf-150",
+"spec": {
+"title": "Suzuki Gixxer SF",
+"support": "From ₹1,40,729 · ex-showroom Delhi",
+"eyebrow": "Checked 1 January 2027",
+"art": "sports",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "c19166ea49"
 },
 {
 "name": "en-triumph-speed-400",
@@ -219,6 +271,45 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "c4e21d2fa0"
+},
+{
+"name": "en-yamaha-mt-15",
+"spec": {
+"title": "Yamaha MT-15 Version 2.0",
+"support": "From ₹1,69,380 · ex-showroom Delhi",
+"eyebrow": "Checked 1 January 2027",
+"art": "naked",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "4a8718884a"
+},
+{
+"name": "en-yamaha-r-15",
+"spec": {
+"title": "Yamaha R15 V4",
+"support": "From ₹1,78,550 · ex-showroom Delhi",
+"eyebrow": "Checked 1 January 2027",
+"art": "sports",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "06a3b155b0"
+},
+{
+"name": "en-yamaha-bikes",
+"spec": {
+"title": "Yamaha bikes in India: prices and models",
+"support": "From ₹81,730",
+"eyebrow": "Checked 1 January 2027",
+"art": "naked",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "37fc8b2305"
 },
 {
 "name": "en-royal-enfield",
@@ -273,6 +364,32 @@
 "hash": "c1edae9bc2"
 },
 {
+"name": "en-honda-bikes",
+"spec": {
+"title": "Honda bikes in India: prices and models",
+"support": "From ₹65,642",
+"eyebrow": "Checked 1 January 2027",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "6813a772b9"
+},
+{
+"name": "en-suzuki-bikes",
+"spec": {
+"title": "Suzuki bikes in India: prices and models",
+"support": "From ₹83,086",
+"eyebrow": "Checked 1 January 2027",
+"art": "sports",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "addf76b62c"
+},
+{
 "name": "en-ktm-bikes",
 "spec": {
 "title": "KTM bikes in India: prices and models",
@@ -325,17 +442,30 @@
 "hash": "46b3430879"
 },
 {
-"name": "en-ola-scooter",
+"name": "en-ather-scooter",
 "spec": {
-"title": "Ola Electric electric scooters in India: prices and models",
-"support": "From ₹79,999",
+"title": "Ather electric scooters in India: prices and models",
+"support": "From ₹1,21,999",
 "eyebrow": "Checked 1 January 2027",
 "art": "scooter",
 "ev": true,
 "lang": "en",
 "url": "wheelguru.anupammondal.in"
 },
-"hash": "c669276b37"
+"hash": "2f018109b9"
+},
+{
+"name": "en-ola-scooter",
+"spec": {
+"title": "Ola Electric electric scooters in India: prices and models",
+"support": "From ₹91,999",
+"eyebrow": "Checked 1 January 2027",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "0a7be6337c"
 },
 {
 "name": "en-bikes-under-1-lakh",
@@ -520,6 +650,32 @@
 "hash": "77425cf04e"
 },
 {
+"name": "hi-ather-450x",
+"spec": {
+"title": "Ather 450X",
+"support": "₹1,48,998 से शुरू · एक्स-शोरूम बेंगलुरु",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "345f2e833e"
+},
+{
+"name": "hi-ather-rizta",
+"spec": {
+"title": "Ather Rizta",
+"support": "₹1,21,999 से शुरू · एक्स-शोरूम बेंगलुरु",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "a0082aa2cd"
+},
+{
 "name": "hi-bajaj-dominar-400",
 "spec": {
 "title": "Bajaj Dominar 400",
@@ -611,6 +767,19 @@
 "hash": "2fd129d482"
 },
 {
+"name": "hi-honda-sp-125",
+"spec": {
+"title": "Honda SP125",
+"support": "₹91,070 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "f1a90a27c5"
+},
+{
 "name": "hi-jawa-perak",
 "spec": {
 "title": "Jawa Perak",
@@ -653,14 +822,14 @@
 "name": "hi-ola-s1-pro",
 "spec": {
 "title": "Ola S1 Pro Gen 3",
-"support": "₹1,39,999 से शुरू · एक्स-शोरूम India (Ola states no city)",
+"support": "₹1,39,999 से शुरू · एक्स-शोरूम भारत",
 "eyebrow": "1 जनवरी 2027 को जाँचा गया",
 "art": "scooter",
 "ev": true,
 "lang": "hi",
 "url": "wheelguru.anupammondal.in"
 },
-"hash": "a6b515ebcc"
+"hash": "115ec7a32b"
 },
 {
 "name": "hi-royal-enfield-classic-350",
@@ -687,6 +856,19 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "bfc2c837a7"
+},
+{
+"name": "hi-suzuki-gixxer-sf-150",
+"spec": {
+"title": "Suzuki Gixxer SF",
+"support": "₹1,40,729 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "sports",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "36094ee014"
 },
 {
 "name": "hi-triumph-speed-400",
@@ -726,6 +908,45 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "189107ddc2"
+},
+{
+"name": "hi-yamaha-mt-15",
+"spec": {
+"title": "Yamaha MT-15 Version 2.0",
+"support": "₹1,69,380 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "naked",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "22aaa37b42"
+},
+{
+"name": "hi-yamaha-r-15",
+"spec": {
+"title": "Yamaha R15 V4",
+"support": "₹1,78,550 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "sports",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "41ed48e43d"
+},
+{
+"name": "hi-yamaha-bikes",
+"spec": {
+"title": "भारत में Yamaha बाइक: कीमतें और मॉडल",
+"support": "₹81,730 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "naked",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "2c9aa610bb"
 },
 {
 "name": "hi-royal-enfield",
@@ -780,6 +1001,32 @@
 "hash": "0ea1efb024"
 },
 {
+"name": "hi-honda-bikes",
+"spec": {
+"title": "भारत में Honda बाइक: कीमतें और मॉडल",
+"support": "₹65,642 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "5b53fe7354"
+},
+{
+"name": "hi-suzuki-bikes",
+"spec": {
+"title": "भारत में Suzuki बाइक: कीमतें और मॉडल",
+"support": "₹83,086 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "sports",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "40fe932474"
+},
+{
 "name": "hi-ktm-bikes",
 "spec": {
 "title": "भारत में KTM बाइक: कीमतें और मॉडल",
@@ -832,17 +1079,30 @@
 "hash": "de04393aee"
 },
 {
-"name": "hi-ola-scooter",
+"name": "hi-ather-scooter",
 "spec": {
-"title": "भारत में Ola Electric इलेक्ट्रिक स्कूटर: कीमतें और मॉडल",
-"support": "₹79,999 से शुरू",
+"title": "भारत में Ather इलेक्ट्रिक स्कूटर: कीमतें और मॉडल",
+"support": "₹1,21,999 से शुरू",
 "eyebrow": "1 जनवरी 2027 को जाँचा गया",
 "art": "scooter",
 "ev": true,
 "lang": "hi",
 "url": "wheelguru.anupammondal.in"
 },
-"hash": "94a621400b"
+"hash": "1cf6c37d05"
+},
+{
+"name": "hi-ola-scooter",
+"spec": {
+"title": "भारत में Ola Electric इलेक्ट्रिक स्कूटर: कीमतें और मॉडल",
+"support": "₹91,999 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "efcef39e36"
 },
 {
 "name": "hi-bikes-under-1-lakh",
@@ -1027,6 +1287,32 @@
 "hash": "9005863a22"
 },
 {
+"name": "bn-ather-450x",
+"spec": {
+"title": "Ather 450X",
+"support": "₹1,48,998 থেকে শুরু · এক্স-শোরুম বেঙ্গালুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "b16f2f023e"
+},
+{
+"name": "bn-ather-rizta",
+"spec": {
+"title": "Ather Rizta",
+"support": "₹1,21,999 থেকে শুরু · এক্স-শোরুম বেঙ্গালুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "47e5de6dc1"
+},
+{
 "name": "bn-bajaj-dominar-400",
 "spec": {
 "title": "Bajaj Dominar 400",
@@ -1118,6 +1404,19 @@
 "hash": "f8d0a999ad"
 },
 {
+"name": "bn-honda-sp-125",
+"spec": {
+"title": "Honda SP125",
+"support": "₹91,070 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "56e14c6c27"
+},
+{
 "name": "bn-jawa-perak",
 "spec": {
 "title": "Jawa Perak",
@@ -1160,14 +1459,14 @@
 "name": "bn-ola-s1-pro",
 "spec": {
 "title": "Ola S1 Pro Gen 3",
-"support": "₹1,39,999 থেকে শুরু · এক্স-শোরুম India (Ola states no city)",
+"support": "₹1,39,999 থেকে শুরু · এক্স-শোরুম ভারত",
 "eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
 "art": "scooter",
 "ev": true,
 "lang": "bn",
 "url": "wheelguru.anupammondal.in"
 },
-"hash": "28b7050ced"
+"hash": "4dd5e6203d"
 },
 {
 "name": "bn-royal-enfield-classic-350",
@@ -1194,6 +1493,19 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "84a8145dfb"
+},
+{
+"name": "bn-suzuki-gixxer-sf-150",
+"spec": {
+"title": "Suzuki Gixxer SF",
+"support": "₹1,40,729 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "sports",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "1e34679520"
 },
 {
 "name": "bn-triumph-speed-400",
@@ -1233,6 +1545,45 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "36c2055a80"
+},
+{
+"name": "bn-yamaha-mt-15",
+"spec": {
+"title": "Yamaha MT-15 Version 2.0",
+"support": "₹1,69,380 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "naked",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "71f9f8b088"
+},
+{
+"name": "bn-yamaha-r-15",
+"spec": {
+"title": "Yamaha R15 V4",
+"support": "₹1,78,550 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "sports",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "6bc1fd3ab3"
+},
+{
+"name": "bn-yamaha-bikes",
+"spec": {
+"title": "ভারতে Yamaha বাইক: দাম ও মডেল",
+"support": "₹81,730 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "naked",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "1924785cc5"
 },
 {
 "name": "bn-royal-enfield",
@@ -1287,6 +1638,32 @@
 "hash": "921ef6c1ff"
 },
 {
+"name": "bn-honda-bikes",
+"spec": {
+"title": "ভারতে Honda বাইক: দাম ও মডেল",
+"support": "₹65,642 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "fe11f5911c"
+},
+{
+"name": "bn-suzuki-bikes",
+"spec": {
+"title": "ভারতে Suzuki বাইক: দাম ও মডেল",
+"support": "₹83,086 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "sports",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "9b7d4f8f97"
+},
+{
 "name": "bn-ktm-bikes",
 "spec": {
 "title": "ভারতে KTM বাইক: দাম ও মডেল",
@@ -1339,17 +1716,30 @@
 "hash": "2e929e934a"
 },
 {
-"name": "bn-ola-scooter",
+"name": "bn-ather-scooter",
 "spec": {
-"title": "ভারতে Ola Electric ইলেকট্রিক স্কুটার: দাম ও মডেল",
-"support": "₹79,999 থেকে শুরু",
+"title": "ভারতে Ather ইলেকট্রিক স্কুটার: দাম ও মডেল",
+"support": "₹1,21,999 থেকে শুরু",
 "eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
 "art": "scooter",
 "ev": true,
 "lang": "bn",
 "url": "wheelguru.anupammondal.in"
 },
-"hash": "129346f530"
+"hash": "24acbf4493"
+},
+{
+"name": "bn-ola-scooter",
+"spec": {
+"title": "ভারতে Ola Electric ইলেকট্রিক স্কুটার: দাম ও মডেল",
+"support": "₹91,999 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "2151b0d8e3"
 },
 {
 "name": "bn-bikes-under-1-lakh",

@@ -1,0 +1,413 @@
+{
+  "slug": "bmw-g310",
+  "brand": "bmw-bikes",
+  "name": "BMW G 310 RR",
+  "short": "G 310 RR",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "sports",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Autocar India: BMW G 310 RR price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/bmw-bikes/g-310-rr/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Autocar India: BMW G 310 RR",
+      "url": "https://www.autocarindia.com/bikes/bmw-bikes/g-310-rr",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: BMW G 310 RR",
+      "url": "https://www.zigwheels.com/bmw-bikes/g-310-rr/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Autocar India: BMW G 310 GS and G 310 R discontinued",
+      "url": "https://www.autocarindia.com/bike-news/bmw-g-310-gs-and-g-310-r-discontinued-in-india-435014",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "ZigWheels: BMW G 310 R",
+      "url": "https://www.zigwheels.com/bmw-bikes/g-310-r/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Standard",
+      "price": 290000,
+      "source": "s1"
+    },
+    {
+      "name": "Style Passion",
+      "price": 305000,
+      "source": "s1",
+      "note": {
+        "en": "Racing Blue Metallic finish, same engine and equipment",
+        "hi": "Racing Blue Metallic फ़िनिश, इंजन और फ़ीचर वही",
+        "bn": "Racing Blue Metallic ফিনিশ, ইঞ্জিন ও ইকুইপমেন্ট একই"
+      }
+    },
+    {
+      "name": "Style Sport",
+      "price": 305000,
+      "source": "s1",
+      "note": {
+        "en": "Sport finish, same engine and equipment",
+        "hi": "Sport फ़िनिश, इंजन और फ़ीचर वही",
+        "bn": "Sport ফিনিশ, ইঞ্জিন ও ইকুইপমেন্ট একই"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "BMW's India site did not open, so these prices come from Autocar India, updated on 15 December 2026. ZigWheels shows the same starting price for January 2027. They may not include a new-year change by BMW, so confirm with the dealer.",
+    "hi": "BMW की India वेबसाइट नहीं खुली, इसलिए ये कीमतें Autocar India से ली गई हैं, जो 15 दिसंबर 2026 को अपडेट हुई थीं। ZigWheels जनवरी 2027 के लिए यही शुरुआती कीमत दिखाती है। हो सकता है कि BMW ने नए साल पर कीमत बदली हो और वह इनमें शामिल न हो, इसलिए डीलर से पक्का कर लें।",
+    "bn": "BMW-র ভারতের সাইট খোলেনি, তাই এই দামগুলো Autocar India থেকে নেওয়া, যা 15 ডিসেম্বর 2026-এ আপডেট হয়েছে। ZigWheels জানুয়ারি 2027-এর জন্য একই শুরুর দাম দেখাচ্ছে। নতুন বছরে BMW দাম বদলে থাকলে তা এতে না-ও থাকতে পারে, তাই ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 312,
+    "power_ps": 34,
+    "torque_nm": 27.3,
+    "kerb_kg": 174,
+    "seat_mm": 811,
+    "tank_l": 11,
+    "mileage_kmpl": 30.3,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s3",
+  "mileage": {
+    "text": {
+      "en": "30.3 km/l, ARAI figure as listed by Autocar India and ZigWheels",
+      "hi": "30.3 km/l, Autocar India और ZigWheels पर दिया गया ARAI का आंकड़ा",
+      "bn": "30.3 km/l, Autocar India ও ZigWheels-এ দেওয়া ARAI মাইলেজ"
+    },
+    "kind": "claimed",
+    "source": "s2"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4-stroke, 4 valves, DOHC, fuel injection",
+        "hi": "सिंगल सिलेंडर, 4-स्ट्रोक, 4 वाल्व, DOHC, फ़्यूल इंजेक्शन",
+        "bn": "সিঙ্গল সিলিন্ডার, 4-স্ট্রোক, 4 ভালভ, DOHC, ফুয়েল ইনজেকশন"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "312.12 cc",
+        "hi": "312.12 cc",
+        "bn": "312.12 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "34 PS at 9,700 rpm (Track, Sport); 25.8 PS at 7,700 rpm (Rain, Urban)",
+        "hi": "34 PS, 9,700 rpm पर (Track, Sport); 25.8 PS, 7,700 rpm पर (Rain, Urban)",
+        "bn": "9,700 rpm-এ 34 PS (Track, Sport); 7,700 rpm-এ 25.8 PS (Rain, Urban)"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "27.3 Nm at 7,700 rpm (Track, Sport); 25 Nm at 6,700 rpm (Rain, Urban)",
+        "hi": "27.3 Nm, 7,700 rpm पर (Track, Sport); 25 Nm, 6,700 rpm पर (Rain, Urban)",
+        "bn": "7,700 rpm-এ 27.3 Nm (Track, Sport); 6,700 rpm-এ 25 Nm (Rain, Urban)"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed, anti-hopping clutch",
+        "hi": "6-स्पीड, एंटी-हॉपिंग क्लच",
+        "bn": "6-স্পিড, অ্যান্টি-হপিং ক্লাচ"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Liquid cooled",
+        "hi": "लिक्विड कूल्ड",
+        "bn": "লিকুইড কুলড"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "11 litres, including about 1 litre reserve",
+        "hi": "11 लीटर, जिसमें करीब 1 लीटर रिज़र्व शामिल है",
+        "bn": "11 লিটার, এর মধ্যে প্রায় 1 লিটার রিজার্ভ"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "160 km/h claimed; 125 km/h in Rain and Urban modes",
+        "hi": "160 km/h, कंपनी का दावा; Rain और Urban मोड में 125 km/h",
+        "bn": "কোম্পানির দাবি 160 km/h; Rain ও Urban মোডে 125 km/h"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "174 kg",
+        "hi": "174 kg",
+        "bn": "174 kg"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "811 mm",
+        "hi": "811 mm",
+        "bn": "811 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,365 mm",
+        "hi": "1,365 mm",
+        "bn": "1,365 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,001 x 767 x 1,135 mm",
+        "hi": "2,001 x 767 x 1,135 mm",
+        "bn": "2,001 x 767 x 1,135 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "300 mm disc, four-piston caliper",
+        "hi": "300 mm डिस्क, फ़ोर-पिस्टन कैलिपर",
+        "bn": "300 mm ডিস্ক, ফোর-পিস্টন ক্যালিপার"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "240 mm disc, single-piston caliper",
+        "hi": "240 mm डिस्क, सिंगल-पिस्टन कैलिपर",
+        "bn": "240 mm ডিস্ক, সিঙ্গল-পিস্টন ক্যালিপার"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel",
+        "hi": "डुअल-चैनल",
+        "bn": "ডুয়াল-চ্যানেল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "41 mm upside-down forks, 140 mm travel",
+        "hi": "41 mm अपसाइड-डाउन फ़ोर्क, 140 mm ट्रैवल",
+        "bn": "41 mm আপসাইড-ডাউন ফর্ক, 140 mm ট্র্যাভেল"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Monoshock with aluminium swingarm",
+        "hi": "मोनोशॉक, एल्युमिनियम स्विंगआर्म के साथ",
+        "bn": "মনোশক, সঙ্গে অ্যালুমিনিয়াম সুইংআর্ম"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "110/70-17, tubeless",
+        "hi": "110/70-17, ट्यूबलेस",
+        "bn": "110/70-17, টিউবলেস"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "150/60-17, tubeless",
+        "hi": "150/60-17, ट्यूबलेस",
+        "bn": "150/60-17, টিউবলেস"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Four riding modes, ride-by-wire throttle, 5 inch colour TFT display, LED lights",
+        "hi": "चार राइडिंग मोड, राइड-बाय-वायर थ्रॉटल, 5 इंच का कलर TFT डिस्प्ले, LED लाइटें",
+        "bn": "চারটে রাইডিং মোড, রাইড-বাই-ওয়্যার থ্রটল, 5 ইঞ্চির রঙিন TFT ডিসপ্লে, LED লাইট"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years",
+        "hi": "3 साल",
+        "bn": "3 বছর"
+      },
+      "source": "s3"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Cosmic Black 2",
+      "Racing Blue Metallic (Style Passion)",
+      "Sport"
+    ],
+    "source": "s3"
+  },
+  "summary": {
+    "en": "The G 310 RR is BMW's lowest-priced petrol bike in India. It is a fully faired sports bike with a 312 cc liquid-cooled engine, a 6-speed gearbox and four riding modes. It shares its basic parts with the TVS Apache RR 310. The older G 310 R is no longer sold.",
+    "hi": "G 310 RR भारत में BMW की सबसे कम कीमत वाली पेट्रोल बाइक है। यह फ़ुल फ़ेयरिंग वाली स्पोर्ट्स बाइक है, जिसमें 312 cc का लिक्विड कूल्ड इंजन, 6-स्पीड गियरबॉक्स और चार राइडिंग मोड हैं। इसके बेसिक पार्ट्स TVS Apache RR 310 वाले ही हैं। पुरानी G 310 R अब नहीं बिकती।",
+    "bn": "G 310 RR ভারতে BMW-র সবচেয়ে কম দামের পেট্রোল বাইক। এটা ফুল ফেয়ারিং দেওয়া স্পোর্টস বাইক, এতে আছে 312 cc লিকুইড কুলড ইঞ্জিন, 6-স্পিড গিয়ারবক্স আর চারটে রাইডিং মোড। এর মূল পার্টসগুলো TVS Apache RR 310-এর সঙ্গে এক। পুরনো G 310 R আর বিক্রি হয় না।"
+  },
+  "suits": {
+    "en": [
+      "Riders who want a small, fully faired BMW",
+      "City and weekend riders who like riding modes"
+    ],
+    "hi": [
+      "जिन्हें फ़ुल फ़ेयरिंग वाली छोटी BMW चाहिए",
+      "शहर में और वीकेंड पर चलाने वाले, जिन्हें राइडिंग मोड पसंद हैं"
+    ],
+    "bn": [
+      "যাঁরা ফুল ফেয়ারিং দেওয়া ছোট BMW চান",
+      "যাঁরা শহরে আর উইকএন্ডে চালান ও রাইডিং মোড পছন্দ করেন"
+    ]
+  },
+  "pros": {
+    "en": [
+      "34 PS engine with a 6-speed gearbox",
+      "Four riding modes with a colour TFT display",
+      "Upside-down forks and a 300 mm front disc",
+      "All variants have the same engine and equipment"
+    ],
+    "hi": [
+      "34 PS का इंजन और 6-स्पीड गियरबॉक्स",
+      "चार राइडिंग मोड और कलर TFT डिस्प्ले",
+      "अपसाइड-डाउन फ़ोर्क और आगे 300 mm डिस्क",
+      "सभी वेरिएंट में इंजन और फ़ीचर एक जैसे हैं"
+    ],
+    "bn": [
+      "34 PS ইঞ্জিন, সঙ্গে 6-স্পিড গিয়ারবক্স",
+      "চারটে রাইডিং মোড আর রঙিন TFT ডিসপ্লে",
+      "আপসাইড-ডাউন ফর্ক আর সামনে 300 mm ডিস্ক",
+      "সব ভ্যারিয়েন্টে একই ইঞ্জিন ও ইকুইপমেন্ট"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Full power is only available in Track and Sport modes",
+      "Autocar India notes it has no Bluetooth, which the related Apache RR 310 offers",
+      "The 11 litre tank is small for long trips"
+    ],
+    "hi": [
+      "पूरी पावर सिर्फ़ Track और Sport मोड में मिलती है",
+      "Autocar India के मुताबिक इसमें Bluetooth नहीं है, जबकि इससे जुड़ी Apache RR 310 में मिलता है",
+      "11 लीटर का टैंक लंबे सफ़र के लिए छोटा है"
+    ],
+    "bn": [
+      "পুরো পাওয়ার শুধু Track ও Sport মোডেই পাওয়া যায়",
+      "Autocar India জানিয়েছে এতে Bluetooth নেই, অথচ একই গোত্রের Apache RR 310-এ তা পাওয়া যায়",
+      "11 লিটারের ট্যাঙ্ক লম্বা সফরের জন্য ছোট"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Is the BMW G 310 R still on sale in India?",
+        "hi": "क्या BMW G 310 R भारत में अब भी बिकती है?",
+        "bn": "BMW G 310 R কি ভারতে এখনও বিক্রি হয়?"
+      },
+      "a": {
+        "en": "No. Autocar India reported in April 2025 that BMW had stopped the G 310 R and G 310 GS. It gave two reasons: new emission rules from 1 April 2025, and the age of the bikes. Production ended in January 2025, so expect to find a G 310 R only as a used bike.",
+        "hi": "नहीं। Autocar India ने अप्रैल 2025 में बताया था कि BMW ने G 310 R और G 310 GS बंद कर दी हैं। उसने दो वजहें बताईं: 1 अप्रैल 2025 से लागू नए एमिशन नियम, और इन बाइकों का पुराना हो जाना। प्रोडक्शन जनवरी 2025 में बंद हो गया था, इसलिए G 310 R अब सिर्फ़ सेकंड हैंड मिलने की उम्मीद रखें।",
+        "bn": "না। Autocar India এপ্রিল 2025-এ জানিয়েছিল যে BMW G 310 R ও G 310 GS বন্ধ করে দিয়েছে। দুটো কারণ বলা হয়েছিল: 1 এপ্রিল 2025 থেকে দূষণের নতুন নিয়ম, আর বাইকগুলো পুরনো হয়ে যাওয়া। জানুয়ারি 2025-এ তৈরি বন্ধ হয়েছে, তাই G 310 R এখন শুধু সেকেন্ড হ্যান্ড পাবেন বলেই ধরে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the difference between the G 310 R and the G 310 RR?",
+        "hi": "G 310 R और G 310 RR में क्या फ़र्क है?",
+        "bn": "G 310 R আর G 310 RR-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The G 310 R was the naked version without a fairing. The G 310 RR is the fully faired sports version, and it is the one still on sale.",
+        "hi": "G 310 R बिना फ़ेयरिंग वाला नेकेड मॉडल था। G 310 RR फ़ुल फ़ेयरिंग वाला स्पोर्ट्स मॉडल है, और अब यही बिकता है।",
+        "bn": "G 310 R ছিল ফেয়ারিং ছাড়া নেকেড ভার্সন। G 310 RR হল ফুল ফেয়ারিং দেওয়া স্পোর্টস ভার্সন, আর এটাই এখনও বিক্রি হচ্ছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the G 310 RR the same as the TVS Apache RR 310?",
+        "hi": "क्या G 310 RR और TVS Apache RR 310 एक ही बाइक हैं?",
+        "bn": "G 310 RR আর TVS Apache RR 310 কি একই বাইক?"
+      },
+      "a": {
+        "en": "They share the same basic design, engine and mechanical parts, which come from the BMW and TVS partnership. The BMW has its own badge and colours. Equipment, listed power and price differ, and the BMW has no Bluetooth.",
+        "hi": "दोनों का बेसिक डिज़ाइन, इंजन और मैकेनिकल पार्ट्स एक ही हैं, जो BMW और TVS की पार्टनरशिप से आए हैं। BMW का अपना बैज और अपने रंग हैं। फ़ीचर, बताई गई पावर और कीमत अलग हैं, और BMW में Bluetooth नहीं है।",
+        "bn": "দুটোর মূল ডিজাইন, ইঞ্জিন আর মেকানিক্যাল পার্টস এক, যা BMW ও TVS-এর পার্টনারশিপ থেকে এসেছে। BMW-র নিজের ব্যাজ আর রঙ আছে। ইকুইপমেন্ট, উল্লেখ করা পাওয়ার আর দাম আলাদা, আর BMW-তে Bluetooth নেই।"
+      }
+    },
+    {
+      "q": {
+        "en": "Do the G 310 RR variants perform differently?",
+        "hi": "क्या G 310 RR के वेरिएंट की परफ़ॉर्मेंस अलग-अलग है?",
+        "bn": "G 310 RR-এর ভ্যারিয়েন্টগুলোর পারফরম্যান্স কি আলাদা?"
+      },
+      "a": {
+        "en": "No. Standard, Style Passion and Style Sport have the same engine. The difference is mainly paint and graphics.",
+        "hi": "नहीं। Standard, Style Passion और Style Sport में एक ही इंजन है। फ़र्क ज़्यादातर पेंट और ग्राफ़िक्स का है।",
+        "bn": "না। Standard, Style Passion আর Style Sport-এ একই ইঞ্জিন। তফাত মূলত রঙ আর গ্রাফিক্সে।"
+      }
+    }
+  ],
+  "rivals": [
+    "ktm-duke-390",
+    "yamaha-r-15",
+    "triumph-speed-400",
+    "tvs-rtr"
+  ],
+  "owner_note": "The page slug stays bmw-g310 but the page is now about the G 310 RR, the only G 310 on sale. BMW's India site closed the connection on two pages, so every source is trade press. BMW's own statement on the G 310 R was not found. Autocar lists three variants; ZigWheels lists one. Press search results in December 2026 mentioned a BMW Group India price rise from 1 January 2027; not confirmed for motorcycles, so re-check soon."
+}

@@ -1,0 +1,139 @@
+{
+  "slug": "jawa-bikes",
+  "name": "Jawa",
+  "site": "https://www.jawayezdimotorcycles.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: Jawa 42",
+      "url": "https://www.zigwheels.com/jawa-bikes/42/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Jawa 42 FJ",
+      "url": "https://www.zigwheels.com/jawa-bikes/42-fj/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: Jawa 42 Bobber",
+      "url": "https://www.zigwheels.com/jawa-bikes/42-bobber/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "ZigWheels: Jawa 350",
+      "url": "https://www.zigwheels.com/jawa-bikes/jawa-300/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "ZigWheels: Jawa Perak",
+      "url": "https://www.zigwheels.com/jawa-bikes/jawa-perak/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Jawa sells five petrol motorcycles in India: the 42, 42 FJ, 42 Bobber, 350 and Perak. All have retro styling. The Jawa 42 has a 294 cc engine and the other four have a 334 cc liquid-cooled single.",
+    "hi": "Jawa भारत में पांच पेट्रोल बाइक बेचती है: 42, 42 FJ, 42 Bobber, 350 और Perak। सभी का स्टाइल रेट्रो है। Jawa 42 में 294 cc का इंजन है और बाकी चार में 334 cc का लिक्विड कूल्ड सिंगल सिलेंडर इंजन है।",
+    "bn": "Jawa ভারতে পাঁচটা পেট্রোল মোটরসাইকেল বিক্রি করে: 42, 42 FJ, 42 Bobber, 350 আর Perak। সবগুলোরই রেট্রো স্টাইল। Jawa 42-এ আছে 294 cc ইঞ্জিন, আর বাকি চারটেতে 334 cc লিকুইড কুলড সিঙ্গল সিলিন্ডার ইঞ্জিন।"
+  },
+  "range": [
+    {
+      "name": "Jawa 42",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 294,
+      "price_from": 184942,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "Jawa 42 FJ",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 334,
+      "price_from": 201942,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    },
+    {
+      "name": "Jawa 42 Bobber",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 334,
+      "price_from": 208942,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null
+    },
+    {
+      "name": "Jawa 350",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 334,
+      "price_from": 211063,
+      "city": "Delhi",
+      "source": "s4",
+      "model": null
+    },
+    {
+      "name": "Jawa Perak",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 334,
+      "price_from": 219950,
+      "city": "Delhi",
+      "source": "s5",
+      "model": "jawa-perak"
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Which is the lowest-priced Jawa bike?",
+        "hi": "सबसे कम कीमत वाली Jawa बाइक कौन सी है?",
+        "bn": "সবচেয়ে কম দামের Jawa বাইক কোনটা?"
+      },
+      "a": {
+        "en": "The Jawa 42 has the lowest starting price of the five models.",
+        "hi": "पांचों मॉडलों में सबसे कम शुरुआती कीमत Jawa 42 की है।",
+        "bn": "পাঁচটা মডেলের মধ্যে Jawa 42-এর শুরুর দাম সবচেয়ে কম।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Jawa bikes are bobbers?",
+        "hi": "Jawa की कौन सी बाइक बॉबर हैं?",
+        "bn": "কোন কোন Jawa বাইক ববার?"
+      },
+      "a": {
+        "en": "The 42 Bobber and the Perak. Both are single-seat bikes, so they do not suit riders who carry a pillion.",
+        "hi": "42 Bobber और Perak। दोनों सिंगल-सीट बाइक हैं, इसलिए ये उनके लिए ठीक नहीं हैं जो पीछे किसी को बैठाते हैं।",
+        "bn": "42 Bobber আর Perak। দুটোই এক সিটের বাইক, তাই যাঁরা পিছনে কাউকে বসান, তাঁদের জন্য মানানসই নয়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Are these prices from Jawa?",
+        "hi": "क्या ये कीमतें Jawa से ली गई हैं?",
+        "bn": "এই দামগুলো কি Jawa-র দেওয়া?"
+      },
+      "a": {
+        "en": "No. Jawa's site could not be opened, so the prices come from ZigWheels and apply to Delhi. Confirm them with a dealer.",
+        "hi": "नहीं। Jawa की वेबसाइट नहीं खुल पाई, इसलिए ये कीमतें ZigWheels से ली गई हैं और दिल्ली की हैं। डीलर से पक्का कर लें।",
+        "bn": "না। Jawa-র সাইট খোলা যায়নি, তাই দামগুলো ZigWheels থেকে নেওয়া, আর এগুলো দিল্লির দাম। ডিলারের কাছে জেনে নিন।"
+      }
+    }
+  ],
+  "owner_note": "Removed the Yamaha heading, TVS logo text and unsupported company history. jawayezdimotorcycles.com refuses automated visits, so all prices are from ZigWheels model pages marked January 2027 and are not official. The Perak price was also checked on Autocar India. Checker: the starting prices of all five models agree with Autocar India's Jawa list, to the rounding shown there. Autocar names the 42 series 'All Stars'."
+}

@@ -1,0 +1,381 @@
+{
+  "slug": "hero-bikes",
+  "name": "Hero",
+  "site": "https://www.heromotocorp.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Hero MotoCorp: HF Deluxe price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/hf-deluxe-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Hero MotoCorp: Splendor+ price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Hero MotoCorp: Passion+ price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/passion-plus-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Hero MotoCorp: Super Splendor XTEC 2.0 price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/super-splendor-xtec-2-0-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "Hero MotoCorp: Glamour X price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/glamour-x-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "Hero MotoCorp: Xtreme 125R price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-125r-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "Hero MotoCorp: Xtreme 160R 4V price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-160r-4v-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s8",
+      "title": "Hero MotoCorp: Xpulse 200 4V price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/xpulse-200-4v-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s9",
+      "title": "Hero MotoCorp: Xpulse 210 price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/xpulse-210-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s10",
+      "title": "Hero MotoCorp: Xtreme 250R price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-250r-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s11",
+      "title": "Hero MotoCorp: Karizma XMR price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/karizma-xmr-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s12",
+      "title": "Hero MotoCorp: Harley-Davidson X440 price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/harley-x440-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s13",
+      "title": "Hero MotoCorp: Pleasure+ price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/scooters/pleasure-plus-xtec-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s14",
+      "title": "Hero MotoCorp: Destini 110 price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/scooters/destini-110-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s15",
+      "title": "Hero MotoCorp: Xoom 110 price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/scooters/xoom-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s16",
+      "title": "Hero MotoCorp: Destini 125 price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/scooters/new-destini-125-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s17",
+      "title": "Hero MotoCorp: Xoom 125 price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/scooters/xoom-125-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s18",
+      "title": "Hero MotoCorp: Xoom 160 price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/scooters/xoom-160-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s19",
+      "title": "Hero MotoCorp: current range",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s20",
+      "title": "ZigWheels: Hero bikes",
+      "url": "https://www.zigwheels.com/hero-bikes/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s21",
+      "title": "Hero MotoCorp: Splendor+ product page (warranty for all Hero motorcycles)",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus.html",
+      "official": true,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Hero MotoCorp sells commuter bikes, sportier motorcycles, adventure bikes and scooters in India. Its petrol range runs from the 97.2 cc HF Deluxe and Splendor+ to the 210 cc Karizma XMR and the Xtreme 250R. Hero also sells the Harley-Davidson X440, and its electric scooters carry the Vida name.",
+    "hi": "Hero MotoCorp भारत में कम्यूटर बाइक, ज़्यादा स्पोर्टी बाइक, एडवेंचर बाइक और स्कूटर बेचती है। इसकी पेट्रोल रेंज 97.2 cc की HF Deluxe और Splendor+ से लेकर 210 cc की Karizma XMR और Xtreme 250R तक जाती है। Hero, Harley-Davidson X440 भी बेचती है, और इसके इलेक्ट्रिक स्कूटर Vida नाम से आते हैं।",
+    "bn": "Hero MotoCorp ভারতে কমিউটার বাইক, স্পোর্টি মোটরসাইকেল, অ্যাডভেঞ্চার বাইক আর স্কুটার বিক্রি করে। এর পেট্রোল রেঞ্জ 97.2 cc-র HF Deluxe ও Splendor+ থেকে 210 cc-র Karizma XMR আর Xtreme 250R পর্যন্ত। Harley-Davidson X440-ও Hero বিক্রি করে, আর কোম্পানির ইলেকট্রিক স্কুটারগুলো Vida নামে আসে।"
+  },
+  "range": [
+    {
+      "name": "HF Deluxe",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 97.2,
+      "price_from": 59477,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "Splendor+",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 97.2,
+      "price_from": 78912,
+      "city": "Delhi",
+      "source": "s2",
+      "model": "hero-splendor-plus"
+    },
+    {
+      "name": "Passion+",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 97.2,
+      "price_from": 81413,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null
+    },
+    {
+      "name": "Super Splendor XTEC 2.0",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 124.7,
+      "price_from": 87500,
+      "city": "Delhi",
+      "source": "s4",
+      "model": null
+    },
+    {
+      "name": "Glamour X",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 124.7,
+      "price_from": 89767,
+      "city": "Delhi",
+      "source": "s5",
+      "model": null
+    },
+    {
+      "name": "Xtreme 125R",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 124.7,
+      "price_from": 91500,
+      "city": "Delhi",
+      "source": "s6",
+      "model": "hero-xtreme-125r"
+    },
+    {
+      "name": "Xtreme 160R 4V",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 163.2,
+      "price_from": 127000,
+      "city": "Delhi",
+      "source": "s7",
+      "model": null
+    },
+    {
+      "name": "Xpulse 200 4V",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 199.6,
+      "price_from": 149727,
+      "city": "Delhi",
+      "source": "s8",
+      "model": null
+    },
+    {
+      "name": "Xpulse 210",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 210,
+      "price_from": 168245,
+      "city": "Delhi",
+      "source": "s9",
+      "model": null
+    },
+    {
+      "name": "Xtreme 250R",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 249,
+      "price_from": 184000,
+      "city": "Delhi",
+      "source": "s10",
+      "model": null
+    },
+    {
+      "name": "Karizma XMR",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 210,
+      "price_from": 186644,
+      "city": "Delhi",
+      "source": "s11",
+      "model": null
+    },
+    {
+      "name": "Harley-Davidson X440",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 440,
+      "price_from": 235000,
+      "city": "Delhi",
+      "source": "s12",
+      "model": "harley-davidson-x440"
+    },
+    {
+      "name": "Pleasure+",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 110.9,
+      "price_from": 69766,
+      "city": "Delhi",
+      "source": "s13",
+      "model": null
+    },
+    {
+      "name": "Destini 110",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 110.9,
+      "price_from": 75000,
+      "city": "Delhi",
+      "source": "s14",
+      "model": null
+    },
+    {
+      "name": "Xoom 110",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 110.9,
+      "price_from": 75321,
+      "city": "Delhi",
+      "source": "s15",
+      "model": null
+    },
+    {
+      "name": "Destini 125",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 124.6,
+      "price_from": 80138,
+      "city": "Delhi",
+      "source": "s16",
+      "model": null
+    },
+    {
+      "name": "Xoom 125",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 124.6,
+      "price_from": 84294,
+      "city": "Delhi",
+      "source": "s17",
+      "model": null
+    },
+    {
+      "name": "Xoom 160",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 156,
+      "price_from": 144998,
+      "city": "Delhi",
+      "source": "s18",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Which Hero bikes have a 125 cc class engine?",
+        "hi": "Hero की किन बाइकों में 125 cc क्लास का इंजन है?",
+        "bn": "কোন কোন Hero বাইকে 125 cc ক্লাসের ইঞ্জিন আছে?"
+      },
+      "a": {
+        "en": "Hero's 125 cc class bikes include the Glamour, Glamour X, Super Splendor XTEC, Super Splendor XTEC 2.0 and Xtreme 125R. All of them have a 124.7 cc engine.",
+        "hi": "Hero की 125 cc क्लास की बाइकों में Glamour, Glamour X, Super Splendor XTEC, Super Splendor XTEC 2.0 और Xtreme 125R शामिल हैं। इन सभी में 124.7 cc का इंजन है।",
+        "bn": "Hero-র 125 cc ক্লাসের বাইকের মধ্যে আছে Glamour, Glamour X, Super Splendor XTEC, Super Splendor XTEC 2.0 আর Xtreme 125R। সবগুলোতেই 124.7 cc ইঞ্জিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Hero Mavrick 440 still sold?",
+        "hi": "क्या Hero Mavrick 440 अब भी बिकती है?",
+        "bn": "Hero Mavrick 440 কি এখনও বিক্রি হয়?"
+      },
+      "a": {
+        "en": "No. Autocar India reported in August 2025 that it had been discontinued in India, and Hero no longer offers a product page for it.",
+        "hi": "नहीं। Autocar India ने अगस्त 2025 में बताया था कि यह भारत में बंद हो चुकी है, और Hero की वेबसाइट पर अब इसका प्रोडक्ट पेज नहीं है।",
+        "bn": "না। Autocar India আগস্ট 2025-এ জানিয়েছিল যে ভারতে এটা বন্ধ হয়ে গেছে, আর Hero-র সাইটে এর প্রোডাক্ট পেজও আর নেই।"
+      }
+    },
+    {
+      "q": {
+        "en": "How long is the Hero warranty?",
+        "hi": "Hero की वारंटी कितने समय की है?",
+        "bn": "Hero-র ওয়ারেন্টি কত দিনের?"
+      },
+      "a": {
+        "en": "Hero states 5 years or 70,000 km, whichever comes first, for its motorcycles.",
+        "hi": "Hero अपनी बाइकों पर 5 साल या 70,000 km की वारंटी बताती है, जो भी पहले हो।",
+        "bn": "Hero-র কথা অনুযায়ী, তাদের মোটরসাইকেলের ওয়ারেন্টি 5 বছর বা 70,000 km, যেটা আগে হয়।"
+      }
+    }
+  ],
+  "owner_note": "Grid rebuilt from Hero's own Delhi price pages. Dropped old or unlisted models (Passion Pro, Maestro Edge 125, Xpulse 200T, duplicate Xtreme 160R). Also on sale but left out for length: HF 100, HF Deluxe Flex, Splendor+ Flex, Super Splendor XTEC, Glamour, Glamour X ABS, Xtreme 160R, Destini Prime, X440 T. Hero's summary feed differs slightly from its city pages for some models; the city pages were used. Vida models were not priced. Checker, 1 January 2027: all 18 prices re-read on Hero's Delhi pages. Engine size corrected to 124.7 cc for the Glamour X and 124.6 cc for the Xoom 125. Warranty source added."
+}

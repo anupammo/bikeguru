@@ -1,0 +1,362 @@
+{
+  "slug": "bajaj-dominar-400",
+  "brand": "bajaj-auto",
+  "name": "Bajaj Dominar 400",
+  "short": "Dominar 400",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "cruiser",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Bajaj Auto: Dominar 400",
+      "url": "https://www.bajajauto.com/bikes/dominar/dominar-400",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Autocar India: Dominar 400 specifications",
+      "url": "https://www.autocarindia.com/bikes/bajaj/dominar-400/specifications",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Autocar India, 2 December 2026: Dominar 400 with TFT",
+      "url": "https://www.autocarindia.com/bike-news/bajaj-dominar-400-with-tft-launched-at-rs-214-lakh-441473",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Bajaj Auto press release, 22 April 2026: Dominar 400 with 350cc engine",
+      "url": "https://www.bajajauto.com/news-media/press-releases/bajaj-auto-launches-the-new-dominar-400-now-with-a-350cc-engine-unlocks-37000-price-benefit",
+      "official": true,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Dominar 400",
+      "price": 213757,
+      "source": "s1"
+    }
+  ],
+  "price_note": {
+    "en": "This is the Delhi price Bajaj's product page shows now, and it matches Autocar India's report of 2 December 2026. The questions section of the same Bajaj page still quotes ₹2,03,214, which was the April 2026 launch price.",
+    "hi": "यह दिल्ली की वह कीमत है जो Bajaj का प्रोडक्ट पेज अभी दिखाता है, और यह Autocar India की 2 दिसंबर 2026 की रिपोर्ट से मेल खाती है। Bajaj के उसी पेज के सवाल-जवाब वाले हिस्से में अब भी ₹2,03,214 लिखा है, जो अप्रैल 2026 की लॉन्च कीमत थी।",
+    "bn": "Bajaj-এর প্রোডাক্ট পেজে এখন দিল্লির জন্য এই দামই দেখাচ্ছে, আর Autocar India-র 2 ডিসেম্বর 2026-এর রিপোর্টের সঙ্গেও এটা মেলে। Bajaj-এর ওই একই পেজের প্রশ্নোত্তর অংশে এখনও ₹2,03,214 লেখা আছে, যা ছিল এপ্রিল 2026-এর লঞ্চের দাম।"
+  },
+  "headline": {
+    "cc": 349.13,
+    "power_ps": 40,
+    "torque_nm": 33,
+    "kerb_kg": 193,
+    "seat_mm": 800,
+    "tank_l": 13,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": null,
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4 valves, DOHC",
+        "hi": "सिंगल सिलेंडर, 4 वाल्व, DOHC",
+        "bn": "সিঙ্গল সিলিন্ডার, 4 ভালভ, DOHC"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "349.13 cc (sold as 350 cc)",
+        "hi": "349.13 cc (350 cc के नाम से बिकती है)",
+        "bn": "349.13 cc (350 cc নামে বিক্রি হয়)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "40 PS at 9,000 rpm",
+        "hi": "40 PS, 9,000 rpm पर",
+        "bn": "9,000 rpm-এ 40 PS"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "33 Nm at 7,500 rpm",
+        "hi": "33 Nm, 7,500 rpm पर",
+        "bn": "7,500 rpm-এ 33 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed",
+        "hi": "6-स्पीड",
+        "bn": "6-স্পিড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Liquid cooled",
+        "hi": "लिक्विड कूल्ड",
+        "bn": "লিকুইড কুলড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "13 litres",
+        "hi": "13 लीटर",
+        "bn": "13 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "193 kg",
+        "hi": "193 kg",
+        "bn": "193 kg"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "800 mm",
+        "hi": "800 mm",
+        "bn": "800 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "157 mm",
+        "hi": "157 mm",
+        "bn": "157 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,453 mm",
+        "hi": "1,453 mm",
+        "bn": "1,453 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "320 mm disc",
+        "hi": "320 mm डिस्क",
+        "bn": "320 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "230 mm disc",
+        "hi": "230 mm डिस्क",
+        "bn": "230 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel",
+        "hi": "डुअल-चैनल",
+        "bn": "ডুয়াল-চ্যানেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "43 mm upside-down fork",
+        "hi": "43 mm अपसाइड-डाउन फ़ोर्क",
+        "bn": "43 mm আপসাইড-ডাউন ফর্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Monoshock",
+        "hi": "मोनोशॉक",
+        "bn": "মনোশক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "110/70-R17",
+        "hi": "110/70-R17",
+        "bn": "110/70-R17"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "150/60-R17",
+        "hi": "150/60-R17",
+        "bn": "150/60-R17"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "5-inch TFT with Google Maps mirroring, ride modes, traction control, LED headlamp, USB Type-C port",
+        "hi": "Google Maps मिररिंग के साथ 5 इंच का TFT, राइड मोड, ट्रैक्शन कंट्रोल, LED हेडलैंप, USB Type-C पोर्ट",
+        "bn": "Google Maps মিররিং সহ 5 ইঞ্চির TFT, রাইডিং মোড, ট্র্যাকশন কন্ট্রোল, LED হেডল্যাম্প, USB Type-C পোর্ট"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Aurora Green",
+      "Charcoal Black",
+      "Beige Gray"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Bajaj Dominar 400 is a touring-focused motorcycle sold in one variant. Since April 2026 it has used a 349 cc engine in place of a larger earlier unit, and it now has a TFT display. It is for riders who want long highway trips as well as city use.",
+    "hi": "Bajaj Dominar 400 टूरिंग को ध्यान में रखकर बनी बाइक है और एक ही वेरिएंट में बिकती है। अप्रैल 2026 से इसमें पहले वाले बड़े इंजन की जगह 349 cc का इंजन आता है, और अब इसमें TFT डिस्प्ले भी है। यह उनके लिए है जो हाईवे पर लंबे सफ़र के साथ शहर में भी बाइक चलाना चाहते हैं।",
+    "bn": "Bajaj Dominar 400 মূলত ট্যুরিংয়ের জন্য তৈরি মোটরসাইকেল, একটাই ভ্যারিয়েন্টে বিক্রি হয়। এপ্রিল 2026 থেকে এতে আগের বড় ইঞ্জিনের জায়গায় 349 cc ইঞ্জিন দেওয়া হচ্ছে, আর এখন TFT ডিসপ্লেও আছে। যাঁরা শহরে চালানোর পাশাপাশি হাইওয়েতে লম্বা সফরও করতে চান, এটা তাঁদের জন্য।"
+  },
+  "suits": {
+    "en": [
+      "Long highway rides and touring",
+      "Riders who want ride modes and traction control",
+      "Experienced riders comfortable with a heavier bike"
+    ],
+    "hi": [
+      "हाईवे पर लंबे सफ़र और टूरिंग",
+      "जिन्हें राइड मोड और ट्रैक्शन कंट्रोल चाहिए",
+      "अनुभवी राइडर, जिन्हें भारी बाइक चलाने में दिक्कत नहीं होती"
+    ],
+    "bn": [
+      "হাইওয়েতে লম্বা রাইড আর ট্যুরিং",
+      "যাঁরা রাইডিং মোড আর ট্র্যাকশন কন্ট্রোল চান",
+      "অভিজ্ঞ রাইডার, যাঁরা ভারী বাইক স্বচ্ছন্দে চালাতে পারেন"
+    ]
+  },
+  "pros": {
+    "en": [
+      "40 PS and 33 Nm from a 349 cc engine",
+      "Dual-channel ABS and traction control are standard",
+      "13-litre fuel tank",
+      "5-inch TFT with Google Maps mirroring"
+    ],
+    "hi": [
+      "349 cc इंजन से 40 PS और 33 Nm",
+      "डुअल-चैनल ABS और ट्रैक्शन कंट्रोल स्टैंडर्ड मिलते हैं",
+      "13 लीटर का फ़्यूल टैंक",
+      "Google Maps मिररिंग के साथ 5 इंच का TFT"
+    ],
+    "bn": [
+      "349 cc ইঞ্জিন থেকে 40 PS আর 33 Nm",
+      "ডুয়াল-চ্যানেল ABS আর ট্র্যাকশন কন্ট্রোল স্ট্যান্ডার্ড",
+      "13 লিটারের পেট্রোল ট্যাঙ্ক",
+      "Google Maps মিররিং সহ 5 ইঞ্চির TFT"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Weighs 193 kg, which is 19 kg more than the Pulsar NS400Z",
+      "Ground clearance is 157 mm, less than the 165 mm of the Pulsar NS400Z",
+      "Bajaj does not publish a mileage figure on its product page"
+    ],
+    "hi": [
+      "वज़न 193 kg है, जो Pulsar NS400Z से 19 kg ज़्यादा है",
+      "ग्राउंड क्लीयरेंस 157 mm है, जो Pulsar NS400Z के 165 mm से कम है",
+      "Bajaj अपने प्रोडक्ट पेज पर माइलेज का आंकड़ा नहीं देती"
+    ],
+    "bn": [
+      "ওজন 193 kg, যা Pulsar NS400Z-এর চেয়ে 19 kg বেশি",
+      "গ্রাউন্ড ক্লিয়ারেন্স 157 mm, যা Pulsar NS400Z-এর 165 mm-এর চেয়ে কম",
+      "Bajaj তাদের প্রোডাক্ট পেজে মাইলেজ জানায় না"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Why is it called the Dominar 400 if the engine is 349 cc?",
+        "hi": "इंजन 349 cc का है, तो इसका नाम Dominar 400 क्यों है?",
+        "bn": "ইঞ্জিন 349 cc হলে এর নাম Dominar 400 কেন?"
+      },
+      "a": {
+        "en": "Bajaj kept the name when it changed the engine in April 2026. The earlier bike had a larger engine. The current one is 349.13 cc.",
+        "hi": "अप्रैल 2026 में इंजन बदलने पर भी Bajaj ने नाम वही रखा। पहले वाली बाइक में बड़ा इंजन था। मौजूदा इंजन 349.13 cc का है।",
+        "bn": "এপ্রিল 2026-এ ইঞ্জিন বদলানোর সময় Bajaj নামটা একই রেখেছে। আগের বাইকে আরও বড় ইঞ্জিন ছিল। এখনকারটা 349.13 cc।"
+      }
+    },
+    {
+      "q": {
+        "en": "How much power does the current Dominar 400 make?",
+        "hi": "मौजूदा Dominar 400 कितनी पावर देती है?",
+        "bn": "এখনকার Dominar 400-এর পাওয়ার কত?"
+      },
+      "a": {
+        "en": "Bajaj lists 40 PS at 9,000 rpm and 33 Nm at 7,500 rpm.",
+        "hi": "Bajaj के मुताबिक 9,000 rpm पर 40 PS और 7,500 rpm पर 33 Nm।",
+        "bn": "Bajaj-এর হিসেবে 9,000 rpm-এ 40 PS আর 7,500 rpm-এ 33 Nm।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Dominar 400 have ABS?",
+        "hi": "क्या Dominar 400 में ABS है?",
+        "bn": "Dominar 400-এ কি ABS আছে?"
+      },
+      "a": {
+        "en": "Yes. It has dual-channel ABS, with a 320 mm front disc and a 230 mm rear disc.",
+        "hi": "हाँ। इसमें डुअल-चैनल ABS है, साथ में आगे 320 mm और पीछे 230 mm डिस्क है।",
+        "bn": "হ্যাঁ। এতে ডুয়াল-চ্যানেল ABS আছে, সঙ্গে সামনে 320 mm ডিস্ক আর পিছনে 230 mm ডিস্ক।"
+      }
+    },
+    {
+      "q": {
+        "en": "What changed in the December 2026 update?",
+        "hi": "दिसंबर 2026 के अपडेट में क्या बदला?",
+        "bn": "ডিসেম্বর 2026-এর আপডেটে কী বদলেছে?"
+      },
+      "a": {
+        "en": "The bike gained a 5-inch TFT display with Google Maps mirroring and a USB Type-C port. The engine figures stayed the same.",
+        "hi": "बाइक में Google Maps मिररिंग के साथ 5 इंच का TFT डिस्प्ले और USB Type-C पोर्ट जुड़े। इंजन के आंकड़े वही रहे।",
+        "bn": "বাইকে যোগ হয়েছে Google Maps মিররিং সহ 5 ইঞ্চির TFT ডিসপ্লে আর USB Type-C পোর্ট। ইঞ্জিনের পাওয়ার ও টর্ক একই আছে।"
+      }
+    }
+  ],
+  "rivals": [
+    "bajaj-ns-400z",
+    "triumph-speed-400",
+    "royal-enfield-classic-350"
+  ],
+  "owner_note": "Old page described the 373 cc bike with conflicting prices and some TVS Raider figures and sizes. All replaced. Checker: weight (193 kg), seat height, ground clearance and wheelbase (1,453 mm) are in the specification table of Bajaj's own page (under 'See more'), so they now cite Bajaj; Autocar India's 190 kg and 1,452 mm are dropped. Only the cooling type still comes from Autocar India. Bajaj's FAQ text gives 40.6 PS and 33.2 Nm; its spec table gives 40 PS and 33 Nm, used here. The FAQ lists two colours, the live colour picker lists three. Bajaj's search description still names the old 373.3 cc engine."
+}

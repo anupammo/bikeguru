@@ -1,0 +1,387 @@
+{
+  "slug": "ather-450x",
+  "brand": "ather-scooter",
+  "name": "Ather 450X",
+  "short": "450X",
+  "status": "on-sale",
+  "fuel": "electric",
+  "segment": "scooter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ather Energy: 450 configurator (Bengaluru)",
+      "url": "https://www.atherenergy.com/450/configurator",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Ather Energy: 450 specifications",
+      "url": "https://www.atherenergy.com/450/specifications",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Ather Energy: 450 range",
+      "url": "https://www.atherenergy.com/450",
+      "official": true,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Bengaluru",
+  "variants": [
+    {
+      "name": "450X 2.9 kWh",
+      "price": 148998,
+      "source": "s1",
+      "note": {
+        "en": "126 km IDC range",
+        "hi": "126 km की IDC रेंज",
+        "bn": "IDC রেঞ্জ 126 km"
+      }
+    },
+    {
+      "name": "450X 3.5 kWh",
+      "price": 162999,
+      "source": "s1",
+      "note": {
+        "en": "161 km IDC range",
+        "hi": "161 km की IDC रेंज",
+        "bn": "IDC রেঞ্জ 161 km"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "These are Ather's effective ex-showroom prices for Bengaluru on 1 January 2027. They already take off the PM E-Drive incentive and Ather's own price benefit, so they can rise when an offer ends. The AtherStack Pro software pack and some colours cost extra. In Delhi, Ather also takes off a state subsidy, so the price there is lower.",
+    "hi": "ये 1 जनवरी 2027 को बेंगलुरु के लिए Ather की इफ़ेक्टिव एक्स-शोरूम कीमतें हैं। इनमें से PM E-Drive इंसेंटिव और Ather की अपनी छूट पहले ही घटा दी गई है, इसलिए ऑफ़र खत्म होने पर कीमतें बढ़ सकती हैं। AtherStack Pro सॉफ़्टवेयर पैक और कुछ रंगों के लिए अलग से पैसे देने होते हैं। दिल्ली में Ather राज्य की सब्सिडी भी घटाती है, इसलिए वहाँ कीमत कम है।",
+    "bn": "এগুলো 1 জানুয়ারি 2027-এ বেঙ্গালুরুতে Ather-এর এফেক্টিভ এক্স-শোরুম দাম। এতে PM E-Drive ইনসেনটিভ আর Ather-এর নিজের দামের ছাড় আগেই বাদ দেওয়া আছে, তাই অফার শেষ হলে দাম বাড়তে পারে। AtherStack Pro সফটওয়্যার প্যাক আর কিছু রঙের জন্য বাড়তি খরচ লাগে। দিল্লিতে Ather দাম থেকে রাজ্যের ভর্তুকির টাকাও কমিয়ে দেয়, তাই সেখানে দাম কম।"
+  },
+  "headline": {
+    "cc": null,
+    "power_ps": 8.7,
+    "torque_nm": 26,
+    "kerb_kg": 108,
+    "seat_mm": 780,
+    "tank_l": null,
+    "mileage_kmpl": null,
+    "battery_kwh": 2.9,
+    "range_km": 126
+  },
+  "headline_source": "s2",
+  "mileage": {
+    "text": {
+      "en": "126 km (2.9 kWh) or 161 km (3.5 kWh), IDC figures. Ather's own TrueRange estimate is 105 km or 130 km.",
+      "hi": "126 km (2.9 kWh) या 161 km (3.5 kWh), ये IDC के आंकड़े हैं। Ather का अपना TrueRange अनुमान 105 km या 130 km है।",
+      "bn": "126 km (2.9 kWh) বা 161 km (3.5 kWh), IDC রেঞ্জ। Ather-এর নিজের TrueRange হিসেবে আনুমানিক 105 km বা 130 km।"
+    },
+    "kind": "claimed",
+    "source": "s2"
+  },
+  "specs": [
+    {
+      "key": "battery",
+      "value": {
+        "en": "2.9 kWh or 3.5 kWh, aluminium casing",
+        "hi": "2.9 kWh या 3.5 kWh, एल्युमिनियम केसिंग",
+        "bn": "2.9 kWh বা 3.5 kWh, অ্যালুমিনিয়াম কেসিং"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "motor",
+      "value": {
+        "en": "PMSM motor, belt drive",
+        "hi": "PMSM मोटर, बेल्ट ड्राइव",
+        "bn": "PMSM মোটর, বেল্ট ড্রাইভ"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "6.4 kW peak (about 8.7 PS)",
+        "hi": "6.4 kW पीक (करीब 8.7 PS)",
+        "bn": "পিক পাওয়ার 6.4 kW (প্রায় 8.7 PS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "26 Nm",
+        "hi": "26 Nm",
+        "bn": "26 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "range_claimed",
+      "value": {
+        "en": "126 km or 161 km (IDC); 105 km or 130 km (Ather TrueRange)",
+        "hi": "126 km या 161 km (IDC); 105 km या 130 km (Ather TrueRange)",
+        "bn": "126 km বা 161 km (IDC); 105 km বা 130 km (Ather TrueRange)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "charging",
+      "value": {
+        "en": "0 to 100% at home in 6 hr 30 min (2.9 kWh) or 4 hr 30 min (3.5 kWh); works with Ather Grid fast chargers",
+        "hi": "घर पर 0 से 100%: 6 घंटे 30 मिनट (2.9 kWh) या 4 घंटे 30 मिनट (3.5 kWh); Ather Grid फ़ास्ट चार्जर पर भी चार्ज होता है",
+        "bn": "বাড়িতে 0 থেকে 100%: 6 ঘণ্টা 30 মিনিট (2.9 kWh) বা 4 ঘণ্টা 30 মিনিট (3.5 kWh); Ather Grid ফাস্ট চার্জারেও চার্জ দেওয়া যায়"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "90 km/h",
+        "hi": "90 km/h",
+        "bn": "90 km/h"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "108 kg (2.9 kWh), 111.6 kg (3.5 kWh)",
+        "hi": "108 kg (2.9 kWh), 111.6 kg (3.5 kWh)",
+        "bn": "108 kg (2.9 kWh), 111.6 kg (3.5 kWh)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "780 mm",
+        "hi": "780 mm",
+        "bn": "780 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "170 mm",
+        "hi": "170 mm",
+        "bn": "170 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,296 mm",
+        "hi": "1,296 mm",
+        "bn": "1,296 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "200 mm disc",
+        "hi": "200 mm डिस्क",
+        "bn": "200 mm ডিস্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "190 mm disc",
+        "hi": "190 mm डिस्क",
+        "bn": "190 mm ডিস্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS listed; combined braking and regenerative braking",
+        "hi": "ABS का ज़िक्र नहीं है; कंबाइंड ब्रेकिंग और रीजनरेटिव ब्रेकिंग",
+        "bn": "তালিকায় ABS নেই; কম্বাইন্ড ব্রেকিং ও রিজেনারেটিভ ব্রেকিং"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic forks",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Progressive monoshock",
+        "hi": "प्रोग्रेसिव मोनोशॉक",
+        "bn": "প্রোগ্রেসিভ মনোশক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12, tubeless",
+        "hi": "90/90-12, ट्यूबलेस",
+        "bn": "90/90-12, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "100/80-12, tubeless",
+        "hi": "100/80-12, ट्यूबलेस",
+        "bn": "100/80-12, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "7 inch touchscreen, 22 litre boot; Google Maps, Magic Twist and traction control listed with AtherStack Pro",
+        "hi": "7 इंच की टचस्क्रीन, 22 लीटर का बूट स्पेस; Google Maps, Magic Twist और ट्रैक्शन कंट्रोल AtherStack Pro के साथ बताए गए हैं",
+        "bn": "7 ইঞ্চির টাচস্ক্রিন, 22 লিটারের বুট; তালিকা অনুযায়ী AtherStack Pro-র সঙ্গে Google Maps, Magic Twist ও ট্র্যাকশন কন্ট্রোল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "Vehicle and battery: 3 years or 30,000 km; battery cover can be extended at extra cost",
+        "hi": "स्कूटर और बैटरी: 3 साल या 30,000 km; अलग से पैसे देकर बैटरी की वारंटी बढ़ाई जा सकती है",
+        "bn": "স্কুটার ও ব্যাটারি: 3 বছর বা 30,000 km; বাড়তি খরচে ব্যাটারির ওয়ারেন্টি বাড়ানো যায়"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Hyper Sand",
+      "Stealth Blue",
+      "True Red",
+      "Cosmic Black",
+      "Space Grey",
+      "Still White",
+      "Lunar Grey"
+    ],
+    "source": "s3"
+  },
+  "summary": {
+    "en": "The 450X is Ather's sporty electric scooter. It comes with a 2.9 kWh or 3.5 kWh battery, a 90 km/h top speed and a 7 inch touchscreen. It suits riders who want quick pick-up in the city more than a large seat or boot.",
+    "hi": "450X, Ather का स्पोर्टी इलेक्ट्रिक स्कूटर है। इसमें 2.9 kWh या 3.5 kWh की बैटरी, 90 km/h की टॉप स्पीड और 7 इंच की टचस्क्रीन मिलती है। यह उनके लिए ठीक है जिन्हें बड़ी सीट या बड़े बूट स्पेस से ज़्यादा शहर में तेज़ पिकअप चाहिए।",
+    "bn": "450X হল Ather-এর স্পোর্টি ইলেকট্রিক স্কুটার। এতে 2.9 kWh বা 3.5 kWh ব্যাটারি, 90 km/h টপ স্পিড আর 7 ইঞ্চির টাচস্ক্রিন আছে। বড় সিট বা বুটের চেয়ে শহরে চটপটে পিকআপ যাঁদের কাছে বেশি জরুরি, এটা তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "City riders who want a quick electric scooter",
+      "Riders who can charge at home overnight"
+    ],
+    "hi": [
+      "शहर में चलाने वाले, जिन्हें तेज़ इलेक्ट्रिक स्कूटर चाहिए",
+      "जो रात भर घर पर चार्ज कर सकते हैं"
+    ],
+    "bn": [
+      "শহরে চালানোর জন্য যাঁরা চটপটে ইলেকট্রিক স্কুটার চান",
+      "যাঁরা বাড়িতে সারা রাত চার্জ দিতে পারেন"
+    ]
+  },
+  "pros": {
+    "en": [
+      "0 to 40 km/h in 3.3 seconds, as claimed by Ather",
+      "Disc brakes at both ends",
+      "Choice of two battery sizes",
+      "Weighs 108 kg with the smaller battery, 17 kg less than the Rizta"
+    ],
+    "hi": [
+      "3.3 सेकंड में 0 से 40 km/h, यह Ather का दावा है",
+      "आगे और पीछे डिस्क ब्रेक",
+      "दो बैटरी साइज़ में से चुन सकते हैं",
+      "छोटी बैटरी के साथ वज़न 108 kg, यानी Rizta से 17 kg कम"
+    ],
+    "bn": [
+      "Ather-এর দাবি অনুযায়ী 3.3 সেকেন্ডে 0 থেকে 40 km/h",
+      "সামনে-পিছনে ডিস্ক ব্রেক",
+      "দুই সাইজের ব্যাটারি থেকে বেছে নেওয়া যায়",
+      "ছোট ব্যাটারিতে ওজন 108 kg, Rizta-র চেয়ে 17 kg কম"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The smaller battery takes 6 hr 30 min for a full charge at home",
+      "Many smart features need the AtherStack Pro pack, which costs extra",
+      "The 22 litre boot is smaller than the 34 litre boot of the Rizta"
+    ],
+    "hi": [
+      "छोटी बैटरी को घर पर फ़ुल चार्ज होने में 6 घंटे 30 मिनट लगते हैं",
+      "कई स्मार्ट फ़ीचर के लिए AtherStack Pro पैक चाहिए, जिसके अलग से पैसे लगते हैं",
+      "22 लीटर का बूट स्पेस Rizta के 34 लीटर वाले बूट स्पेस से छोटा है"
+    ],
+    "bn": [
+      "বাড়িতে ছোট ব্যাটারি ফুল চার্জ হতে 6 ঘণ্টা 30 মিনিট লাগে",
+      "অনেক স্মার্ট ফিচারের জন্য AtherStack Pro প্যাক লাগে, তার খরচ আলাদা",
+      "22 লিটারের বুট, Rizta-র 34 লিটারের বুটের চেয়ে ছোট"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Which battery should I choose on the 450X?",
+        "hi": "450X में कौन सी बैटरी चुनें?",
+        "bn": "450X-এ কোন ব্যাটারি নেওয়া উচিত?"
+      },
+      "a": {
+        "en": "The 2.9 kWh battery has a 126 km IDC range and the 3.5 kWh battery has 161 km. Ather's own TrueRange estimates are 105 km and 130 km, so use those to plan your week.",
+        "hi": "2.9 kWh बैटरी की IDC रेंज 126 km है और 3.5 kWh बैटरी की 161 km। Ather का अपना TrueRange अनुमान 105 km और 130 km है, इसलिए अपने हफ़्ते की प्लानिंग इन्हीं आंकड़ों से करें।",
+        "bn": "2.9 kWh ব্যাটারির IDC রেঞ্জ 126 km, আর 3.5 kWh ব্যাটারির 161 km। Ather-এর নিজের TrueRange হিসেবে আনুমানিক 105 km আর 130 km, তাই সারা সপ্তাহের হিসেব এগুলো ধরেই করুন।"
+      }
+    },
+    {
+      "q": {
+        "en": "How long does the 450X take to charge at home?",
+        "hi": "450X को घर पर चार्ज होने में कितना समय लगता है?",
+        "bn": "বাড়িতে 450X চার্জ হতে কতক্ষণ লাগে?"
+      },
+      "a": {
+        "en": "Ather lists 6 hr 30 min for the 2.9 kWh battery and 4 hr 30 min for the 3.5 kWh battery, which comes with a faster home charger.",
+        "hi": "Ather के मुताबिक 2.9 kWh बैटरी को 6 घंटे 30 मिनट और 3.5 kWh बैटरी को 4 घंटे 30 मिनट लगते हैं। बड़ी बैटरी के साथ ज़्यादा तेज़ होम चार्जर आता है।",
+        "bn": "Ather-এর হিসেবে 2.9 kWh ব্যাটারিতে 6 ঘণ্টা 30 মিনিট আর 3.5 kWh ব্যাটারিতে 4 ঘণ্টা 30 মিনিট লাগে, পরেরটার সঙ্গে আরও ফাস্ট হোম চার্জার দেওয়া হয়।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the difference between the 450X and the 450S?",
+        "hi": "450X और 450S में क्या फ़र्क है?",
+        "bn": "450X আর 450S-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The 450X has a 6.4 kW motor and reaches 40 km/h in 3.3 seconds. The 450S has 5.4 kW and takes 3.9 seconds. The 450X also has a touchscreen, and can use Google Maps with the AtherStack Pro pack.",
+        "hi": "450X में 6.4 kW की मोटर है और यह 3.3 सेकंड में 40 km/h तक पहुँचता है। 450S में 5.4 kW की मोटर है और इसे 3.9 सेकंड लगते हैं। 450X में टचस्क्रीन भी है, और AtherStack Pro पैक के साथ इसमें Google Maps चल सकता है।",
+        "bn": "450X-এ 6.4 kW মোটর, 3.3 সেকেন্ডে 40 km/h স্পিড ওঠে। 450S-এ 5.4 kW, সময় লাগে 3.9 সেকেন্ড। 450X-এ টাচস্ক্রিনও আছে, আর AtherStack Pro প্যাক নিলে Google Maps ব্যবহার করা যায়।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the battery warranty?",
+        "hi": "बैटरी पर कितनी वारंटी है?",
+        "bn": "ব্যাটারির ওয়ারেন্টি কত?"
+      },
+      "a": {
+        "en": "The standard cover is 3 years or 30,000 km. Ather sells longer cover of up to 10 years or 1,00,000 km.",
+        "hi": "स्टैंडर्ड वारंटी 3 साल या 30,000 km की है। Ather इससे लंबी वारंटी भी बेचती है, जो 10 साल या 1,00,000 km तक की है।",
+        "bn": "স্ট্যান্ডার্ড ওয়ারেন্টি 3 বছর বা 30,000 km। Ather আরও লম্বা ওয়ারেন্টি বিক্রি করে, সর্বোচ্চ 10 বছর বা 1,00,000 km পর্যন্ত।"
+      }
+    }
+  ],
+  "rivals": [
+    "ather-rizta",
+    "ola-s1-pro"
+  ],
+  "owner_note": "Rebuilt from Ather's live pages. Removed Yamaha text, the unfilled placeholder, FAME II prices and the 3.7 kWh battery, which Ather now lists as 3.5 kWh. City is Bengaluru because that is what Ather shows by default. Ather's question-and-answer text still carries older Bengaluru prices; the live configurator for Bengaluru was used for both battery sizes, before any colour charge. Headline numbers are for the 2.9 kWh version, which is the starting price. PS is converted from kW."
+}

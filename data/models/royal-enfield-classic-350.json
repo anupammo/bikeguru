@@ -1,0 +1,489 @@
+{
+  "slug": "royal-enfield-classic-350",
+  "brand": "royal-enfield",
+  "name": "Royal Enfield Classic 350",
+  "short": "Classic 350",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "roadster",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Royal Enfield India: Classic 350",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/classic-350/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Royal Enfield India: Classic 350 price in Delhi",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/classic-350/prices-in-delhi/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: Classic 350",
+      "url": "https://www.zigwheels.com/royal-enfield-bikes/classic-350/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Autocar India: Classic 350 price hiked",
+      "url": "https://www.autocarindia.com/bike-news/royal-enfield-classic-350-price-hiked-440931",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Chennai",
+  "variants": [
+    {
+      "name": "Redditch Red",
+      "price": 191297,
+      "source": "s1",
+      "note": {
+        "en": "Single-channel ABS, rear drum brake, standard clutch",
+        "hi": "सिंगल-चैनल ABS, पीछे ड्रम ब्रेक, स्टैंडर्ड क्लच",
+        "bn": "সিঙ্গল-চ্যানেল ABS, পিছনে ড্রাম ব্রেক, সাধারণ ক্লাচ"
+      }
+    },
+    {
+      "name": "Madras Red",
+      "price": 198680,
+      "source": "s1",
+      "note": {
+        "en": "Dual-channel ABS",
+        "hi": "डुअल-चैनल ABS",
+        "bn": "ডুয়াল-চ্যানেল ABS"
+      }
+    },
+    {
+      "name": "Medallion Bronze",
+      "price": 203141,
+      "source": "s1",
+      "note": {
+        "en": "Dual-channel ABS",
+        "hi": "डुअल-चैनल ABS",
+        "bn": "ডুয়াল-চ্যানেল ABS"
+      }
+    },
+    {
+      "name": "Commando Sand",
+      "price": 215024,
+      "source": "s1",
+      "note": {
+        "en": "Dual-channel ABS",
+        "hi": "डुअल-चैनल ABS",
+        "bn": "ডুয়াল-চ্যানেল ABS"
+      }
+    },
+    {
+      "name": "Gorkha Green",
+      "price": 215024,
+      "source": "s1",
+      "note": {
+        "en": "Dual-channel ABS",
+        "hi": "डुअल-चैनल ABS",
+        "bn": "ডুয়াল-চ্যানেল ABS"
+      }
+    },
+    {
+      "name": "Gun Grey",
+      "price": 223391,
+      "source": "s1",
+      "note": {
+        "en": "Dual-channel ABS",
+        "hi": "डुअल-चैनल ABS",
+        "bn": "ডুয়াল-চ্যানেল ABS"
+      }
+    },
+    {
+      "name": "Stealth Black",
+      "price": 223391,
+      "source": "s1",
+      "note": {
+        "en": "Dual-channel ABS",
+        "hi": "डुअल-चैनल ABS",
+        "bn": "ডুয়াল-চ্যানেল ABS"
+      }
+    },
+    {
+      "name": "Emerald",
+      "price": 228895,
+      "source": "s1",
+      "note": {
+        "en": "Dual-channel ABS",
+        "hi": "डुअल-चैनल ABS",
+        "bn": "ডুয়াল-চ্যানেল ABS"
+      }
+    },
+    {
+      "name": "Signature White",
+      "price": 228895,
+      "source": "s1",
+      "note": {
+        "en": "Dual-channel ABS",
+        "hi": "डुअल-चैनल ABS",
+        "bn": "ডুয়াল-চ্যানেল ABS"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Royal Enfield labels these prices ex-showroom Chennai. Its Delhi price page and the data on its model page show the same figures for Delhi. They are a little higher than the October 2026 prices that trade sites still show, so confirm with the dealer.",
+    "hi": "Royal Enfield इन कीमतों को एक्स-शोरूम चेन्नई की कीमत बताती है। उसके दिल्ली वाले प्राइस पेज और मॉडल पेज के डेटा में दिल्ली के लिए भी यही कीमतें हैं। ये अक्टूबर 2026 की उन कीमतों से थोड़ी ज़्यादा हैं जो ऑटो वेबसाइटें अब भी दिखा रही हैं, इसलिए डीलर से पक्का कर लें।",
+    "bn": "Royal Enfield এই দামগুলোকে চেন্নাইয়ের এক্স-শোরুম দাম বলে দেখায়। তাদের দিল্লির দামের পেজে আর মডেল পেজের ডেটায় দিল্লির জন্যও একই দাম আছে। অটোমোবাইল সাইটগুলোতে এখনও অক্টোবর 2026-এর যে দাম দেখাচ্ছে, এগুলো তার চেয়ে একটু বেশি, তাই ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 349,
+    "power_ps": 20.2,
+    "torque_nm": 27,
+    "kerb_kg": 195,
+    "seat_mm": 805,
+    "tank_l": 13,
+    "mileage_kmpl": 36.2,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "36.2 km/l, in ideal conditions",
+      "hi": "36.2 km/l, आइडियल कंडीशन में",
+      "bn": "36.2 km/l, আদর্শ পরিস্থিতিতে"
+    },
+    "kind": "claimed",
+    "source": "s1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4-stroke, fuel injection",
+        "hi": "सिंगल सिलेंडर, 4-स्ट्रोक, फ़्यूल इंजेक्शन",
+        "bn": "সিঙ্গল সিলিন্ডার, 4-স্ট্রোক, ফুয়েল ইনজেকশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "349 cc",
+        "hi": "349 cc",
+        "bn": "349 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "14.87 kW (20.2 PS) at 6,100 rpm",
+        "hi": "14.87 kW (20.2 PS), 6,100 rpm पर",
+        "bn": "6,100 rpm-এ 14.87 kW (20.2 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "27 Nm at 4,000 rpm",
+        "hi": "27 Nm, 4,000 rpm पर",
+        "bn": "4,000 rpm-এ 27 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed; assist and slipper clutch on all colours except Redditch Red",
+        "hi": "5-स्पीड; Redditch Red को छोड़कर सभी रंगों में असिस्ट और स्लिपर क्लच",
+        "bn": "5-স্পিড; Redditch Red ছাড়া সব রঙে অ্যাসিস্ট ও স্লিপার ক্লাচ"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air and oil cooled",
+        "hi": "एयर और ऑयल कूल्ड",
+        "bn": "এয়ার ও অয়েল কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "13 litres",
+        "hi": "13 लीटर",
+        "bn": "13 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "110 km/h, indicative figure from Royal Enfield",
+        "hi": "110 km/h, Royal Enfield का बताया अनुमानित आंकड़ा",
+        "bn": "110 km/h, Royal Enfield-এর দেওয়া আনুমানিক স্পিড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "195 kg, with 90% fuel and oil",
+        "hi": "195 kg, 90% फ़्यूल और ऑयल के साथ",
+        "bn": "195 kg, 90% পেট্রোল ও ইঞ্জিন অয়েল সহ"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "805 mm",
+        "hi": "805 mm",
+        "bn": "805 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "170 mm",
+        "hi": "170 mm",
+        "bn": "170 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,390 mm",
+        "hi": "1,390 mm",
+        "bn": "1,390 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,145 x 785 x 1,090 mm, without mirrors",
+        "hi": "2,145 x 785 x 1,090 mm, मिरर के बिना",
+        "bn": "2,145 x 785 x 1,090 mm, মিরর ছাড়া"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "300 mm disc, twin-piston caliper",
+        "hi": "300 mm डिस्क, ट्विन-पिस्टन कैलिपर",
+        "bn": "300 mm ডিস্ক, টুইন-পিস্টন ক্যালিপার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "270 mm disc; drum on Redditch Red",
+        "hi": "270 mm डिस्क; Redditch Red में ड्रम",
+        "bn": "270 mm ডিস্ক; Redditch Red-এ ড্রাম"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel; single-channel on Redditch Red",
+        "hi": "डुअल-चैनल; Redditch Red में सिंगल-चैनल",
+        "bn": "ডুয়াল-চ্যানেল; Redditch Red-এ সিঙ্গল-চ্যানেল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "41 mm telescopic forks, 130 mm travel",
+        "hi": "41 mm टेलिस्कोपिक फ़ोर्क, 130 mm ट्रैवल",
+        "bn": "41 mm টেলিস্কোপিক ফর্ক, 130 mm ট্র্যাভেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Twin shock absorbers, 6-step preload, 90 mm travel",
+        "hi": "ट्विन शॉक एब्ज़ॉर्बर, 6-स्टेप प्रीलोड, 90 mm ट्रैवल",
+        "bn": "টুইন শক অ্যাবজর্বার, 6-স্টেপ প্রিলোড, 90 mm ট্র্যাভেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "100/90-19: tube type on spoke wheels, tubeless on alloy wheels",
+        "hi": "100/90-19: स्पोक व्हील पर ट्यूब वाला, अलॉय व्हील पर ट्यूबलेस",
+        "bn": "100/90-19: স্পোক হুইলে টিউব টায়ার, অ্যালয় হুইলে টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "120/80-18: tube type on spoke wheels, tubeless on alloy wheels",
+        "hi": "120/80-18: स्पोक व्हील पर ट्यूब वाला, अलॉय व्हील पर ट्यूबलेस",
+        "bn": "120/80-18: স্পোক হুইলে টিউব টায়ার, অ্যালয় হুইলে টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "LED headlamp and pilot lamps, gear position indicator; USB Type-C port on all colours except Redditch Red; other equipment varies by variant",
+        "hi": "LED हेडलैंप और पायलट लैंप, गियर पोज़िशन इंडिकेटर; Redditch Red को छोड़कर सभी रंगों में USB Type-C पोर्ट; बाकी फ़ीचर वेरिएंट के हिसाब से अलग-अलग",
+        "bn": "LED হেডল্যাম্প ও পাইলট ল্যাম্প, গিয়ার পজিশন ইন্ডিকেটর; Redditch Red ছাড়া সব রঙে USB Type-C পোর্ট; বাকি ইকুইপমেন্ট ভ্যারিয়েন্ট অনুযায়ী আলাদা"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "36 months or 30,000 km, whichever is earlier",
+        "hi": "36 महीने या 30,000 km, जो भी पहले हो",
+        "bn": "36 মাস বা 30,000 km, যেটা আগে হয়"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Redditch Red",
+      "Madras Red",
+      "Medallion Bronze",
+      "Commando Sand",
+      "Gorkha Green",
+      "Gun Grey",
+      "Stealth Black",
+      "Emerald",
+      "Signature White"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Classic 350 is a retro roadster with a 349 cc air and oil cooled engine and a 5-speed gearbox. It makes 27 Nm at 4,000 rpm, so it suits relaxed riding more than high speed. It is sold in nine colours, and the price depends on the colour and its equipment.",
+    "hi": "Classic 350 एक रेट्रो रोडस्टर है, जिसमें 349 cc का एयर और ऑयल कूल्ड इंजन और 5-स्पीड गियरबॉक्स है। यह 4,000 rpm पर 27 Nm टॉर्क देती है, इसलिए यह तेज़ भगाने के बजाय आराम से चलाने के लिए ज़्यादा ठीक है। यह नौ रंगों में आती है, और कीमत रंग और उसके फ़ीचर पर निर्भर करती है।",
+    "bn": "Classic 350 একটা রেট্রো রোডস্টার, এতে আছে 349 cc এয়ার ও অয়েল কুলড ইঞ্জিন আর 5-স্পিড গিয়ারবক্স। এটা 4,000 rpm-এ 27 Nm টর্ক দেয়, তাই খুব জোরে চালানোর চেয়ে আরামে চালানোর জন্যই এটা বেশি মানানসই। নয়টা রঙে পাওয়া যায়, আর দাম নির্ভর করে রঙ ও তার ইকুইপমেন্টের উপর।"
+  },
+  "suits": {
+    "en": [
+      "Riders who want a classic look and an upright seat",
+      "Daily rides and calm highway trips",
+      "Riders who like strong pull at low engine speed"
+    ],
+    "hi": [
+      "जिन्हें क्लासिक लुक और सीधे बैठकर चलाने वाली पोज़िशन चाहिए",
+      "रोज़ चलाने और हाईवे पर आराम से सफ़र करने वाले",
+      "जिन्हें कम इंजन स्पीड पर दमदार खिंचाव पसंद है"
+    ],
+    "bn": [
+      "যাঁরা ক্লাসিক লুক আর সোজা হয়ে বসার সিট চান",
+      "রোজকার যাতায়াত আর হাইওয়েতে ধীরেসুস্থে ঘোরা",
+      "যাঁরা কম rpm-এ ইঞ্জিনের জোরালো টান পছন্দ করেন"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Full torque of 27 Nm arrives at a low 4,000 rpm",
+      "Assist and slipper clutch makes the lever lighter, on all colours except Redditch Red",
+      "Ground clearance of 170 mm",
+      "Fuel injection, LED headlamp and a gear position indicator"
+    ],
+    "hi": [
+      "27 Nm का पूरा टॉर्क सिर्फ़ 4,000 rpm पर मिल जाता है",
+      "असिस्ट और स्लिपर क्लच से लीवर हल्का रहता है, Redditch Red को छोड़कर सभी रंगों में",
+      "170 mm का ग्राउंड क्लीयरेंस",
+      "फ़्यूल इंजेक्शन, LED हेडलैंप और गियर पोज़िशन इंडिकेटर"
+    ],
+    "bn": [
+      "মাত্র 4,000 rpm-এই পুরো 27 Nm টর্ক পাওয়া যায়",
+      "অ্যাসিস্ট ও স্লিপার ক্লাচ থাকায় ক্লাচ লিভার হালকা লাগে, Redditch Red ছাড়া সব রঙে",
+      "170 mm গ্রাউন্ড ক্লিয়ারেন্স",
+      "ফুয়েল ইনজেকশন, LED হেডল্যাম্প আর গিয়ার পজিশন ইন্ডিকেটর"
+    ]
+  },
+  "cons": {
+    "en": [
+      "At 195 kg it is heavy to push and park",
+      "The cheapest colour, Redditch Red, has a rear drum brake, single-channel ABS, and no slipper clutch or USB Type-C port",
+      "Spoke wheel versions have tube-type tyres, not tubeless ones"
+    ],
+    "hi": [
+      "195 kg की होने से यह धकेलने और पार्क करने में भारी लगती है",
+      "सबसे सस्ते रंग Redditch Red में पीछे ड्रम ब्रेक और सिंगल-चैनल ABS है, स्लिपर क्लच और USB Type-C पोर्ट नहीं है",
+      "स्पोक व्हील वाले मॉडल में ट्यूब वाले टायर हैं, ट्यूबलेस नहीं"
+    ],
+    "bn": [
+      "ওজন 195 kg, তাই ঠেলতে ও পার্ক করতে ভারী লাগে",
+      "সবচেয়ে কম দামের রঙ Redditch Red-এ পিছনে ড্রাম ব্রেক আর সিঙ্গল-চ্যানেল ABS, স্লিপার ক্লাচ বা USB Type-C পোর্ট নেই",
+      "স্পোক হুইলের ভার্সনে টিউব টায়ার থাকে, টিউবলেস নয়"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What does the cheapest Classic 350 miss out on?",
+        "hi": "सबसे सस्ती Classic 350 में क्या-क्या नहीं मिलता?",
+        "bn": "সবচেয়ে কম দামের Classic 350-এ কী কী থাকে না?"
+      },
+      "a": {
+        "en": "Redditch Red has single-channel ABS, a rear drum brake, a standard clutch and an older USB port. The other colours have dual-channel ABS, a rear disc, an assist and slipper clutch and a USB Type-C port.",
+        "hi": "Redditch Red में सिंगल-चैनल ABS, पीछे ड्रम ब्रेक, स्टैंडर्ड क्लच और पुराना USB पोर्ट है। बाकी रंगों में डुअल-चैनल ABS, पीछे डिस्क, असिस्ट और स्लिपर क्लच और USB Type-C पोर्ट मिलता है।",
+        "bn": "Redditch Red-এ আছে সিঙ্গল-চ্যানেল ABS, পিছনে ড্রাম ব্রেক, সাধারণ ক্লাচ আর পুরনো ধরনের USB পোর্ট। অন্য রঙগুলোতে আছে ডুয়াল-চ্যানেল ABS, পিছনে ডিস্ক, অ্যাসিস্ট ও স্লিপার ক্লাচ আর USB Type-C পোর্ট।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Classic 350 have tubeless tyres?",
+        "hi": "क्या Classic 350 में ट्यूबलेस टायर आते हैं?",
+        "bn": "Classic 350-এ কি টিউবলেস টায়ার আছে?"
+      },
+      "a": {
+        "en": "Only the versions with alloy wheels. Versions with spoke wheels use tube-type tyres.",
+        "hi": "सिर्फ़ अलॉय व्हील वाले मॉडल में। स्पोक व्हील वाले मॉडल में ट्यूब वाले टायर आते हैं।",
+        "bn": "শুধু অ্যালয় হুইলের ভার্সনে আছে। স্পোক হুইলের ভার্সনে টিউব টায়ার থাকে।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the top speed of the Classic 350?",
+        "hi": "Classic 350 की टॉप स्पीड कितनी है?",
+        "bn": "Classic 350-এর টপ স্পিড কত?"
+      },
+      "a": {
+        "en": "Royal Enfield gives an indicative top speed of 110 km/h.",
+        "hi": "Royal Enfield इसकी अनुमानित टॉप स्पीड 110 km/h बताती है।",
+        "bn": "Royal Enfield-এর হিসেবে টপ স্পিড আনুমানিক 110 km/h।"
+      }
+    },
+    {
+      "q": {
+        "en": "Classic 350 or Hunter 350?",
+        "hi": "Classic 350 लें या Hunter 350?",
+        "bn": "Classic 350 নাকি Hunter 350?"
+      },
+      "a": {
+        "en": "Both use the same 349 cc engine family. The Classic weighs 195 kg and has 19 and 18 inch wheels. The Hunter is lighter, at 177 to 181 kg, and has 17 inch wheels, so it is easier in traffic.",
+        "hi": "दोनों में एक ही 349 cc इंजन फ़ैमिली है। Classic का वज़न 195 kg है और इसमें 19 और 18 इंच के व्हील हैं। Hunter हल्की है, 177 से 181 kg की, और इसमें 17 इंच के व्हील हैं, इसलिए ट्रैफ़िक में इसे चलाना आसान है।",
+        "bn": "দুটোতেই একই 349 cc ইঞ্জিন ফ্যামিলি। Classic-এর ওজন 195 kg, চাকা 19 আর 18 ইঞ্চির। Hunter হালকা, 177 থেকে 181 kg, চাকা 17 ইঞ্চির, তাই ট্র্যাফিকে চালানো সহজ।"
+      }
+    }
+  ],
+  "rivals": [
+    "royal-enfield-hunter-350",
+    "jawa-perak",
+    "harley-davidson-x440",
+    "hero-mevaric-440"
+  ],
+  "owner_note": "Rebuilt from Royal Enfield's own page. Removed the wrong 6-speed gearbox, monoshock, 179 kg weight and 135 mm clearance. Prices: the page files were regenerated on 31 December 2026 and the colour prices are about 1.25% above the October 2026 list (ZigWheels still shows the old figures, and so do the page's meta text and structured data), which points to a new-year rise; no news report of it was found. Official claimed mileage is 36.2 km/l (owner FAQ on the official page); ZigWheels shows a different ARAI figure, 41.55. Royal Enfield writes 20.2 bhp beside 14.87 kW; 14.87 kW is 20.2 PS, so PS is used. The Redditch rear drum brake comes from ZigWheels; the official page only says specifications may vary by variant. Dual-channel ABS for Gorkha Green and Signature White comes from ZigWheels, which says every variant except Redditch has it; the official Delhi page lists ABS only for other colours. Checker, 1 January 2027: Autocar India (6 October 2026) says the slipper clutch and USB Type-C port are only on the dual-channel ABS colours, so Redditch Red is now shown without them. The official Chennai and Delhi price pages both show the same prices as the model page."
+}

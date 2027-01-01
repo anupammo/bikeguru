@@ -1,0 +1,122 @@
+{
+  "slug": "ather-scooter",
+  "name": "Ather",
+  "site": "https://www.atherenergy.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ather Energy: 450 configurator (Bengaluru)",
+      "url": "https://www.atherenergy.com/450/configurator",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Ather Energy: Rizta configurator (Bengaluru)",
+      "url": "https://www.atherenergy.com/rizta/configurator",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Ather Energy: Konarc",
+      "url": "https://www.atherenergy.com/konarc",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Ather Energy: 450 specifications",
+      "url": "https://www.atherenergy.com/450/specifications",
+      "official": true,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Ather makes only electric scooters. The 450 range is the sporty one and the Rizta is the family scooter. The newer Konarc is on sale only in select cities, so it is not in our table yet. Prices here are for Bengaluru, after the offers and incentive that Ather takes off on its site.",
+    "hi": "Ather सिर्फ़ इलेक्ट्रिक स्कूटर बनाती है। 450 रेंज स्पोर्टी है और Rizta फ़ैमिली स्कूटर है। नया Konarc अभी सिर्फ़ चुनिंदा शहरों में मिल रहा है, इसलिए वह हमारी टेबल में नहीं है। यहाँ दी गई कीमतें बेंगलुरु की हैं। इनमें से वे ऑफ़र और इंसेंटिव घटा दिए गए हैं, जो Ather अपनी वेबसाइट पर घटाती है।",
+    "bn": "Ather শুধু ইলেকট্রিক স্কুটার তৈরি করে। 450 রেঞ্জ হল স্পোর্টি, আর Rizta ফ্যামিলি স্কুটার। নতুন Konarc এখন শুধু বাছাই করা কিছু শহরে পাওয়া যাচ্ছে, তাই সেটা এখনও আমাদের তালিকায় নেই। এখানে দেওয়া দামগুলো বেঙ্গালুরুর, Ather নিজের সাইটে অফার আর ইনসেনটিভ বাবদ যতটা কমায় তা বাদ দিয়ে।"
+  },
+  "range": [
+    {
+      "name": "Rizta",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 121999,
+      "city": "Bengaluru",
+      "source": "s2",
+      "model": "ather-rizta"
+    },
+    {
+      "name": "450S",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 135999,
+      "city": "Bengaluru",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "450X",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 148998,
+      "city": "Bengaluru",
+      "source": "s1",
+      "model": "ather-450x"
+    },
+    {
+      "name": "450 Apex",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 194999,
+      "city": "Bengaluru",
+      "source": "s1",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Which Ather scooter is best for a family?",
+        "hi": "परिवार के लिए कौन सा Ather स्कूटर सबसे अच्छा है?",
+        "bn": "পরিবারের জন্য কোন Ather স্কুটার সবচেয়ে ভালো?"
+      },
+      "a": {
+        "en": "The Rizta is the family model. It has a long seat, a pillion backrest and a 34 litre boot.",
+        "hi": "Rizta फ़ैमिली मॉडल है। इसमें लंबी सीट, पीछे बैठने वाले के लिए बैकरेस्ट और 34 लीटर का बूट स्पेस है।",
+        "bn": "Rizta হল ফ্যামিলি মডেল। এতে আছে লম্বা সিট, পিছনে বসা যাত্রীর ব্যাকরেস্ট আর 34 লিটারের বুট।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is AtherStack Pro necessary?",
+        "hi": "क्या AtherStack Pro लेना ज़रूरी है?",
+        "bn": "AtherStack Pro কি নিতেই হবে?"
+      },
+      "a": {
+        "en": "It is optional and costs extra. It adds connected features such as Google Maps on supported models and a longer battery warranty.",
+        "hi": "यह ऑप्शनल है और इसके अलग से पैसे लगते हैं। इससे कनेक्टेड फ़ीचर मिलते हैं, जैसे सपोर्ट करने वाले मॉडल में Google Maps, और बैटरी की वारंटी भी लंबी हो जाती है।",
+        "bn": "না নিলেও চলে, আর এর জন্য বাড়তি খরচ লাগে। এটা নিলে Google Maps-এর মতো কানেক্টেড ফিচার (যেসব মডেলে চলে) আর ব্যাটারির আরও লম্বা ওয়ারেন্টি পাওয়া যায়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Why does the Ather price change by city?",
+        "hi": "Ather की कीमत शहर के हिसाब से क्यों बदलती है?",
+        "bn": "শহর অনুযায়ী Ather-এর দাম বদলায় কেন?"
+      },
+      "a": {
+        "en": "State subsidies, taxes and offers differ. In Delhi, for example, Ather takes off a state subsidy that is not available in Bengaluru.",
+        "hi": "राज्य की सब्सिडी, टैक्स और ऑफ़र अलग-अलग होते हैं। जैसे दिल्ली में Ather राज्य की सब्सिडी घटाती है, जो बेंगलुरु में नहीं मिलती।",
+        "bn": "রাজ্যের ভর্তুকি, ট্যাক্স আর অফার আলাদা আলাদা হয়। যেমন দিল্লিতে Ather দাম থেকে রাজ্যের ভর্তুকির টাকা কমিয়ে দেয়, যা বেঙ্গালুরুতে পাওয়া যায় না।"
+      }
+    }
+  ],
+  "owner_note": "Old hub replaced with the current range. Konarc is left out of the table: Ather's advertised introductory price is for the 100 km version, which its own page lists as an upcoming version, and Ather's price data marks Konarc booking as not open in Bengaluru. Add it once it is on sale there."
+}

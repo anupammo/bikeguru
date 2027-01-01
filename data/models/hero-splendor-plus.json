@@ -1,0 +1,450 @@
+{
+  "slug": "hero-splendor-plus",
+  "brand": "hero-bikes",
+  "name": "Hero Splendor+",
+  "short": "Splendor+",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "commuter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Hero MotoCorp: Splendor+ price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Hero MotoCorp: Splendor+ product page",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Hero MotoCorp: Splendor+ brochure (PDF)",
+      "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/practical/content-fragments/splendor-plus/assets/updated-image/Splendor_Plus_Brochure.pdf",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Hero MotoCorp: Splendor+ XTEC price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus-xtec-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "Hero MotoCorp: Splendor+ XTEC 2.0 price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus-xtec-2-0-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "ZigWheels: Hero Splendor Plus",
+      "url": "https://www.zigwheels.com/hero-bikes/splendor-plus/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Drum Brake OBD2B",
+      "price": 78912,
+      "source": "s1"
+    },
+    {
+      "name": "i3S OBD2B",
+      "price": 80045,
+      "source": "s1",
+      "note": {
+        "en": "Adds the i3S idle stop-start system.",
+        "hi": "इसमें i3S आइडल स्टॉप-स्टार्ट सिस्टम भी मिलता है।",
+        "bn": "i3S আইডল স্টপ-স্টার্ট সিস্টেম যোগ হয়।"
+      }
+    },
+    {
+      "name": "Special Editions OBD2B",
+      "price": 81666,
+      "source": "s1"
+    },
+    {
+      "name": "125 Million Edition",
+      "price": 81666,
+      "source": "s1"
+    },
+    {
+      "name": "XTEC Drum Brake OBD2B",
+      "price": 82418,
+      "source": "s4",
+      "note": {
+        "en": "Digital meter with Bluetooth alerts.",
+        "hi": "Bluetooth अलर्ट के साथ डिजिटल मीटर।",
+        "bn": "ডিজিটাল মিটার, সঙ্গে Bluetooth অ্যালার্ট।"
+      }
+    },
+    {
+      "name": "XTEC 2.0 Drum Brake OBD2B",
+      "price": 84549,
+      "source": "s5",
+      "note": {
+        "en": "LED headlamp and digital meter with Bluetooth alerts.",
+        "hi": "LED हेडलैंप और Bluetooth अलर्ट के साथ डिजिटल मीटर।",
+        "bn": "LED হেডল্যাম্প আর ডিজিটাল মিটার, সঙ্গে Bluetooth অ্যালার্ট।"
+      }
+    },
+    {
+      "name": "XTEC Disc Brake OBD2B",
+      "price": 85461,
+      "source": "s4",
+      "note": {
+        "en": "Front disc brake.",
+        "hi": "आगे डिस्क ब्रेक।",
+        "bn": "সামনে ডিস্ক ব্রেক।"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are from Hero's Delhi price pages, which carry no effective date. ZigWheels shows the same prices for the standard bike. Hero's own range page shows a slightly lower starting price for the XTEC than its Delhi price page, so confirm the XTEC price with the dealer.",
+    "hi": "ये कीमतें Hero के दिल्ली वाले प्राइस पेज से ली गई हैं, जिन पर यह नहीं लिखा कि कीमतें किस तारीख से लागू हैं। स्टैंडर्ड बाइक के लिए ZigWheels भी यही कीमतें दिखाती है। Hero के अपने रेंज पेज पर XTEC की शुरुआती कीमत उसके दिल्ली वाले प्राइस पेज की कीमत से थोड़ी कम है, इसलिए XTEC की कीमत के बारे में डीलर से पक्का कर लें।",
+    "bn": "দামগুলো Hero-র দিল্লির দামের পেজ থেকে নেওয়া, সেখানে কবে থেকে এই দাম চালু তা লেখা নেই। সাধারণ মডেলের জন্য ZigWheels একই দাম দেখাচ্ছে। XTEC-এর শুরুর দাম Hero-র দিল্লির দামের পেজের চেয়ে তাদের নিজেদের রেঞ্জ পেজে একটু কম দেখাচ্ছে, তাই XTEC-এর দাম ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 97.2,
+    "power_ps": 8.0,
+    "torque_nm": 8.05,
+    "kerb_kg": 112,
+    "seat_mm": 785,
+    "tank_l": 9.8,
+    "mileage_kmpl": 70,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s2",
+  "mileage": {
+    "text": {
+      "en": "70 km/l with E20 fuel",
+      "hi": "70 km/l, E20 फ़्यूल के साथ",
+      "bn": "70 km/l, E20 পেট্রোলে"
+    },
+    "kind": "claimed",
+    "source": "s2"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "97.2 cc, single cylinder, air-cooled, 4-stroke, fuel injection",
+        "hi": "97.2 cc, सिंगल सिलेंडर, एयर कूल्ड, 4-स्ट्रोक, फ़्यूल इंजेक्शन",
+        "bn": "97.2 cc, সিঙ্গল সিলিন্ডার, এয়ার কুলড, 4-স্ট্রোক, ফুয়েল ইনজেকশন"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "97.2 cc",
+        "hi": "97.2 cc",
+        "bn": "97.2 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "5.9 kW (about 8 PS) at 8,000 rpm",
+        "hi": "5.9 kW (करीब 8 PS), 8,000 rpm पर",
+        "bn": "8,000 rpm-এ 5.9 kW (প্রায় 8 PS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "8.05 Nm at 6,000 rpm",
+        "hi": "8.05 Nm, 6,000 rpm पर",
+        "bn": "6,000 rpm-এ 8.05 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "4-speed",
+        "hi": "4-स्पीड",
+        "bn": "4-স্পিড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "9.8 litres",
+        "hi": "9.8 लीटर",
+        "bn": "9.8 লিটার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "112 kg",
+        "hi": "112 kg",
+        "bn": "112 kg"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "785 mm",
+        "hi": "785 mm",
+        "bn": "785 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "165 mm",
+        "hi": "165 mm",
+        "bn": "165 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,236 mm",
+        "hi": "1,236 mm",
+        "bn": "1,236 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,000 mm long, 720 mm wide, 1,052 mm high",
+        "hi": "2,000 mm लंबी, 720 mm चौड़ी, 1,052 mm ऊँची",
+        "bn": "লম্বায় 2,000 mm, চওড়ায় 720 mm, উচ্চতায় 1,052 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "130 mm drum (a front disc is offered on the XTEC)",
+        "hi": "130 mm ड्रम (XTEC में आगे डिस्क का विकल्प है)",
+        "bn": "130 mm ড্রাম (XTEC-এ সামনে ডিস্কও পাওয়া যায়)"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum with integrated braking system",
+        "hi": "130 mm ड्रम, इंटीग्रेटेड ब्रेकिंग सिस्टम के साथ",
+        "bn": "130 mm ড্রাম, সঙ্গে ইন্টিগ্রেটেড ব্রেকিং সিস্টেম"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic hydraulic fork",
+        "hi": "टेलिस्कोपिक हाइड्रोलिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক হাইড্রলিক ফর্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Swingarm with hydraulic shock absorbers, 5-step adjustable",
+        "hi": "स्विंगआर्म, हाइड्रोलिक शॉक एब्ज़ॉर्बर के साथ, 5-स्टेप एडजस्टेबल",
+        "bn": "সুইংআর্ম, সঙ্গে হাইড্রলিক শক অ্যাবজর্বার, 5-স্টেপ অ্যাডজাস্টেবল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "80/100-18, tubeless",
+        "hi": "80/100-18, ट्यूबलेस",
+        "bn": "80/100-18, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "80/100-18, tubeless",
+        "hi": "80/100-18, ट्यूबलेस",
+        "bn": "80/100-18, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Analogue meter, halogen headlamp, side stand engine cut-off; i3S stop-start on some versions",
+        "hi": "एनालॉग मीटर, हैलोजन हेडलैंप, साइड स्टैंड इंजन कट-ऑफ़; कुछ मॉडल में i3S स्टॉप-स्टार्ट",
+        "bn": "অ্যানালগ মিটার, হ্যালোজেন হেডল্যাম্প, সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ; কিছু ভার্সনে i3S স্টপ-স্টার্ট"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "5 years or 70,000 km, whichever comes first",
+        "hi": "5 साल या 70,000 km, जो भी पहले हो",
+        "bn": "5 বছর বা 70,000 km, যেটা আগে হয়"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Blue Black",
+      "Black Heavy Grey",
+      "Force Silver",
+      "Black Red Purple",
+      "Sports Red Black",
+      "Black and Accent",
+      "Matt Grey",
+      "Matt Vernier Grey",
+      "Candy Blazing Red",
+      "Industrial Dark Grey"
+    ],
+    "source": "s2"
+  },
+  "summary": {
+    "en": "The Hero Splendor+ is a 97.2 cc commuter motorcycle with a 4-speed gearbox and a kerb weight of 112 kg. It is made for daily town and village use where low fuel use matters more than speed. The XTEC versions add a digital meter and phone alerts.",
+    "hi": "Hero Splendor+ 97.2 cc की कम्यूटर बाइक है, जिसमें 4-स्पीड गियरबॉक्स है और जिसका कर्ब वेट 112 kg है। यह शहर और गाँव में रोज़ चलाने के लिए बनी है, जहाँ स्पीड से ज़्यादा कम फ़्यूल खर्च मायने रखता है। XTEC मॉडल में डिजिटल मीटर और फ़ोन अलर्ट भी मिलते हैं।",
+    "bn": "Hero Splendor+ একটা 97.2 cc কমিউটার মোটরসাইকেল, এতে আছে 4-স্পিড গিয়ারবক্স, আর কার্ব ওয়েট 112 kg। শহরে ও গ্রামে রোজকার যাতায়াতের জন্য তৈরি, যেখানে স্পিডের চেয়ে কম তেল খরচ বেশি জরুরি। XTEC ভার্সনগুলোতে ডিজিটাল মিটার আর ফোন অ্যালার্ট যোগ হয়।"
+  },
+  "suits": {
+    "en": [
+      "Daily commuters who ride mostly at town speeds",
+      "Riders who want a light bike with a simple engine",
+      "Buyers who put fuel use ahead of power"
+    ],
+    "hi": [
+      "रोज़ आने-जाने वाले, जो ज़्यादातर शहर की स्पीड पर चलाते हैं",
+      "जिन्हें सीधे-सादे इंजन वाली हल्की बाइक चाहिए",
+      "जिनके लिए पावर से पहले फ़्यूल की बचत आती है"
+    ],
+    "bn": [
+      "যাঁরা রোজ যাতায়াত করেন আর বেশিরভাগ সময় শহরের স্পিডে চালান",
+      "যাঁরা সহজ-সরল ইঞ্জিনের হালকা বাইক চান",
+      "যাঁদের কাছে পাওয়ারের চেয়ে তেলের খরচ বেশি গুরুত্বপূর্ণ"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Hero claims 70 km/l with E20 fuel",
+      "Light at 112 kg, so it is easy to push and park",
+      "785 mm seat suits many riders",
+      "Standard warranty of 5 years or 70,000 km"
+    ],
+    "hi": [
+      "Hero का दावा है कि E20 फ़्यूल के साथ यह 70 km/l देती है",
+      "112 kg की हल्की बाइक, इसलिए धकेलना और पार्क करना आसान है",
+      "785 mm की सीट कई राइडर के लिए ठीक रहती है",
+      "5 साल या 70,000 km की स्टैंडर्ड वारंटी"
+    ],
+    "bn": [
+      "Hero-র দাবি, E20 পেট্রোলে মাইলেজ 70 km/l",
+      "হালকা বাইক, ওজন 112 kg, তাই ঠেলা ও পার্ক করা সহজ",
+      "785 mm উচ্চতার সিট অনেক রাইডারের জন্যই মানানসই",
+      "স্ট্যান্ডার্ড ওয়ারেন্টি 5 বছর বা 70,000 km"
+    ]
+  },
+  "cons": {
+    "en": [
+      "About 8 PS leaves little in reserve for fast highway riding",
+      "The gearbox has only 4 speeds",
+      "Drum brakes at both ends on every version except the XTEC disc"
+    ],
+    "hi": [
+      "करीब 8 PS की पावर में हाईवे पर तेज़ चलाने के लिए ज़्यादा गुंजाइश नहीं बचती",
+      "गियरबॉक्स में सिर्फ़ 4 स्पीड हैं",
+      "XTEC के डिस्क वाले मॉडल को छोड़कर हर मॉडल में आगे और पीछे दोनों तरफ़ ड्रम ब्रेक हैं"
+    ],
+    "bn": [
+      "পাওয়ার প্রায় 8 PS, তাই হাইওয়েতে জোরে চালানোর জন্য বাড়তি দম কমই থাকে",
+      "গিয়ারবক্সে মাত্র 4টে গিয়ার",
+      "XTEC ডিস্ক ছাড়া সব ভার্সনে সামনে-পিছনে দুদিকেই ড্রাম ব্রেক"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Does the Hero Splendor+ have 4 or 5 gears?",
+        "hi": "Hero Splendor+ में 4 गियर हैं या 5?",
+        "bn": "Hero Splendor+-এ 4টে গিয়ার নাকি 5টা?"
+      },
+      "a": {
+        "en": "It has a 4-speed constant mesh gearbox, according to Hero.",
+        "hi": "Hero के मुताबिक इसमें 4-स्पीड कॉन्स्टेंट मेश गियरबॉक्स है।",
+        "bn": "Hero-র তথ্য অনুযায়ী, এতে 4-স্পিড কনস্ট্যান্ট মেশ গিয়ারবক্স আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "What does i3S mean on the Splendor+?",
+        "hi": "Splendor+ में i3S का क्या मतलब है?",
+        "bn": "Splendor+-এ i3S মানে কী?"
+      },
+      "a": {
+        "en": "i3S is Hero's stop-start system. It switches the engine off when the bike idles, for example at a red light, to save fuel.",
+        "hi": "i3S, Hero का स्टॉप-स्टार्ट सिस्टम है। जब बाइक खड़ी हो और इंजन चालू हो, जैसे रेड लाइट पर, तब यह फ़्यूल बचाने के लिए इंजन बंद कर देता है।",
+        "bn": "i3S হল Hero-র স্টপ-স্টার্ট সিস্টেম। বাইক দাঁড়িয়ে আছে অথচ ইঞ্জিন চলছে, যেমন লাল সিগন্যালে, এমন সময় তেল বাঁচাতে এটা ইঞ্জিন বন্ধ করে দেয়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Splendor+ come with a disc brake?",
+        "hi": "क्या Splendor+ में डिस्क ब्रेक आता है?",
+        "bn": "Splendor+-এ কি ডিস্ক ব্রেক পাওয়া যায়?"
+      },
+      "a": {
+        "en": "The standard Splendor+ has 130 mm drum brakes at both ends. The Splendor+ XTEC is sold in a version with a front disc.",
+        "hi": "स्टैंडर्ड Splendor+ में आगे और पीछे दोनों तरफ़ 130 mm के ड्रम ब्रेक हैं। Splendor+ XTEC का एक मॉडल आगे डिस्क के साथ आता है।",
+        "bn": "সাধারণ Splendor+-এ সামনে-পিছনে দুদিকেই 130 mm ড্রাম ব্রেক। Splendor+ XTEC-এর একটা ভার্সনে সামনে ডিস্ক পাওয়া যায়।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the difference between the Splendor+ and the XTEC?",
+        "hi": "Splendor+ और XTEC में क्या फ़र्क है?",
+        "bn": "Splendor+ আর XTEC-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine figures are the same. The XTEC adds a digital meter, Bluetooth call and SMS alerts and a real-time mileage display.",
+        "hi": "इंजन के आंकड़े एक जैसे हैं। XTEC में डिजिटल मीटर, Bluetooth से कॉल और SMS के अलर्ट, और रियल-टाइम माइलेज डिस्प्ले भी मिलता है।",
+        "bn": "ইঞ্জিনের পাওয়ার ও টর্কের হিসেব একই। XTEC-এ যোগ হয় ডিজিটাল মিটার, Bluetooth কল ও SMS অ্যালার্ট আর রিয়েল-টাইম মাইলেজ ডিসপ্লে।"
+      }
+    }
+  ],
+  "rivals": [
+    "honda-sp-125",
+    "tvs-raider-125",
+    "hero-xtreme-125r"
+  ],
+  "owner_note": "Old page showed older prices, 148 kg, 5-speed, monoshock and 1,340 mm wheelbase; some figures belonged to another bike. All replaced from Hero pages: 112 kg, 4-speed, 1,236 mm. XTEC and XTEC 2.0 added because Hero sells them on the same product page. Checker, 1 January 2027: all seven prices re-read on Hero's Delhi pages. Hero's range page shows 81,471 for the XTEC against 82,418 on the Delhi page; ZigWheels has 82,418. Hero's page FAQ still quotes 69 and 73 km/l for the XTEC versions, but its spec blocks say 70. Colours listed are for the standard bike, not the XTEC."
+}

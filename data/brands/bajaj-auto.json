@@ -1,0 +1,374 @@
+{
+  "slug": "bajaj-auto",
+  "name": "Bajaj",
+  "site": "https://www.bajajauto.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Bajaj Auto: motorcycle range",
+      "url": "https://www.bajajauto.com/bikes",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Triumph Motorcycles India: price page",
+      "url": "https://www.triumphmotorcyclesindia.com/on-road-price",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Bajaj Auto press release, 1 July 2024: Triumph 400cc motorcycles",
+      "url": "https://www.bajajauto.com/news-media/press-releases/50000-triumph-400cc-motorcycles-sold-across-50-countries-within-one-year-of-launch",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Bajaj Auto: Platina 100",
+      "url": "https://www.bajajauto.com/bikes/platina/platina-100",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "Bajaj Auto: CT 110X",
+      "url": "https://www.bajajauto.com/bikes/ct/ct-110x",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "Bajaj Auto: Platina 110",
+      "url": "https://www.bajajauto.com/bikes/platina/platina-110",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "Bajaj Auto: Pulsar 125",
+      "url": "https://www.bajajauto.com/bikes/pulsar/pulsar-125",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s8",
+      "title": "Bajaj Auto: Pulsar NS125",
+      "url": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns125",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s9",
+      "title": "Bajaj Auto: Freedom 125",
+      "url": "https://www.bajajauto.com/bikes/bajaj-freedom/bajaj-freedom-125-ng04",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s10",
+      "title": "Bajaj Auto: Pulsar 150",
+      "url": "https://www.bajajauto.com/bikes/pulsar/pulsar-150",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s11",
+      "title": "Bajaj Auto: Pulsar N160",
+      "url": "https://www.bajajauto.com/bikes/pulsar/pulsar-n160",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s12",
+      "title": "Bajaj Auto: Pulsar NS160",
+      "url": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns160",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s13",
+      "title": "Bajaj Auto: Avenger 220",
+      "url": "https://www.bajajauto.com/bikes/avenger/avenger-street-220",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s14",
+      "title": "Bajaj Auto: Pulsar NS200",
+      "url": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns200",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s15",
+      "title": "Bajaj Auto: Pulsar 220F",
+      "url": "https://www.bajajauto.com/bikes/pulsar/pulsar-220f",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s16",
+      "title": "Bajaj Auto: Pulsar N250 SS",
+      "url": "https://www.bajajauto.com/bikes/pulsar/pulsar-n250ss",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s17",
+      "title": "Bajaj Auto: Dominar 250",
+      "url": "https://www.bajajauto.com/bikes/dominar/dominar-250",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s18",
+      "title": "Bajaj Auto: Pulsar NS400Z",
+      "url": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns400z",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s19",
+      "title": "Bajaj Auto: Pulsar RS200",
+      "url": "https://www.bajajauto.com/bikes/pulsar/pulsar-rs200",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s20",
+      "title": "Bajaj Auto: Dominar 400",
+      "url": "https://www.bajajauto.com/bikes/dominar/dominar-400",
+      "official": true,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Bajaj Auto sells motorcycles in India under the Pulsar, Dominar, Avenger, Platina, CT and Freedom names. The range runs from 100 cc commuters to the 349 cc Dominar 400 and Pulsar NS400Z, and includes the CNG-powered Freedom 125. Bajaj also builds the Triumph Speed 400 in India for Triumph.",
+    "hi": "Bajaj Auto भारत में Pulsar, Dominar, Avenger, Platina, CT और Freedom नाम से बाइक बेचती है। इसकी रेंज 100 cc की कम्यूटर बाइकों से लेकर 349 cc की Dominar 400 और Pulsar NS400Z तक है, और इसमें CNG से चलने वाली Freedom 125 भी शामिल है। Bajaj भारत में Triumph के लिए Triumph Speed 400 भी बनाती है।",
+    "bn": "Bajaj Auto ভারতে Pulsar, Dominar, Avenger, Platina, CT আর Freedom নামে মোটরসাইকেল বিক্রি করে। রেঞ্জ 100 cc কমিউটার থেকে 349 cc-র Dominar 400 ও Pulsar NS400Z পর্যন্ত, আর এর মধ্যে CNG-তে চলা Freedom 125-ও আছে। Bajaj ভারতে Triumph-এর জন্য Triumph Speed 400-ও তৈরি করে।"
+  },
+  "range": [
+    {
+      "name": "Platina 100",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 99.59,
+      "price_from": 71238,
+      "city": "Delhi",
+      "source": "s4",
+      "model": null
+    },
+    {
+      "name": "CT 110X",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 115.45,
+      "price_from": 75655,
+      "city": "Delhi",
+      "source": "s5",
+      "model": null
+    },
+    {
+      "name": "Platina 110",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 115.06,
+      "price_from": 76794,
+      "city": "Delhi",
+      "source": "s6",
+      "model": null
+    },
+    {
+      "name": "Pulsar 125",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 124.4,
+      "price_from": 91716,
+      "city": "Delhi",
+      "source": "s7",
+      "model": null
+    },
+    {
+      "name": "Pulsar NS125",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 124.45,
+      "price_from": 99622,
+      "city": "Delhi",
+      "source": "s8",
+      "model": null
+    },
+    {
+      "name": "Pulsar 150",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 149.5,
+      "price_from": 116295,
+      "city": "Delhi",
+      "source": "s10",
+      "model": null
+    },
+    {
+      "name": "Freedom 125 NG04 Disc LED (CNG and petrol)",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 124.6,
+      "price_from": 119776,
+      "city": "Delhi",
+      "source": "s9",
+      "model": null
+    },
+    {
+      "name": "Pulsar N160",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 164.82,
+      "price_from": 122106,
+      "city": "Delhi",
+      "source": "s11",
+      "model": null
+    },
+    {
+      "name": "Pulsar NS160",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 160.3,
+      "price_from": 126301,
+      "city": "Delhi",
+      "source": "s12",
+      "model": null
+    },
+    {
+      "name": "Avenger 220",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 220,
+      "price_from": 135694,
+      "city": "Delhi",
+      "source": "s13",
+      "model": null
+    },
+    {
+      "name": "Pulsar 220F",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 220,
+      "price_from": 141099,
+      "city": "Delhi",
+      "source": "s15",
+      "model": null
+    },
+    {
+      "name": "Pulsar N250 SS",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 249,
+      "price_from": 159406,
+      "city": "Delhi",
+      "source": "s16",
+      "model": null
+    },
+    {
+      "name": "Pulsar NS200",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 199.5,
+      "price_from": 160374,
+      "city": "Delhi",
+      "source": "s14",
+      "model": null
+    },
+    {
+      "name": "Dominar 250",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 248.77,
+      "price_from": 186835,
+      "city": "Delhi",
+      "source": "s17",
+      "model": null
+    },
+    {
+      "name": "Pulsar NS400Z",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 349,
+      "price_from": 192254,
+      "city": "Delhi",
+      "source": "s18",
+      "model": "bajaj-ns-400z"
+    },
+    {
+      "name": "Pulsar RS200",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 199.5,
+      "price_from": 198441,
+      "city": "Delhi",
+      "source": "s19",
+      "model": null
+    },
+    {
+      "name": "Dominar 400",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 349.13,
+      "price_from": 213757,
+      "city": "Delhi",
+      "source": "s20",
+      "model": "bajaj-dominar-400"
+    },
+    {
+      "name": "Triumph Speed 400",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 349,
+      "price_from": 235327,
+      "city": "Delhi",
+      "source": "s2",
+      "model": "triumph-speed-400"
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Why is the Triumph Speed 400 on the Bajaj page?",
+        "hi": "Triumph Speed 400, Bajaj के पेज पर क्यों है?",
+        "bn": "Bajaj-এর পেজে Triumph Speed 400 কেন?"
+      },
+      "a": {
+        "en": "Bajaj Auto manufactures it at its Chakan plant in Pune. It carries the Triumph name and is sold through Triumph showrooms.",
+        "hi": "Bajaj Auto इसे पुणे के अपने चाकन प्लांट में बनाती है। इस पर Triumph का नाम होता है और यह Triumph के शोरूम से बिकती है।",
+        "bn": "এটা তৈরি করে Bajaj Auto, পুনের চাকান কারখানায়। বাইকটা Triumph নামেই আসে আর Triumph শোরুমে বিক্রি হয়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Do the Dominar 400 and Pulsar NS400Z have 400 cc engines?",
+        "hi": "क्या Dominar 400 और Pulsar NS400Z में 400 cc का इंजन है?",
+        "bn": "Dominar 400 আর Pulsar NS400Z-এ কি 400 cc ইঞ্জিন আছে?"
+      },
+      "a": {
+        "en": "No. Both now have 349 cc engines, although the names have not changed.",
+        "hi": "नहीं। अब दोनों में 349 cc का इंजन है, हालाँकि नाम नहीं बदले हैं।",
+        "bn": "না। দুটোতেই এখন 349 cc ইঞ্জিন, যদিও নাম বদলায়নি।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does Bajaj sell a CNG motorcycle?",
+        "hi": "क्या Bajaj की कोई CNG बाइक आती है?",
+        "bn": "Bajaj কি CNG মোটরসাইকেল বিক্রি করে?"
+      },
+      "a": {
+        "en": "Yes. The Freedom 125 can run on CNG and has a 124.6 cc engine.",
+        "hi": "हाँ। Freedom 125 CNG पर चल सकती है और इसमें 124.6 cc का इंजन है।",
+        "bn": "হ্যাঁ। Freedom 125 CNG-তে চলতে পারে, এর ইঞ্জিন 124.6 cc।"
+      }
+    }
+  ],
+  "owner_note": "Old grid had stale prices, wrong engine sizes and wrong images, and listed bikes no longer in Bajaj's menu (N150, N250 2-valve, F250). The new list follows the motorcycle menu on bajajauto.com. Checker: every price was read again on the rendered Bajaj product page (Delhi), and each row now cites its own page. Two starting prices were wrong because the price feed still holds variants the product page no longer shows: Pulsar NS200 (1,38,302 changed to 1,60,374, which ZigWheels matches) and Freedom 125 (1,04,058 changed to 1,19,776; Bajaj's page sells only the NG04 Disc LED, though ZigWheels still lists a drum version at the lower price). Pulsar 180 and Pulsar N125 are in the feed but not in the menu, so they are left out. Chetak electric scooters have their own site and were not checked. Dominar 250 is now cheaper than the Dominar 400."
+}

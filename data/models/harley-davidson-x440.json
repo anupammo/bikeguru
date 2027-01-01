@@ -1,0 +1,430 @@
+{
+  "slug": "harley-davidson-x440",
+  "brand": "hero-bikes",
+  "name": "Harley-Davidson X440",
+  "short": "X440",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "roadster",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Hero MotoCorp: Harley-Davidson X440 price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/harley-x440-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Hero MotoCorp: Harley-Davidson X440 T price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/x440-t-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Harley-Davidson X440 India: official site",
+      "url": "https://www.harley-davidsonx440.com/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Harley-Davidson X440 brochure, August 2026 (PDF)",
+      "url": "https://www.harley-davidsonx440.com/content/dam/hero-commerce/in/en/products/premia/content-fragments/harley-x440/X440_NEW_20Brochure_Digital_NP_AUG_202026.pdf",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "Harley-Davidson X440 T brochure, August 2026 (PDF)",
+      "url": "https://www.harley-davidsonx440.com/content/dam/hero-commerce/in/en/products/premia/content-fragments/x440-t/X440-T%20Brochure_AUG%202026_Digital.pdf",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "ZigWheels: Harley-Davidson X440",
+      "url": "https://www.zigwheels.com/harley-davidson-bikes/x440/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Vivid",
+      "price": 235000,
+      "source": "s1"
+    },
+    {
+      "name": "S",
+      "price": 260000,
+      "source": "s1",
+      "note": {
+        "en": "Adds connected features.",
+        "hi": "इसमें कनेक्टेड फ़ीचर भी मिलते हैं।",
+        "bn": "কানেক্টেড ফিচার যোগ হয়।"
+      }
+    },
+    {
+      "name": "X440 T",
+      "price": 286000,
+      "source": "s2",
+      "note": {
+        "en": "New tail section and exhaust, ride-by-wire, ride modes and traction control.",
+        "hi": "नया टेल सेक्शन और एग्ज़ॉस्ट, राइड-बाय-वायर, राइड मोड और ट्रैक्शन कंट्रोल।",
+        "bn": "নতুন টেল সেকশন ও এগজস্ট, রাইড-বাই-ওয়্যার, রাইড মোড আর ট্র্যাকশন কন্ট্রোল।"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are from Hero's Delhi price pages. They match the X440 website and the brochures with August 2026 in their file names.",
+    "hi": "ये कीमतें Hero के दिल्ली वाले प्राइस पेज से ली गई हैं। ये X440 की वेबसाइट और उन ब्रोशर से मेल खाती हैं जिनके फ़ाइल नाम में अगस्त 2026 लिखा है।",
+    "bn": "দামগুলো Hero-র দিল্লির দামের পেজ থেকে নেওয়া। X440-এর ওয়েবসাইট আর যে ব্রোশিওরগুলোর ফাইলের নামে আগস্ট 2026 লেখা, সেগুলোর সঙ্গে এই দাম মেলে।"
+  },
+  "headline": {
+    "cc": 440,
+    "power_ps": 27.4,
+    "torque_nm": 38,
+    "kerb_kg": 190.5,
+    "seat_mm": 805,
+    "tank_l": 13.5,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s4",
+  "mileage": {
+    "text": {
+      "en": "35 km/l (WMTC cycle, stated for the X440 T)",
+      "hi": "35 km/l (WMTC साइकल, X440 T के लिए बताया गया)",
+      "bn": "35 km/l (WMTC টেস্ট সাইকেল, X440 T-এর জন্য দেওয়া)"
+    },
+    "kind": "claimed",
+    "source": "s5"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "440 cc, single cylinder, air and oil-cooled",
+        "hi": "440 cc, सिंगल सिलेंडर, एयर और ऑयल कूल्ड",
+        "bn": "440 cc, সিঙ্গল সিলিন্ডার, এয়ার ও অয়েল কুলড"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "440 cc",
+        "hi": "440 cc",
+        "bn": "440 cc"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "27 bhp (about 27.4 PS) at 6,000 rpm",
+        "hi": "27 bhp (करीब 27.4 PS), 6,000 rpm पर",
+        "bn": "6,000 rpm-এ 27 bhp (প্রায় 27.4 PS)"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "38 Nm at 4,000 rpm",
+        "hi": "38 Nm, 4,000 rpm पर",
+        "bn": "4,000 rpm-এ 38 Nm"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed, assist and slipper clutch",
+        "hi": "6-स्पीड, असिस्ट और स्लिपर क्लच",
+        "bn": "6-স্পিড, অ্যাসিস্ট ও স্লিপার ক্লাচ"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air and oil",
+        "hi": "एयर और ऑयल",
+        "bn": "এয়ার ও অয়েল কুলড"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "13.5 litres",
+        "hi": "13.5 लीटर",
+        "bn": "13.5 লিটার"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "190.5 kg (X440 T: 192 kg)",
+        "hi": "190.5 kg (X440 T: 192 kg)",
+        "bn": "190.5 kg (X440 T: 192 kg)"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "805 mm",
+        "hi": "805 mm",
+        "bn": "805 mm"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "170 mm",
+        "hi": "170 mm",
+        "bn": "170 mm"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,418 mm",
+        "hi": "1,418 mm",
+        "bn": "1,418 mm"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,168 mm long (X440 T: 2,156 mm)",
+        "hi": "2,168 mm लंबी (X440 T: 2,156 mm)",
+        "bn": "লম্বায় 2,168 mm (X440 T: 2,156 mm)"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "320 mm disc",
+        "hi": "320 mm डिस्क",
+        "bn": "320 mm ডিস্ক"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "240 mm disc",
+        "hi": "240 mm डिस्क",
+        "bn": "240 mm ডিস্ক"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel; the rear can be switched off on the X440 T",
+        "hi": "डुअल-चैनल; X440 T में पीछे का ABS बंद किया जा सकता है",
+        "bn": "ডুয়াল-চ্যানেল; X440 T-তে পিছনের ABS বন্ধ করা যায়"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "43 mm KYB upside-down fork",
+        "hi": "43 mm KYB अपसाइड-डाउन फ़ोर्क",
+        "bn": "43 mm KYB আপসাইড-ডাউন ফর্ক"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Twin gas-filled shocks, 7-step preload adjustment",
+        "hi": "गैस-फ़िल्ड ट्विन शॉक एब्ज़ॉर्बर, 7-स्टेप प्रीलोड एडजस्टमेंट",
+        "bn": "গ্যাস-ফিলড টুইন শক অ্যাবজর্বার, 7-স্টেপ প্রিলোড অ্যাডজাস্টমেন্ট"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "100/90-18",
+        "hi": "100/90-18",
+        "bn": "100/90-18"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "140/70-17",
+        "hi": "140/70-17",
+        "bn": "140/70-17"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "3.5-inch TFT display with Bluetooth, all-LED lighting, USB charging; connected features on the S",
+        "hi": "Bluetooth के साथ 3.5 इंच का TFT डिस्प्ले, सभी लाइटें LED, USB चार्जिंग; S में कनेक्टेड फ़ीचर",
+        "bn": "3.5 ইঞ্চির TFT ডিসপ্লে, সঙ্গে Bluetooth, সব লাইট LED, USB চার্জিং; S-এ কানেক্টেড ফিচার"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "5 years or 70,000 km",
+        "hi": "5 साल या 70,000 km",
+        "bn": "5 বছর বা 70,000 km"
+      },
+      "source": "s3"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Metallic Thick Red",
+      "Metallic Dark Silver",
+      "Mustard",
+      "Goldfish Silver",
+      "Matte Black",
+      "Baja Orange",
+      "Vivid Black (X440 T)",
+      "Pearl Red (X440 T)",
+      "Pearl Blue (X440 T)",
+      "Pearl White (X440 T)"
+    ],
+    "source": "s3"
+  },
+  "summary": {
+    "en": "The Harley-Davidson X440 is a 440 cc single-cylinder roadster made and sold in India with Hero MotoCorp. It is tuned for pull at low engine speeds, with 38 Nm at 4,000 rpm. The X440 T adds ride modes, traction control and a redesigned tail.",
+    "hi": "Harley-Davidson X440 एक 440 cc सिंगल सिलेंडर रोडस्टर है, जो Hero MotoCorp के साथ मिलकर भारत में बनाई और बेची जाती है। इसे कम इंजन स्पीड पर अच्छे खिंचाव के लिए ट्यून किया गया है, और यह 4,000 rpm पर 38 Nm टॉर्क देती है। X440 T में राइड मोड, ट्रैक्शन कंट्रोल और नए डिज़ाइन का टेल भी मिलता है।",
+    "bn": "Harley-Davidson X440 একটা 440 cc সিঙ্গল সিলিন্ডার রোডস্টার, Hero MotoCorp-এর সঙ্গে মিলে ভারতে তৈরি ও বিক্রি করা হয়। কম rpm-এ ভালো টান পাওয়ার মতো করে এর ইঞ্জিন টিউন করা, 4,000 rpm-এ 38 Nm টর্ক। X440 T-তে যোগ হয় রাইড মোড, ট্র্যাকশন কন্ট্রোল আর নতুন ডিজাইনের টেল।"
+  },
+  "suits": {
+    "en": [
+      "Riders who like relaxed, low-rev riding",
+      "Buyers who want a Harley-Davidson with a small engine",
+      "Riders who want a modern display on a classic-looking bike"
+    ],
+    "hi": [
+      "जिन्हें कम rpm पर आराम से चलाना पसंद है",
+      "जिन्हें छोटे इंजन वाली Harley-Davidson चाहिए",
+      "जिन्हें क्लासिक दिखने वाली बाइक में मॉडर्न डिस्प्ले चाहिए"
+    ],
+    "bn": [
+      "যাঁরা কম rpm-এ আরামে চালাতে পছন্দ করেন",
+      "যাঁরা ছোট ইঞ্জিনের Harley-Davidson চান",
+      "যাঁরা ক্লাসিক চেহারার বাইকে আধুনিক ডিসপ্লে চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "38 Nm of torque at a low 4,000 rpm",
+      "Upside-down fork and disc brakes at both ends",
+      "Dual-channel ABS on every version",
+      "Warranty of 5 years or 70,000 km"
+    ],
+    "hi": [
+      "38 Nm का टॉर्क, सिर्फ़ 4,000 rpm पर",
+      "अपसाइड-डाउन फ़ोर्क और आगे-पीछे दोनों तरफ़ डिस्क ब्रेक",
+      "हर मॉडल में डुअल-चैनल ABS",
+      "5 साल या 70,000 km की वारंटी"
+    ],
+    "bn": [
+      "মাত্র 4,000 rpm-এই 38 Nm টর্ক",
+      "আপসাইড-ডাউন ফর্ক আর সামনে-পিছনে দুদিকেই ডিস্ক ব্রেক",
+      "সব ভার্সনে ডুয়াল-চ্যানেল ABS",
+      "ওয়ারেন্টি 5 বছর বা 70,000 km"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Heavy at 190.5 kg, or 192 kg for the X440 T",
+      "Ride modes and traction control are listed only for the X440 T",
+      "Connected features are not offered on the Vivid"
+    ],
+    "hi": [
+      "190.5 kg की होने से भारी है, और X440 T 192 kg की है",
+      "राइड मोड और ट्रैक्शन कंट्रोल सिर्फ़ X440 T के लिए बताए गए हैं",
+      "Vivid में कनेक्टेड फ़ीचर नहीं मिलते"
+    ],
+    "bn": [
+      "ওজন 190.5 kg, X440 T-এর 192 kg, বেশ ভারী",
+      "রাইড মোড আর ট্র্যাকশন কন্ট্রোলের উল্লেখ শুধু X440 T-তেই আছে",
+      "Vivid-এ কানেক্টেড ফিচার পাওয়া যায় না"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the X440 Vivid and S?",
+        "hi": "X440 Vivid और S में क्या फ़र्क है?",
+        "bn": "X440 Vivid আর S-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine is the same. The S adds the H-D Connect features and comes in Matte Black and Baja Orange. The Vivid has four other colours.",
+        "hi": "इंजन एक ही है। S में H-D Connect फ़ीचर भी मिलते हैं और यह Matte Black और Baja Orange रंग में आती है। Vivid चार दूसरे रंगों में आती है।",
+        "bn": "ইঞ্জিন একই। S-এ H-D Connect ফিচার যোগ হয়, আর এটা Matte Black ও Baja Orange রঙে আসে। Vivid-এ আছে অন্য চারটে রঙ।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is new on the Harley-Davidson X440 T?",
+        "hi": "Harley-Davidson X440 T में नया क्या है?",
+        "bn": "Harley-Davidson X440 T-তে নতুন কী আছে?"
+      },
+      "a": {
+        "en": "It has ride-by-wire, Road and Rain modes, switchable traction control and rear ABS, a new exhaust and a redesigned tail section.",
+        "hi": "इसमें राइड-बाय-वायर, Road और Rain मोड, नया एग्ज़ॉस्ट और नए डिज़ाइन का टेल सेक्शन है। ट्रैक्शन कंट्रोल और पीछे का ABS भी है, जिन्हें बंद किया जा सकता है।",
+        "bn": "এতে আছে রাইড-বাই-ওয়্যার, Road ও Rain মোড, ট্র্যাকশন কন্ট্রোল ও পিছনের ABS বন্ধ করার সুবিধা, নতুন এগজস্ট আর নতুন ডিজাইনের টেল সেকশন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Harley-Davidson X440 liquid-cooled?",
+        "hi": "क्या Harley-Davidson X440 लिक्विड कूल्ड है?",
+        "bn": "Harley-Davidson X440 কি লিকুইড কুলড?"
+      },
+      "a": {
+        "en": "No. Its 440 cc engine is cooled by air and oil.",
+        "hi": "नहीं। इसका 440 cc इंजन एयर और ऑयल कूल्ड है।",
+        "bn": "না। এর 440 cc ইঞ্জিন এয়ার ও অয়েল কুলড।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the X440 Denim still sold?",
+        "hi": "क्या X440 Denim अब भी बिकती है?",
+        "bn": "X440 Denim কি এখনও বিক্রি হয়?"
+      },
+      "a": {
+        "en": "The Denim is not in Hero's current price list, which shows the Vivid, the S and the separate X440 T.",
+        "hi": "Hero की मौजूदा प्राइस लिस्ट में Denim नहीं है। उसमें Vivid, S और अलग से X440 T हैं।",
+        "bn": "Hero-র এখনকার দামের তালিকায় Denim নেই। সেখানে আছে Vivid, S আর আলাদা মডেল X440 T।"
+      }
+    }
+  ],
+  "rivals": [
+    "royal-enfield-classic-350",
+    "triumph-speed-400",
+    "jawa-perak",
+    "royal-enfield-hunter-350"
+  ],
+  "owner_note": "Removed the Denim version, launch prices, liquid-cooling claim and text about other bikes. Added X440 T. An April 2026 brochure lead gave a slightly lower S price; the live page and August 2026 brochure both show the current one. Hero's product feed also carries an \"H-D X350T\" entry with the same price as the X440 T; it looks like a placeholder and is not used."
+}

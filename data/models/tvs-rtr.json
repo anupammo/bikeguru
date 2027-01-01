@@ -1,0 +1,470 @@
+{
+  "slug": "tvs-rtr",
+  "brand": "tvs-bikes",
+  "name": "TVS Apache RTR series",
+  "short": "Apache RTR",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "naked",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "TVS: Apache RTR 160 4V price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-4v/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "TVS: Apache RTR 160 4V",
+      "url": "https://www.tvsmotor.com/tvs-apache/premium/apache-rtr-160-4v",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "TVS: Apache RTR 160 price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-apache/apache-rtr-160-2v/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "TVS: Apache RTR 180 price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-apache/apache-rtr-180/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "TVS: Apache RTR 200 4V price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-apache/apache-rtr-200-4v/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "TVS: Apache RTR 310 price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-apache/apache-rtr-310/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "TVS press release, 31 March 2026: 2026 Apache RTR 160 4V",
+      "url": "https://www.tvsmotor.com/media/press-release/all-new-2026-tvs-apache-rtr-160-4v-most-powerful-160cc-motorcycle-projector-headlamp",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s8",
+      "title": "TVS: Apache range",
+      "url": "https://www.tvsmotor.com/tvs-apache",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s9",
+      "title": "ZigWheels: Apache RTR 160 4V",
+      "url": "https://www.zigwheels.com/tvs-bikes/apache-rtr-160-4v/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Apache RTR 160",
+      "price": 113890,
+      "source": "s3",
+      "note": {
+        "en": "Starting price (Black Edition, drum rear brake). 159.7 cc, 2 valves, 16.04 PS",
+        "hi": "शुरुआती कीमत (Black Edition, पीछे ड्रम ब्रेक)। 159.7 cc, 2 वाल्व, 16.04 PS",
+        "bn": "শুরুর দাম (Black Edition, পিছনে ড্রাম ব্রেক)। 159.7 cc, 2 ভালভ, 16.04 PS"
+      }
+    },
+    {
+      "name": "Apache RTR 160 4V",
+      "price": 120190,
+      "source": "s1",
+      "note": {
+        "en": "Starting price (Black Edition, drum rear brake). 159.7 cc, 4 valves, 17.55 PS",
+        "hi": "शुरुआती कीमत (Black Edition, पीछे ड्रम ब्रेक)। 159.7 cc, 4 वाल्व, 17.55 PS",
+        "bn": "শুরুর দাম (Black Edition, পিছনে ড্রাম ব্রেক)। 159.7 cc, 4 ভালভ, 17.55 PS"
+      }
+    },
+    {
+      "name": "Apache RTR 180",
+      "price": 127940,
+      "source": "s4",
+      "note": {
+        "en": "Starting price. 177.4 cc, 17.02 PS",
+        "hi": "शुरुआती कीमत। 177.4 cc, 17.02 PS",
+        "bn": "শুরুর দাম। 177.4 cc, 17.02 PS"
+      }
+    },
+    {
+      "name": "Apache RTR 200 4V",
+      "price": 148240,
+      "source": "s5",
+      "note": {
+        "en": "Starting price. 197.75 cc, 20.8 PS",
+        "hi": "शुरुआती कीमत। 197.75 cc, 20.8 PS",
+        "bn": "শুরুর দাম। 197.75 cc, 20.8 PS"
+      }
+    },
+    {
+      "name": "Apache RTR 310",
+      "price": 229990,
+      "source": "s6",
+      "note": {
+        "en": "Starting price, without quickshifter. 312.2 cc, 35.6 PS",
+        "hi": "शुरुआती कीमत, क्विकशिफ़्टर के बिना। 312.2 cc, 35.6 PS",
+        "bn": "শুরুর দাম, কুইকশিফটার ছাড়া। 312.2 cc, 35.6 PS"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Each price is the lowest one for that bike on TVS's own Delhi price page. TVS's Apache overview page shows different figures for most of these bikes; we used the Delhi city pages because they match the prices TVS's site loads today. Higher versions of each bike cost more.",
+    "hi": "हर कीमत TVS के अपने दिल्ली वाले प्राइस पेज पर उस बाइक की सबसे कम कीमत है। TVS के Apache ओवरव्यू पेज पर इनमें से ज़्यादातर बाइकों की कीमतें अलग हैं; हमने दिल्ली वाले पेज की कीमतें ली हैं, क्योंकि वे उन कीमतों से मेल खाती हैं जो TVS की वेबसाइट आज दिखाती है। हर बाइक के ऊपर वाले मॉडल की कीमत ज़्यादा है।",
+    "bn": "প্রতিটা দাম TVS-এর নিজের দিল্লির দামের পেজে ওই বাইকের সবচেয়ে কম দাম। TVS-এর Apache ওভারভিউ পেজে এর বেশিরভাগ বাইকেরই আলাদা দাম দেখাচ্ছে; আমরা দিল্লির পেজের দাম নিয়েছি, কারণ TVS-এর সাইট আজ যে দাম দেখায় তার সঙ্গে এগুলো মেলে। প্রতিটা বাইকের উপরের ভার্সনগুলোর দাম আরও বেশি।"
+  },
+  "headline": {
+    "cc": 159.7,
+    "power_ps": 17.55,
+    "torque_nm": 14.73,
+    "kerb_kg": 146,
+    "seat_mm": 800,
+    "tank_l": 12,
+    "mileage_kmpl": 41,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s2",
+  "mileage": {
+    "text": {
+      "en": "41 km/l (RTR 160 4V, ARAI figure reported by ZigWheels)",
+      "hi": "41 km/l (RTR 160 4V, ZigWheels पर दिया गया ARAI का आंकड़ा)",
+      "bn": "41 km/l (RTR 160 4V, ZigWheels-এ দেওয়া ARAI মাইলেজ)"
+    },
+    "kind": "claimed",
+    "source": "s9"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "RTR 160 4V: single cylinder, 4 valves, SOHC, fuel injection",
+        "hi": "RTR 160 4V: सिंगल सिलेंडर, 4 वाल्व, SOHC, फ़्यूल इंजेक्शन",
+        "bn": "RTR 160 4V: সিঙ্গল সিলিন্ডার, 4 ভালভ, SOHC, ফুয়েল ইনজেকশন"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "RTR 160 4V: 159.7 cc",
+        "hi": "RTR 160 4V: 159.7 cc",
+        "bn": "RTR 160 4V: 159.7 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "RTR 160 4V: 17.55 PS at 9,250 rpm in Sport mode; 15.64 PS at 8,650 rpm in Urban and Rain",
+        "hi": "RTR 160 4V: Sport मोड में 17.55 PS, 9,250 rpm पर; Urban और Rain में 15.64 PS, 8,650 rpm पर",
+        "bn": "RTR 160 4V: Sport মোডে 9,250 rpm-এ 17.55 PS; Urban ও Rain মোডে 8,650 rpm-এ 15.64 PS"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "RTR 160 4V: 14.73 Nm at 7,500 rpm in Sport mode; 14.14 Nm at 7,250 rpm in Urban and Rain",
+        "hi": "RTR 160 4V: Sport मोड में 14.73 Nm, 7,500 rpm पर; Urban और Rain में 14.14 Nm, 7,250 rpm पर",
+        "bn": "RTR 160 4V: Sport মোডে 7,500 rpm-এ 14.73 Nm; Urban ও Rain মোডে 7,250 rpm-এ 14.14 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "RTR 160 4V: 5-speed",
+        "hi": "RTR 160 4V: 5-स्पीड",
+        "bn": "RTR 160 4V: 5-স্পিড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "RTR 160 4V: oil cooled with ram air assist",
+        "hi": "RTR 160 4V: ऑयल कूल्ड, रैम एयर असिस्ट के साथ",
+        "bn": "RTR 160 4V: অয়েল কুলড, সঙ্গে র‍্যাম এয়ার অ্যাসিস্ট"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "RTR 160 4V: 12 litres",
+        "hi": "RTR 160 4V: 12 लीटर",
+        "bn": "RTR 160 4V: 12 লিটার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "RTR 160 4V: 114 km/h in Sport mode; 103 km/h in Urban and Rain (claimed)",
+        "hi": "RTR 160 4V: Sport मोड में 114 km/h; Urban और Rain में 103 km/h (कंपनी का दावा)",
+        "bn": "RTR 160 4V: Sport মোডে 114 km/h; Urban ও Rain মোডে 103 km/h (কোম্পানির দাবি)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "RTR 160 4V: 143 kg (single-channel ABS); 146 kg (dual-channel ABS)",
+        "hi": "RTR 160 4V: 143 kg (सिंगल-चैनल ABS); 146 kg (डुअल-चैनल ABS)",
+        "bn": "RTR 160 4V: 143 kg (সিঙ্গল-চ্যানেল ABS); 146 kg (ডুয়াল-চ্যানেল ABS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "RTR 160 4V: 800 mm",
+        "hi": "RTR 160 4V: 800 mm",
+        "bn": "RTR 160 4V: 800 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "RTR 160 4V: 180 mm",
+        "hi": "RTR 160 4V: 180 mm",
+        "bn": "RTR 160 4V: 180 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "RTR 160 4V: 1,357 mm",
+        "hi": "RTR 160 4V: 1,357 mm",
+        "bn": "RTR 160 4V: 1,357 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "RTR 160 4V: 2,035 mm long, 819 mm wide, 1,050 mm high without visor",
+        "hi": "RTR 160 4V: 2,035 mm लंबाई, 819 mm चौड़ाई, वाइज़र के बिना 1,050 mm ऊँचाई",
+        "bn": "RTR 160 4V: লম্বা 2,035 mm, চওড়া 819 mm, উঁচু 1,050 mm (ভাইজর ছাড়া)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "RTR 160 4V: 270 mm petal disc",
+        "hi": "RTR 160 4V: 270 mm पेटल डिस्क",
+        "bn": "RTR 160 4V: 270 mm পেটাল ডিস্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "RTR 160 4V: 240 mm petal disc; ZigWheels lists a 130 mm drum on the Black Edition",
+        "hi": "RTR 160 4V: 240 mm पेटल डिस्क; ZigWheels के मुताबिक Black Edition में 130 mm ड्रम",
+        "bn": "RTR 160 4V: 240 mm পেটাল ডিস্ক; ZigWheels-এর হিসেবে Black Edition-এ 130 mm ড্রাম"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "RTR 160 4V: single-channel or dual-channel, depending on the variant",
+        "hi": "RTR 160 4V: वेरिएंट के हिसाब से सिंगल-चैनल या डुअल-चैनल",
+        "bn": "RTR 160 4V: ভ্যারিয়েন্ট অনুযায়ী সিঙ্গল-চ্যানেল বা ডুয়াল-চ্যানেল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "RTR 160 4V: telescopic fork (single-channel ABS); 37 mm upside-down fork (dual-channel ABS)",
+        "hi": "RTR 160 4V: टेलिस्कोपिक फ़ोर्क (सिंगल-चैनल ABS); 37 mm अपसाइड-डाउन फ़ोर्क (डुअल-चैनल ABS)",
+        "bn": "RTR 160 4V: টেলিস্কোপিক ফর্ক (সিঙ্গল-চ্যানেল ABS); 37 mm আপসাইড-ডাউন ফর্ক (ডুয়াল-চ্যানেল ABS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "RTR 160 4V: monoshock",
+        "hi": "RTR 160 4V: मोनोशॉक",
+        "bn": "RTR 160 4V: মনোশক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "RTR 160 4V: 90/90-17 tubeless",
+        "hi": "RTR 160 4V: 90/90-17 ट्यूबलेस",
+        "bn": "RTR 160 4V: 90/90-17 টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "RTR 160 4V: 130/70 R17 tubeless radial; ZigWheels lists 110/80-17 on the Black Edition",
+        "hi": "RTR 160 4V: 130/70 R17 ट्यूबलेस रेडियल; ZigWheels के मुताबिक Black Edition में 110/80-17",
+        "bn": "RTR 160 4V: 130/70 R17 টিউবলেস রেডিয়াল; ZigWheels-এর হিসেবে Black Edition-এ 110/80-17"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "RTR 160 4V: three ride modes, projector headlamp, slipper clutch; 5-inch TFT and traction control on the TFT variants",
+        "hi": "RTR 160 4V: तीन राइड मोड, प्रोजेक्टर हेडलैंप, स्लिपर क्लच; TFT वेरिएंट में 5 इंच का TFT और ट्रैक्शन कंट्रोल",
+        "bn": "RTR 160 4V: তিনটে রাইডিং মোড, প্রোজেক্টর হেডল্যাম্প, স্লিপার ক্লাচ; TFT ভ্যারিয়েন্টগুলোতে 5 ইঞ্চির TFT আর ট্র্যাকশন কন্ট্রোল"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Matte Black",
+      "Racing Red",
+      "Granite Grey",
+      "Pearl White",
+      "Marine Blue"
+    ],
+    "source": "s7"
+  },
+  "summary": {
+    "en": "The Apache RTR series is TVS's line of naked street motorcycles. It has five bikes: the RTR 160, RTR 160 4V, RTR 180, RTR 200 4V and RTR 310. The specifications on this page are for the RTR 160 4V, a 159.7 cc bike for riders who want a sporty daily machine.",
+    "hi": "Apache RTR सीरीज़ TVS की नेकेड स्ट्रीट बाइकों की रेंज है। इसमें पांच बाइक हैं: RTR 160, RTR 160 4V, RTR 180, RTR 200 4V और RTR 310। इस पेज पर दिए गए स्पेसिफ़िकेशन RTR 160 4V के हैं, जो 159.7 cc की बाइक है और उनके लिए है जिन्हें रोज़ चलाने के लिए स्पोर्टी बाइक चाहिए।",
+    "bn": "Apache RTR সিরিজ হল TVS-এর নেকেড স্ট্রিট মোটরসাইকেলের রেঞ্জ। এতে পাঁচটা বাইক আছে: RTR 160, RTR 160 4V, RTR 180, RTR 200 4V আর RTR 310। এই পেজের স্পেসিফিকেশন RTR 160 4V-এর। এটা 159.7 cc বাইক, যাঁরা রোজ চালানোর জন্য স্পোর্টি বাইক চান তাঁদের জন্য।"
+  },
+  "suits": {
+    "en": [
+      "Daily riders who want a sporty 160 cc street bike (RTR 160 4V)",
+      "Riders moving up from a 125 cc commuter",
+      "Riders who want to compare several engine sizes from one brand"
+    ],
+    "hi": [
+      "रोज़ चलाने वाले, जिन्हें 160 cc की स्पोर्टी स्ट्रीट बाइक चाहिए (RTR 160 4V)",
+      "125 cc की कम्यूटर बाइक से बड़ी बाइक पर आने वाले",
+      "जो एक ही ब्रांड के कई इंजन साइज़ की तुलना करना चाहते हैं"
+    ],
+    "bn": [
+      "যাঁরা রোজ চালানোর জন্য স্পোর্টি 160 cc স্ট্রিট বাইক চান (RTR 160 4V)",
+      "যাঁরা 125 cc কমিউটার থেকে বড় বাইকে যেতে চান",
+      "যাঁরা একই ব্র্যান্ডের আলাদা আলাদা ইঞ্জিন সাইজ তুলনা করতে চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "The RTR 160 4V makes 17.55 PS in Sport mode",
+      "The RTR 160 4V has three ride modes and a slipper clutch",
+      "Upside-down fork and dual-channel ABS are available on the RTR 160 4V",
+      "Five bikes from 159.7 cc to 312.2 cc cover many needs"
+    ],
+    "hi": [
+      "RTR 160 4V, Sport मोड में 17.55 PS की पावर देती है",
+      "RTR 160 4V में तीन राइड मोड और स्लिपर क्लच हैं",
+      "RTR 160 4V में अपसाइड-डाउन फ़ोर्क और डुअल-चैनल ABS वाले वेरिएंट भी मिलते हैं",
+      "159.7 cc से 312.2 cc तक की पांच बाइक, जो कई तरह की ज़रूरतें पूरी करती हैं"
+    ],
+    "bn": [
+      "RTR 160 4V Sport মোডে 17.55 PS পাওয়ার দেয়",
+      "RTR 160 4V-তে তিনটে রাইডিং মোড আর স্লিপার ক্লাচ আছে",
+      "RTR 160 4V-তে আপসাইড-ডাউন ফর্ক আর ডুয়াল-চ্যানেল ABS পাওয়া যায়",
+      "159.7 cc থেকে 312.2 cc পর্যন্ত পাঁচটা বাইক, তাই নানা রকম প্রয়োজন মেটে"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The lower RTR 160 4V variants have single-channel ABS and a plain telescopic fork, and the Black Edition has a drum rear brake",
+      "Traction control and the TFT screen come only on the top RTR 160 4V variants",
+      "The RTR 160 4V has a 5-speed gearbox, not 6"
+    ],
+    "hi": [
+      "RTR 160 4V के नीचे वाले वेरिएंट में सिंगल-चैनल ABS और साधारण टेलिस्कोपिक फ़ोर्क है, और Black Edition में पीछे ड्रम ब्रेक है",
+      "ट्रैक्शन कंट्रोल और TFT स्क्रीन RTR 160 4V के सिर्फ़ टॉप वेरिएंट में मिलते हैं",
+      "RTR 160 4V में 5-स्पीड गियरबॉक्स है, 6-स्पीड नहीं"
+    ],
+    "bn": [
+      "RTR 160 4V-এর নিচের ভ্যারিয়েন্টগুলোতে সিঙ্গল-চ্যানেল ABS আর সাধারণ টেলিস্কোপিক ফর্ক, আর Black Edition-এ পিছনে ড্রাম ব্রেক",
+      "ট্র্যাকশন কন্ট্রোল আর TFT স্ক্রিন শুধু RTR 160 4V-এর উপরের ভ্যারিয়েন্টগুলোতে আছে",
+      "RTR 160 4V-তে 5-স্পিড গিয়ারবক্স, 6-স্পিড নয়"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Which bikes are in the Apache RTR series?",
+        "hi": "Apache RTR सीरीज़ में कौन-कौन सी बाइक हैं?",
+        "bn": "Apache RTR সিরিজে কোন কোন বাইক আছে?"
+      },
+      "a": {
+        "en": "Five: the RTR 160, RTR 160 4V, RTR 180, RTR 200 4V and RTR 310. TVS also sells the fully faired Apache RR 310 and the adventure-style Apache RTX, which are not RTR models.",
+        "hi": "पांच: RTR 160, RTR 160 4V, RTR 180, RTR 200 4V और RTR 310। TVS फ़ुल फ़ेयरिंग वाली Apache RR 310 और एडवेंचर स्टाइल वाली Apache RTX भी बेचती है, जो RTR मॉडल नहीं हैं।",
+        "bn": "পাঁচটা: RTR 160, RTR 160 4V, RTR 180, RTR 200 4V আর RTR 310। TVS ফুল ফেয়ারিং দেওয়া Apache RR 310 আর অ্যাডভেঞ্চার স্টাইলের Apache RTX-ও বিক্রি করে, তবে সেগুলো RTR মডেল নয়।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the difference between the RTR 160 and the RTR 160 4V?",
+        "hi": "RTR 160 और RTR 160 4V में क्या फ़र्क है?",
+        "bn": "RTR 160 আর RTR 160 4V-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Both have 159.7 cc engines. The RTR 160 has 2 valves and makes 16.04 PS. The RTR 160 4V has 4 valves, oil cooling and makes 17.55 PS.",
+        "hi": "दोनों में 159.7 cc का इंजन है। RTR 160 में 2 वाल्व हैं और यह 16.04 PS की पावर देती है। RTR 160 4V में 4 वाल्व और ऑयल कूलिंग है, और यह 17.55 PS की पावर देती है।",
+        "bn": "দুটোতেই 159.7 cc ইঞ্জিন। RTR 160-তে 2 ভালভ, পাওয়ার 16.04 PS। RTR 160 4V-তে 4 ভালভ আর অয়েল কুলিং, পাওয়ার 17.55 PS।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Apache RTR 160 4V have dual-channel ABS?",
+        "hi": "क्या Apache RTR 160 4V में डुअल-चैनल ABS है?",
+        "bn": "Apache RTR 160 4V-তে কি ডুয়াল-চ্যানেল ABS আছে?"
+      },
+      "a": {
+        "en": "Yes, on the variants with the upside-down fork. The lower variants have single-channel ABS.",
+        "hi": "हाँ, अपसाइड-डाउन फ़ोर्क वाले वेरिएंट में है। नीचे वाले वेरिएंट में सिंगल-चैनल ABS है।",
+        "bn": "হ্যাঁ, যে ভ্যারিয়েন্টগুলোতে আপসাইড-ডাউন ফর্ক আছে সেগুলোতে। নিচের ভ্যারিয়েন্টগুলোতে সিঙ্গল-চ্যানেল ABS।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Apache RTR is the most powerful?",
+        "hi": "सबसे ज़्यादा पावर वाली Apache RTR कौन सी है?",
+        "bn": "কোন Apache RTR-এর পাওয়ার সবচেয়ে বেশি?"
+      },
+      "a": {
+        "en": "The RTR 310. TVS lists 35.6 PS at 9,700 rpm from its 312.2 cc engine.",
+        "hi": "RTR 310। TVS इसके 312.2 cc इंजन की पावर 35.6 PS बताती है, 9,700 rpm पर।",
+        "bn": "RTR 310-এর। TVS-এর হিসেবে এর 312.2 cc ইঞ্জিন 9,700 rpm-এ 35.6 PS দেয়।"
+      }
+    }
+  ],
+  "rivals": [
+    "yamaha-mt-15",
+    "suzuki-gixxer-sf-150",
+    "bajaj-ns-400z"
+  ],
+  "owner_note": "Old page had no prices and almost no specs. Now each RTR bike is a row with its Delhi starting price; headline and specs are the RTR 160 4V only, kerb weight 146 kg being the dual-channel variant. Colours are the 160 4V colours in the March 2026 release; Arctic Teal exists on the top TFT Map variant. TVS states no mileage, so 41 km/l is ZigWheels' ARAI figure and headline.mileage_kmpl comes from there (s9), not from s2. The overview page shows older-looking prices (1,15,140 / 1,19,890 / 1,25,590 / 1,48,240 / 2,22,740). Checker: the 160 4V starting price is the Black Edition (drum rear brake, narrower rear tyre per ZigWheels); TVS's spec table does not describe it. The five starting prices also match ZigWheels (January 2027)."
+}

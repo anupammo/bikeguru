@@ -1,0 +1,376 @@
+{
+  "slug": "ktm-duke-200",
+  "brand": "ktm-bikes",
+  "name": "KTM 200 Duke",
+  "short": "200 Duke",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "naked",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "KTM India: 200 Duke",
+      "url": "https://www.ktm.com/en-in/models/naked/ktm-200-duke",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: KTM 200 Duke",
+      "url": "https://www.zigwheels.com/ktm-bikes/duke-200/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "200 Duke",
+      "price": 207140,
+      "source": "s1"
+    }
+  ],
+  "price_note": {
+    "en": "Starting price shown for Delhi on KTM India's page, which carries no effective date. ZigWheels shows the same price after an update in October 2026.",
+    "hi": "यह KTM India के पेज पर दिल्ली के लिए दिखाई गई शुरुआती कीमत है। पेज पर यह नहीं लिखा कि कीमत किस तारीख से लागू है। अक्टूबर 2026 में अपडेट के बाद ZigWheels भी यही कीमत दिखाती है।",
+    "bn": "KTM India-র পেজে দিল্লির জন্য দেখানো শুরুর দাম, সেখানে কবে থেকে এই দাম চালু তা লেখা নেই। অক্টোবর 2026-এ আপডেটের পর ZigWheels-ও একই দাম দেখাচ্ছে।"
+  },
+  "headline": {
+    "cc": 199,
+    "power_ps": 25,
+    "torque_nm": 19.3,
+    "kerb_kg": 159,
+    "seat_mm": 822,
+    "tank_l": 13.5,
+    "mileage_kmpl": 35,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "35 km/l (ARAI figure as reported by ZigWheels)",
+      "hi": "35 km/l (ZigWheels का बताया ARAI का आंकड़ा)",
+      "bn": "35 km/l (ZigWheels-এ দেওয়া ARAI মাইলেজ)"
+    },
+    "kind": "claimed",
+    "source": "s2"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "199 cc, single cylinder, liquid-cooled, DOHC, 4-stroke",
+        "hi": "199 cc, सिंगल सिलेंडर, लिक्विड कूल्ड, DOHC, 4-स्ट्रोक",
+        "bn": "199 cc, সিঙ্গল সিলিন্ডার, লিকুইড কুলড, DOHC, 4-স্ট্রোক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "199 cc",
+        "hi": "199 cc",
+        "bn": "199 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "25 PS at 10,000 rpm",
+        "hi": "25 PS, 10,000 rpm पर",
+        "bn": "10,000 rpm-এ 25 PS"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "19.3 Nm at 8,000 rpm",
+        "hi": "19.3 Nm, 8,000 rpm पर",
+        "bn": "8,000 rpm-এ 19.3 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed with Quickshifter+",
+        "hi": "6-स्पीड, Quickshifter+ के साथ",
+        "bn": "6-স্পিড, সঙ্গে Quickshifter+"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Liquid",
+        "hi": "लिक्विड",
+        "bn": "লিকুইড কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "13.5 litres",
+        "hi": "13.5 लीटर",
+        "bn": "13.5 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "About 140 km/h (claimed)",
+        "hi": "करीब 140 km/h (कंपनी का दावा)",
+        "bn": "প্রায় 140 km/h (কোম্পানির দাবি)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "159 kg",
+        "hi": "159 kg",
+        "bn": "159 kg"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "822 mm",
+        "hi": "822 mm",
+        "bn": "822 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "175 mm",
+        "hi": "175 mm",
+        "bn": "175 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,357 mm",
+        "hi": "1,357 mm",
+        "bn": "1,357 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,072 mm long, 831 mm wide",
+        "hi": "2,072 mm लंबी, 831 mm चौड़ी",
+        "bn": "লম্বায় 2,072 mm, চওড়ায় 831 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "320 mm disc, radial caliper",
+        "hi": "320 mm डिस्क, रेडियल कैलिपर",
+        "bn": "320 mm ডিস্ক, রেডিয়াল ক্যালিপার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "230 mm disc, floating caliper",
+        "hi": "230 mm डिस्क, फ़्लोटिंग कैलिपर",
+        "bn": "230 mm ডিস্ক, ফ্লোটিং ক্যালিপার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "ABS with Supermoto mode",
+        "hi": "ABS, Supermoto मोड के साथ",
+        "bn": "ABS, সঙ্গে Supermoto মোড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "43 mm WP APEX upside-down fork",
+        "hi": "43 mm WP APEX अपसाइड-डाउन फ़ोर्क",
+        "bn": "43 mm WP APEX আপসাইড-ডাউন ফর্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "WP APEX monoshock, adjustable preload",
+        "hi": "WP APEX मोनोशॉक, एडजस्टेबल प्रीलोड",
+        "bn": "WP APEX মনোশক, অ্যাডজাস্টেবল প্রিলোড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "110/70-17, tubeless",
+        "hi": "110/70-17, ट्यूबलेस",
+        "bn": "110/70-17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "150/60 R17, tubeless",
+        "hi": "150/60 R17, ट्यूबलेस",
+        "bn": "150/60 R17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "5-inch TFT display with Bluetooth navigation, Street and Rain modes, traction control, ride-by-wire, LED lighting, USB charging",
+        "hi": "Bluetooth नेविगेशन के साथ 5 इंच का TFT डिस्प्ले, Street और Rain मोड, ट्रैक्शन कंट्रोल, राइड-बाय-वायर, LED लाइटें, USB चार्जिंग",
+        "bn": "5 ইঞ্চির TFT ডিসপ্লে, সঙ্গে Bluetooth নেভিগেশন, Street ও Rain মোড, ট্র্যাকশন কন্ট্রোল, রাইড-বাই-ওয়্যার, LED লাইট, USB চার্জিং"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Electronic Orange",
+      "Liquid Carbon",
+      "Silver Metallic",
+      "Slate Grey"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The KTM 200 Duke is a 199 cc naked street bike with 25 PS and a 6-speed gearbox. The current version has a quickshifter, ride modes, traction control and a 5-inch TFT display. It suits riders who want a light, quick-revving bike for city roads and short highway runs.",
+    "hi": "KTM 200 Duke 199 cc की नेकेड स्ट्रीट बाइक है, जिसमें 25 PS की पावर और 6-स्पीड गियरबॉक्स है। मौजूदा मॉडल में क्विकशिफ़्टर, राइड मोड, ट्रैक्शन कंट्रोल और 5 इंच का TFT डिस्प्ले है। यह उनके लिए ठीक है जिन्हें शहर की सड़कों और हाईवे के छोटे सफ़र के लिए हल्की और तेज़ी से रेव होने वाली बाइक चाहिए।",
+    "bn": "KTM 200 Duke একটা 199 cc নেকেড স্ট্রিট বাইক, এতে আছে 25 PS পাওয়ার আর 6-স্পিড গিয়ারবক্স। এখনকার ভার্সনে আছে কুইকশিফটার, রাইড মোড, ট্র্যাকশন কন্ট্রোল আর 5 ইঞ্চির TFT ডিসপ্লে। শহরের রাস্তা আর হাইওয়েতে অল্প দূরত্বের জন্য যাঁরা হালকা আর চটপট rpm ওঠে এমন বাইক চান, এটা তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Riders moving up from a 125 cc or 150 cc bike",
+      "City riders who want a light and quick naked bike",
+      "Buyers who want rider aids on a 200 cc machine"
+    ],
+    "hi": [
+      "125 cc या 150 cc बाइक से आगे बढ़ने वाले राइडर",
+      "शहर में चलाने वाले, जिन्हें हल्की और तेज़ नेकेड बाइक चाहिए",
+      "जिन्हें 200 cc बाइक में राइडर की मदद करने वाले फ़ीचर चाहिए"
+    ],
+    "bn": [
+      "যাঁরা 125 cc বা 150 cc বাইক থেকে বড় বাইকে যেতে চান",
+      "শহরে চালানোর জন্য যাঁরা হালকা আর চটপটে নেকেড বাইক চান",
+      "যাঁরা 200 cc বাইকে রাইডার এইড চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "25 PS in a bike that weighs 159 kg",
+      "Quickshifter, ride modes and traction control are fitted",
+      "Upside-down fork and a 320 mm front disc",
+      "5-inch TFT display with Bluetooth navigation"
+    ],
+    "hi": [
+      "159 kg की बाइक में 25 PS की पावर",
+      "क्विकशिफ़्टर, राइड मोड और ट्रैक्शन कंट्रोल मिलते हैं",
+      "अपसाइड-डाउन फ़ोर्क और आगे 320 mm डिस्क",
+      "Bluetooth नेविगेशन के साथ 5 इंच का TFT डिस्प्ले"
+    ],
+    "bn": [
+      "159 kg ওজনের বাইকে 25 PS",
+      "কুইকশিফটার, রাইড মোড আর ট্র্যাকশন কন্ট্রোল দেওয়া আছে",
+      "আপসাইড-ডাউন ফর্ক আর সামনে 320 mm ডিস্ক",
+      "5 ইঞ্চির TFT ডিসপ্লে, সঙ্গে Bluetooth নেভিগেশন"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The 822 mm seat may be high for shorter riders",
+      "Peak power arrives at a high 10,000 rpm",
+      "No slipper clutch and no cornering ABS, both of which the 390 Duke has"
+    ],
+    "hi": [
+      "822 mm की सीट कम कद वाले राइडर को ऊँची लग सकती है",
+      "पूरी पावर ऊँचे rpm पर, यानी 10,000 rpm पर मिलती है",
+      "स्लिपर क्लच और कॉर्नरिंग ABS नहीं हैं, जबकि 390 Duke में दोनों हैं"
+    ],
+    "bn": [
+      "822 mm-এর সিট কম উচ্চতার রাইডারদের উঁচু লাগতে পারে",
+      "সবচেয়ে বেশি পাওয়ার আসে বেশ উঁচু 10,000 rpm-এ",
+      "স্লিপার ক্লাচ আর কর্নারিং ABS নেই, 390 Duke-এ দুটোই আছে"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Does the KTM 200 Duke have a quickshifter?",
+        "hi": "क्या KTM 200 Duke में क्विकशिफ़्टर है?",
+        "bn": "KTM 200 Duke-এ কি কুইকশিফটার আছে?"
+      },
+      "a": {
+        "en": "Yes. KTM India lists Quickshifter+ on the current 200 Duke.",
+        "hi": "हाँ। KTM India ने मौजूदा 200 Duke में Quickshifter+ बताया है।",
+        "bn": "হ্যাঁ। KTM India-র তালিকায় এখনকার 200 Duke-এ Quickshifter+ আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the top speed of the KTM 200 Duke?",
+        "hi": "KTM 200 Duke की टॉप स्पीड कितनी है?",
+        "bn": "KTM 200 Duke-এর টপ স্পিড কত?"
+      },
+      "a": {
+        "en": "KTM India says about 140 km/h. This is a claimed figure.",
+        "hi": "KTM India के मुताबिक करीब 140 km/h। यह कंपनी का दावा है।",
+        "bn": "KTM India বলছে প্রায় 140 km/h। এটা কোম্পানির দাবি।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the seat height of the KTM 200 Duke?",
+        "hi": "KTM 200 Duke की सीट की ऊँचाई कितनी है?",
+        "bn": "KTM 200 Duke-এর সিটের উচ্চতা কত?"
+      },
+      "a": {
+        "en": "It is 822 mm. Sit on the bike at a dealer first if you are not sure you can reach the ground.",
+        "hi": "822 mm। अगर आपको पक्का नहीं पता कि आपके पैर ज़मीन तक पहुँचेंगे या नहीं, तो पहले डीलर के यहाँ बाइक पर बैठकर देख लें।",
+        "bn": "822 mm। মাটিতে পা পৌঁছবে কি না নিশ্চিত না হলে আগে ডিলারের কাছে গিয়ে বাইকে বসে দেখুন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the KTM 200 Duke have a TFT display?",
+        "hi": "क्या KTM 200 Duke में TFT डिस्प्ले है?",
+        "bn": "KTM 200 Duke-এ কি TFT ডিসপ্লে আছে?"
+      },
+      "a": {
+        "en": "Yes, a 5-inch TFT with Bluetooth navigation and headset pairing.",
+        "hi": "हाँ, 5 इंच का TFT, जिसमें Bluetooth नेविगेशन और हेडसेट पेयरिंग है।",
+        "bn": "হ্যাঁ, 5 ইঞ্চির TFT, সঙ্গে Bluetooth নেভিগেশন আর হেডসেট পেয়ারিং।"
+      }
+    }
+  ],
+  "rivals": [
+    "yamaha-mt-15",
+    "ktm-duke-390",
+    "tvs-rtr",
+    "bajaj-ns-400z"
+  ],
+  "owner_note": "Replaced two conflicting spec tables (5-speed, 730 mm wheelbase, 159 km/h top speed, mpg mileage) with KTM India figures. Price confirmed on KTM and ZigWheels. KTM's page FAQ still lists older colours; the colour picker was used. Mileage is trade press only. Warranty length was not found on the KTM pages opened. Checker, 1 January 2027: the top speed comes from KTM's page FAQ, which has other older entries (colours, on-road price), so it may predate the October 2026 update."
+}

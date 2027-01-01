@@ -1,0 +1,367 @@
+{
+  "slug": "hero-mevaric-440",
+  "brand": "hero-bikes",
+  "name": "Hero Mavrick 440",
+  "short": "Mavrick 440",
+  "status": "discontinued",
+  "fuel": "petrol",
+  "segment": "roadster",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Hero MotoCorp: published specification data, Mavrick 440",
+      "url": "https://www.heromotocorp.com/content/hero-aem-website/in/en-in/homepage.vehiclespecifications.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Autocar India: Hero Mavrick 440 discontinued in India (4 August 2025)",
+      "url": "https://www.autocarindia.com/bike-news-amp/hero-mavrick-440-discontinued-in-india-436497",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Autocar India: Updated Mavrick 440 spotted (3 September 2026)",
+      "url": "https://www.autocarindia.com/bike-news/updated-hero-mavrick-440-spotted-with-usd-fork-and-a-tft-cluster-440642",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "ZigWheels: Hero Mavrick 440",
+      "url": "https://www.zigwheels.com/hero-bikes/mavrick-440/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "Hero MotoCorp: current motorcycle range",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles.html",
+      "official": true,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Base",
+      "price": null,
+      "source": null
+    },
+    {
+      "name": "Mid",
+      "price": null,
+      "source": null
+    },
+    {
+      "name": "Top",
+      "price": null,
+      "source": null
+    }
+  ],
+  "price_note": {
+    "en": "No current price: the bike is no longer sold new in India. Historical only: Autocar India reported a launch range of ₹1.99 lakh to ₹2.24 lakh, ex-showroom Delhi, in 2024. Do not use these figures as a price today.",
+    "hi": "कोई मौजूदा कीमत नहीं है: यह बाइक भारत में अब नई नहीं बिकती। सिर्फ़ पुरानी जानकारी के लिए: Autocar India ने 2024 में लॉन्च के समय की कीमत ₹1.99 लाख से ₹2.24 लाख, एक्स-शोरूम दिल्ली, बताई थी। इन आंकड़ों को आज की कीमत न मानें।",
+    "bn": "এখনকার কোনও দাম নেই: ভারতে এই বাইক আর নতুন বিক্রি হয় না। শুধু পুরনো তথ্য হিসেবে: Autocar India জানিয়েছিল, 2024-এ লঞ্চের সময় দাম ছিল ₹1.99 লাখ থেকে ₹2.24 লাখ, এক্স-শোরুম দিল্লি। এগুলোকে আজকের দাম বলে ধরবেন না।"
+  },
+  "headline": {
+    "cc": 440,
+    "power_ps": 27.4,
+    "torque_nm": 36,
+    "kerb_kg": 187,
+    "seat_mm": 803,
+    "tank_l": 13.5,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": null,
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "440 cc, single cylinder, air and oil-cooled, 2 valves",
+        "hi": "440 cc, सिंगल सिलेंडर, एयर और ऑयल कूल्ड, 2 वाल्व",
+        "bn": "440 cc, সিঙ্গল সিলিন্ডার, এয়ার ও অয়েল কুলড, 2 ভালভ"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "440 cc",
+        "hi": "440 cc",
+        "bn": "440 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "27 bhp (about 27.4 PS) at 6,000 rpm",
+        "hi": "27 bhp (करीब 27.4 PS), 6,000 rpm पर",
+        "bn": "6,000 rpm-এ 27 bhp (প্রায় 27.4 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "36 Nm at 4,000 rpm",
+        "hi": "36 Nm, 4,000 rpm पर",
+        "bn": "4,000 rpm-এ 36 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed, assist and slipper clutch",
+        "hi": "6-स्पीड, असिस्ट और स्लिपर क्लच",
+        "bn": "6-স্পিড, অ্যাসিস্ট ও স্লিপার ক্লাচ"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air and oil",
+        "hi": "एयर और ऑयल",
+        "bn": "এয়ার ও অয়েল কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "13.5 litres",
+        "hi": "13.5 लीटर",
+        "bn": "13.5 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "187 kg with alloy wheels, 191 kg with spoke wheels",
+        "hi": "अलॉय व्हील के साथ 187 kg, स्पोक व्हील के साथ 191 kg",
+        "bn": "অ্যালয় হুইলে 187 kg, স্পোক হুইলে 191 kg"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "803 mm",
+        "hi": "803 mm",
+        "bn": "803 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "175 mm",
+        "hi": "175 mm",
+        "bn": "175 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,388 mm",
+        "hi": "1,388 mm",
+        "bn": "1,388 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,100 mm long, 868 mm wide, 1,112 mm high",
+        "hi": "2,100 mm लंबी, 868 mm चौड़ी, 1,112 mm ऊँची",
+        "bn": "লম্বায় 2,100 mm, চওড়ায় 868 mm, উচ্চতায় 1,112 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "320 mm disc",
+        "hi": "320 mm डिस्क",
+        "bn": "320 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "240 mm disc",
+        "hi": "240 mm डिस्क",
+        "bn": "240 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "43 mm telescopic fork",
+        "hi": "43 mm टेलिस्कोपिक फ़ोर्क",
+        "bn": "43 mm টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Twin shocks, 7-step adjustable",
+        "hi": "ट्विन शॉक एब्ज़ॉर्बर, 7-स्टेप एडजस्टेबल",
+        "bn": "টুইন শক অ্যাবজর্বার, 7-স্টেপ অ্যাডজাস্টেবল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "110/70-17",
+        "hi": "110/70-17",
+        "bn": "110/70-17"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "150/60-17",
+        "hi": "150/60-17",
+        "bn": "150/60-17"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "LED lighting",
+        "hi": "LED लाइटें",
+        "bn": "LED লাইট"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": null,
+  "summary": {
+    "en": "The Hero Mavrick 440 was a 440 cc roadster launched in early 2024 on the same platform as the Harley-Davidson X440. Autocar India reported in August 2025 that Hero had stopped selling it in India. This page is kept for owners and used-bike buyers.",
+    "hi": "Hero Mavrick 440 एक 440 cc रोडस्टर थी, जो 2024 की शुरुआत में Harley-Davidson X440 वाले प्लेटफ़ॉर्म पर ही लॉन्च हुई थी। Autocar India ने अगस्त 2025 में बताया था कि Hero ने भारत में इसे बेचना बंद कर दिया है। यह पेज इसके मालिकों और सेकंड हैंड बाइक खरीदने वालों के लिए रखा गया है।",
+    "bn": "Hero Mavrick 440 ছিল একটা 440 cc রোডস্টার, 2024-এর গোড়ায় Harley-Davidson X440-এর প্ল্যাটফর্মেই লঞ্চ হয়েছিল। Autocar India আগস্ট 2025-এ জানিয়েছিল যে Hero ভারতে এর বিক্রি বন্ধ করে দিয়েছে। যাঁদের এই বাইক আছে আর যাঁরা সেকেন্ড হ্যান্ড কিনতে চান, তাঁদের জন্য এই পেজ রাখা হয়েছে।"
+  },
+  "suits": {
+    "en": [
+      "Used-bike buyers comparing 440 cc roadsters",
+      "Owners who need the original specifications"
+    ],
+    "hi": [
+      "सेकंड हैंड बाइक खरीदने वाले, जो 440 cc रोडस्टर की तुलना कर रहे हैं",
+      "जिनके पास यह बाइक है और जिन्हें इसके ओरिजिनल स्पेसिफ़िकेशन चाहिए"
+    ],
+    "bn": [
+      "যাঁরা সেকেন্ড হ্যান্ড কেনার জন্য 440 cc রোডস্টার তুলনা করছেন",
+      "যাঁদের এই বাইক আছে আর আসল স্পেসিফিকেশন দরকার"
+    ]
+  },
+  "pros": {
+    "en": [
+      "36 Nm of torque at a low 4,000 rpm",
+      "6-speed gearbox with assist and slipper clutch",
+      "Disc brakes at both ends, 320 mm at the front"
+    ],
+    "hi": [
+      "36 Nm का टॉर्क, सिर्फ़ 4,000 rpm पर",
+      "6-स्पीड गियरबॉक्स, असिस्ट और स्लिपर क्लच के साथ",
+      "आगे और पीछे दोनों तरफ़ डिस्क ब्रेक, आगे 320 mm की"
+    ],
+    "bn": [
+      "মাত্র 4,000 rpm-এই 36 Nm টর্ক",
+      "6-স্পিড গিয়ারবক্স, সঙ্গে অ্যাসিস্ট ও স্লিপার ক্লাচ",
+      "সামনে-পিছনে দুদিকেই ডিস্ক ব্রেক, সামনেরটা 320 mm"
+    ]
+  },
+  "cons": {
+    "en": [
+      "No longer sold new in India",
+      "Heavy at 187 kg to 191 kg",
+      "It sold in small numbers, so the used choice is likely to be limited"
+    ],
+    "hi": [
+      "भारत में अब नई नहीं बिकती",
+      "187 kg से 191 kg की होने से भारी है",
+      "यह कम संख्या में बिकी थी, इसलिए सेकंड हैंड में विकल्प कम मिलने की संभावना है"
+    ],
+    "bn": [
+      "ভারতে আর নতুন বিক্রি হয় না",
+      "ওজন 187 kg থেকে 191 kg, বেশ ভারী",
+      "কম সংখ্যায় বিক্রি হয়েছে, তাই সেকেন্ড হ্যান্ডে বাছাইয়ের সুযোগ সম্ভবত কম"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Is the Hero Mavrick 440 discontinued?",
+        "hi": "क्या Hero Mavrick 440 बंद हो गई है?",
+        "bn": "Hero Mavrick 440 কি বন্ধ হয়ে গেছে?"
+      },
+      "a": {
+        "en": "Yes, according to Autocar India, which reported it in August 2025. Hero no longer offers a product page for it. We found no public statement from Hero.",
+        "hi": "हाँ, Autocar India के मुताबिक, जिसने अगस्त 2025 में यह खबर दी थी। Hero की वेबसाइट पर अब इसका प्रोडक्ट पेज नहीं है। हमें Hero का कोई सार्वजनिक बयान नहीं मिला।",
+        "bn": "হ্যাঁ, Autocar India আগস্ট 2025-এ তেমনটাই জানিয়েছিল। Hero-র সাইটে এর প্রোডাক্ট পেজ আর নেই। Hero-র তরফে কোনও প্রকাশ্য বিবৃতি আমরা পাইনি।"
+      }
+    },
+    {
+      "q": {
+        "en": "Will the Hero Mavrick 440 come back to India?",
+        "hi": "क्या Hero Mavrick 440 भारत में वापस आएगी?",
+        "bn": "Hero Mavrick 440 কি ভারতে আবার আসবে?"
+      },
+      "a": {
+        "en": "Nothing is confirmed. Autocar India saw an updated bike in September 2026 but believed it was meant for export.",
+        "hi": "अभी कुछ पक्का नहीं है। Autocar India ने सितंबर 2026 में एक अपडेटेड बाइक देखी थी, लेकिन उसका मानना था कि वह एक्सपोर्ट के लिए है।",
+        "bn": "কিছুই নিশ্চিত নয়। Autocar India সেপ্টেম্বর 2026-এ একটা আপডেট করা বাইক দেখেছিল, তবে তাদের ধারণা সেটা এক্সপোর্টের জন্য।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Mavrick 440 the same as the Harley-Davidson X440?",
+        "hi": "क्या Mavrick 440 और Harley-Davidson X440 एक ही बाइक हैं?",
+        "bn": "Mavrick 440 আর Harley-Davidson X440 কি একই বাইক?"
+      },
+      "a": {
+        "en": "No. They share a platform and a 440 cc engine, but the Mavrick has a different design, 17-inch wheels and a telescopic fork.",
+        "hi": "नहीं। दोनों का प्लेटफ़ॉर्म और 440 cc इंजन एक ही है, लेकिन Mavrick का डिज़ाइन अलग है और उसमें 17 इंच के व्हील और टेलिस्कोपिक फ़ोर्क हैं।",
+        "bn": "না। দুটোর প্ল্যাটফর্ম আর 440 cc ইঞ্জিন এক, কিন্তু Mavrick-এর ডিজাইন আলাদা, চাকা 17 ইঞ্চির আর ফর্ক টেলিস্কোপিক।"
+      }
+    },
+    {
+      "q": {
+        "en": "What can I buy instead of the Mavrick 440?",
+        "hi": "Mavrick 440 की जगह कौन सी बाइक ले सकते हैं?",
+        "bn": "Mavrick 440-এর বদলে কী কিনতে পারি?"
+      },
+      "a": {
+        "en": "Hero still sells the related Harley-Davidson X440. The Triumph Speed 400 and Royal Enfield Classic 350 are other roadsters to compare.",
+        "hi": "Hero इससे जुड़ी Harley-Davidson X440 अब भी बेचती है। Triumph Speed 400 और Royal Enfield Classic 350 दूसरी रोडस्टर हैं, जिनसे आप तुलना कर सकते हैं।",
+        "bn": "একই গোত্রের Harley-Davidson X440 Hero এখনও বিক্রি করে। তুলনা করার মতো অন্য রোডস্টার হল Triumph Speed 400 আর Royal Enfield Classic 350।"
+      }
+    }
+  ],
+  "rivals": [
+    "harley-davidson-x440",
+    "triumph-speed-400",
+    "royal-enfield-classic-350",
+    "royal-enfield-hunter-350"
+  ],
+  "owner_note": "Old page was a full copy of the Harley X440 page; rewritten as a genuine Mavrick 440 page marked discontinued. Slug is a misspelling kept for the URL. Hero's Mavrick URLs now redirect to its home page. Dates conflict: Autocar says discontinued in early 2025 (reported 4 August 2025); ZigWheels says 10 August 2026 and shows a last price of 2,13,207. Hero's spec data still carries a legacy starting price of 1,99,000. Hero lists 36 Nm; Autocar's 2026 article says 38 Nm."
+}

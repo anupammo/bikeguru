@@ -1,0 +1,112 @@
+{
+  "slug": "yezdi-bikes",
+  "name": "Yezdi",
+  "site": "https://www.jawayezdimotorcycles.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: Yezdi Roadster",
+      "url": "https://www.zigwheels.com/yezdi-bikes/yezdi-roadster/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Yezdi Scrambler 350",
+      "url": "https://www.zigwheels.com/yezdi-bikes/scrambler-350/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: Yezdi Adventure",
+      "url": "https://www.zigwheels.com/yezdi-bikes/adventure/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "ZigWheels: Yezdi Scrambler (2022-2025)",
+      "url": "https://www.zigwheels.com/yezdi-bikes/scrambler/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Yezdi sells three petrol motorcycles in India: the Roadster, the Scrambler 350 and the Adventure. All three use a 334 cc liquid-cooled single-cylinder engine.",
+    "hi": "Yezdi भारत में तीन पेट्रोल बाइक बेचती है: Roadster, Scrambler 350 और Adventure। तीनों में 334 cc का लिक्विड कूल्ड सिंगल सिलेंडर इंजन है।",
+    "bn": "Yezdi ভারতে তিনটে পেট্রোল মোটরসাইকেল বিক্রি করে: Roadster, Scrambler 350 আর Adventure। তিনটেতেই 334 cc লিকুইড কুলড সিঙ্গল সিলিন্ডার ইঞ্জিন।"
+  },
+  "range": [
+    {
+      "name": "Yezdi Roadster",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 334,
+      "price_from": 199969,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "Yezdi Scrambler 350",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 334,
+      "price_from": 199969,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    },
+    {
+      "name": "Yezdi Adventure",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 334,
+      "price_from": 200877,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Which Yezdi bike is made for touring?",
+        "hi": "टूरिंग के लिए कौन सी Yezdi बाइक बनी है?",
+        "bn": "ট্যুরিংয়ের জন্য কোন Yezdi বাইক তৈরি?"
+      },
+      "a": {
+        "en": "The Adventure. ZigWheels lists it as an adventure tourer.",
+        "hi": "Adventure। ZigWheels इसे एडवेंचर टूरर बताती है।",
+        "bn": "Adventure। ZigWheels এটাকে অ্যাডভেঞ্চার ট্যুরার বলে দেখায়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the older Yezdi Scrambler still sold?",
+        "hi": "क्या पुरानी Yezdi Scrambler अब भी बिकती है?",
+        "bn": "পুরনো Yezdi Scrambler কি এখনও বিক্রি হয়?"
+      },
+      "a": {
+        "en": "ZigWheels lists the 2022 to 2025 Scrambler as discontinued. The Scrambler 350 takes its place.",
+        "hi": "ZigWheels के मुताबिक 2022 से 2025 वाली Scrambler बंद हो चुकी है। उसकी जगह Scrambler 350 ने ली है।",
+        "bn": "ZigWheels-এ 2022 থেকে 2025-এর Scrambler বন্ধ হয়ে গেছে বলে দেখানো আছে। তার জায়গা নিয়েছে Scrambler 350।"
+      }
+    },
+    {
+      "q": {
+        "en": "Are these prices from Yezdi?",
+        "hi": "क्या ये कीमतें Yezdi से ली गई हैं?",
+        "bn": "এই দামগুলো কি Yezdi-র দেওয়া?"
+      },
+      "a": {
+        "en": "No. Yezdi's site could not be opened, so the prices come from ZigWheels and apply to Delhi. Autocar India shows slightly different starting prices for the Roadster and the Adventure, so confirm with a dealer.",
+        "hi": "नहीं। Yezdi की वेबसाइट नहीं खुल पाई, इसलिए ये कीमतें ZigWheels से ली गई हैं और दिल्ली की हैं। Autocar India पर Roadster और Adventure की शुरुआती कीमतें थोड़ी अलग हैं, इसलिए डीलर से पक्का कर लें।",
+        "bn": "না। Yezdi-র সাইট খোলা যায়নি, তাই দামগুলো ZigWheels থেকে নেওয়া, আর এগুলো দিল্লির দাম। Autocar India-তে Roadster আর Adventure-এর শুরুর দাম একটু আলাদা, তাই ডিলারের কাছে জেনে নিন।"
+      }
+    }
+  ],
+  "owner_note": "Removed the unsourced museum and environment claims. Yezdi sells only three models now, so the table has three rows. Prices are from ZigWheels pages marked January 2027, not official, because the brand site refuses automated visits. No Yezdi model page exists on the site yet. Checker: Autocar India (December 2026) starts the Roadster at 1,96,950 and the Adventure at 2,04,950, against 1,99,969 and 2,00,877 on ZigWheels (January 2027). The newer page is used; the difference is stated in an FAQ."
+}

@@ -1,0 +1,343 @@
+{
+  "slug": "royal-enfield",
+  "name": "Royal Enfield",
+  "site": "https://www.royalenfield.com/in/en/",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Royal Enfield India: Hunter 350",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/hunter-350/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Royal Enfield India: Bullet 350",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/bullet-350/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Royal Enfield India: Classic 350",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/classic-350/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Royal Enfield India: Meteor 350",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/meteor/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "Royal Enfield India: Scram 440",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/scram-440/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "Royal Enfield India: Himalayan 440",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/himalayan-440/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "Royal Enfield India: Goan Classic 350",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/goan-classic-350/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s8",
+      "title": "Royal Enfield India: Guerrilla 450",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/guerrilla-450/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s9",
+      "title": "Royal Enfield India: Himalayan 450",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/new-himalayan/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s10",
+      "title": "Royal Enfield India: Interceptor 650",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/interceptor/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s11",
+      "title": "Royal Enfield India: Continental GT 650",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/continental-gt/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s12",
+      "title": "Royal Enfield India: Bullet 650",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/bullet-650/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s13",
+      "title": "Royal Enfield India: Classic 650",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/classic-650/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s14",
+      "title": "Royal Enfield India: Bear 650",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/bear-650/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s15",
+      "title": "Royal Enfield India: Shotgun 650",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/shotgun-650/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s16",
+      "title": "Royal Enfield India: Super Meteor 650",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/super-meteor-650/",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s17",
+      "title": "Royal Enfield India: Himalayan 750",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/himalayan-750/",
+      "official": true,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Royal Enfield sells mid-size petrol motorcycles in India, from the 349 cc Hunter 350 to the 743 cc Himalayan 750. The range covers city roadsters, retro bikes, cruisers and adventure bikes. The 350 cc models are single-cylinder, and the 650 cc and 750 cc models are twins.",
+    "hi": "Royal Enfield भारत में मिड-साइज़ पेट्रोल बाइक बेचती है, 349 cc की Hunter 350 से लेकर 743 cc की Himalayan 750 तक। इनमें सिटी रोडस्टर, रेट्रो बाइक, क्रूज़र और एडवेंचर बाइक शामिल हैं। 350 cc वाले मॉडल सिंगल सिलेंडर हैं, और 650 cc और 750 cc वाले मॉडल दो सिलेंडर वाले हैं।",
+    "bn": "Royal Enfield ভারতে মাঝারি সাইজের পেট্রোল মোটরসাইকেল বিক্রি করে, 349 cc-র Hunter 350 থেকে 743 cc-র Himalayan 750 পর্যন্ত। এর মধ্যে আছে সিটি রোডস্টার, রেট্রো বাইক, ক্রুজার আর অ্যাডভেঞ্চার বাইক। 350 cc মডেলগুলো সিঙ্গল সিলিন্ডার, আর 650 cc ও 750 cc মডেলগুলো টুইন সিলিন্ডার।"
+  },
+  "range": [
+    {
+      "name": "Hunter 350",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 349,
+      "price_from": 139705,
+      "city": "Chennai",
+      "source": "s1",
+      "model": "royal-enfield-hunter-350"
+    },
+    {
+      "name": "Bullet 350",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 349,
+      "price_from": 169068,
+      "city": "Chennai",
+      "source": "s2",
+      "model": null
+    },
+    {
+      "name": "Classic 350",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 349,
+      "price_from": 191297,
+      "city": "Chennai",
+      "source": "s3",
+      "model": "royal-enfield-classic-350"
+    },
+    {
+      "name": "Meteor 350",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 349,
+      "price_from": 204110,
+      "city": "Chennai",
+      "source": "s4",
+      "model": null
+    },
+    {
+      "name": "Scram 440",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 443,
+      "price_from": 227054,
+      "city": "Chennai",
+      "source": "s5",
+      "model": null
+    },
+    {
+      "name": "Himalayan 440",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 443,
+      "price_from": 229900,
+      "city": "Chennai",
+      "source": "s6",
+      "model": null
+    },
+    {
+      "name": "Goan Classic 350",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 349,
+      "price_from": 229953,
+      "city": "Chennai",
+      "source": "s7",
+      "model": null
+    },
+    {
+      "name": "Guerrilla 450",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 452,
+      "price_from": 259498,
+      "city": "Chennai",
+      "source": "s8",
+      "model": null
+    },
+    {
+      "name": "Himalayan 450",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 452,
+      "price_from": 311110,
+      "city": "Chennai",
+      "source": "s9",
+      "model": null
+    },
+    {
+      "name": "Interceptor 650",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 648,
+      "price_from": 341288,
+      "city": "Chennai",
+      "source": "s10",
+      "model": null
+    },
+    {
+      "name": "Continental GT 650",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 648,
+      "price_from": 362907,
+      "city": "Chennai",
+      "source": "s11",
+      "model": null
+    },
+    {
+      "name": "Bullet 650",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 648,
+      "price_from": 368505,
+      "city": "Chennai",
+      "source": "s12",
+      "model": null
+    },
+    {
+      "name": "Classic 650",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 648,
+      "price_from": 371268,
+      "city": "Chennai",
+      "source": "s13",
+      "model": null
+    },
+    {
+      "name": "Bear 650",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 648,
+      "price_from": 382935,
+      "city": "Chennai",
+      "source": "s14",
+      "model": null
+    },
+    {
+      "name": "Shotgun 650",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 648,
+      "price_from": 405013,
+      "city": "Chennai",
+      "source": "s15",
+      "model": null
+    },
+    {
+      "name": "Super Meteor 650",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 648,
+      "price_from": 410049,
+      "city": "Chennai",
+      "source": "s16",
+      "model": null
+    },
+    {
+      "name": "Himalayan 750",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 743,
+      "price_from": 489490,
+      "city": "Chennai",
+      "source": "s17",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Which is the lowest-priced Royal Enfield?",
+        "hi": "सबसे कम कीमत वाली Royal Enfield कौन सी है?",
+        "bn": "সবচেয়ে কম দামের Royal Enfield কোনটা?"
+      },
+      "a": {
+        "en": "The Hunter 350 in Factory Black has the lowest starting price of the petrol models on Royal Enfield's India site.",
+        "hi": "Royal Enfield की India वेबसाइट पर पेट्रोल मॉडलों में सबसे कम शुरुआती कीमत Factory Black रंग वाली Hunter 350 की है।",
+        "bn": "Royal Enfield-এর ভারতের সাইটে পেট্রোল মডেলগুলোর মধ্যে Factory Black রঙের Hunter 350-এর শুরুর দাম সবচেয়ে কম।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Royal Enfield bikes are made for rough roads?",
+        "hi": "खराब रास्तों के लिए कौन सी Royal Enfield बाइक बनी हैं?",
+        "bn": "খারাপ রাস্তার জন্য কোন কোন Royal Enfield বাইক তৈরি?"
+      },
+      "a": {
+        "en": "The Himalayan 440, Himalayan 450, Himalayan 750 and Scram 440 are the models aimed at mixed and rough roads.",
+        "hi": "Himalayan 440, Himalayan 450, Himalayan 750 और Scram 440 मिले-जुले और खराब रास्तों को ध्यान में रखकर बनाए गए मॉडल हैं।",
+        "bn": "Himalayan 440, Himalayan 450, Himalayan 750 আর Scram 440 মডেলগুলো ভালো-মন্দ মেশানো ও খারাপ রাস্তার কথা ভেবে তৈরি।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Royal Enfield models have two cylinders?",
+        "hi": "Royal Enfield के किन मॉडलों में दो सिलेंडर हैं?",
+        "bn": "কোন কোন Royal Enfield মডেলে দুটো সিলিন্ডার আছে?"
+      },
+      "a": {
+        "en": "The 650 cc models and the Himalayan 750 have two cylinders. The 350, 440 and 450 cc models have one.",
+        "hi": "650 cc वाले मॉडलों और Himalayan 750 में दो सिलेंडर हैं। 350, 440 और 450 cc वाले मॉडलों में एक सिलेंडर है।",
+        "bn": "650 cc মডেলগুলো আর Himalayan 750-এ দুটো সিলিন্ডার। 350, 440 ও 450 cc মডেলগুলোতে একটা।"
+      }
+    }
+  ],
+  "owner_note": "Added a full price table; the old hub had none and carried a KTM heading. Every price is the lowest colour price on the model's own official page, which labels it ex-showroom Chennai. Most are higher than ZigWheels, which still lists the late-2026 prices. The Interceptor page's FAQ text still has an older, lower figure; the colour price was used. The electric Flying Flea C6 appears on ZigWheels but not in the official line-up opened, so it is left out."
+}

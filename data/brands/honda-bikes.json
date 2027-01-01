@@ -1,0 +1,258 @@
+{
+  "slug": "honda-bikes",
+  "name": "Honda",
+  "site": "https://www.honda2wheelersindia.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Honda Motorcycle and Scooter India: Shine 100",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/shine-100",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Honda Motorcycle and Scooter India: Livo",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/livo",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Honda Motorcycle and Scooter India: Shine 125",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/shine-125",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Honda Motorcycle and Scooter India: SP125",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/sp-125",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "Honda Motorcycle and Scooter India: CB125 Hornet",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/CB125-Hornet",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "Honda Motorcycle and Scooter India: Unicorn",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/unicorn",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "Honda Motorcycle and Scooter India: SP160",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/sp-160",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s8",
+      "title": "Honda Motorcycle and Scooter India: Hornet 2.0",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/hornet-2-0",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s9",
+      "title": "Honda Motorcycle and Scooter India: NX200",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/nx200",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s10",
+      "title": "Honda Motorcycle and Scooter India: H'ness CB350",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/cb350-hness",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s11",
+      "title": "Honda Motorcycle and Scooter India: Activa 125",
+      "url": "https://www.honda2wheelersindia.com/scooter/activa125",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s12",
+      "title": "Honda Motorcycle and Scooter India: Shine 100 DX",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/shine-100-dx",
+      "official": true,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Honda sells commuter bikes from 99 cc, mid-size street bikes and the 348 cc CB350 family in India, along with the Activa and Dio scooters. Larger bikes are sold through its BigWing showrooms. It also offers two electric scooters, the Activa e: and the QC1.",
+    "hi": "Honda भारत में 99 cc से शुरू होने वाली कम्यूटर बाइक, मिड-साइज़ स्ट्रीट बाइक और 348 cc की CB350 फ़ैमिली बेचती है, साथ में Activa और Dio स्कूटर भी। बड़ी बाइक इसके BigWing शोरूम से बिकती हैं। इसके दो इलेक्ट्रिक स्कूटर भी हैं, Activa e: और QC1।",
+    "bn": "Honda ভারতে 99 cc থেকে শুরু করে কমিউটার বাইক, মাঝারি সাইজের স্ট্রিট বাইক আর 348 cc-র CB350 ফ্যামিলি বিক্রি করে, সঙ্গে Activa ও Dio স্কুটার। বড় বাইকগুলো BigWing শোরুমে বিক্রি হয়। দুটো ইলেকট্রিক স্কুটারও আছে, Activa e: আর QC1।"
+  },
+  "range": [
+    {
+      "name": "Shine 100",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 99,
+      "price_from": 65642,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "Shine 100 DX",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 99,
+      "price_from": 72150,
+      "city": "Delhi",
+      "source": "s12",
+      "model": null
+    },
+    {
+      "name": "Livo",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 110,
+      "price_from": 80330,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    },
+    {
+      "name": "Shine 125",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 124,
+      "price_from": 83880,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null
+    },
+    {
+      "name": "SP125",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 124,
+      "price_from": 91070,
+      "city": "Delhi",
+      "source": "s4",
+      "model": "honda-sp-125"
+    },
+    {
+      "name": "CB125 Hornet",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 124,
+      "price_from": 115490,
+      "city": "Delhi",
+      "source": "s5",
+      "model": null
+    },
+    {
+      "name": "Unicorn",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 163,
+      "price_from": 117340,
+      "city": "Delhi",
+      "source": "s6",
+      "model": null
+    },
+    {
+      "name": "SP160",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 163,
+      "price_from": 118770,
+      "city": "Delhi",
+      "source": "s7",
+      "model": null
+    },
+    {
+      "name": "Hornet 2.0",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 184,
+      "price_from": 151010,
+      "city": "Delhi",
+      "source": "s8",
+      "model": null
+    },
+    {
+      "name": "NX200",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 184,
+      "price_from": 162000,
+      "city": "Delhi",
+      "source": "s9",
+      "model": null
+    },
+    {
+      "name": "H'ness CB350",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 348,
+      "price_from": 193139,
+      "city": "Delhi",
+      "source": "s10",
+      "model": null
+    },
+    {
+      "name": "Activa 125",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 124,
+      "price_from": 92070,
+      "city": "Delhi",
+      "source": "s11",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the SP125 and the Shine 125?",
+        "hi": "SP125 और Shine 125 में क्या फ़र्क है?",
+        "bn": "SP125 আর Shine 125-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Both are 124 cc commuters with a choice of drum or disc front brake, sold as separate models. The SP125 also offers a TFT meter on its DLX variant.",
+        "hi": "दोनों 124 cc की कम्यूटर बाइक हैं, जो अलग-अलग मॉडल के तौर पर बिकती हैं। दोनों में आगे ड्रम या डिस्क ब्रेक में से चुन सकते हैं। SP125 के DLX वेरिएंट में TFT मीटर भी मिलता है।",
+        "bn": "দুটোই 124 cc কমিউটার, আলাদা মডেল হিসেবে বিক্রি হয়। দুটোতেই সামনে ড্রাম বা ডিস্ক ব্রেক বেছে নেওয়া যায়। SP125-এর DLX ভ্যারিয়েন্টে TFT মিটারও আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is Honda BigWing?",
+        "hi": "Honda BigWing क्या है?",
+        "bn": "Honda BigWing কী?"
+      },
+      "a": {
+        "en": "BigWing is Honda's separate showroom network for models such as the CB350 family and its larger bikes.",
+        "hi": "BigWing, Honda के शोरूम का एक अलग नेटवर्क है, जहाँ CB350 फ़ैमिली और इसकी बड़ी बाइक जैसे मॉडल मिलते हैं।",
+        "bn": "BigWing হল Honda-র আলাদা শোরুম নেটওয়ার্ক, যেখানে CB350 ফ্যামিলির মতো মডেল আর বড় বাইকগুলো পাওয়া যায়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Why is the Activa 110 not in the table?",
+        "hi": "Activa 110 टेबल में क्यों नहीं है?",
+        "bn": "Activa 110 টেবিলে নেই কেন?"
+      },
+      "a": {
+        "en": "Honda's page showed a Delhi price for the DLX variant but not for the lower STD variant, so we could not confirm a starting price.",
+        "hi": "Honda के पेज पर DLX वेरिएंट की दिल्ली की कीमत थी, लेकिन उससे नीचे वाले STD वेरिएंट की नहीं, इसलिए हम शुरुआती कीमत की पुष्टि नहीं कर पाए।",
+        "bn": "Honda-র পেজে DLX ভ্যারিয়েন্টের দিল্লির দাম ছিল, কিন্তু নিচের STD ভ্যারিয়েন্টের ছিল না, তাই শুরুর দাম আমরা নিশ্চিত করতে পারিনি।"
+      }
+    }
+  ],
+  "owner_note": "Old hub had no prices and linked the SP125 under the name Shine 125. All prices are Delhi figures from Honda's live price tables. Activa 110 showed only the DLX price, Dio 110 only the DLX, Dio 125 only the Smart and CB350 only the Chrome, so their starting prices are unconfirmed and they are left out."
+}
