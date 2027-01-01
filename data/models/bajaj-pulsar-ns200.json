@@ -1,0 +1,417 @@
+{
+  "slug": "bajaj-pulsar-ns200",
+  "brand": "bajaj-auto",
+  "name": "Bajaj Pulsar NS200",
+  "short": "Pulsar NS200",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "naked",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Bajaj Auto: Pulsar NS200",
+      "url": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns200",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Bajaj Pulsar NS200",
+      "url": "https://www.zigwheels.com/bajaj-bikes/pulsar-200ns/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Bajaj Pulsar NS200 UG review",
+      "url": "https://www.autocarindia.com/bike-reviews/bajaj-pulsar-ns200-ug-review-440627",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Bajaj Pulsar NS200 price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/bajaj/pulsar-ns200/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a3",
+      "title": "Autocar India: Bajaj Pulsar NS200 mileage",
+      "url": "https://www.autocarindia.com/bikes/bajaj/pulsar-ns200/mileage",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a4",
+      "title": "Autocar India: updated Pulsar NS200 and its rivals",
+      "url": "https://www.autocarindia.com/auto-features/updated-bajaj-pulsar-ns200-vs-rivals-price-and-specifications-compared-441283",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Pulsar NS200",
+      "price": 160374,
+      "source": "s1",
+      "note": {
+        "en": "The only version on Bajaj's page: dual-channel ABS, traction control, upside-down fork",
+        "hi": "Bajaj के पेज पर यही एक वेरिएंट है: डुअल-चैनल ABS, ट्रैक्शन कंट्रोल, अपसाइड-डाउन फ़ोर्क",
+        "bn": "Bajaj-এর পেজে এই একটাই ভ্যারিয়েন্ট: ডুয়াল-চ্যানেল ABS, ট্র্যাকশন কন্ট্রোল, আপসাইড-ডাউন ফর্ক"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "The price is the Delhi ex-showroom figure on Bajaj's own page on 2 January 2027, and ZigWheels shows the same. Autocar India's price page still lists the two versions sold before the update, at ₹1,38,302 and ₹1,48,603. In November 2026 it reported that they would stay on sale only while stocks last, so they are not in the table.",
+    "hi": "यह दिल्ली की एक्स-शोरूम कीमत है, जो 2 जनवरी 2027 को Bajaj के अपने पेज पर दी गई थी, और ZigWheels पर भी यही है। Autocar India के प्राइस पेज पर अब भी अपडेट से पहले वाले दो वेरिएंट हैं, ₹1,38,302 और ₹1,48,603 के। उसने नवंबर 2026 में लिखा था कि वे सिर्फ़ स्टॉक रहने तक बिकेंगे, इसलिए वे टेबल में नहीं हैं।",
+    "bn": "এটা 2 জানুয়ারি 2027-এ Bajaj-এর নিজের পেজে দেওয়া দিল্লির এক্স-শোরুম দাম, ZigWheels-এও একই দাম। Autocar India-র দামের পেজে এখনও আপডেটের আগের দুটো ভ্যারিয়েন্ট আছে, দাম ₹1,38,302 ও ₹1,48,603। নভেম্বর 2026-এ তারা লিখেছিল, ওগুলো শুধু স্টক থাকা পর্যন্ত বিক্রি হবে, তাই টেবিলে রাখা হয়নি।"
+  },
+  "headline": {
+    "cc": 199.5,
+    "power_ps": 25.5,
+    "torque_nm": 18.74,
+    "kerb_kg": 158,
+    "seat_mm": 805,
+    "tank_l": 12,
+    "mileage_kmpl": 40.36,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "40.36 km/l, ARAI figure as listed by ZigWheels. Autocar India gives the same figure. Bajaj's page gives no mileage figure.",
+      "hi": "40.36 km/l, ZigWheels पर दिया गया ARAI का आँकड़ा। Autocar India पर भी यही आँकड़ा है। Bajaj के पेज पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "40.36 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ। Autocar India-তেও একই মাইলেজ আছে। Bajaj-এর পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "199.5 cc, single cylinder, liquid-cooled, 4 valves, fuel injection, with an electronic throttle body",
+        "hi": "199.5 cc, सिंगल सिलेंडर, लिक्विड कूल्ड, 4 वाल्व, फ़्यूल इंजेक्शन, इलेक्ट्रॉनिक थ्रॉटल बॉडी के साथ",
+        "bn": "199.5 cc, সিঙ্গল সিলিন্ডার, লিকুইড কুলড, 4 ভালভ, ফুয়েল ইনজেকশন, সঙ্গে ইলেকট্রনিক থ্রটল বডি"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "199.5 cc",
+        "hi": "199.5 cc",
+        "bn": "199.5 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "25.5 PS at 9,750 rpm; Autocar India gives 10,250 rpm",
+        "hi": "25.5 PS, 9,750 rpm पर; Autocar India ने 10,250 rpm लिखा है",
+        "bn": "9,750 rpm-এ 25.5 PS; Autocar India লিখেছে 10,250 rpm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "18.74 Nm at 8,000 rpm",
+        "hi": "18.74 Nm, 8,000 rpm पर",
+        "bn": "8,000 rpm-এ 18.74 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed, with a two-way quickshifter",
+        "hi": "6-स्पीड, साथ में गियर चढ़ाने और उतारने, दोनों में काम करने वाला क्विकशिफ़्टर",
+        "bn": "6-স্পিড, সঙ্গে গিয়ার তোলা ও নামানো দুটোতেই কাজ করা কুইকশিফটার"
+      },
+      "source": "a4"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Liquid",
+        "hi": "लिक्विड",
+        "bn": "লিকুইড কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "12 litres",
+        "hi": "12 लीटर",
+        "bn": "12 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "136 km/h (claimed, as listed by ZigWheels)",
+        "hi": "136 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "136 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "158 kg",
+        "hi": "158 kg",
+        "bn": "158 kg"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "805 mm",
+        "hi": "805 mm",
+        "bn": "805 mm"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "168 mm",
+        "hi": "168 mm",
+        "bn": "168 mm"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,363 mm; 1,365 mm in one Autocar India article",
+        "hi": "1,363 mm; Autocar India के एक लेख में 1,365 mm",
+        "bn": "1,363 mm; Autocar India-র একটা লেখায় 1,365 mm"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,017 mm long, 804 mm wide, 1,075 mm high",
+        "hi": "2,017 mm लंबी, 804 mm चौड़ी, 1,075 mm ऊँची",
+        "bn": "লম্বায় 2,017 mm, চওড়ায় 804 mm, উচ্চতায় 1,075 mm"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "300 mm disc",
+        "hi": "300 mm डिस्क",
+        "bn": "300 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "230 mm disc",
+        "hi": "230 mm डिस्क",
+        "bn": "230 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel, with ABS ride modes",
+        "hi": "डुअल-चैनल, ABS राइड मोड के साथ",
+        "bn": "ডুয়াল-চ্যানেল, সঙ্গে ABS রাইড মোড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "37 mm upside-down fork",
+        "hi": "37 mm अपसाइड-डाउन फ़ोर्क",
+        "bn": "37 mm আপসাইড-ডাউন ফর্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Monoshock with adjustable preload",
+        "hi": "मोनोशॉक, प्रीलोड एडजस्ट हो सकता है",
+        "bn": "মোনোশক, প্রিলোড অ্যাডজাস্ট করা যায়"
+      },
+      "source": "a4"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "100/80-17, tubeless",
+        "hi": "100/80-17, ट्यूबलेस",
+        "bn": "100/80-17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "130/70 R17 radial, tubeless",
+        "hi": "130/70 R17 रेडियल, ट्यूबलेस",
+        "bn": "130/70 R17 রেডিয়াল, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "5-inch TFT meter with Bluetooth, navigation and Google Maps mirroring; five ride modes (Sport, Road, Rain, Off-road and Touring); traction control; adjustable clutch and brake levers; all-LED lighting; USB charging port, as listed by ZigWheels",
+        "hi": "Bluetooth, नेविगेशन और Google Maps मिररिंग वाला 5 इंच का TFT मीटर; पाँच राइड मोड (Sport, Road, Rain, Off-road और Touring); ट्रैक्शन कंट्रोल; एडजस्ट होने वाले क्लच और ब्रेक लीवर; सारी लाइटें LED; ZigWheels के मुताबिक USB चार्जिंग पोर्ट",
+        "bn": "Bluetooth, নেভিগেশন ও Google Maps মিররিং-সহ 5 ইঞ্চির TFT মিটার; পাঁচটা রাইড মোড (Sport, Road, Rain, Off-road ও Touring); ট্র্যাকশন কন্ট্রোল; অ্যাডজাস্ট করা যায় এমন ক্লাচ ও ব্রেক লিভার; সব আলো LED; ZigWheels অনুযায়ী USB চার্জিং পোর্ট"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "5 years or 75,000 km, as listed by ZigWheels",
+        "hi": "5 साल या 75,000 km, ZigWheels के मुताबिक",
+        "bn": "5 বছর বা 75,000 km, ZigWheels অনুযায়ী"
+      },
+      "source": "z1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Nardo Grey",
+      "Ebony Black Racing Red",
+      "Pearl Metallic White"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Bajaj Pulsar NS200 is a naked bike with a 199.5 cc liquid-cooled engine and a 6-speed gearbox. An update in October 2026 raised its power to 25.5 PS and added ride modes, traction control, a quickshifter and a TFT meter. It suits riders who want a quick 200 cc bike and do not need a fairing.",
+    "hi": "Bajaj Pulsar NS200 एक नेकेड बाइक है, जिसमें 199.5 cc का लिक्विड कूल्ड इंजन और 6-स्पीड गियरबॉक्स है। अक्टूबर 2026 के अपडेट में इसकी पावर बढ़कर 25.5 PS हुई और राइड मोड, ट्रैक्शन कंट्रोल, क्विकशिफ़्टर और TFT मीटर जुड़े। यह उनके लिए ठीक है जिन्हें तेज़ 200 cc बाइक चाहिए और फ़ेयरिंग की ज़रूरत नहीं।",
+    "bn": "Bajaj Pulsar NS200 একটা নেকেড বাইক, এতে 199.5 cc লিকুইড কুলড ইঞ্জিন আর 6-স্পিড গিয়ারবক্স আছে। অক্টোবর 2026-এর আপডেটে পাওয়ার বেড়ে 25.5 PS হয়েছে, সঙ্গে যোগ হয়েছে রাইড মোড, ট্র্যাকশন কন্ট্রোল, কুইকশিফটার আর TFT মিটার। যাঁরা দ্রুতগতির 200 cc বাইক চান আর যাঁদের ফেয়ারিং দরকার নেই, তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Riders moving up from a 125 cc or 150 cc bike",
+      "Buyers who like the KTM 200 Duke but want to spend less",
+      "Riders who want ride modes and traction control on a 200 cc bike"
+    ],
+    "hi": [
+      "125 cc या 150 cc बाइक से आगे बढ़ने वाले राइडर",
+      "जिन्हें KTM 200 Duke पसंद है, पर खर्च कम करना है",
+      "जिन्हें 200 cc की बाइक में राइड मोड और ट्रैक्शन कंट्रोल चाहिए"
+    ],
+    "bn": [
+      "যাঁরা 125 cc বা 150 cc বাইক ছেড়ে বড় বাইক নিতে চান",
+      "যাঁদের KTM 200 Duke পছন্দ, কিন্তু খরচ কমাতে চান",
+      "যাঁরা 200 cc বাইকে রাইড মোড আর ট্র্যাকশন কন্ট্রোল চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "25.5 PS, slightly more than the 25 PS of the costlier KTM 200 Duke",
+      "Dual-channel ABS, traction control and a quickshifter come as standard",
+      "Claimed mileage of 40.36 km/l, against 35 km/l for the KTM 200 Duke and 30.08 km/l for the 250 Duke",
+      "5-inch TFT meter can show Google Maps from your phone"
+    ],
+    "hi": [
+      "25.5 PS पावर, जो इससे महँगी KTM 200 Duke के 25 PS से थोड़ी ज़्यादा है",
+      "डुअल-चैनल ABS, ट्रैक्शन कंट्रोल और क्विकशिफ़्टर स्टैंडर्ड मिलते हैं",
+      "दावे का माइलेज 40.36 km/l है, जबकि KTM 200 Duke का 35 km/l और 250 Duke का 30.08 km/l",
+      "5 इंच के TFT मीटर पर फ़ोन का Google Maps दिखता है"
+    ],
+    "bn": [
+      "পাওয়ার 25.5 PS, এর চেয়ে দামি KTM 200 Duke-এর 25 PS-এর থেকে সামান্য বেশি",
+      "ডুয়াল-চ্যানেল ABS, ট্র্যাকশন কন্ট্রোল আর কুইকশিফটার স্ট্যান্ডার্ড হিসেবেই থাকে",
+      "দাবি করা মাইলেজ 40.36 km/l, KTM 200 Duke-এ 35 km/l আর 250 Duke-এ 30.08 km/l",
+      "5 ইঞ্চির TFT মিটারে ফোনের Google Maps দেখা যায়"
+    ]
+  },
+  "cons": {
+    "en": [
+      "12 litre tank, against 13.5 litres on the KTM 200 Duke and 14 litres on the Pulsar N160",
+      "Weighs 158 kg, against 143 to 146 kg for the Apache RTR 160 4V",
+      "18.74 Nm of torque, against 19.3 Nm on the KTM 200 Duke and 25 Nm on the 250 Duke"
+    ],
+    "hi": [
+      "टैंक 12 लीटर का है, जबकि KTM 200 Duke में 13.5 लीटर और Pulsar N160 में 14 लीटर का",
+      "वज़न 158 kg है, जबकि Apache RTR 160 4V का 143 से 146 kg",
+      "टॉर्क 18.74 Nm है, जबकि KTM 200 Duke में 19.3 Nm और 250 Duke में 25 Nm"
+    ],
+    "bn": [
+      "ট্যাঙ্ক 12 লিটারের, KTM 200 Duke-এ 13.5 লিটার আর Pulsar N160-তে 14 লিটার",
+      "ওজন 158 kg, Apache RTR 160 4V-র ওজন 143 থেকে 146 kg",
+      "টর্ক 18.74 Nm, KTM 200 Duke-এ 19.3 Nm আর 250 Duke-এ 25 Nm"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What changed in the 2026 Pulsar NS200 update?",
+        "hi": "2026 के अपडेट में Pulsar NS200 में क्या बदला?",
+        "bn": "2026-এর আপডেটে Pulsar NS200-এ কী বদলেছে?"
+      },
+      "a": {
+        "en": "Power rose from 24.5 PS to 25.5 PS. The bike also got an electronic throttle, five ride modes, traction control, a quickshifter, a 5-inch TFT meter, adjustable levers and a radial rear tyre.",
+        "hi": "पावर 24.5 PS से बढ़कर 25.5 PS हुई। साथ में इलेक्ट्रॉनिक थ्रॉटल, पाँच राइड मोड, ट्रैक्शन कंट्रोल, क्विकशिफ़्टर, 5 इंच का TFT मीटर, एडजस्ट होने वाले लीवर और पीछे रेडियल टायर मिला।",
+        "bn": "পাওয়ার 24.5 PS থেকে বেড়ে 25.5 PS হয়েছে। সঙ্গে এসেছে ইলেকট্রনিক থ্রটল, পাঁচটা রাইড মোড, ট্র্যাকশন কন্ট্রোল, কুইকশিফটার, 5 ইঞ্চির TFT মিটার, অ্যাডজাস্ট করা যায় এমন লিভার আর পিছনে রেডিয়াল টায়ার।"
+      }
+    },
+    {
+      "q": {
+        "en": "How do I tell the new Pulsar NS200 from old stock?",
+        "hi": "नई Pulsar NS200 और पुराने स्टॉक में फ़र्क कैसे पहचानें?",
+        "bn": "নতুন Pulsar NS200 আর পুরনো স্টক আলাদা করব কীভাবে?"
+      },
+      "a": {
+        "en": "Look at the meter. The updated bike has a 5-inch colour TFT, while the earlier one has an LCD. The older bikes cost less, so check which one the dealer's quote is for.",
+        "hi": "मीटर देखें। अपडेट वाली बाइक में 5 इंच का कलर TFT मीटर है, जबकि पुरानी में LCD मीटर है। पुरानी बाइक सस्ती है, इसलिए पूछ लें कि डीलर ने किस बाइक की कीमत बताई है।",
+        "bn": "মিটারটা দেখুন। আপডেট হওয়া বাইকে 5 ইঞ্চির কালার TFT মিটার আছে, আগেরটায় LCD মিটার। পুরনো বাইকের দাম কম, তাই ডিলার কোনটার দাম বলছেন জেনে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Pulsar NS200 engine the same as the KTM 200 Duke's?",
+        "hi": "क्या Pulsar NS200 और KTM 200 Duke का इंजन एक ही है?",
+        "bn": "Pulsar NS200 আর KTM 200 Duke-এর ইঞ্জিন কি একই?"
+      },
+      "a": {
+        "en": "Not exactly. ZigWheels says the Bajaj engine is based on the KTM one. Both are liquid-cooled singles of about 200 cc with 6 gears. The NS200 makes 25.5 PS and 18.74 Nm, the 200 Duke 25 PS and 19.3 Nm.",
+        "hi": "पूरी तरह नहीं। ZigWheels के मुताबिक Bajaj का इंजन KTM वाले इंजन पर आधारित है। दोनों करीब 200 cc के सिंगल सिलेंडर, लिक्विड कूल्ड इंजन हैं और दोनों में 6 गियर हैं। NS200 में 25.5 PS और 18.74 Nm है, 200 Duke में 25 PS और 19.3 Nm।",
+        "bn": "পুরোপুরি নয়। ZigWheels-এর মতে Bajaj-এর ইঞ্জিনটা KTM-এর ইঞ্জিনের উপর ভিত্তি করে তৈরি। দুটোই প্রায় 200 cc-র সিঙ্গল সিলিন্ডার, লিকুইড কুলড ইঞ্জিন, দুটোতেই 6টা গিয়ার। NS200-এ 25.5 PS ও 18.74 Nm, 200 Duke-এ 25 PS ও 19.3 Nm।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Pulsar NS200 have a kick starter?",
+        "hi": "क्या Pulsar NS200 में किक स्टार्ट है?",
+        "bn": "Pulsar NS200-এ কি কিক স্টার্ট আছে?"
+      },
+      "a": {
+        "en": "No. ZigWheels lists self start only.",
+        "hi": "नहीं। ZigWheels के मुताबिक इसमें सिर्फ़ सेल्फ़ स्टार्ट है।",
+        "bn": "না। ZigWheels অনুযায়ী এতে শুধু সেলফ স্টার্ট আছে।"
+      }
+    }
+  ],
+  "rivals": [
+    "ktm-duke-200",
+    "ktm-250-duke",
+    "tvs-rtr",
+    "bajaj-pulsar-n160"
+  ],
+  "owner_note": "New page. Price 1,60,374 read in a browser from Bajaj's page (Delhi, one variant, three colours, same price for each) and matches the brand row and ZigWheels. Autocar India's price page has 1,38,302 (SC) and 1,48,603 (DC USD), 7 to 14 percent lower, but that page describes the pre-update 24.5 PS bikes, so they are different versions and not shown as second figures; its review of 3 November 2026 says old stock stays on sale until it runs out. Power: Bajaj 25.5 PS at 9,750 rpm in the table (one FAQ on the same page still says 24.5 PS), Autocar India 10,250 rpm. Mileage 40.36 on both trade sites; Autocar's page is for the older version, which does not conflict. ZigWheels says 805 mm seat in the table and 807 mm in its review text; Autocar India also says 805. ZigWheels and Autocar India list four older colours; Bajaj's own selector was followed. Kerb weight, seat, ground clearance, wheelbase, size, top speed and warranty are not on Bajaj's page. Autocar India's page for the older version lists 130 km/h top speed. Sources a2 and a3 are cited in the price note and mileage text. Checked again against every source: the older bike already had ABS ride modes, so the old-stock answer now points only to the meter."
+}

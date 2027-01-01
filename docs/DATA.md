@@ -9,6 +9,7 @@ English, Hindi and Bengali are generated from them. Run `python3 tools/gen/valid
   not be read on an official page, set the variant's `price` to `null` and explain in `price_note`.
   Trade press may be used only with `"official": false`, and the page then says so.
 - Mileage and EV range are **claimed** figures with a source, or `null`. Never guess.
+- A bike that also runs on CNG keeps `"fuel": "petrol"` and gets `"cng": true`. Its `mileage_kmpl` is the petrol figure and is labelled so; the km/kg figure goes in `mileage.text`.
 - If sources disagree on the mileage of the current version, set `headline.mileage_kmpl` to `null` and give every figure in `mileage.text`, the lower one first: the mileage list reads the first number.
 - A spec that cannot be sourced is left out. No superlatives, no first-person test claims, no ratings,
   no road-test results, no text copied from any site: write original sentences.
@@ -55,7 +56,7 @@ front_suspension rear_suspension front_tyre rear_tyre features warranty
   "slug": "yamaha-bikes", "name": "Yamaha", "site": "https://www.yamaha-motor-india.com",
   "checked": "2027-01-01", "sources": [ ...as above... ],
   "intro": {"en": "2 to 3 factual sentences about the brand's range in India."},
-  "range": [{"name": "FZ-S Fi", "segment": "naked", "fuel": "petrol", "cc": 149, "price_from": 110000, "city": "Delhi", "source": "s1", "model": null}],
+  "range": [{"name": "FZ-S Fi", "segment": "naked", "fuel": "petrol", "cc": 149, "price_from": 134200, "city": "Delhi", "source": "s4", "model": "yamaha-fz-s-fi"}],
   "faqs": [{"q": {"en": "..."}, "a": {"en": "..."}}],   // 2-3
   "owner_note": "..."
 }

@@ -34,7 +34,7 @@ EVA = [b for b in BR if b not in EVB and any(r['fuel'] == 'electric' for r in BR
 UP = json.loads((ROOT / 'data/upcoming.json').read_text(encoding='utf-8'))
 BY_NAME = {d['name'].lower(): b for b, d in BRANDS.items()}
 
-def bn_gen(x): return re.sub(r'\b(Honda|Hero|Ola|Yamaha|Suzuki|Jawa|Yezdi|Rizta|BMW|S1 Pro|Vida|Vespa|Aprilia|Ducati|Kawasaki|Benelli|Husqvarna|Keeway|Simple Energy|BSA|VX2|N160|India|OBD2B)-এর', r'\1-র', re.sub(r'\bIndia-এ(?!র)', 'India-তে', x))   # Bengali: -র after a vowel sound
+def bn_gen(x): return re.sub(r'\b(Honda|Hero|Ola|Yamaha|Suzuki|Jawa|Yezdi|Rizta|BMW|S1 Pro|Vida|Vespa|Aprilia|Ducati|Kawasaki|Benelli|Husqvarna|Keeway|Simple Energy|BSA|VX2|N160|India|OBD2B|FZ-S Fi)-এর', r'\1-র', re.sub(r'\bIndia-এ(?!র)', 'India-তে', x))   # Bengali: -র after a vowel sound
 class L:
     """Text in one language. Missing translations stop the build unless --draft is given."""
     def __init__(s, lang): s.l, s.i = lang, LANGS.index(lang)
@@ -217,7 +217,7 @@ def page(t, slug, title, desc, body, kind='page', crumbs=(), extra_ld=(), og=Non
 # ---------- shared blocks ----------
 def tile(t, slug):
     m = MODELS[slug]; ev = m['fuel'] == 'electric'
-    return f'<li><a class="card tile" href="{t.url(slug)}"><span class="ic{" photo" if slug in PHOTO else ""}">{pic(slug, m["segment"], ev, "")}</span><h3>{e(m["name"])}</h3><span class="muted small">{t("electric") if ev else t("seg_" + m["segment"])}{" · " + num(m["headline"]["cc"]) + " cc" if m["headline"]["cc"] else ""}</span><span class="amt">{price_text(m, t)}</span></a></li>'
+    return f'<li><a class="card tile" href="{t.url(slug)}"><span class="ic{" photo" if slug in PHOTO else ""}">{pic(slug, m["segment"], ev, "")}</span><h3>{e(m["name"])}</h3><span class="muted small">{t("electric") if ev else (t("cng") + " · " if m.get("cng") else "") + t("seg_" + m["segment"])}{" · " + num(m["headline"]["cc"]) + " cc" if m["headline"]["cc"] else ""}</span><span class="amt">{price_text(m, t)}</span></a></li>'
 def grid(t, slugs): return '<ul class="grid">' + ''.join(tile(t, s) for s in slugs) + '</ul>'
 def src_official(m, i): return next(x['official'] for x in m['sources'] if x['id'] == i)
 def rows_all():
@@ -245,6 +245,7 @@ def price_table(t, rows, cc_only=False):   # cc_only: the heading already names 
         n = f'<a href="{t.url(r["slug"])}">{e(r["name"])}</a>' if r['slug'] else e(r['name'])
         k = t('electric') if r['ev'] else t('seg_' + r['seg'])
         if r['cc']: k = (f'{k} · ' if not cc_only else '') + f'{num(r["cc"])} cc'
+        if r['slug'] and MODELS[r['slug']].get('cng'): k = f'{t("cng")} · {k}'
         x = f'<br><span class="alt">{e(r["also"]["who"])}: {inr(r["also"]["price"])}</span>' if r.get('also') else ''
         return f'<tr><th scope="row">{n}</th><td class="num">{inr(r["price"])}<br><span class="muted small" style="font-weight:400">{e(t.city(r["city"]))}</span>{x}</td><td>{k}</td></tr>'
     return f'<div class="tbl"><table><thead><tr><th scope="col">{t("model")}</th><th scope="col">{t("start_price")}</th><th scope="col">{t("engine_cc") if cc_only else t("type")}</th></tr></thead><tbody>' + ''.join(map(row, rows)) + '</tbody></table></div>'
@@ -279,7 +280,7 @@ def model(t, s):
     else: desc = t('d_desc', n=tn, c=city, d=chk)
     unoff = any(v.get('price') and not src(m, v['source'])['official'] for v in m['variants'])
     al_line = f'<p class="src">{e(t("from_also", **al))}</p>' if al else ''
-    chips = [t('electric') if ev else t('petrol'), t('seg_' + m['segment'])] + ([f'{num(hd["cc"])} cc'] if hd['cc'] else []) + ([f'{num(hd["battery_kwh"])} kWh'] if hd['battery_kwh'] else []) + ([] if sale else [t('discontinued')])
+    chips = [t('electric') if ev else t('cng') if m.get('cng') else t('petrol'), t('seg_' + m['segment'])] + ([f'{num(hd["cc"])} cc'] if hd['cc'] else []) + ([f'{num(hd["battery_kwh"])} kWh'] if hd['battery_kwh'] else []) + ([] if sale else [t('discontinued')])
     o = f'<section class="hero two wrap"><div><h1>{e(h1)}</h1><p class="lead">{e(t.t(m["summary"]))}</p><ul class="chips">' + ''.join(f'<li class="chip">{e(c)}</li>' for c in chips) + '</ul>'
     o += f'<div class="price" data-share><b>{price_text(m, t)}</b>{al_line}<p class="src">{(t("exshow", c=city) + " · ") if p else ""}{t("checked", d=chk)}</p></div>'
     o += f'<div class="btns"><a class="btn" href="{cmp_url(t, s, m["rivals"][0])}">{t("compare")}</a>' + (f'<a class="btn alt" href="#emi">{t("h_emi")}</a>' if p else '') + f'</div></div>{figure(t, s, m["segment"], ev, n)}</section>'
@@ -291,10 +292,10 @@ def model(t, s):
         if (unoff or any(v.get('also') for v in m['variants'])) and not m.get('price_note'): tb += f'<p class="note">{t("press_note")}' + (f' {t("also_note")}' if any(v.get('also') for v in m['variants']) else '') + '</p>'
         o += sec(t('h_price'), tb + f'<p class="note">{t("onroad_note")} <a href="{t.url("faq-page")}">{t("see_onroad")}</a></p>', 'price')
     elif m.get('price_note'): o += sec(t('h_price'), f'<p class="note warn" style="margin:0">{e(t.t(m["price_note"]))}</p>', 'price')
-    fx = [(k, f'{num(hd[f])} {u}') for k, f, u in ((t('spec_range'), 'range_km', 'km'), (t('spec_kmpl'), 'mileage_kmpl', 'km/l'), (t.t(SPEC['power']), 'power_ps', 'PS'), (t('spec_weight'), 'kerb_kg', 'kg'), (t('spec_seat'), 'seat_mm', 'mm'), (t('spec_tank'), 'tank_l', 'L')) if hd[f]]
+    fx = [(k, f'{num(hd[f])} {u}' + (f'<br><span class="muted small" style="font-weight:400">{t("petrol")}</span>' if f == 'mileage_kmpl' and m.get('cng') else '')) for k, f, u in ((t('spec_range'), 'range_km', 'km'), (t('spec_kmpl'), 'mileage_kmpl', 'km/l'), (t.t(SPEC['power']), 'power_ps', 'PS'), (t('spec_weight'), 'kerb_kg', 'kg'), (t('spec_seat'), 'seat_mm', 'mm'), (t('spec_tank'), 'tank_l', 'L')) if hd[f]]
     if fx: o += sec(t('h_facts'), '<dl class="facts">' + ''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in fx) + '</dl>' + (f'<p class="src">{t("facts_for", v=e(m["headline_for"]))}</p>' if m.get('headline_for') else '') + (f'<p class="more"><a href="{t.url("bike-seat-height-list")}">{t("see_seat")}</a></p>' if hd['seat_mm'] and sale else ''), 'facts')
     mi = m['mileage']
-    o += sec(t('h_range') if ev else t('h_mileage'), '<div class="card">' + (f'<p class="{"big" if len(t.t(mi["text"])) < 30 else "lead"}">{e(t.t(mi["text"]))}</p><p class="muted">{t("claimed") if src_official(m, mi["source"]) else t("arai_note")}{"." if t.l == "en" else "।"} {t("claimed_note")}</p>' if mi else f'<p>{t("no_range") if ev else t("no_mileage")}</p>') + f'<div class="btns"><a class="btn alt" href="{t.url("ev-vs-petrol-calculator" if ev else "fuel-cost-calculator")}">{t("ev_cta") if ev else t("fuel_cta")}</a>' + ('' if ev else f'<a class="btn alt" href="{t.url("bike-mileage-list")}">{t("see_mil")}</a>') + '</div></div>', 'mileage')
+    o += sec(t('h_range') if ev else t('h_mileage'), '<div class="card">' + (f'<p class="{"big" if len(t.t(mi["text"])) < 30 else "lead"}">{e(t.t(mi["text"]))}</p><p class="muted">{"" if m.get("cng") else (t("claimed") if src_official(m, mi["source"]) else t("arai_note")) + ("." if t.l == "en" else "।") + " "}{t("claimed_note")}</p>' if mi else f'<p>{t("no_range") if ev else t("no_mileage")}</p>') + f'<div class="btns"><a class="btn alt" href="{t.url("ev-vs-petrol-calculator" if ev else "fuel-cost-calculator")}">{t("ev_cta") if ev else t("fuel_cta")}</a>' + ('' if ev else f'<a class="btn alt" href="{t.url("bike-mileage-list")}">{t("see_mil")}</a>') + '</div></div>', 'mileage')
     o += sec(t('h_specs'), '<div class="tbl"><table class="specs"><tbody>' + ''.join(f'<tr><th scope="row">{t.t(SPEC[x["key"]])}</th><td>{e(t.t(x["value"]))}</td></tr>' for x in m['specs']) + '</tbody></table></div>', 'specs')
     if m.get('colours'): o += sec(t('h_colours'), '<ul class="chips" style="margin:0">' + ''.join(f'<li class="chip">{e(c)}</li>' for c in m['colours']['names']) + f'</ul><p class="src">{t("colours_note" if src_official(m, m["colours"]["source"]) else "colours_press")}</p>', 'colours')
     o += sec(t('h_suits'), '<div class="card">' + bullets(t, m['suits']) + '</div>', 'suits')
@@ -303,7 +304,7 @@ def model(t, s):
     def cell(r):
         x = MODELS[r]; H = x['headline']; kl = sorted(float(k) for k in re.findall(r'([\d.]+) km/l', x['mileage']['text']['en'])) if x['mileage'] else []
         a = f'{num(H["battery_kwh"])} kWh' if H['battery_kwh'] else x['battery_text'] if x.get('battery_text') else f'{num(H["cc"])} cc' if H['cc'] else '–'
-        c = f'{num(H["range_km"])} km' if H['range_km'] else f'{num(H["mileage_kmpl"])} km/l' if H['mileage_kmpl'] else f'{num(kl[0])}–{num(kl[-1])} km/l' if len(kl) > 1 else '–'
+        c = f'{num(H["range_km"])} km' if H['range_km'] else f'{num(H["mileage_kmpl"])} km/l' + on_petrol(t, x) if H['mileage_kmpl'] else f'{num(kl[0])}–{num(kl[-1])} km/l' if len(kl) > 1 else '–'
         rtr = r == 'tvs-rtr'; sh = 'Apache RTR 160 4V' if rtr else x['short']; lo = next(v['price'] for v in x['variants'] if v['name'] == sh) if rtr else low(x)   # the RTR headline figures are for the 160 4V only
         nm = f'<b>{e(sh)}</b>' if r == s else f'<a href="{t.url(r)}">{e(sh)}</a>'
         return f'<tr><th scope="row">{nm}</th><td class="num">{inr(lo) if lo else t("tbc") if on_sale(x) else t("discontinued")}{f"<br><span class='muted small' style='font-weight:400'>{e(t.city(x['city']))}</span>" if x["city"] != m["city"] else ""}{f"<br><span class='alt'>{e(also(x)['w2'])}: {also(x)['q']}</span>" if also(x) else ""}</td><td>{a}</td><td>{num(H["power_ps"]) + " PS" if H["power_ps"] else "–"}</td><td>{c}</td></tr>'
@@ -360,6 +361,7 @@ def listing(t, slug, limit):
     sh = h1.split(' (')[0]
     page(t, slug, title, desc, o, 'list', ([(t.t(CATS['ev']['name']), t.url('ev'))] if ev else []) + [(sh, t.url(slug))], [item_list(t, title, [r for _, x in parts for r in x])], {'title': sh, 'support': t('checked', d=d), 'art': 'scooter' if ev else 'commuter', 'ev': ev, 'photo': 'ather-rizta' if ev else 'honda-sp-125'}, lastmod=LATEST)
 
+def on_petrol(t, m): return f' ({t("petrol").lower()})' if m.get('cng') else ''   # a CNG bike's km/l is for petrol only
 def detail_table(t, slugs, order):
     """Checked figures for models that have a page. order: headline fields, main one first."""
     C = {'kmpl': (t('spec_kmpl'), 'mileage_kmpl', 'km/l'), 'seat': (t('spec_seat'), 'seat_mm', 'mm'), 'kerb': (t('spec_weight'), 'kerb_kg', 'kg'), 'power': (t.t(SPEC['power']), 'power_ps', 'PS')}
@@ -368,7 +370,7 @@ def detail_table(t, slugs, order):
         H = MODELS[s]['headline']; n, p = MODELS[s]['name'], low(MODELS[s])
         if s == 'tvs-rtr': n = 'TVS Apache RTR 160 4V'; p = next(v['price'] for v in MODELS[s]['variants'] if v['name'] == 'Apache RTR 160 4V')   # the headline figures are for this bike only
         vn = MODELS[s].get('headline_for')
-        return f'<tr><th scope="row"><a href="{t.url(s)}">{e(n)}</a>' + (f'<br><span class="muted small" style="font-weight:400">{e(vn)}</span>' if vn else '') + '</th>' + ''.join(f'<td class="num">{num(H[C[k][1]]) + " " + C[k][2] if H[C[k][1]] else "–"}</td>' for k in order) + f'<td class="num">{inr(p)}</td></tr>'
+        return f'<tr><th scope="row"><a href="{t.url(s)}">{e(n)}</a>' + (f'<br><span class="muted small" style="font-weight:400">{e(vn)}</span>' if vn else '') + '</th>' + ''.join(f'<td class="num">{num(H[C[k][1]]) + " " + C[k][2] + (on_petrol(t, MODELS[s]) if k == "kmpl" else "") if H[C[k][1]] else "–"}</td>' for k in order) + f'<td class="num">{inr(p)}</td></tr>'
     return f'<div class="tbl"><table><thead><tr><th scope="col">{t("model")}</th>{h}<th scope="col">{t("start_price")}</th></tr></thead><tbody>' + ''.join(row(s) for s in slugs) + '</tbody></table></div>'
 def mileage_rows(t):
     """Petrol models on sale with a claimed figure, and who stated it. The X440 and RTR figures belong to one version each."""
@@ -393,11 +395,11 @@ def special(t, slug):
             parts = [(t.t(n), r) for n, r in zip(x['groups'], g)]
         else: parts = [(t('h_all'), rows)]
         body = ''.join(sec(h, price_table(t, r)) for h, r in parts) + f'<section class="wrap">{note_onroad(t, rows)}</section>'
-        det = list(dict.fromkeys(r['slug'] for r in rows if r['slug'] and r['slug'] != 'tvs-rtr')); body += sec(t('h_detail'), detail_table(t, det, ('power', 'kerb', 'seat', 'kmpl')) + grid(t, det).replace('<ul class="grid">', '<ul class="grid" style="margin-top:1rem">'))
+        det = list(dict.fromkeys(r['slug'] for r in rows if r['slug'] and (r['slug'] != 'tvs-rtr' or r['name'] == 'TVS Apache RTR 160 4V'))); body += sec(t('h_detail'), detail_table(t, det, ('power', 'kerb', 'seat', 'kmpl')) + grid(t, det).replace('<ul class="grid">', '<ul class="grid" style="margin-top:1rem">'))
         il = [r for _, q in parts for r in q]; n = len(rows)
     elif slug == 'bike-mileage-list':
         il = mileage_rows(t); n = len(il)
-        body = '<section class="wrap"><div class="tbl"><table><thead><tr>' + ''.join(f'<th scope="col">{h}</th>' for h in (t('model'), t('spec_kmpl'), t('who'), t('start_price'))) + '</tr></thead><tbody>' + ''.join(f'<tr><th scope="row"><a href="{t.url(r["slug"])}">{e(r["name"])}</a></th><td class="num">{num(r["v"])} km/l</td><td>{t(r["by"])}</td><td class="num">{inr(r["price"])}<br><span class="muted small" style="font-weight:400">{e(t.city(r["city"]))}</span></td></tr>' for r in il) + f'</tbody></table></div>{note_onroad(t)}</section>'
+        body = '<section class="wrap"><div class="tbl"><table><thead><tr>' + ''.join(f'<th scope="col">{h}</th>' for h in (t('model'), t('spec_kmpl'), t('who'), t('start_price'))) + '</tr></thead><tbody>' + ''.join(f'<tr><th scope="row"><a href="{t.url(r["slug"])}">{e(r["name"])}</a></th><td class="num">{num(r["v"])} km/l{on_petrol(t, MODELS[r["slug"]])}</td><td>{t(r["by"])}</td><td class="num">{inr(r["price"])}<br><span class="muted small" style="font-weight:400">{e(t.city(r["city"]))}</span></td></tr>' for r in il) + f'</tbody></table></div>{note_onroad(t)}</section>'
         body += sec(t('h_nofig'), f'<p>{t.t(x["nofig"])}</p>' + links(t, [(t.url(s), m['name']) for s, m in MODELS.items() if m['fuel'] != 'electric' and on_sale(m) and not m['mileage']])) + sec(t('h_tools'), tool_tiles(t))
     else:
         q = sorted([s for s, m in MODELS.items() if on_sale(m) and m['headline']['seat_mm']], key=lambda s: (MODELS[s]['headline']['seat_mm'], MODELS[s]['headline']['kerb_kg'] or 0))
@@ -448,12 +450,12 @@ def tool(t, slug):
 def hub(t):
     o = f'<section class="hero wrap"><div><h1>{t.t(HUB["name"])}</h1><p class="lead">{t.t(HUB["lead"])}</p></div></section>' + sec(t('h_tools'), tool_tiles(t)) + sec(t('h_budget'), links(t, bands(t))) + sec(t('h_cc'), cc_links(t))
     page(t, 'bike-tools', t.t(TITLES['bike-tools']), t.t(HUB['desc']), o, 'page', [(t('tools'), t.url('bike-tools'))], og={'title': t.t(HUB['name']), 'support': t.t(HUB['lead'])})
-POPULAR = [(x['a'], x['b']) for x in PAIRS.values()] + [('ather-450x', 'ola-s1-pro'), ('ktm-duke-200', 'bajaj-ns-400z')]
+POPULAR = [(x['a'], x['b']) for x in PAIRS.values()] + [('ather-450x', 'ola-s1-pro'), ('ktm-duke-200', 'bajaj-pulsar-ns200')]
 def compare(t):
     n = t.t(COMPARE['name']); S_ = sorted(MODELS, key=lambda s: MODELS[s]['name'])
     def v(m):
         H = m['headline']; u = lambda k, x: f'{num(H[k])} {x}' if H[k] else ''
-        return {'price': inr(low(m)) if low(m) else t('tbc') if on_sale(m) else t('not_on_sale'), 'city': t.city(m['city']) if low(m) else '', 'cc': u('cc', 'cc'), 'kwh': u('battery_kwh', 'kWh'), 'power': u('power_ps', 'PS'), 'torque': u('torque_nm', 'Nm'), 'kmpl': u('mileage_kmpl', 'km/l'), 'range': u('range_km', 'km'), 'tank': u('tank_l', 'L'), 'weight': u('kerb_kg', 'kg'), 'seat': u('seat_mm', 'mm'), 'checked': t.date(m['checked'])}
+        return {'price': inr(low(m)) if low(m) else t('tbc') if on_sale(m) else t('not_on_sale'), 'city': t.city(m['city']) if low(m) else '', 'cc': u('cc', 'cc'), 'kwh': u('battery_kwh', 'kWh'), 'power': u('power_ps', 'PS'), 'torque': u('torque_nm', 'Nm'), 'kmpl': u('mileage_kmpl', 'km/l' + on_petrol(t, m)), 'range': u('range_km', 'km'), 'tank': u('tank_l', 'L'), 'weight': u('kerb_kg', 'kg'), 'seat': u('seat_mm', 'mm'), 'checked': t.date(m['checked'])}
     R = [('price', t('spec_price')), ('city', t('spec_city')), ('cc', t('spec_cc')), ('kwh', t('spec_kwh')), ('power', t.t(SPEC['power'])), ('torque', t.t(SPEC['torque'])), ('kmpl', t('spec_kmpl')), ('range', t('spec_range')), ('tank', t('spec_tank')), ('weight', t('spec_weight')), ('seat', t('spec_seat')), ('checked', t('spec_checked'))]
     data = {'rows': R, 'models': {s: {'name': MODELS[s].get('headline_for') or MODELS[s]['short'], 'url': t.url(s), 'v': v(MODELS[s])} for s in S_}}
     a, b = [x for x in POPULAR if x[0] in MODELS and x[1] in MODELS][0] if any(x[0] in MODELS and x[1] in MODELS for x in POPULAR) else (S_[0], S_[1])
@@ -562,7 +564,7 @@ OFF = ('Pages you opened before still work. Connect to the internet and try agai
 def norm(s): return ''.join(c for c in s.lower() if unicodedata.category(c)[0] in 'LMN')   # same rule as norm() in site.js
 def search_index(t):
     it = []
-    for s, m in MODELS.items(): it.append({'t': m['name'], 's': price_text(m, t), 'u': t.url(s), 'k': norm(' '.join([m['name'], s, tname(s), BRANDS[m['brand']]['name'], BRAND_NATIVE.get(m['brand'], ''), *NAMES['models'][s].values(), *NAMES['search'].get(s, []), t('seg_' + m['segment']), t('electric') if m['fuel'] == 'electric' else '']))})
+    for s, m in MODELS.items(): it.append({'t': m['name'], 's': price_text(m, t), 'u': t.url(s), 'k': norm(' '.join([m['name'], s, tname(s), BRANDS[m['brand']]['name'], BRAND_NATIVE.get(m['brand'], ''), *NAMES['models'][s].values(), *NAMES['search'].get(s, []), t('seg_' + m['segment']), t('electric') if m['fuel'] == 'electric' else t('cng') if m.get('cng') else '']))})
     for b in BR: it.append({'t': BRANDS[b]['name'], 's': t('brands'), 'u': t.url(b), 'k': norm(BRANDS[b]['name'] + b + BRAND_NATIVE.get(b, '') + ''.join(NAMES['brands'][b].values()) + ''.join(NAMES['search'].get(b, [])))})
     for s, x in [*TOOLS.items(), ('compare-bikes', COMPARE)]: it.append({'t': t.t(x['name']), 's': t('tools'), 'u': t.url(s), 'k': norm(t.t(x['name']) + x['name'][0])})
     for s, x in CATS.items(): it.append({'t': t.t(x['name']), 's': t.t(x['sub']), 'u': t.url(s), 'k': norm(''.join(x['name']) + s + t.t(x['h1']))})

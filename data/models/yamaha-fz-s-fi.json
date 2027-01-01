@@ -1,0 +1,419 @@
+{
+  "slug": "yamaha-fz-s-fi",
+  "brand": "yamaha-bikes",
+  "name": "Yamaha FZ-S Fi",
+  "short": "FZ-S Fi",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "naked",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Yamaha India: FZ-S Fi",
+      "url": "https://www.yamaha-motor-india.com/yamaha-fzs-fi-2025.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Yamaha India: FZ-S Fi Hybrid",
+      "url": "https://www.yamaha-motor-india.com/yamaha-fzs-fi-hybrid.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Yamaha FZ-S Fi",
+      "url": "https://www.zigwheels.com/yamaha-bikes/2025-fz-s-fi/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Yamaha FZ-S Fi specifications",
+      "url": "https://www.zigwheels.com/yamaha-bikes/2025-fz-s-fi/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Yamaha FZ-S Fi price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/yamaha/fz-s-fi/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Yamaha FZ-S Fi Ver 4.0 variants discontinued",
+      "url": "https://www.autocarindia.com/bike-news/yamaha-fz-s-fi-ver-40-variants-discontinued-441508",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Standard",
+      "price": 134200,
+      "source": "s1",
+      "note": {
+        "en": "Disc brakes front and rear, single-channel ABS, traction control, LCD meter with Bluetooth",
+        "hi": "आगे-पीछे डिस्क ब्रेक, सिंगल-चैनल ABS, ट्रैक्शन कंट्रोल, Bluetooth वाला LCD मीटर",
+        "bn": "সামনে-পিছনে ডিস্ক ব্রেক, সিঙ্গল-চ্যানেল ABS, ট্র্যাকশন কন্ট্রোল, Bluetooth-সহ LCD মিটার"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "The price is the Delhi ex-showroom figure in the price box on Yamaha's FZ-S Fi page on 2 January 2027, and it is the same for all five colours. ZigWheels is about 2 percent lower and Autocar India about 3 percent lower. Yamaha sells the FZ-S Fi Hybrid as a separate bike with its own price, so it is not in this table.",
+    "hi": "यह दिल्ली की एक्स-शोरूम कीमत है, जो 2 जनवरी 2027 को Yamaha के FZ-S Fi पेज के प्राइस बॉक्स में दी गई थी, और पाँचों रंगों के लिए एक ही है। ZigWheels पर कीमत करीब 2 प्रतिशत और Autocar India पर करीब 3 प्रतिशत कम है। Yamaha, FZ-S Fi Hybrid को अलग बाइक के तौर पर अलग कीमत पर बेचती है, इसलिए वह इस टेबल में नहीं है।",
+    "bn": "এটা 2 জানুয়ারি 2027-এ Yamaha-র FZ-S Fi পেজের দামের বক্সে দেওয়া দিল্লির এক্স-শোরুম দাম, পাঁচটা রঙের জন্যই এক। ZigWheels-এ দাম প্রায় 2 শতাংশ আর Autocar India-তে প্রায় 3 শতাংশ কম। Yamaha FZ-S Fi Hybrid-কে আলাদা বাইক হিসেবে আলাদা দামে বিক্রি করে, তাই সেটা এই টেবিলে নেই।"
+  },
+  "headline": {
+    "cc": 149,
+    "power_ps": 12.4,
+    "torque_nm": 13.3,
+    "kerb_kg": 137,
+    "seat_mm": 790,
+    "tank_l": 13,
+    "mileage_kmpl": 60,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "60 km/l, ARAI figure as listed by ZigWheels, which gives the same one for the FZ-S Fi Hybrid. Yamaha's page gives no mileage figure.",
+      "hi": "60 km/l, ZigWheels पर दिया गया ARAI का आँकड़ा; वहाँ FZ-S Fi Hybrid के लिए भी यही लिखा है। Yamaha के पेज पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "60 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ; সেখানে FZ-S Fi Hybrid-এর জন্যও একই লেখা। Yamaha-র পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "149 cc, air-cooled, 4-stroke, SOHC, 2 valves, fuel injection",
+        "hi": "149 cc, एयर कूल्ड, 4-स्ट्रोक, SOHC, 2 वाल्व, फ़्यूल इंजेक्शन",
+        "bn": "149 cc, এয়ার কুলড, 4-স্ট্রোক, SOHC, 2 ভালভ, ফুয়েল ইনজেকশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "149 cc",
+        "hi": "149 cc",
+        "bn": "149 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "9.1 kW (12.4 PS) at 7,250 rpm",
+        "hi": "9.1 kW (12.4 PS), 7,250 rpm पर",
+        "bn": "7,250 rpm-এ 9.1 kW (12.4 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "13.3 Nm at 5,500 rpm",
+        "hi": "13.3 Nm, 5,500 rpm पर",
+        "bn": "5,500 rpm-এ 13.3 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed",
+        "hi": "5-स्पीड",
+        "bn": "5-স্পিড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "13 litres",
+        "hi": "13 लीटर",
+        "bn": "13 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "115 km/h (claimed, as listed by ZigWheels)",
+        "hi": "115 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "115 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "137 kg, with a full tank",
+        "hi": "137 kg, टंकी भरी होने पर",
+        "bn": "137 kg, ট্যাঙ্ক ভরা অবস্থায়"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "790 mm",
+        "hi": "790 mm",
+        "bn": "790 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "165 mm",
+        "hi": "165 mm",
+        "bn": "165 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,330 mm",
+        "hi": "1,330 mm",
+        "bn": "1,330 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,000 mm long, 780 mm wide, 1,075 mm high",
+        "hi": "2,000 mm लंबी, 780 mm चौड़ी, 1,075 mm ऊँची",
+        "bn": "লম্বায় 2,000 mm, চওড়ায় 780 mm, উচ্চতায় 1,075 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "282 mm disc",
+        "hi": "282 mm डिस्क",
+        "bn": "282 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "220 mm disc",
+        "hi": "220 mm डिस्क",
+        "bn": "220 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Single-channel",
+        "hi": "सिंगल-चैनल",
+        "bn": "সিঙ্গল-চ্যানেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Monoshock, 7-step adjustable",
+        "hi": "मोनोशॉक, 7-स्टेप एडजस्टेबल",
+        "bn": "মনোশক, 7 ধাপে অ্যাডজাস্ট করা যায়"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "100/80-17, tubeless",
+        "hi": "100/80-17, ट्यूबलेस",
+        "bn": "100/80-17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "140/60 R17, tubeless radial",
+        "hi": "140/60 R17, ट्यूबलेस रेडियल",
+        "bn": "140/60 R17, টিউবলেস রেডিয়াল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Traction control, LCD meter, Y-Connect Bluetooth with call, SMS and email alerts, LED headlamp, LED tail lamp, LED indicators, two-level seat, side stand engine cut-off, electric start only. Yamaha's page lists no navigation for this bike",
+        "hi": "ट्रैक्शन कंट्रोल, LCD मीटर, कॉल, SMS और ईमेल अलर्ट वाला Y-Connect Bluetooth, LED हेडलैंप, LED टेललैंप, LED इंडिकेटर, दो लेवल वाली सीट, साइड स्टैंड इंजन कट-ऑफ़, सिर्फ़ सेल्फ़ स्टार्ट। Yamaha के पेज पर इस बाइक में नेविगेशन नहीं बताया गया है",
+        "bn": "ট্র্যাকশন কন্ট্রোল, LCD মিটার, কল, SMS ও ইমেল অ্যালার্ট-সহ Y-Connect Bluetooth, LED হেডল্যাম্প, LED টেলল্যাম্প, LED ইন্ডিকেটর, দুই ধাপের সিট, সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ, শুধু সেলফ স্টার্ট। Yamaha-র পেজে এই বাইকে নেভিগেশনের উল্লেখ নেই"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "2 years, as listed by ZigWheels",
+        "hi": "2 साल, ZigWheels के मुताबिक",
+        "bn": "2 বছর, ZigWheels-এর তথ্য অনুযায়ী"
+      },
+      "source": "z2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Metallic Black",
+      "Metallic Grey",
+      "Matte Black",
+      "Ice Fluo-Vermillion",
+      "Cyber Green"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Yamaha FZ-S Fi is a 149 cc naked bike that weighs 137 kg and makes 12.4 PS. It comes in one version, with disc brakes at both ends, single-channel ABS and traction control. It suits city riders who want a fairly light, muscular-looking bike for everyday use.",
+    "hi": "Yamaha FZ-S Fi, 149 cc की नेकेड बाइक है, जिसका वज़न 137 kg और पावर 12.4 PS है। यह एक ही वेरिएंट में आती है, जिसमें आगे-पीछे डिस्क ब्रेक, सिंगल-चैनल ABS और ट्रैक्शन कंट्रोल है। यह शहर में चलाने वाले उन लोगों के लिए ठीक है जिन्हें रोज़ के लिए दमदार लुक वाली, थोड़ी हल्की बाइक चाहिए।",
+    "bn": "Yamaha FZ-S Fi একটা 149 cc নেকেড বাইক, ওজন 137 kg আর পাওয়ার 12.4 PS। একটাই ভ্যারিয়েন্ট, তাতে সামনে-পিছনে ডিস্ক ব্রেক, সিঙ্গল-চ্যানেল ABS আর ট্র্যাকশন কন্ট্রোল আছে। শহরের যেসব রাইডার রোজকার জন্য শক্তপোক্ত চেহারার, একটু হালকা বাইক চান, তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "City riders who find most 160 cc bikes heavy",
+      "Commuters who ride on wet or dusty roads and want traction control",
+      "Riders moving up from a 110 or 125 cc bike who do not need strong pickup"
+    ],
+    "hi": [
+      "शहर में चलाने वाले, जिन्हें 160 cc की ज़्यादातर बाइक भारी लगती हैं",
+      "रोज़ आने-जाने वाले, जो गीली या धूल भरी सड़कों पर चलते हैं और ट्रैक्शन कंट्रोल चाहते हैं",
+      "110 या 125 cc से आगे बढ़ने वाले, जिन्हें बहुत तेज़ पिकअप की ज़रूरत नहीं"
+    ],
+    "bn": [
+      "শহরের রাইডার, যাঁদের বেশিরভাগ 160 cc বাইক ভারী লাগে",
+      "রোজকার যাত্রী, যাঁরা ভেজা বা ধুলোভরা রাস্তায় চালান আর ট্র্যাকশন কন্ট্রোল চান",
+      "110 বা 125 cc থেকে যাঁরা বড় বাইকে আসছেন, আর যাঁদের খুব জোরালো পিকআপ দরকার নেই"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Weighs 137 kg, against 139 kg for the Honda Unicorn and 148 kg for the Suzuki Gixxer SF",
+      "Traction control is standard; on the Bajaj Pulsar N160 only some versions have it",
+      "220 mm rear disc, where the Honda Unicorn has a drum",
+      "13 litre tank, one litre more than the Gixxer SF and the TVS Apache RTR 160 4V"
+    ],
+    "hi": [
+      "वज़न 137 kg, जबकि Honda Unicorn का 139 kg और Suzuki Gixxer SF का 148 kg है",
+      "ट्रैक्शन कंट्रोल स्टैंडर्ड मिलता है; Bajaj Pulsar N160 में यह सिर्फ़ कुछ वेरिएंट में है",
+      "पीछे 220 mm की डिस्क है, जबकि Honda Unicorn में ड्रम है",
+      "13 लीटर का टैंक, यानी Gixxer SF और TVS Apache RTR 160 4V से एक लीटर ज़्यादा"
+    ],
+    "bn": [
+      "ওজন 137 kg, Honda Unicorn-এর 139 kg আর Suzuki Gixxer SF-এর 148 kg",
+      "ট্র্যাকশন কন্ট্রোল স্ট্যান্ডার্ড হিসেবে আছে; Bajaj Pulsar N160-র শুধু কিছু ভ্যারিয়েন্টে আছে",
+      "পিছনে 220 mm ডিস্ক, Honda Unicorn-এ সেখানে ড্রাম",
+      "13 লিটারের ট্যাঙ্ক, Gixxer SF আর TVS Apache RTR 160 4V-র চেয়ে এক লিটার বেশি"
+    ]
+  },
+  "cons": {
+    "en": [
+      "12.4 PS is less than the Honda Unicorn's 13.2 PS and the 16 PS of the lowest-priced Pulsar N160",
+      "Only single-channel ABS, while the Pulsar N160 and Apache RTR 160 4V also come with dual-channel",
+      "No navigation on the meter, which the Suzuki Gixxer SF has, and no kick starter, which the Honda Unicorn has"
+    ],
+    "hi": [
+      "12.4 PS की पावर Honda Unicorn के 13.2 PS और सबसे कम कीमत वाली Pulsar N160 के 16 PS से कम है",
+      "ABS सिर्फ़ सिंगल-चैनल है, जबकि Pulsar N160 और Apache RTR 160 4V डुअल-चैनल में भी आती हैं",
+      "मीटर पर नेविगेशन नहीं है, जो Suzuki Gixxer SF में है, और किक स्टार्ट नहीं है, जो Honda Unicorn में है"
+    ],
+    "bn": [
+      "পাওয়ার 12.4 PS, Honda Unicorn-এর 13.2 PS আর সবচেয়ে কম দামের Pulsar N160-র 16 PS-এর চেয়ে কম",
+      "শুধু সিঙ্গল-চ্যানেল ABS, Pulsar N160 আর Apache RTR 160 4V ডুয়াল-চ্যানেলেও পাওয়া যায়",
+      "মিটারে নেভিগেশন নেই, যা Suzuki Gixxer SF-এ আছে, আর কিক স্টার্ট নেই, যা Honda Unicorn-এ আছে"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the FZ-S Fi and the FZ-S Fi Hybrid?",
+        "hi": "FZ-S Fi और FZ-S Fi Hybrid में क्या फ़र्क है?",
+        "bn": "FZ-S Fi আর FZ-S Fi Hybrid-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Yamaha lists the Hybrid as a separate, costlier bike. It adds a starter motor that also assists the engine, automatic stop-start, a quiet start, and a colour TFT meter with navigation and music control. Power, torque and brakes are the same, and it weighs 138 kg, 1 kg more.",
+        "hi": "Yamaha, Hybrid को अलग और महँगी बाइक के तौर पर बेचती है। उसमें इंजन की मदद करने वाली स्टार्टर मोटर, ऑटोमैटिक स्टॉप-स्टार्ट, बिना शोर के स्टार्ट होने की सुविधा, और नेविगेशन व म्यूज़िक कंट्रोल वाला कलर TFT मीटर मिलता है। पावर, टॉर्क और ब्रेक एक जैसे हैं, और वज़न 138 kg है, यानी 1 kg ज़्यादा।",
+        "bn": "Hybrid-কে Yamaha আলাদা, বেশি দামের বাইক হিসেবে বিক্রি করে। তাতে বাড়তি আছে ইঞ্জিনকে সাহায্য করার স্টার্টার মোটর, অটোমেটিক স্টপ-স্টার্ট, শব্দহীন স্টার্ট, আর নেভিগেশন ও মিউজিক কন্ট্রোল-সহ কালার TFT মিটার। পাওয়ার, টর্ক আর ব্রেক একই, ওজন 138 kg, মানে 1 kg বেশি।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the FZ-S Fi the same as the FZ-Fi, FZ-X or FZ Rave?",
+        "hi": "क्या FZ-S Fi, FZ-Fi, FZ-X और FZ Rave एक ही बाइक हैं?",
+        "bn": "FZ-S Fi, FZ-Fi, FZ-X আর FZ Rave কি একই বাইক?"
+      },
+      "a": {
+        "en": "No. Yamaha gives each of them its own page and price. Autocar India says they share the 149 cc engine and its power figures. The FZ-Fi is the base model, the FZ Rave is an FZ-Fi with a different headlamp and colours, and the FZ-X has retro styling.",
+        "hi": "नहीं। Yamaha की साइट पर हर एक का पेज और कीमत अलग है। Autocar India के मुताबिक इनमें 149 cc का इंजन और पावर एक जैसी है। FZ-Fi बेस मॉडल है, FZ Rave अलग हेडलैंप और रंगों वाली FZ-Fi है, और FZ-X की स्टाइलिंग रेट्रो है।",
+        "bn": "না। Yamaha-র সাইটে প্রত্যেকটার পেজ আর দাম আলাদা। Autocar India-র মতে এগুলোর 149 cc ইঞ্জিন আর পাওয়ার একই। FZ-Fi হল বেস মডেল, FZ Rave হল আলাদা হেডল্যাম্প আর রঙের FZ-Fi, আর FZ-X-এর চেহারা রেট্রো।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the older FZ-S Fi Ver 4.0 still sold?",
+        "hi": "क्या पुरानी FZ-S Fi Ver 4.0 अब भी बिकती है?",
+        "bn": "পুরনো FZ-S Fi Ver 4.0 কি এখনও বিক্রি হয়?"
+      },
+      "a": {
+        "en": "Not as part of Yamaha's current range. Autocar India reported in December 2026 that the Ver 4.0 and Ver 4.0 DLX were removed from Yamaha's website. Some price sites still list them, so check which bike a dealer's quote is for.",
+        "hi": "यह अब Yamaha की मौजूदा रेंज में नहीं है। Autocar India ने दिसंबर 2026 में बताया कि Ver 4.0 और Ver 4.0 DLX को Yamaha की वेबसाइट से हटा दिया गया है। कुछ प्राइस साइटों पर ये अब भी दिखती हैं, इसलिए देख लें कि डीलर ने कीमत किस बाइक की बताई है।",
+        "bn": "এটা আর Yamaha-র এখনকার রেঞ্জে নেই। Autocar India ডিসেম্বর 2026-এ জানিয়েছে, Ver 4.0 আর Ver 4.0 DLX Yamaha-র ওয়েবসাইট থেকে সরিয়ে দেওয়া হয়েছে। কিছু দামের সাইটে এখনও এগুলো দেখা যায়, তাই ডিলার কোন বাইকের দাম বলছেন দেখে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the FZ-S Fi have ABS on both wheels?",
+        "hi": "क्या FZ-S Fi के दोनों पहियों में ABS है?",
+        "bn": "FZ-S Fi-র দুই চাকাতেই কি ABS আছে?"
+      },
+      "a": {
+        "en": "No. It has single-channel ABS, which works on the front wheel. The rear wheel has a 220 mm disc without ABS. Traction control is a separate system that limits rear wheel spin when you accelerate.",
+        "hi": "नहीं। इसमें सिंगल-चैनल ABS है, जो आगे के पहिए पर काम करता है। पीछे 220 mm की डिस्क है, पर उस पर ABS नहीं है। ट्रैक्शन कंट्रोल अलग सिस्टम है, जो एक्सेलरेटर देने पर पिछले पहिए को फिसलने से रोकने में मदद करता है।",
+        "bn": "না। এতে সিঙ্গল-চ্যানেল ABS, যা সামনের চাকায় কাজ করে। পিছনে 220 mm ডিস্ক আছে, কিন্তু তাতে ABS নেই। ট্র্যাকশন কন্ট্রোল আলাদা ব্যবস্থা, অ্যাক্সিলারেটর দিলে পিছনের চাকার পিছলে যাওয়া কমায়।"
+      }
+    }
+  ],
+  "rivals": [
+    "bajaj-pulsar-n160",
+    "tvs-rtr",
+    "honda-unicorn",
+    "suzuki-gixxer-sf-150"
+  ],
+  "owner_note": "New page. Yamaha gives the FZ-S Fi and the FZ-S Fi Hybrid separate menu entries, pages and price boxes, so the Hybrid is in a FAQ and the page has one version. Autocar India calls it Standard, ZigWheels STD. Delhi price read in a browser from Yamaha's price box on 2 January 2027: 1,34,200, the same for all five colours; agrees with the brand row. The Hybrid shows 1,44,640, also as in its row. ZigWheels: 1,32,150 and 1,42,470, which equal a second, older price field behind Yamaha's own price box. Autocar India: 1,29,880 for the Standard. All under 5 percent, so no second figure. Mileage: 60 as ARAI on ZigWheels for both the STD and the Hybrid; its answers give it once for the FZ-S Fi and once for the Hybrid. ZigWheels gives 46 for the older FZS-FI V4, a discontinued version with the same engine size. Autocar India gives no ARAI figure, only averages of about 47.5 in the city and 49.9 on the highway, not used. Yamaha's weight is 137 kg, Autocar India says 135. ZigWheels credits Bluetooth to the Hybrid only; Yamaha's page lists it for the FZ-S Fi too and is followed. Autocar India wrote that Matte Black was dropped; Yamaha's page still shows it. Warranty and top speed are from ZigWheels."
+}

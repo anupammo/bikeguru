@@ -2,8 +2,8 @@
    Pages: network first (4 seconds), then the saved copy, then the offline page.
    Static files have a hash in the name, so a saved copy never goes stale.
    Saved pages and photos live in their own stores, so a new version of the site does not wipe them. */
-const VERSION = 'wg-0896db9605', PAGES = 'wg-pages', FILES = 'wg-files', MAX = { [PAGES]: 40, [FILES]: 80 };
-const CORE = ["/", "/hi", "/bn", "/offline", "/assets/fonts/Inter-OFL.cc36dd53b8.txt", "/assets/fonts/inter-var.a4625d875c.woff2", "/assets/js/site.3f252836f4.js", "/assets/js/tools.a07a067833.js", "/assets/css/site.6a6fbd170e.css", "/assets/search-en.5122118ed5.json", "/assets/search-hi.ab71e3e93f.json", "/assets/search-bn.d05776f025.json", "/favicon.svg"];
+const VERSION = 'wg-45e5073756', PAGES = 'wg-pages', FILES = 'wg-files', MAX = { [PAGES]: 40, [FILES]: 80 };
+const CORE = ["/", "/hi", "/bn", "/offline", "/assets/fonts/Inter-OFL.cc36dd53b8.txt", "/assets/fonts/inter-var.a4625d875c.woff2", "/assets/js/site.3f252836f4.js", "/assets/js/tools.a07a067833.js", "/assets/css/site.6a6fbd170e.css", "/assets/search-en.db275552b6.json", "/assets/search-hi.859ce5a8ee.json", "/assets/search-bn.c414057697.json", "/favicon.svg"];
 const keep = async (name, key, res) => { const c = await caches.open(name); await c.put(key, res); const k = await c.keys(); for (const x of k.slice(0, Math.max(0, k.length - MAX[name]))) await c.delete(x); };
 const from = async (name, key) => (await caches.open(name)).match(key);
 self.addEventListener('install', (e) => e.waitUntil(caches.open(VERSION).then((c) => c.addAll(CORE)).then(() => self.skipWaiting())));

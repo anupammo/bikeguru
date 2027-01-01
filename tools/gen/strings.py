@@ -19,7 +19,7 @@ S = {
  # segments
  'seg_commuter': ('Commuter', 'कम्यूटर', 'কমিউটার'), 'seg_sports': ('Sports', 'स्पोर्ट्स', 'স্পোর্টস'), 'seg_naked': ('Naked', 'नेकेड', 'নেকেড'),
  'seg_cruiser': ('Cruiser', 'क्रूज़र', 'ক্রুজার'), 'seg_roadster': ('Roadster', 'रोडस्टर', 'রোডস্টার'), 'seg_scooter': ('Scooter', 'स्कूटर', 'স্কুটার'), 'seg_adventure': ('Adventure', 'एडवेंचर', 'অ্যাডভেঞ্চার'),
- 'electric': ('Electric', 'इलेक्ट्रिक', 'ইলেকট্রিক'), 'petrol': ('Petrol', 'पेट्रोल', 'পেট্রোল'), 'discontinued': ('Discontinued', 'बंद हो चुकी', 'উৎপাদন বন্ধ'),
+ 'cng': ('CNG + petrol', 'CNG + पेट्रोल', 'CNG + পেট্রোল'), 'electric': ('Electric', 'इलेक्ट्रिक', 'ইলেকট্রিক'), 'petrol': ('Petrol', 'पेट्रोल', 'পেট্রোল'), 'discontinued': ('Discontinued', 'बंद हो चुकी', 'উৎপাদন বন্ধ'),
  # prices
  'from': ('From {p}', '{p} से शुरू', '{p} থেকে শুরু'), 'exshow': ('ex-showroom {c}', 'एक्स-शोरूम {c}', 'এক্স-শোরুম {c}'),
  'checked': ('Checked {d}', '{d} को जाँचा गया', '{d} তারিখে যাচাই করা'), 'source': ('Source', 'स्रोत', 'সূত্র'), 'sources': ('Sources', 'स्रोत', 'সূত্র'),

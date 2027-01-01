@@ -1,0 +1,431 @@
+{
+  "slug": "hero-xpulse-210",
+  "brand": "hero-bikes",
+  "name": "Hero Xpulse 210",
+  "short": "Xpulse 210",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "adventure",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Hero MotoCorp: Xpulse 210 price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/xpulse-210-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Hero MotoCorp: Xpulse 210 product page",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/xpulse-210.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s3",
+      "title": "Hero MotoCorp: Xpulse 210 brochure (PDF)",
+      "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/performance/content-fragments/xpulse-210/brouchure/xpulse-brouchure.pdf",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s4",
+      "title": "Hero MotoCorp: Xpulse 200 4V product page",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/xpulse-200-4v.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Hero XPulse 210",
+      "url": "https://www.zigwheels.com/hero-bikes/xpulse-210/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Hero XPulse 210 specifications",
+      "url": "https://www.zigwheels.com/hero-bikes/xpulse-210/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Hero MotoCorp Xpulse 210",
+      "url": "https://www.autocarindia.com/bikes/hero-motocorp/xpulse-210",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Xpulse 210 price and variants explained",
+      "url": "https://www.autocarindia.com/auto-features/hero-xpulse-210-price-and-variants-explained-440342",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Base",
+      "price": 170245,
+      "source": "s1",
+      "note": {
+        "en": "Single-channel ABS, LCD meter, 168 kg; Glacier White",
+        "hi": "सिंगल-चैनल ABS, LCD मीटर, 168 kg; रंग Glacier White",
+        "bn": "সিঙ্গল-চ্যানেল ABS, LCD মিটার, 168 kg; রং Glacier White"
+      }
+    },
+    {
+      "name": "Top",
+      "price": 179463,
+      "source": "s1",
+      "note": {
+        "en": "Dual-channel ABS, TFT meter, windscreen, knuckle guards and luggage plate, 170 kg; Azure Blue or Alpine Silver",
+        "hi": "डुअल-चैनल ABS, TFT मीटर, विंडस्क्रीन, नकल गार्ड और लगेज प्लेट, 170 kg; रंग Azure Blue या Alpine Silver",
+        "bn": "ডুয়াল-চ্যানেল ABS, TFT মিটার, উইন্ডস্ক্রিন, নাকল গার্ড আর লাগেজ প্লেট, 170 kg; রং Azure Blue বা Alpine Silver"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are from Hero's own Delhi price page on 2 January 2027. ZigWheels' Delhi variant table shows the same two figures, though an older starting price, 2,000 rupees lower, was still printed at the top of one of its pages. Autocar India is about 3 percent lower, so ask the dealer for the current figure.",
+    "hi": "ये कीमतें 2 जनवरी 2027 को Hero के दिल्ली वाले प्राइस पेज पर दी गई थीं। ZigWheels की दिल्ली वाली वेरिएंट टेबल में भी यही दोनों कीमतें हैं, हालाँकि उसके एक पेज पर सबसे ऊपर 2,000 रुपये कम वाली पुरानी शुरुआती कीमत अब भी दिख रही थी। Autocar India पर कीमत करीब 3 प्रतिशत कम है, इसलिए डीलर से ताज़ा कीमत पूछ लें।",
+    "bn": "দামগুলো 2 জানুয়ারি 2027-এ Hero-র দিল্লির দামের পেজে দেওয়া ছিল। ZigWheels-এর দিল্লির ভ্যারিয়েন্ট টেবিলেও এই দুটো দামই আছে, তবে ওদের একটা পেজের একেবারে উপরে তখনও 2,000 টাকা কম পুরনো শুরুর দাম দেখাচ্ছিল। Autocar India-তে দাম প্রায় 3 শতাংশ কম, তাই এখনকার দাম ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 210,
+    "power_ps": 24.6,
+    "torque_nm": 20.7,
+    "kerb_kg": 168,
+    "seat_mm": 830,
+    "tank_l": 13,
+    "mileage_kmpl": 40,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s2",
+  "headline_for": "Base",
+  "mileage": {
+    "text": {
+      "en": "40 km/l, ARAI figure listed by ZigWheels for both versions. Autocar India also puts the ARAI figure at around 40 km/l. Hero's page gives no mileage figure.",
+      "hi": "40 km/l, ZigWheels पर दोनों वेरिएंट के लिए दिया गया ARAI का आँकड़ा। Autocar India के मुताबिक भी ARAI का आँकड़ा करीब 40 km/l है। Hero के पेज पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "40 km/l, ZigWheels-এ দুটো ভ্যারিয়েন্টের জন্যই দেওয়া ARAI মাইলেজ। Autocar India-র হিসেবেও ARAI মাইলেজ প্রায় 40 km/l। Hero-র পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4-stroke, DOHC, 4 valves, fuel injection",
+        "hi": "सिंगल सिलेंडर, 4-स्ट्रोक, DOHC, 4 वाल्व, फ़्यूल इंजेक्शन",
+        "bn": "সিঙ্গল সিলিন্ডার, 4-স্ট্রোক, DOHC, 4 ভালভ, ফুয়েল ইনজেকশন"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "210 cc",
+        "hi": "210 cc",
+        "bn": "210 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "24.6 PS at 9,250 rpm",
+        "hi": "24.6 PS, 9,250 rpm पर",
+        "bn": "9,250 rpm-এ 24.6 PS"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "20.7 Nm at 7,250 rpm",
+        "hi": "20.7 Nm, 7,250 rpm पर",
+        "bn": "7,250 rpm-এ 20.7 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed, wet assist and slipper clutch",
+        "hi": "6-स्पीड, वेट असिस्ट और स्लिपर क्लच",
+        "bn": "6-স্পিড, ওয়েট অ্যাসিস্ট ও স্লিপার ক্লাচ"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Liquid cooled",
+        "hi": "लिक्विड कूल्ड",
+        "bn": "লিকুইড কুলড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "13 litres",
+        "hi": "13 लीटर",
+        "bn": "13 লিটার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "168 kg (Base), 170 kg (Top)",
+        "hi": "168 kg (Base), 170 kg (Top)",
+        "bn": "168 kg (Base), 170 kg (Top)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "830 mm",
+        "hi": "830 mm",
+        "bn": "830 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "220 mm",
+        "hi": "220 mm",
+        "bn": "220 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,446 mm",
+        "hi": "1,446 mm",
+        "bn": "1,446 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,254 x 872 x 1,230 mm (Base), 2,254 x 884 x 1,348 mm (Top)",
+        "hi": "2,254 x 872 x 1,230 mm (Base), 2,254 x 884 x 1,348 mm (Top)",
+        "bn": "2,254 x 872 x 1,230 mm (Base), 2,254 x 884 x 1,348 mm (Top)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "276 mm petal disc on both versions",
+        "hi": "दोनों वेरिएंट में 276 mm पेटल डिस्क",
+        "bn": "দুটো ভ্যারিয়েন্টেই 276 mm পেটাল ডিস্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "220 mm petal disc on both versions",
+        "hi": "दोनों वेरिएंट में 220 mm पेटल डिस्क",
+        "bn": "দুটো ভ্যারিয়েন্টেই 220 mm পেটাল ডিস্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Single-channel on the Base, dual-channel on the Top; three ABS modes on both",
+        "hi": "Base में सिंगल-चैनल, Top में डुअल-चैनल; दोनों में तीन ABS मोड",
+        "bn": "Base-এ সিঙ্গল-চ্যানেল, Top-এ ডুয়াল-চ্যানেল; দুটোতেই তিনটে ABS মোড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "41 mm telescopic forks, 210 mm travel",
+        "hi": "41 mm टेलिस्कोपिक फ़ोर्क, 210 mm ट्रैवल",
+        "bn": "41 mm টেলিস্কোপিক ফর্ক, 210 mm ট্র্যাভেল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Linkage-type monoshock, 10-step adjustable, 205 mm travel",
+        "hi": "लिंकेज टाइप मोनोशॉक, 10-स्टेप एडजस्टेबल, 205 mm ट्रैवल",
+        "bn": "লিঙ্কেজ টাইপ মনোশক, 10 ধাপে অ্যাডজাস্ট করা যায়, 205 mm ট্র্যাভেল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-21, tube type, on a spoke wheel",
+        "hi": "90/90-21, ट्यूब वाला, स्पोक व्हील पर",
+        "bn": "90/90-21, টিউব টাইপ, স্পোক হুইলে"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "120/80-18, tube type, on a spoke wheel",
+        "hi": "120/80-18, ट्यूब वाला, स्पोक व्हील पर",
+        "bn": "120/80-18, টিউব টাইপ, স্পোক হুইলে"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Both: LED projector headlamp with DRL, LED tail lamp and indicators, hazard lights, electric start. Base: 4.2-inch LCD meter. Top: 4.2-inch TFT meter, windscreen, knuckle guards and luggage plate. Hero lists Bluetooth call and SMS alerts and turn-by-turn navigation without naming a version; Autocar India links Bluetooth to the TFT meter of the Top, while ZigWheels lists it as standard",
+        "hi": "दोनों में: DRL वाला LED प्रोजेक्टर हेडलैंप, LED टेललैंप और इंडिकेटर, हैज़र्ड लाइट, इलेक्ट्रिक स्टार्ट। Base: 4.2 इंच का LCD मीटर। Top: 4.2 इंच का TFT मीटर, विंडस्क्रीन, नकल गार्ड और लगेज प्लेट। Hero ने Bluetooth पर कॉल व SMS अलर्ट और टर्न-बाय-टर्न नेविगेशन लिखा है, पर वेरिएंट नहीं बताया; Autocar India के मुताबिक Bluetooth, Top के TFT मीटर के साथ आता है, जबकि ZigWheels इसे स्टैंडर्ड बताता है",
+        "bn": "দুটোতেই: DRL সহ LED প্রজেক্টর হেডল্যাম্প, LED টেলল্যাম্প ও ইন্ডিকেটর, হ্যাজার্ড লাইট, ইলেকট্রিক স্টার্ট। Base: 4.2 ইঞ্চির LCD মিটার। Top: 4.2 ইঞ্চির TFT মিটার, উইন্ডস্ক্রিন, নাকল গার্ড আর লাগেজ প্লেট। Hero Bluetooth-এ কল ও SMS অ্যালার্ট আর টার্ন-বাই-টার্ন নেভিগেশনের কথা লিখেছে, তবে কোন ভ্যারিয়েন্টে তা বলেনি; Autocar India-র মতে Bluetooth আসে Top-এর TFT মিটারের সঙ্গে, ZigWheels-এ এটা স্ট্যান্ডার্ড বলে লেখা"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "5 years or 70,000 km, whichever comes first",
+        "hi": "5 साल या 70,000 km, जो भी पहले हो",
+        "bn": "5 বছর বা 70,000 km, যেটা আগে হয়"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Glacier White",
+      "Azure Blue",
+      "Alpine Silver"
+    ],
+    "source": "s2"
+  },
+  "summary": {
+    "en": "The Hero Xpulse 210 is an adventure bike with a 210 cc liquid-cooled engine, a 21-inch front wheel and 210 mm of front suspension travel. It comes as the Base and the Top, which differ in ABS, meter and fittings. Of the two bikes compared on this page, the Royal Enfield Himalayan 450 is also an adventure bike, while the KTM 250 Duke is a road bike.",
+    "hi": "Hero Xpulse 210 एडवेंचर बाइक है, जिसमें 210 cc का लिक्विड कूल्ड इंजन, 21 इंच का अगला पहिया और आगे 210 mm का सस्पेंशन ट्रैवल है। यह Base और Top, दो वेरिएंट में आती है, जिनमें ABS, मीटर और साथ मिलने वाले सामान का फ़र्क है। इस पेज पर जिन दो बाइकों से तुलना है, उनमें Royal Enfield Himalayan 450 भी एडवेंचर बाइक है, जबकि KTM 250 Duke पक्की सड़क के लिए बनी बाइक है।",
+    "bn": "Hero Xpulse 210 একটা অ্যাডভেঞ্চার বাইক, এতে আছে 210 cc লিকুইড কুলড ইঞ্জিন, সামনে 21 ইঞ্চির চাকা আর সামনে 210 mm সাসপেনশন ট্র্যাভেল। Base আর Top, এই দুই ভ্যারিয়েন্টে পাওয়া যায়, তফাত ABS, মিটার আর বাড়তি সরঞ্জামে। এই পেজে যে দুটো বাইকের সঙ্গে তুলনা আছে, তার মধ্যে Royal Enfield Himalayan 450-ও অ্যাডভেঞ্চার বাইক, কিন্তু KTM 250 Duke পাকা রাস্তার বাইক।"
+  },
+  "suits": {
+    "en": [
+      "Riders who often take broken or unpaved roads",
+      "Newer off-road riders who want something lighter than the 196 kg Himalayan 450",
+      "Taller riders who are comfortable with an 830 mm seat"
+    ],
+    "hi": [
+      "जो अक्सर टूटी या कच्ची सड़कों पर चलते हैं",
+      "ऑफ़-रोड की शुरुआत करने वाले, जिन्हें 196 kg की Himalayan 450 से हल्की बाइक चाहिए",
+      "लंबे राइडर, जिन्हें 830 mm की सीट से दिक्कत नहीं होती"
+    ],
+    "bn": [
+      "যাঁরা প্রায়ই ভাঙা বা কাঁচা রাস্তায় চালান",
+      "যাঁরা সবে অফ-রোড শুরু করছেন আর 196 kg-র Himalayan 450-এর চেয়ে হালকা বাইক চান",
+      "লম্বা রাইডার, যাঁদের 830 mm উঁচু সিটে অসুবিধা হয় না"
+    ]
+  },
+  "pros": {
+    "en": [
+      "210 mm of suspension travel in front and 205 mm at the rear, against 200 mm at both ends of the Himalayan 450",
+      "Weighs 168 to 170 kg, while the Himalayan 450 weighs 196 kg",
+      "220 mm of ground clearance, against 176 mm on the KTM 250 Duke",
+      "5-year or 70,000 km warranty"
+    ],
+    "hi": [
+      "आगे 210 mm और पीछे 205 mm का सस्पेंशन ट्रैवल, जबकि Himalayan 450 में दोनों तरफ़ 200 mm है",
+      "वज़न 168 से 170 kg, जबकि Himalayan 450 का 196 kg है",
+      "220 mm का ग्राउंड क्लीयरेंस, जबकि KTM 250 Duke में 176 mm है",
+      "5 साल या 70,000 km की वारंटी"
+    ],
+    "bn": [
+      "সামনে 210 mm আর পিছনে 205 mm সাসপেনশন ট্র্যাভেল, Himalayan 450-এ দুদিকেই 200 mm",
+      "ওজন 168 থেকে 170 kg, যেখানে Himalayan 450-এর ওজন 196 kg",
+      "220 mm গ্রাউন্ড ক্লিয়ারেন্স, KTM 250 Duke-এ সেটা 176 mm",
+      "5 বছর বা 70,000 km ওয়ারেন্টি"
+    ]
+  },
+  "cons": {
+    "en": [
+      "24.6 PS, against 31 PS for the KTM 250 Duke and 40.02 PS for the Himalayan 450",
+      "Tube-type tyres on both versions, so a puncture takes longer to fix than on the tubeless 250 Duke",
+      "The Base has single-channel ABS, while every Himalayan 450 has dual-channel ABS"
+    ],
+    "hi": [
+      "पावर 24.6 PS है, जबकि KTM 250 Duke में 31 PS और Himalayan 450 में 40.02 PS मिलती है",
+      "दोनों वेरिएंट में ट्यूब वाले टायर हैं, इसलिए पंक्चर बनाने में ट्यूबलेस टायर वाली 250 Duke से ज़्यादा समय लगता है",
+      "Base में सिंगल-चैनल ABS है, जबकि हर Himalayan 450 में डुअल-चैनल ABS मिलता है"
+    ],
+    "bn": [
+      "পাওয়ার 24.6 PS, KTM 250 Duke-এ সেটা 31 PS আর Himalayan 450-এ 40.02 PS",
+      "দুটো ভ্যারিয়েন্টেই টিউব টায়ার, তাই পাংচার সারাতে টিউবলেস টায়ারের 250 Duke-এর চেয়ে বেশি সময় লাগে",
+      "Base-এ সিঙ্গল-চ্যানেল ABS, অথচ সব Himalayan 450-এই ডুয়াল-চ্যানেল ABS আছে"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Xpulse 210 Base and Top?",
+        "hi": "Xpulse 210 के Base और Top वेरिएंट में क्या फ़र्क है?",
+        "bn": "Xpulse 210-এর Base আর Top ভ্যারিয়েন্টের মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine, brake discs, suspension and seat height are the same. The Base has single-channel ABS and an LCD meter and comes in Glacier White. The Top has dual-channel ABS, a TFT meter, a windscreen, knuckle guards and a luggage plate, weighs 2 kg more and comes in Azure Blue or Alpine Silver.",
+        "hi": "इंजन, ब्रेक डिस्क, सस्पेंशन और सीट की ऊँचाई एक जैसी है। Base में सिंगल-चैनल ABS और LCD मीटर है और यह Glacier White रंग में आती है। Top में डुअल-चैनल ABS, TFT मीटर, विंडस्क्रीन, नकल गार्ड और लगेज प्लेट मिलती है, वज़न 2 kg ज़्यादा है और रंग Azure Blue या Alpine Silver हैं।",
+        "bn": "ইঞ্জিন, ব্রেক ডিস্ক, সাসপেনশন আর সিটের উচ্চতা একই। Base-এ সিঙ্গল-চ্যানেল ABS আর LCD মিটার, রং Glacier White। Top-এ ডুয়াল-চ্যানেল ABS, TFT মিটার, উইন্ডস্ক্রিন, নাকল গার্ড আর লাগেজ প্লেট আছে, ওজন 2 kg বেশি, রং Azure Blue বা Alpine Silver।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Xpulse 210 the same as the Xpulse 200 4V?",
+        "hi": "क्या Xpulse 210 और Xpulse 200 4V एक ही बाइक हैं?",
+        "bn": "Xpulse 210 আর Xpulse 200 4V কি একই বাইক?"
+      },
+      "a": {
+        "en": "No, Hero sells them as two separate bikes. The 200 4V has a smaller oil-cooled engine and the 210 a liquid-cooled one. Hero lists 190 mm of front suspension travel and an 825 mm seat for the standard 200 4V, against 210 mm and 830 mm for the 210. The 200 4V also has a Pro version with an 891 mm seat. This page covers only the 210.",
+        "hi": "नहीं, Hero इन्हें दो अलग बाइक के तौर पर बेचती है। 200 4V में छोटा ऑयल कूल्ड इंजन है और 210 में लिक्विड कूल्ड। Hero ने साधारण 200 4V के लिए आगे 190 mm का सस्पेंशन ट्रैवल और 825 mm की सीट बताई है, जबकि 210 में ये 210 mm और 830 mm हैं। 200 4V का एक Pro वेरिएंट भी है, जिसकी सीट 891 mm ऊँची है। यह पेज सिर्फ़ 210 के बारे में है।",
+        "bn": "না, Hero এ দুটো আলাদা বাইক হিসেবে বিক্রি করে। 200 4V-তে ছোট অয়েল কুলড ইঞ্জিন, 210-এ লিকুইড কুলড। Hero-র হিসেবে সাধারণ 200 4V-র সামনের সাসপেনশন ট্র্যাভেল 190 mm আর সিট 825 mm, 210-এ সেটা 210 mm আর 830 mm। 200 4V-র একটা Pro ভ্যারিয়েন্টও আছে, তার সিট 891 mm উঁচু। এই পেজটা শুধু 210 নিয়ে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Xpulse 210, Himalayan 450 or KTM 250 Duke?",
+        "hi": "Xpulse 210, Himalayan 450 या KTM 250 Duke, कौन सी लें?",
+        "bn": "Xpulse 210, Himalayan 450 নাকি KTM 250 Duke?"
+      },
+      "a": {
+        "en": "The Himalayan 450 is the closer match: an adventure bike with 40.02 PS and a 17-litre tank, but it is 196 kg and costs much more. The 250 Duke is a road bike with 31 PS, 17-inch tubeless tyres and 176 mm of ground clearance. Look at the Xpulse if rough roads and low weight matter more to you than highway power.",
+        "hi": "Himalayan 450 इससे ज़्यादा मिलती-जुलती है: वह भी एडवेंचर बाइक है, 40.02 PS और 17 लीटर के टैंक के साथ, लेकिन उसका वज़न 196 kg है और कीमत काफ़ी ज़्यादा। 250 Duke पक्की सड़क की बाइक है, जिसमें 31 PS, 17 इंच के ट्यूबलेस टायर और 176 mm का ग्राउंड क्लीयरेंस है। अगर आपके लिए हाईवे की पावर से ज़्यादा खराब रास्ते और कम वज़न मायने रखते हैं, तो Xpulse देखें।",
+        "bn": "Himalayan 450-এর সঙ্গেই এর মিল বেশি: সেটাও অ্যাডভেঞ্চার বাইক, 40.02 PS আর 17 লিটারের ট্যাঙ্ক, তবে ওজন 196 kg আর দাম অনেক বেশি। 250 Duke পাকা রাস্তার বাইক, তাতে 31 PS, 17 ইঞ্চির টিউবলেস টায়ার আর 176 mm গ্রাউন্ড ক্লিয়ারেন্স। হাইওয়ের পাওয়ারের চেয়ে খারাপ রাস্তা আর কম ওজন আপনার কাছে বেশি জরুরি হলে Xpulse দেখুন।"
+      }
+    },
+    {
+      "q": {
+        "en": "What are the three ABS modes on the Xpulse 210?",
+        "hi": "Xpulse 210 के तीन ABS मोड कौन से हैं?",
+        "bn": "Xpulse 210-এর তিনটে ABS মোড কী কী?"
+      },
+      "a": {
+        "en": "Hero's brochure names them Road, Off-Road and Rally; Autocar India calls them Road, Trail and Off-road. Hero lists three modes for both versions, but the Base works with single-channel ABS and the Top with dual-channel ABS.",
+        "hi": "Hero के ब्रोशर में इनके नाम Road, Off-Road और Rally हैं; Autocar India इन्हें Road, Trail और Off-road लिखता है। Hero के मुताबिक तीनों मोड दोनों वेरिएंट में हैं, लेकिन Base में ABS सिंगल-चैनल है और Top में डुअल-चैनल।",
+        "bn": "Hero-র ব্রোশিওরে এগুলোর নাম Road, Off-Road আর Rally; Autocar India এগুলোকে Road, Trail আর Off-road বলে। Hero-র হিসেবে দুটো ভ্যারিয়েন্টেই তিনটে মোড আছে, তবে Base-এ ABS সিঙ্গল-চ্যানেল আর Top-এ ডুয়াল-চ্যানেল।"
+      }
+    }
+  ],
+  "rivals": [
+    "royal-enfield-himalayan-450",
+    "ktm-250-duke"
+  ],
+  "owner_note": "New page. Prices read on Hero's Delhi page on 2 January 2027: Base 1,70,245, Top 1,79,463; the brand row agrees. Hero's product page still carries older figures in its hidden data (1,62,065 and 1,71,283), not used. ZigWheels' Delhi variant table now matches Hero (1,70,245 and 1,79,463); the top of its overview page still showed 1,68,245 when checked. Autocar India Delhi: 1,64,565 and 1,73,783 (about 3 percent lower). Hero calls the upper version Top in its price list and comparison, but Pro in parts of its specification table; Top is used here. ABS: Hero's 2025 brochure says dual-channel for the bike as a whole; Hero's current page and both press sites say single-channel on the Base, so that was used. Colours: the brochure also shows Wild Red for the Base, but Hero's current page and Autocar India list only three colours, so it is left out. Dakar Edition: ZigWheels lists it as a colour and says 3 variants in places, but gives no price, and a January 2026 article there only expected a launch; Hero's price list and product page do not show it, so it is not on the page. Mileage: ARAI 40 on ZigWheels, around 40 on Autocar India; Autocar India's own test and owner figures are not used. Bluetooth by version is unclear between sources and the features row says so. Headline weight is for the Base. No top speed found. The 200 4V is described as oil cooled from Autocar India; seat and travel figures are from Hero's 200 4V page. Rival figures are from our own pages. ABS mode names: Hero's brochure and ZigWheels' specification page say Road, Off-Road, Rally; Autocar India and ZigWheels' review say Road, Trail, Off-road; the FAQ gives both."
+}

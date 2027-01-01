@@ -1,0 +1,463 @@
+{
+  "slug": "hero-destini-125",
+  "brand": "hero-bikes",
+  "name": "Hero Destini 125",
+  "short": "Destini 125",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "scooter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Hero MotoCorp: Destini 125 price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/scooters/new-destini-125-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Hero MotoCorp: New Destini 125 product page",
+      "url": "https://www.heromotocorp.com/en-in/scooters/new-destini-125.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s3",
+      "title": "Hero MotoCorp: Destini 125 brochure (PDF)",
+      "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/scooters/content-fragments/new-destini-125/assets/hero-destini-125-brochure.pdf",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s4",
+      "title": "Hero MotoCorp: Destini 110 product page",
+      "url": "https://www.heromotocorp.com/en-in/scooters/destini-110.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s5",
+      "title": "Hero MotoCorp: Destini Prime product page",
+      "url": "https://www.heromotocorp.com/en-in/scooters/destini-prime.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Hero Destini 125",
+      "url": "https://www.zigwheels.com/hero-bikes/destini-125/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Hero Destini 125 specifications",
+      "url": "https://www.zigwheels.com/hero-bikes/destini-125/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Hero Destini 125",
+      "url": "https://www.autocarindia.com/bikes/hero-motocorp/destini-125",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Hero Destini 125 specifications",
+      "url": "https://www.autocarindia.com/bikes/hero-motocorp/destini-125/specifications",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "VX",
+      "price": 81888,
+      "source": "s1",
+      "note": {
+        "en": "Front drum brake, digital-analogue meter, no Bluetooth",
+        "hi": "आगे ड्रम ब्रेक, डिजिटल-एनालॉग मीटर, Bluetooth नहीं",
+        "bn": "সামনে ড্রাম ব্রেক, ডিজিটাল-অ্যানালগ মিটার, Bluetooth নেই"
+      }
+    },
+    {
+      "name": "ZX",
+      "price": 91097,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, digital meter, Bluetooth, chrome trim",
+        "hi": "आगे डिस्क, डिजिटल मीटर, Bluetooth, क्रोम फ़िनिश",
+        "bn": "সামনে ডিস্ক, ডিজিটাল মিটার, Bluetooth, ক্রোম ফিনিশ"
+      }
+    },
+    {
+      "name": "ZX+",
+      "price": 91119,
+      "source": "s1",
+      "note": {
+        "en": "Same equipment as the ZX, with copper chrome trim",
+        "hi": "फ़ीचर ZX जैसे ही, कॉपर क्रोम फ़िनिश के साथ",
+        "bn": "ফিচার ZX-এর মতোই, সঙ্গে কপার ক্রোম ফিনিশ"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are from Hero's own Delhi price page on 2 January 2027, after Hero's January price increase. ZigWheels and Autocar India still show prices that are 1 to 3 percent lower. On Hero's page the ZX and ZX+ are almost the same price, so ask the dealer for the current figure before you choose.",
+    "hi": "ये कीमतें 2 जनवरी 2027 को Hero के दिल्ली वाले प्राइस पेज पर दी गई थीं, यानी जनवरी में कीमत बढ़ने के बाद की हैं। ZigWheels और Autocar India पर अभी भी 1 से 3 प्रतिशत कम कीमतें दिख रही हैं। Hero के पेज पर ZX और ZX+ की कीमत लगभग बराबर है, इसलिए चुनने से पहले डीलर से ताज़ा कीमत पूछ लें।",
+    "bn": "দামগুলো 2 জানুয়ারি 2027-এ Hero-র দিল্লির দামের পেজে দেওয়া ছিল, অর্থাৎ জানুয়ারিতে দাম বাড়ার পরের দাম। ZigWheels ও Autocar India-তে এখনও 1 থেকে 3 শতাংশ কম দাম দেখাচ্ছে। Hero-র পেজে ZX আর ZX+-এর দাম প্রায় সমান, তাই বাছাইয়ের আগে এখনকার দাম ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 124.6,
+    "power_ps": 9.1,
+    "torque_nm": 10.4,
+    "kerb_kg": 115,
+    "seat_mm": 770,
+    "tank_l": 5.3,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s2",
+  "mileage": {
+    "text": {
+      "en": "56.2 km/l on Hero's product page. Hero's older brochure, ZigWheels and Autocar India give 60 km/l. Hero says both of its figures come from tests by a government-certified agency.",
+      "hi": "56.2 km/l, Hero के प्रोडक्ट पेज पर। Hero के पुराने ब्रोशर, ZigWheels और Autocar India में 60 km/l दिया है। Hero के मुताबिक उसके दोनों आँकड़े सरकारी मान्यता वाली एजेंसी के टेस्ट के हैं।",
+      "bn": "56.2 km/l, Hero-র প্রোডাক্ট পেজে দেওয়া। Hero-র পুরনো ব্রোশিওর, ZigWheels আর Autocar India-তে লেখা 60 km/l। Hero-র কথায় তাদের দুটো সংখ্যাই সরকার-স্বীকৃত সংস্থার পরীক্ষা থেকে পাওয়া।"
+    },
+    "kind": "claimed",
+    "source": "s2"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "124.6 cc, air-cooled, 4-stroke petrol engine with fuel injection",
+        "hi": "124.6 cc, एयर कूल्ड, फ़्यूल इंजेक्शन वाला 4-स्ट्रोक पेट्रोल इंजन",
+        "bn": "124.6 cc, এয়ার কুলড, 4-স্ট্রোক পেট্রোল ইঞ্জিন, সঙ্গে ফুয়েল ইনজেকশন"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "124.6 cc",
+        "hi": "124.6 cc",
+        "bn": "124.6 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "9 bhp (about 9.1 PS) at 7,000 rpm",
+        "hi": "9 bhp (करीब 9.1 PS), 7,000 rpm पर",
+        "bn": "7,000 rpm-এ 9 bhp (প্রায় 9.1 PS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "10.4 Nm at 5,500 rpm",
+        "hi": "10.4 Nm, 5,500 rpm पर",
+        "bn": "5,500 rpm-এ 10.4 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "CVT automatic",
+        "hi": "CVT ऑटोमैटिक",
+        "bn": "CVT অটোমেটিক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "5.3 litres",
+        "hi": "5.3 लीटर",
+        "bn": "5.3 লিটার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "85 km/h (claimed, as listed by ZigWheels)",
+        "hi": "85 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "85 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "115 kg (VX, ZX, ZX+)",
+        "hi": "115 kg (VX, ZX, ZX+)",
+        "bn": "115 kg (VX, ZX, ZX+)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "770 mm",
+        "hi": "770 mm",
+        "bn": "770 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "162 mm",
+        "hi": "162 mm",
+        "bn": "162 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,302 mm",
+        "hi": "1,302 mm",
+        "bn": "1,302 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,862 mm long, 1,125 mm high; 697 mm wide (VX), 703 mm wide (ZX, ZX+)",
+        "hi": "1,862 mm लंबा, 1,125 mm ऊँचा; चौड़ाई 697 mm (VX), 703 mm (ZX, ZX+)",
+        "bn": "লম্বায় 1,862 mm, উচ্চতায় 1,125 mm; চওড়ায় 697 mm (VX), 703 mm (ZX, ZX+)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "Disc on the ZX and ZX+, drum on the VX",
+        "hi": "ZX और ZX+ में डिस्क, VX में ड्रम",
+        "bn": "ZX ও ZX+-এ ডিস্ক, VX-এ ড্রাম"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "Drum on the VX, ZX and ZX+",
+        "hi": "VX, ZX और ZX+ तीनों में ड्रम",
+        "bn": "VX, ZX ও ZX+ তিনটেতেই ড্রাম"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS on the VX, ZX or ZX+; combined braking",
+        "hi": "VX, ZX और ZX+ तीनों में ABS नहीं; कंबाइंड ब्रेकिंग",
+        "bn": "VX, ZX ও ZX+ কোনওটাতেই ABS নেই; কম্বাইন্ড ব্রেকিং"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Single coil spring, hydraulic",
+        "hi": "सिंगल कॉइल स्प्रिंग, हाइड्रोलिक",
+        "bn": "সিঙ্গল কয়েল স্প্রিং, হাইড্রলিক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12, tubeless",
+        "hi": "90/90-12, ट्यूबलेस",
+        "bn": "90/90-12, টিউবলেস"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "100/80-12, tubeless",
+        "hi": "100/80-12, ट्यूबलेस",
+        "bn": "100/80-12, টিউবলেস"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "On all three versions: projector LED headlamp with DRL, electric and kick start. Autocar India also lists a USB charger, a boot light, side stand engine cut-off and 19 litre under-seat storage for the scooter, without naming versions. Only on the ZX and ZX+: digital meter with distance to empty, Bluetooth, turn-by-turn navigation, auto-cancel indicators, illuminated start switch, pillion backrest and diamond-cut alloy wheels. The VX has a digital-analogue meter and plain alloy wheels. i3S engine stop-start is in Hero's description of the scooter, but ZigWheels says only the top version has it",
+        "hi": "तीनों वेरिएंट में: DRL वाला प्रोजेक्टर LED हेडलैंप, सेल्फ़ और किक स्टार्ट। Autocar India ने USB चार्जर, सीट के नीचे लाइट, साइड स्टैंड इंजन कट-ऑफ़ और सीट के नीचे 19 लीटर जगह भी बताई है, पर वेरिएंट का नाम नहीं लिखा। सिर्फ़ ZX और ZX+ में: बची दूरी बताने वाला डिजिटल मीटर, Bluetooth, टर्न-बाय-टर्न नेविगेशन, अपने आप बंद होने वाले इंडिकेटर, लाइट वाला स्टार्ट बटन, पीछे बैठने वाले के लिए बैकरेस्ट और डायमंड-कट अलॉय व्हील। VX में डिजिटल-एनालॉग मीटर और सादे अलॉय व्हील हैं। Hero के विवरण में i3S इंजन स्टॉप-स्टार्ट का ज़िक्र है, पर ZigWheels के मुताबिक यह सिर्फ़ टॉप वेरिएंट में है",
+        "bn": "তিনটে ভ্যারিয়েন্টেই: DRL-সহ প্রোজেক্টর LED হেডল্যাম্প, সেলফ ও কিক স্টার্ট। Autocar India USB চার্জার, সিটের নিচে আলো, সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ আর সিটের নিচে 19 লিটার জায়গার কথাও লিখেছে, তবে কোন ভ্যারিয়েন্টে তা বলেনি। শুধু ZX ও ZX+-এ: কত দূর যাওয়া যাবে দেখানো ডিজিটাল মিটার, Bluetooth, টার্ন-বাই-টার্ন নেভিগেশন, নিজে থেকে বন্ধ হওয়া ইন্ডিকেটর, আলো দেওয়া স্টার্ট সুইচ, পিছনের যাত্রীর ব্যাকরেস্ট আর ডায়মন্ড-কাট অ্যালয় হুইল। VX-এ ডিজিটাল-অ্যানালগ মিটার আর সাধারণ অ্যালয় হুইল। Hero-র বিবরণে i3S ইঞ্জিন স্টপ-স্টার্টের কথা আছে, তবে ZigWheels-এর মতে সেটা শুধু টপ ভ্যারিয়েন্টে"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "5 years or 50,000 km, whichever comes first",
+        "hi": "5 साल या 50,000 km, जो भी पहले हो",
+        "bn": "5 বছর বা 50,000 km, যেটা আগে হয়"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Groovy Red",
+      "Regal Black",
+      "Eternal White",
+      "Gun Metal Grey",
+      "Teal Blue",
+      "Pearl Blue",
+      "Gloss Goldfish Silver",
+      "Mystique Magenta",
+      "Cosmic Blue"
+    ],
+    "source": "s2"
+  },
+  "summary": {
+    "en": "The Hero Destini 125 is a 124.6 cc automatic family scooter with 12-inch wheels at both ends and a 770 mm seat. The VX has a front drum brake, while the ZX and ZX+ have a front disc and Bluetooth. It suits families who want a scooter for daily errands and riding two-up.",
+    "hi": "Hero Destini 125, 124.6 cc का ऑटोमैटिक फ़ैमिली स्कूटर है, जिसमें आगे-पीछे 12 इंच के पहिए और 770 mm ऊँची सीट है। VX में आगे ड्रम ब्रेक है, जबकि ZX और ZX+ में आगे डिस्क और Bluetooth मिलता है। यह उन परिवारों के लिए ठीक है जिन्हें रोज़ के काम और दो लोगों की सवारी के लिए स्कूटर चाहिए।",
+    "bn": "Hero Destini 125 একটা 124.6 cc অটোমেটিক ফ্যামিলি স্কুটার, সামনে-পিছনে 12 ইঞ্চির চাকা আর 770 mm উঁচু সিট। VX-এ সামনে ড্রাম ব্রেক, আর ZX ও ZX+-এ সামনে ডিস্ক আর Bluetooth আছে। যেসব পরিবারের রোজকার কাজ আর দুজনে চড়ার জন্য স্কুটার দরকার, তাদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Families who often ride two-up and want a long seat",
+      "Riders who want 12-inch wheels at both ends",
+      "Buyers who keep a scooter for years and want a long standard warranty"
+    ],
+    "hi": [
+      "परिवार, जिनमें अक्सर दो लोग साथ बैठते हैं और लंबी सीट चाहिए",
+      "जिन्हें आगे और पीछे दोनों तरफ़ 12 इंच के पहिए चाहिए",
+      "जो स्कूटर कई साल रखते हैं और लंबी स्टैंडर्ड वारंटी चाहते हैं"
+    ],
+    "bn": [
+      "যেসব পরিবারে প্রায়ই দুজন একসঙ্গে চড়েন আর লম্বা সিট দরকার",
+      "যাঁরা সামনে-পিছনে দুদিকেই 12 ইঞ্চির চাকা চান",
+      "যাঁরা স্কুটার অনেক বছর রাখেন আর লম্বা স্ট্যান্ডার্ড ওয়ারেন্টি চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "About 9.1 PS, against 8.4 PS on the Honda Activa 125 and Suzuki Access 125",
+      "12-inch wheels front and rear; the Activa 125 and Access 125 have a 10-inch rear wheel",
+      "Indicators switch off by themselves after a turn on the ZX and ZX+",
+      "5-year or 50,000 km warranty and a kick starter on every version"
+    ],
+    "hi": [
+      "पावर करीब 9.1 PS, जबकि Honda Activa 125 और Suzuki Access 125 में 8.4 PS है",
+      "आगे-पीछे 12 इंच के पहिए; Activa 125 और Access 125 में पीछे 10 इंच का पहिया है",
+      "ZX और ZX+ में मुड़ने के बाद इंडिकेटर अपने आप बंद हो जाते हैं",
+      "हर वेरिएंट में 5 साल या 50,000 km की वारंटी और किक स्टार्ट"
+    ],
+    "bn": [
+      "পাওয়ার প্রায় 9.1 PS, Honda Activa 125 আর Suzuki Access 125-এ সেটা 8.4 PS",
+      "সামনে-পিছনে 12 ইঞ্চির চাকা; Activa 125 আর Access 125-এ পিছনের চাকা 10 ইঞ্চির",
+      "ZX ও ZX+-এ মোড় ঘোরার পর ইন্ডিকেটর নিজে থেকে বন্ধ হয়",
+      "সব ভ্যারিয়েন্টেই 5 বছর বা 50,000 km ওয়ারেন্টি আর কিক স্টার্ট"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Weighs 115 kg, against 106 to 107 kg for the Activa 125 and Access 125",
+      "19 litres under the seat as listed by Autocar India, against 33 litres in the TVS Jupiter 125",
+      "No version has ABS, which the Jupiter 125 and Access 125 offer on their costlier versions"
+    ],
+    "hi": [
+      "वज़न 115 kg है, जबकि Activa 125 और Access 125 का 106 से 107 kg है",
+      "Autocar India के मुताबिक सीट के नीचे 19 लीटर जगह है, जबकि TVS Jupiter 125 में 33 लीटर मिलती है",
+      "किसी भी वेरिएंट में ABS नहीं है, जबकि Jupiter 125 और Access 125 के महँगे वेरिएंट में मिलता है"
+    ],
+    "bn": [
+      "ওজন 115 kg, Activa 125 আর Access 125-এর ওজন 106 থেকে 107 kg",
+      "Autocar India-র তথ্য অনুযায়ী সিটের নিচে 19 লিটার জায়গা, TVS Jupiter 125-এ সেটা 33 লিটার",
+      "কোনও ভ্যারিয়েন্টেই ABS নেই, Jupiter 125 আর Access 125-এর দামি ভ্যারিয়েন্টে সেটা পাওয়া যায়"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Destini 125 VX, ZX and ZX+?",
+        "hi": "Destini 125 के VX, ZX और ZX+ में क्या फ़र्क है?",
+        "bn": "Destini 125-এর VX, ZX আর ZX+-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "All three have the same engine, weight and seat height. The ZX adds a front disc, a digital meter, Bluetooth with navigation, auto-cancel indicators and a pillion backrest. The ZX+ has the same equipment as the ZX, with copper chrome trim and a different set of colours.",
+        "hi": "तीनों में इंजन, वज़न और सीट की ऊँचाई एक जैसी है। ZX में आगे डिस्क, डिजिटल मीटर, नेविगेशन वाला Bluetooth, अपने आप बंद होने वाले इंडिकेटर और पीछे बैठने वाले के लिए बैकरेस्ट मिलता है। ZX+ में फ़ीचर ZX जैसे ही हैं, बस फ़िनिश कॉपर क्रोम की है और रंगों के विकल्प अलग हैं।",
+        "bn": "তিনটেতেই ইঞ্জিন, ওজন আর সিটের উচ্চতা একই। ZX-এ বাড়তি পাওয়া যায় সামনে ডিস্ক, ডিজিটাল মিটার, নেভিগেশন-সহ Bluetooth, নিজে থেকে বন্ধ হওয়া ইন্ডিকেটর আর পিছনের যাত্রীর ব্যাকরেস্ট। ZX+-এর ফিচার ZX-এর মতোই, শুধু ফিনিশ কপার ক্রোমের আর রঙের তালিকা আলাদা।"
+      }
+    },
+    {
+      "q": {
+        "en": "Are the Destini 110 and Destini Prime the same scooter?",
+        "hi": "क्या Destini 110 और Destini Prime भी यही स्कूटर हैं?",
+        "bn": "Destini 110 আর Destini Prime কি একই স্কুটার?"
+      },
+      "a": {
+        "en": "No, Hero sells them separately. The Destini 110 is close in size but has a 110.9 cc engine with 6 kW. The Destini Prime has a 124.6 cc engine with the same 9 bhp, in a body that is 53 mm shorter, with a 57 mm shorter wheelbase and 130 mm brakes at both ends.",
+        "hi": "नहीं, Hero इन्हें अलग-अलग बेचती है। Destini 110 का साइज़ लगभग इतना ही है, पर उसमें 6 kW का 110.9 cc इंजन है। Destini Prime में 124.6 cc का इंजन और वही 9 bhp पावर है, पर उसकी लंबाई 53 mm और व्हीलबेस 57 mm कम है, और आगे-पीछे 130 mm के ब्रेक हैं।",
+        "bn": "না, Hero এগুলো আলাদা করে বিক্রি করে। Destini 110 মাপে প্রায় একই, কিন্তু তাতে 6 kW-এর 110.9 cc ইঞ্জিন। Destini Prime-এ 124.6 cc ইঞ্জিন আর একই 9 bhp পাওয়ার, তবে সেটা লম্বায় 53 mm ও হুইলবেসে 57 mm ছোট, আর সামনে-পিছনে 130 mm ব্রেক।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does every Destini 125 have i3S stop-start?",
+        "hi": "क्या हर Destini 125 में i3S स्टॉप-स्टार्ट है?",
+        "bn": "সব Destini 125-এই কি i3S স্টপ-স্টার্ট আছে?"
+      },
+      "a": {
+        "en": "The sources do not agree. i3S switches the engine off at a halt to save petrol. Hero mentions it for the Destini 125 without naming a version, and ZigWheels says only the top version has it. Ask the dealer to show it working on the version you want.",
+        "hi": "इस पर स्रोत एकमत नहीं हैं। i3S रुकने पर इंजन बंद कर देता है, ताकि पेट्रोल बचे। Hero ने Destini 125 के लिए इसका ज़िक्र किया है, पर वेरिएंट का नाम नहीं लिखा, और ZigWheels के मुताबिक यह सिर्फ़ टॉप वेरिएंट में है। जो वेरिएंट लेना हो, डीलर से उसमें इसे चलाकर दिखाने को कहें।",
+        "bn": "এ নিয়ে সব সূত্র একমত নয়। i3S থামার সময় ইঞ্জিন বন্ধ করে দেয়, যাতে পেট্রোল বাঁচে। Hero Destini 125-এর জন্য এর কথা লিখেছে, কিন্তু কোন ভ্যারিয়েন্টে আছে তা বলেনি, আর ZigWheels-এর মতে সেটা শুধু টপ ভ্যারিয়েন্টে। যে ভ্যারিয়েন্ট নেবেন, ডিলারকে বলুন সেটায় চালিয়ে দেখাতে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which colours come on which Destini 125?",
+        "hi": "Destini 125 के किस वेरिएंट में कौन से रंग हैं?",
+        "bn": "Destini 125-এর কোন ভ্যারিয়েন্টে কী কী রং আছে?"
+      },
+      "a": {
+        "en": "On Hero's product page, the VX can be picked in Groovy Red, Eternal White and Regal Black, and the ZX in Mystique Magenta and Pearl Blue. The ZX+ comes in Gun Metal Grey, Regal Black, Eternal White, Teal Blue, Pearl Blue and Gloss Goldfish Silver. Hero's brochure and page text name a Cosmic Blue, which the brochure gives to the ZX, so ask the dealer which blue is in stock.",
+        "hi": "Hero के प्रोडक्ट पेज पर VX के लिए Groovy Red, Eternal White और Regal Black, और ZX के लिए Mystique Magenta और Pearl Blue चुन सकते हैं। ZX+ के रंग हैं Gun Metal Grey, Regal Black, Eternal White, Teal Blue, Pearl Blue और Gloss Goldfish Silver। Hero के ब्रोशर और पेज के विवरण में Cosmic Blue भी लिखा है, जो ब्रोशर के मुताबिक ZX का रंग है, इसलिए डीलर से पूछ लें कि कौन सा नीला रंग स्टॉक में है।",
+        "bn": "Hero-র প্রোডাক্ট পেজে VX-এর জন্য Groovy Red, Eternal White আর Regal Black, আর ZX-এর জন্য Mystique Magenta আর Pearl Blue বাছা যায়। ZX+-এর রং Gun Metal Grey, Regal Black, Eternal White, Teal Blue, Pearl Blue আর Gloss Goldfish Silver। Hero-র ব্রোশিওর আর পেজের বিবরণে Cosmic Blue-র নামও আছে, ব্রোশিওর অনুযায়ী সেটা ZX-এর রং, তাই কোন নীল রংটা স্টকে আছে ডিলারের কাছে জেনে নিন।"
+      }
+    }
+  ],
+  "rivals": [
+    "honda-activa-125",
+    "tvs-jupiter-125",
+    "suzuki-access-125"
+  ],
+  "owner_note": "New page. Prices read in a browser on Hero's Delhi page on 2 January 2027: VX 81,888, ZX 91,097, ZX+ 91,119; the lowest agrees with the brand row, and Hero's product page shows the same ZX+ price. ZigWheels: 80,138 / 89,497 / 90,019. Autocar India: 79,388 / 88,447 / 89,119. Both are under 5 percent lower, so no second figure. Mileage: 56.2 on Hero's product page, 60 in Hero's own brochure (page 2), on ZigWheels and in Autocar India's table, so the headline is null; Autocar India's text repeats 56.2. Its road-test figures were not used. The version comparison (meter, Bluetooth, navigation, backrest, front disc) is from page 8 of Hero's brochure, dated March 2025; Autocar India's table says the ZX has no navigation, but its text and Hero say it does. i3S is unclear: Hero's text and Autocar India's text mention it for the scooter, ZigWheels says top version only, Autocar India's table says the ZX+ has no stop-start. Autocar India lists the front disc as 130 mm, which looks like the drum size, so no disc size is given. Weight is a single 115 kg figure on Hero's page for all versions. Colours are from the picker on Hero's product page, read for each version; it offers more ZX+ colours than the older brochure. Cosmic Blue is in the page text and the brochure, while the picker shows Pearl Blue for the ZX. Hero's Destini Prime table gives 130 mm brakes without naming the type, so the FAQ does not call them drums. Autocar India's USB charger, boot light, side stand cut-off and storage are not tied to a version. Hero also sells the Xoom 125 and the Destini Prime with similar engine sizes."
+}

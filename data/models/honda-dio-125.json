@@ -1,0 +1,432 @@
+{
+  "slug": "honda-dio-125",
+  "brand": "honda-bikes",
+  "name": "Honda Dio 125",
+  "short": "Dio 125",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "scooter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Honda Motorcycle and Scooter India: Dio 125",
+      "url": "https://www.honda2wheelersindia.com/scooter/dio-125",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Honda Motorcycle and Scooter India: Dio 125 X-Edition",
+      "url": "https://www.honda2wheelersindia.com/scooter/dio125-x-edition",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Honda Dio 125",
+      "url": "https://www.zigwheels.com/honda-bikes/dio-125/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Honda Dio 125 specifications",
+      "url": "https://www.zigwheels.com/honda-bikes/dio-125/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Honda Dio 125",
+      "url": "https://www.autocarindia.com/bikes/honda-bikes/dio-125",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Honda Dio 125 price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/honda-bikes/dio-125/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "X-Edition",
+      "price": 88133,
+      "source": "s2",
+      "note": {
+        "en": "Dual-tone body, red alloy wheels, self start only",
+        "hi": "डुअल-टोन बॉडी, लाल अलॉय व्हील, सिर्फ़ सेल्फ़ स्टार्ट",
+        "bn": "ডুয়াল-টোন বডি, লাল অ্যালয় হুইল, শুধু সেলফ স্টার্ট"
+      }
+    },
+    {
+      "name": "STD",
+      "price": 89510,
+      "source": "s1",
+      "note": {
+        "en": "Standard key, self and kick start, no Bluetooth",
+        "hi": "साधारण चाबी, सेल्फ़ और किक स्टार्ट, Bluetooth नहीं",
+        "bn": "সাধারণ চাবি, সেলফ ও কিক স্টার্ট, Bluetooth নেই"
+      }
+    },
+    {
+      "name": "H-Smart",
+      "price": 93960,
+      "source": "s1",
+      "note": {
+        "en": "Smart key, Bluetooth and navigation, self start only",
+        "hi": "स्मार्ट चाबी, Bluetooth और नेविगेशन, सिर्फ़ सेल्फ़ स्टार्ट",
+        "bn": "স্মার্ট চাবি, Bluetooth ও নেভিগেশন, শুধু সেলফ স্টার্ট"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are the Delhi ex-showroom figures in the price boxes on Honda's two Dio 125 pages on 2 January 2027. ZigWheels shows the same prices for the X-Edition and H-Smart and a slightly lower one for the STD. Autocar India matches the X-Edition but is 2 to 3 percent lower for the STD and H-Smart, so there the STD is the lowest-priced version. The X-Edition has its own page on Honda's site, so ask the dealer if it is in stock.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 2 जनवरी 2027 को Honda के दोनों Dio 125 पेजों के प्राइस बॉक्स में दी गई थीं। ZigWheels पर X-Edition और H-Smart की कीमत यही है और STD की थोड़ी कम। Autocar India पर X-Edition की कीमत यही है, पर STD और H-Smart की 2 से 3 प्रतिशत कम, इसलिए वहाँ सबसे कम कीमत STD की है। Honda की साइट पर X-Edition का पेज अलग है, इसलिए डीलर से पूछ लें कि वह स्टॉक में है या नहीं।",
+    "bn": "দামগুলো 2 জানুয়ারি 2027-এ Honda-র দুটো Dio 125 পেজের দামের বক্সে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels-এ X-Edition ও H-Smart-এর দাম একই, STD-র দাম একটু কম। Autocar India-তে X-Edition-এর দাম একই, কিন্তু STD ও H-Smart-এর দাম 2 থেকে 3 শতাংশ কম, তাই সেখানে সবচেয়ে কম দাম STD-র। Honda-র সাইটে X-Edition-এর পেজ আলাদা, তাই সেটা স্টকে আছে কি না ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 123.92,
+    "power_ps": 8.3,
+    "torque_nm": 10.5,
+    "kerb_kg": 105,
+    "seat_mm": null,
+    "tank_l": 5.3,
+    "mileage_kmpl": 48,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "48 km/l, ARAI figure as listed by ZigWheels; Autocar India gives the same one. Honda's pages give no mileage figure.",
+      "hi": "48 km/l, ZigWheels पर दिया गया ARAI का आँकड़ा; Autocar India पर भी यही है। Honda के पेजों पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "48 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ; Autocar India-তেও একই। Honda-র পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "123.92 cc, 4-stroke petrol engine with PGM-FI fuel injection",
+        "hi": "123.92 cc, PGM-FI फ़्यूल इंजेक्शन वाला 4-स्ट्रोक पेट्रोल इंजन",
+        "bn": "123.92 cc, 4-স্ট্রোক পেট্রোল ইঞ্জিন, সঙ্গে PGM-FI ফুয়েল ইনজেকশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "123.92 cc",
+        "hi": "123.92 cc",
+        "bn": "123.92 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "6.11 kW (about 8.3 PS) at 6,500 rpm",
+        "hi": "6.11 kW (करीब 8.3 PS), 6,500 rpm पर",
+        "bn": "6,500 rpm-এ 6.11 kW (প্রায় 8.3 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "10.5 Nm at 5,000 rpm",
+        "hi": "10.5 Nm, 5,000 rpm पर",
+        "bn": "5,000 rpm-এ 10.5 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "CVT automatic",
+        "hi": "CVT ऑटोमैटिक",
+        "bn": "CVT অটোমেটিক"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "5.3 litres",
+        "hi": "5.3 लीटर",
+        "bn": "5.3 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "85 km/h as listed by Autocar India; ZigWheels lists 95 km/h as the claimed figure",
+        "hi": "Autocar India के मुताबिक 85 km/h; ZigWheels पर कंपनी का दावा 95 km/h लिखा है",
+        "bn": "Autocar India-র তথ্য অনুযায়ী 85 km/h; ZigWheels-এ কোম্পানির দাবি হিসেবে 95 km/h লেখা"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "105 kg (X-Edition, STD), 104 kg (H-Smart)",
+        "hi": "105 kg (X-Edition, STD), 104 kg (H-Smart)",
+        "bn": "105 kg (X-Edition, STD), 104 kg (H-Smart)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "171 mm",
+        "hi": "171 mm",
+        "bn": "171 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,260 mm",
+        "hi": "1,260 mm",
+        "bn": "1,260 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,830 mm long, 707 mm wide, 1,172 mm high",
+        "hi": "1,830 mm लंबा, 707 mm चौड़ा, 1,172 mm ऊँचा",
+        "bn": "লম্বায় 1,830 mm, চওড়ায় 707 mm, উচ্চতায় 1,172 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "190 mm disc on the X-Edition, STD and H-Smart",
+        "hi": "X-Edition, STD और H-Smart तीनों में 190 mm डिस्क",
+        "bn": "X-Edition, STD ও H-Smart তিনটেতেই 190 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS on the X-Edition, STD or H-Smart; combined braking",
+        "hi": "X-Edition, STD और H-Smart तीनों में ABS नहीं; कंबाइंड ब्रेकिंग",
+        "bn": "X-Edition, STD ও H-Smart কোনওটাতেই ABS নেই; কম্বাইন্ড ব্রেকিং"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic",
+        "hi": "टेलिस्कोपिक",
+        "bn": "টেলিস্কোপিক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Spring-loaded hydraulic, 3-step adjustable",
+        "hi": "स्प्रिंग वाला हाइड्रोलिक, 3-स्टेप एडजस्टेबल",
+        "bn": "স্প্রিং-সহ হাইড্রলিক, 3 ধাপে অ্যাডজাস্ট করা যায়"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12, tubeless",
+        "hi": "90/90-12, ट्यूबलेस",
+        "bn": "90/90-12, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "90/100-10, tubeless",
+        "hi": "90/100-10, ट्यूबलेस",
+        "bn": "90/100-10, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "On all three versions: LED headlamp, TFT meter, idling stop system, external fuel filler, side stand engine cut-off, passing switch, alloy wheels, and a USB-C port (Autocar India lists it for the STD and H-Smart, Honda for the X-Edition). Key: smart key on the H-Smart, standard key on the STD and X-Edition. Starting: self and kick on the STD, self only on the X-Edition and H-Smart. Phone: Bluetooth and navigation through Honda RoadSync on the H-Smart, not on the STD; for the X-Edition, Autocar India says no and ZigWheels says yes",
+        "hi": "तीनों वेरिएंट में: LED हेडलैंप, TFT मीटर, आइडलिंग स्टॉप सिस्टम, बाहर से पेट्रोल भरने की सुविधा, साइड स्टैंड इंजन कट-ऑफ़, पासिंग स्विच, अलॉय व्हील और USB-C पोर्ट (STD और H-Smart में Autocar India के मुताबिक, X-Edition में Honda के मुताबिक)। चाबी: H-Smart में स्मार्ट चाबी, STD और X-Edition में साधारण चाबी। स्टार्ट: STD में सेल्फ़ और किक, X-Edition और H-Smart में सिर्फ़ सेल्फ़। फ़ोन: H-Smart में Honda RoadSync के ज़रिए Bluetooth और नेविगेशन, STD में नहीं; X-Edition में Autocar India के मुताबिक नहीं है और ZigWheels के मुताबिक है",
+        "bn": "তিনটে ভ্যারিয়েন্টেই: LED হেডল্যাম্প, TFT মিটার, আইডলিং স্টপ সিস্টেম, বাইরে থেকে তেল ভরার ব্যবস্থা, সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ, পাসিং সুইচ, অ্যালয় হুইল আর USB-C পোর্ট (STD ও H-Smart-এর ক্ষেত্রে Autocar India-র তথ্য, X-Edition-এর ক্ষেত্রে Honda-র)। চাবি: H-Smart-এ স্মার্ট চাবি, STD ও X-Edition-এ সাধারণ চাবি। স্টার্ট: STD-তে সেলফ ও কিক, X-Edition ও H-Smart-এ শুধু সেলফ। ফোন: H-Smart-এ Honda RoadSync দিয়ে Bluetooth ও নেভিগেশন, STD-তে নেই; X-Edition-এ Autocar India-র মতে নেই, ZigWheels-এর মতে আছে"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 36,000 km, with up to 7 more years at extra cost",
+        "hi": "3 साल या 36,000 km, अलग से पैसे देकर 7 साल तक और बढ़ा सकते हैं",
+        "bn": "3 বছর বা 36,000 km, বাড়তি খরচে আরও 7 বছর পর্যন্ত"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Pearl Siren Blue + Pearl Deep Ground Gray (X-Edition)",
+      "Mat Marvel Blue Metallic",
+      "Imperial Red",
+      "Pearl Deep Ground Gray (Emblem)",
+      "Pearl Deep Ground Gray (Stripe)",
+      "Pearl Sports Yellow",
+      "Pearl Igneous Black"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Honda Dio 125 is a 123.92 cc automatic scooter with sportier styling than Honda's Activa 125. It comes as the X-Edition, STD and H-Smart, all with a front disc brake and a TFT meter. It suits younger riders who want a light 125 cc scooter for the city.",
+    "hi": "Honda Dio 125, 123.92 cc का ऑटोमैटिक स्कूटर है, जिसकी स्टाइलिंग Honda Activa 125 से ज़्यादा स्पोर्टी है। यह X-Edition, STD और H-Smart वेरिएंट में आता है, और तीनों में आगे डिस्क ब्रेक और TFT मीटर मिलता है। यह उन युवा राइडरों के लिए ठीक है जिन्हें शहर के लिए 125 cc का हल्का स्कूटर चाहिए।",
+    "bn": "Honda Dio 125 একটা 123.92 cc অটোমেটিক স্কুটার, চেহারা Honda Activa 125-এর চেয়ে বেশি স্পোর্টি। X-Edition, STD আর H-Smart, এই তিন ভ্যারিয়েন্টে পাওয়া যায়, তিনটেতেই সামনে ডিস্ক ব্রেক আর TFT মিটার। যেসব কমবয়সি রাইডার শহরের জন্য হালকা 125 cc স্কুটার চান, তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Younger riders who like the Dio's looks but want more than a 110 cc engine",
+      "City riders who cross many speed breakers and broken patches",
+      "Buyers who want a smart key and call alerts on the meter; the H-Smart has both"
+    ],
+    "hi": [
+      "युवा राइडर, जिन्हें Dio का लुक पसंद है पर 110 cc से बड़ा इंजन चाहिए",
+      "शहर में चलाने वाले, जिनके रास्ते में स्पीड ब्रेकर और टूटी सड़कें ज़्यादा हैं",
+      "जिन्हें स्मार्ट चाबी और मीटर पर कॉल अलर्ट चाहिए, वे H-Smart देख सकते हैं"
+    ],
+    "bn": [
+      "কমবয়সি রাইডার, যাঁদের Dio-র চেহারা পছন্দ কিন্তু 110 cc-র চেয়ে বড় ইঞ্জিন চাই",
+      "শহরের রাইডার, যাঁদের পথে স্পিড ব্রেকার আর ভাঙা রাস্তা বেশি",
+      "যাঁরা স্মার্ট চাবি আর মিটারে কল অ্যালার্ট চান, তাঁরা H-Smart দেখতে পারেন"
+    ]
+  },
+  "pros": {
+    "en": [
+      "171 mm of ground clearance, against 162 mm on the Activa 125 and 145 mm on the RayZR 125",
+      "A 190 mm front disc and a TFT meter come on every version",
+      "Weighs 104 to 105 kg, less than the TVS Ntorq 125 at 109 to 111 kg",
+      "3-year standard warranty that can be extended to 10 years"
+    ],
+    "hi": [
+      "171 mm का ग्राउंड क्लीयरेंस, जबकि Activa 125 में 162 mm और RayZR 125 में 145 mm है",
+      "हर वेरिएंट में आगे 190 mm की डिस्क और TFT मीटर मिलता है",
+      "वज़न 104 से 105 kg, यानी TVS Ntorq 125 से कम, जो 109 से 111 kg का है",
+      "3 साल की स्टैंडर्ड वारंटी, जिसे 10 साल तक बढ़ाया जा सकता है"
+    ],
+    "bn": [
+      "171 mm গ্রাউন্ড ক্লিয়ারেন্স, Activa 125-এ সেটা 162 mm আর RayZR 125-এ 145 mm",
+      "সব ভ্যারিয়েন্টেই সামনে 190 mm ডিস্ক আর TFT মিটার",
+      "ওজন 104 থেকে 105 kg, TVS Ntorq 125-এর চেয়ে কম, যার ওজন 109 থেকে 111 kg",
+      "3 বছরের স্ট্যান্ডার্ড ওয়ারেন্টি, যা 10 বছর পর্যন্ত বাড়ানো যায়"
+    ]
+  },
+  "cons": {
+    "en": [
+      "8.3 PS, while the TVS Ntorq 125 Disc makes 9.5 PS",
+      "The STD has no Bluetooth, which the Ntorq 125 has on every version",
+      "Honda lists self start only for the X-Edition and H-Smart, while both versions of the Dio 110 also have a kick starter"
+    ],
+    "hi": [
+      "पावर 8.3 PS है, जबकि TVS Ntorq 125 Disc में 9.5 PS मिलती है",
+      "STD में Bluetooth नहीं है, जबकि Ntorq 125 के हर वेरिएंट में है",
+      "Honda के मुताबिक X-Edition और H-Smart में सिर्फ़ सेल्फ़ स्टार्ट है, जबकि Dio 110 के दोनों वेरिएंट में किक स्टार्ट भी है"
+    ],
+    "bn": [
+      "পাওয়ার 8.3 PS, TVS Ntorq 125 Disc-এ সেটা 9.5 PS",
+      "STD-তে Bluetooth নেই, Ntorq 125-এর সব ভ্যারিয়েন্টেই সেটা আছে",
+      "Honda-র তথ্য অনুযায়ী X-Edition আর H-Smart-এ শুধু সেলফ স্টার্ট, Dio 110-এর দুটো ভ্যারিয়েন্টেই কিক স্টার্টও আছে"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is different about the Dio 125 X-Edition?",
+        "hi": "Dio 125 X-Edition में क्या अलग है?",
+        "bn": "Dio 125 X-Edition-এ আলাদা কী আছে?"
+      },
+      "a": {
+        "en": "Mostly the looks: a blue and grey dual-tone body, its own graphics and red alloy wheels. The engine, brakes and weight match the STD. One thing is missing: Honda lists self start only for the X-Edition, while the STD also has a kick starter.",
+        "hi": "फ़र्क ज़्यादातर लुक का है: नीले और ग्रे रंग की डुअल-टोन बॉडी, अलग ग्राफ़िक्स और लाल अलॉय व्हील। इंजन, ब्रेक और वज़न STD जैसे ही हैं। एक चीज़ कम है: Honda के मुताबिक X-Edition में सिर्फ़ सेल्फ़ स्टार्ट है, जबकि STD में किक स्टार्ट भी है।",
+        "bn": "তফাত মূলত চেহারায়: নীল আর ধূসর ডুয়াল-টোন বডি, আলাদা গ্রাফিক্স আর লাল অ্যালয় হুইল। ইঞ্জিন, ব্রেক আর ওজন STD-র মতোই। একটা জিনিস কম: Honda-র তথ্য অনুযায়ী X-Edition-এ শুধু সেলফ স্টার্ট, STD-তে কিক স্টার্টও আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Dio 125 has Bluetooth?",
+        "hi": "किस Dio 125 में Bluetooth है?",
+        "bn": "কোন Dio 125-এ Bluetooth আছে?"
+      },
+      "a": {
+        "en": "The H-Smart. It connects to the Honda RoadSync app for calls, messages and navigation. Honda says the STD has no Bluetooth. For the X-Edition, Honda's page does not mention it, Autocar India says it is missing and ZigWheels says it is there, so check with the dealer.",
+        "hi": "H-Smart में। यह Honda RoadSync ऐप से जुड़कर कॉल, मैसेज और नेविगेशन दिखाता है। Honda के मुताबिक STD में Bluetooth नहीं है। X-Edition के बारे में Honda के पेज पर इसका ज़िक्र नहीं है, Autocar India के मुताबिक यह नहीं है और ZigWheels के मुताबिक है, इसलिए डीलर से पक्का कर लें।",
+        "bn": "H-Smart-এ। এটা Honda RoadSync অ্যাপের সঙ্গে জুড়ে কল, মেসেজ আর নেভিগেশন দেখায়। Honda-র তথ্য অনুযায়ী STD-তে Bluetooth নেই। X-Edition নিয়ে Honda-র পেজে এর উল্লেখ নেই, Autocar India-র মতে নেই আর ZigWheels-এর মতে আছে, তাই ডিলারের কাছে নিশ্চিত হয়ে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "How is the Dio 125 different from the Activa 125?",
+        "hi": "Dio 125 और Activa 125 में क्या फ़र्क है?",
+        "bn": "Dio 125 আর Activa 125-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Both use a 123.92 cc engine, a 190 mm front disc and a 5.3 litre tank. The Dio 125 has sportier bodywork, is about 2 kg lighter and sits 9 mm higher off the road.",
+        "hi": "दोनों में 123.92 cc का इंजन, आगे 190 mm की डिस्क और 5.3 लीटर की टंकी है। Dio 125 की बॉडी ज़्यादा स्पोर्टी है, वज़न करीब 2 kg कम है और ग्राउंड क्लीयरेंस 9 mm ज़्यादा है।",
+        "bn": "দুটোতেই 123.92 cc ইঞ্জিন, সামনে 190 mm ডিস্ক আর 5.3 লিটারের ট্যাঙ্ক। Dio 125-এর বডি বেশি স্পোর্টি, ওজন প্রায় 2 kg কম আর গ্রাউন্ড ক্লিয়ারেন্স 9 mm বেশি।"
+      }
+    },
+    {
+      "q": {
+        "en": "Should I look at the Dio 110 or the Dio 125?",
+        "hi": "Dio 110 देखें या Dio 125?",
+        "bn": "Dio 110 দেখব, না Dio 125?"
+      },
+      "a": {
+        "en": "They are two separate scooters. The Dio 125 has the bigger engine, and every version has a front disc and a TFT meter. The Dio 110 has drum brakes on both versions and costs less, so it can do for short, slower trips.",
+        "hi": "दोनों अलग स्कूटर हैं। Dio 125 का इंजन बड़ा है और उसके हर वेरिएंट में आगे डिस्क और TFT मीटर है। Dio 110 के दोनों वेरिएंट में ड्रम ब्रेक हैं और उसकी कीमत कम है, इसलिए थोड़ी दूरी और धीमी रफ़्तार के लिए वह भी काफ़ी हो सकता है।",
+        "bn": "দুটো আলাদা স্কুটার। Dio 125-এর ইঞ্জিন বড়, আর তার সব ভ্যারিয়েন্টেই সামনে ডিস্ক আর TFT মিটার আছে। Dio 110-এর দুটো ভ্যারিয়েন্টেই ড্রাম ব্রেক আর দাম কম, তাই অল্প দূরত্বে আস্তে চালালে সেটাতেও কাজ চলে যেতে পারে।"
+      }
+    }
+  ],
+  "rivals": [
+    "tvs-ntorq-125",
+    "honda-activa-125",
+    "yamaha-rayzr-125",
+    "honda-dio-110"
+  ],
+  "owner_note": "New page. Delhi prices read in a browser from Honda's price boxes on 2 January 2027: X-Edition 88,133, STD 89,510 (after choosing DIO 125 STD), Smart 93,960 (shown by default; named H-Smart in Honda's tables). The lowest agrees with the brand row. ZigWheels: 88,133 / 89,009 / 93,960. Autocar India: 88,133 / 87,258 / 92,208, under 3 percent apart, so no second figure. Power 6.11 kW from Honda, converted to 8.3 PS; ZigWheels says 8.30 PS. Mileage 48 as ARAI on ZigWheels and in Autocar India's text; Autocar India's table has no figure; owner figures not used. Top speed differs (85 and 95), both are given. Honda's spec tables say Self for the X-Edition and H-Smart and Self/Kick for the STD; ZigWheels agrees; Autocar India only says the X-Edition keeps the STD's equipment. Seat height and storage volume are not on any page opened, so both are left out. The X-Edition colour is from Honda's X-Edition page; the other six are from the Dio 125 page. Honda's page carries customer quotes about a 160 cc engine and ABS, which belong to another model and were ignored. Autocar India says the tail lamp is a bulb and ZigWheels says LED, so it is left out. Checked again by a second reader: the code of Honda's X-Edition page also holds rows that are not shown to visitors (Self/Kick, no Bluetooth, blank navigation); the visible table says Self and is followed."
+}

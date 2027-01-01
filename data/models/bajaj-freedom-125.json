@@ -1,0 +1,401 @@
+{
+  "slug": "bajaj-freedom-125",
+  "brand": "bajaj-auto",
+  "name": "Bajaj Freedom 125",
+  "short": "Freedom 125",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "commuter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Bajaj Auto: Freedom 125 NG04",
+      "url": "https://www.bajajauto.com/bikes/bajaj-freedom/bajaj-freedom-125-ng04",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Bajaj Freedom 125 specifications",
+      "url": "https://www.zigwheels.com/bajaj-bikes/freedom-125/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Bajaj Freedom 125",
+      "url": "https://www.zigwheels.com/bajaj-bikes/freedom-125/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Bajaj Freedom 125",
+      "url": "https://www.autocarindia.com/bikes/bajaj/freedom-125",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Bajaj Freedom 125 base and mid variants discontinued",
+      "url": "https://www.autocarindia.com/bike-news/bajaj-freedom-125-cng-base-and-mid-variants-discontinued-441660",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a3",
+      "title": "Autocar India: Bajaj Freedom 125 specifications",
+      "url": "https://www.autocarindia.com/bikes/bajaj/freedom-125/specifications",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "NG04 Disc LED",
+      "price": 119776,
+      "source": "s1",
+      "note": {
+        "en": "The only version on Bajaj's page: front disc, LED headlamp, Bluetooth meter",
+        "hi": "Bajaj के पेज पर यही एक वेरिएंट है: आगे डिस्क, LED हेडलैंप, Bluetooth वाला मीटर",
+        "bn": "Bajaj-এর পেজে এই একটাই ভ্যারিয়েন্ট: সামনে ডিস্ক, LED হেডল্যাম্প, Bluetooth-সহ মিটার"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "The price is the Delhi ex-showroom figure on Bajaj's own page on 2 January 2027. ZigWheels and Autocar India show the same. ZigWheels also still lists two drum brake versions at ₹1,04,058 and ₹1,10,220. Autocar India reported on 23 December 2026 that both are discontinued and that some dealers may have old stock, so they are not in the table.",
+    "hi": "यह दिल्ली की एक्स-शोरूम कीमत है, जो 2 जनवरी 2027 को Bajaj के अपने पेज पर दी गई थी। ZigWheels और Autocar India पर भी यही कीमत है। ZigWheels पर ड्रम ब्रेक वाले दो वेरिएंट अब भी दिख रहे हैं, ₹1,04,058 और ₹1,10,220 के। Autocar India ने 23 दिसंबर 2026 को लिखा कि दोनों बंद हो चुके हैं और कुछ डीलरों के पास पुराना स्टॉक हो सकता है, इसलिए वे टेबल में नहीं हैं।",
+    "bn": "এটা 2 জানুয়ারি 2027-এ Bajaj-এর নিজের পেজে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels আর Autocar India-তেও একই দাম। ZigWheels-এ ড্রাম ব্রেকের দুটো ভ্যারিয়েন্ট এখনও আছে, দাম ₹1,04,058 ও ₹1,10,220। Autocar India 23 ডিসেম্বর 2026-এ জানিয়েছে, দুটোই বন্ধ হয়ে গেছে, তবে কিছু ডিলারের কাছে পুরনো স্টক থাকতে পারে। তাই ওগুলো টেবিলে রাখা হয়নি।"
+  },
+  "headline": {
+    "cc": 124.6,
+    "power_ps": 9.5,
+    "torque_nm": 9.7,
+    "kerb_kg": null,
+    "seat_mm": 825,
+    "tank_l": null,
+    "mileage_kmpl": 65,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "65 km/l on petrol, ARAI figure as listed by ZigWheels; Autocar India gives the same. On CNG, Bajaj claims 100 km/kg. Our fuel cost calculator works in km/l, so use it only for petrol, not for CNG.",
+      "hi": "पेट्रोल पर 65 km/l, ZigWheels पर दिया गया ARAI का आँकड़ा; Autocar India पर भी यही है। CNG पर Bajaj का दावा 100 km/kg का है। हमारा पेट्रोल खर्च कैलकुलेटर km/l में हिसाब करता है, इसलिए वह सिर्फ़ पेट्रोल के लिए है, CNG के लिए नहीं।",
+      "bn": "পেট্রোলে 65 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ; Autocar India-তেও একই। CNG-তে Bajaj-এর দাবি 100 km/kg। আমাদের জ্বালানি খরচ ক্যালকুলেটর km/l-এ হিসাব করে, তাই সেটা শুধু পেট্রোলের জন্য, CNG-র জন্য নয়।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "124.6 cc, single cylinder, air-cooled, fuel injection; runs on CNG or petrol",
+        "hi": "124.6 cc, सिंगल सिलेंडर, एयर कूल्ड, फ़्यूल इंजेक्शन; CNG या पेट्रोल, दोनों पर चलता है",
+        "bn": "124.6 cc, সিঙ্গল সিলিন্ডার, এয়ার কুলড, ফুয়েল ইনজেকশন; CNG বা পেট্রোল, দুটোতেই চলে"
+      },
+      "source": "a3"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "124.6 cc",
+        "hi": "124.6 cc",
+        "bn": "124.6 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "9.5 PS at 8,000 rpm",
+        "hi": "9.5 PS, 8,000 rpm पर",
+        "bn": "8,000 rpm-এ 9.5 PS"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "9.7 Nm at 5,000 rpm",
+        "hi": "9.7 Nm, 5,000 rpm पर",
+        "bn": "5,000 rpm-এ 9.7 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed",
+        "hi": "5-स्पीड",
+        "bn": "5-স্পিড"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "CNG cylinder: 2 kg (12.5 litres). Petrol tank: 2 litres",
+        "hi": "CNG सिलेंडर: 2 kg (12.5 लीटर)। पेट्रोल टैंक: 2 लीटर",
+        "bn": "CNG সিলিন্ডার: 2 kg (12.5 লিটার)। পেট্রোল ট্যাঙ্ক: 2 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "93.4 km/h on petrol and 90.5 km/h on CNG (claimed, as listed by ZigWheels)",
+        "hi": "पेट्रोल पर 93.4 km/h और CNG पर 90.5 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "পেট্রোলে 93.4 km/h আর CNG-তে 90.5 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "147.8 kg according to ZigWheels; 149 kg according to Autocar India",
+        "hi": "ZigWheels के मुताबिक 147.8 kg; Autocar India के मुताबिक 149 kg",
+        "bn": "ZigWheels অনুযায়ী 147.8 kg; Autocar India অনুযায়ী 149 kg"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "825 mm",
+        "hi": "825 mm",
+        "bn": "825 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "170 mm",
+        "hi": "170 mm",
+        "bn": "170 mm"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,340 mm",
+        "hi": "1,340 mm",
+        "bn": "1,340 mm"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "240 mm disc",
+        "hi": "240 mm डिस्क",
+        "bn": "240 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS; combined braking system (CBS)",
+        "hi": "ABS नहीं है; कंबाइंड ब्रेकिंग सिस्टम (CBS) है",
+        "bn": "ABS নেই; কম্বাইন্ড ব্রেকিং সিস্টেম (CBS)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork, 125 mm travel",
+        "hi": "टेलिस्कोपिक फ़ोर्क, 125 mm ट्रैवल",
+        "bn": "টেলিস্কোপিক ফর্ক, 125 mm ট্রাভেল"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Linked monoshock, 120 mm travel",
+        "hi": "लिंकेज वाला मोनोशॉक, 120 mm ट्रैवल",
+        "bn": "লিঙ্কেজ-সহ মোনোশক, 120 mm ট্রাভেল"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/80-17, tubeless",
+        "hi": "90/80-17, ट्यूबलेस",
+        "bn": "90/80-17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "120/70-16, tubeless",
+        "hi": "120/70-16, ट्यूबलेस",
+        "bn": "120/70-16, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Fuel switch on the handlebar; LED headlamp; LCD meter with Bluetooth for call alerts and missed call notices; gear position indicator and USB charging port, as listed by ZigWheels; 785 mm long seat and side stand engine cut-off, as listed by Autocar India",
+        "hi": "हैंडलबार पर ईंधन बदलने का स्विच; LED हेडलैंप; Bluetooth वाला LCD मीटर, जिसमें कॉल और मिस्ड कॉल की सूचना आती है; ZigWheels के मुताबिक गियर पोज़िशन इंडिकेटर और USB चार्जिंग पोर्ट; Autocar India के मुताबिक 785 mm लंबी सीट और साइड स्टैंड इंजन कट-ऑफ़",
+        "bn": "হ্যান্ডেলবারে জ্বালানি বদলানোর সুইচ; LED হেডল্যাম্প; Bluetooth-সহ LCD মিটার, যাতে কল ও মিসড কলের খবর আসে; ZigWheels অনুযায়ী গিয়ার পজিশন ইন্ডিকেটর ও USB চার্জিং পোর্ট; Autocar India অনুযায়ী 785 mm লম্বা সিট ও সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ"
+      },
+      "source": "a1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Caribbean Blue",
+      "Cyber White",
+      "Ebony Black",
+      "Pewter Grey",
+      "Racing Red"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Bajaj Freedom 125 is a commuter bike that runs on both CNG and petrol. It has a 2 kg CNG cylinder under the seat and a 2 litre petrol tank as a back-up. It makes sense for people who ride a lot every day and have a CNG pump nearby.",
+    "hi": "Bajaj Freedom 125 एक कम्यूटर बाइक है, जो CNG और पेट्रोल दोनों पर चलती है। इसमें सीट के नीचे 2 kg का CNG सिलेंडर है और बैकअप के लिए 2 लीटर का पेट्रोल टैंक। यह उनके काम की है जो रोज़ ज़्यादा चलाते हैं और जिनके आसपास CNG पंप है।",
+    "bn": "Bajaj Freedom 125 একটা কমিউটার বাইক, যা CNG আর পেট্রোল দুটোতেই চলে। সিটের নিচে 2 kg-র CNG সিলিন্ডার আছে, আর ব্যাকআপ হিসেবে 2 লিটারের পেট্রোল ট্যাঙ্ক। যাঁরা রোজ অনেকটা পথ চালান আর যাঁদের কাছাকাছি CNG পাম্প আছে, তাঁদের জন্য কাজের।"
+  },
+  "suits": {
+    "en": [
+      "Delivery riders and others who cover long distances every day",
+      "Commuters with a CNG pump on their daily route",
+      "Taller riders, as the seat is 825 mm high"
+    ],
+    "hi": [
+      "डिलीवरी करने वाले और रोज़ लंबी दूरी चलाने वाले लोग",
+      "जिनके रोज़ के रास्ते में CNG पंप पड़ता है",
+      "लंबे कद के राइडर, क्योंकि सीट 825 mm ऊँची है"
+    ],
+    "bn": [
+      "ডেলিভারির কাজ করেন বা রোজ অনেক দূর চালান যাঁরা",
+      "যাঁদের রোজকার রাস্তায় CNG পাম্প পড়ে",
+      "লম্বা চালক, কারণ সিট 825 mm উঁচু"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Runs on CNG or petrol, and a handlebar switch changes the fuel",
+      "Bajaj claims 100 km per kg of CNG",
+      "The petrol tank lets you ride on when the CNG runs out",
+      "Front disc, LED headlamp and Bluetooth come on the only version sold"
+    ],
+    "hi": [
+      "CNG या पेट्रोल, दोनों पर चलती है, और हैंडलबार के स्विच से ईंधन बदल जाता है",
+      "Bajaj का दावा है कि 1 kg CNG में यह 100 km चलती है",
+      "CNG खत्म होने पर पेट्रोल पर आगे चलते रह सकते हैं",
+      "जो एक वेरिएंट बिकता है, उसी में आगे डिस्क, LED हेडलैंप और Bluetooth मिलते हैं"
+    ],
+    "bn": [
+      "CNG বা পেট্রোল, দুটোতেই চলে, হ্যান্ডেলবারের সুইচে জ্বালানি বদলানো যায়",
+      "Bajaj-এর দাবি, 1 kg CNG-তে 100 km চলে",
+      "CNG ফুরিয়ে গেলে পেট্রোলে বাকি পথ যাওয়া যায়",
+      "যে একটা ভ্যারিয়েন্ট বিক্রি হয়, তাতেই সামনে ডিস্ক, LED হেডল্যাম্প আর Bluetooth আছে"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Seat is 825 mm high, against 785 to 791 mm on the three rivals here",
+      "9.5 PS, against 10.8 PS for the Honda Shine 125 and 12.1 PS for the Pulsar 125",
+      "Weighs at least 147.8 kg, against 113 kg for the Honda Shine 125"
+    ],
+    "hi": [
+      "सीट 825 mm ऊँची है, जबकि यहाँ दी गई तीनों दूसरी बाइकों की 785 से 791 mm",
+      "पावर 9.5 PS है, जबकि Honda Shine 125 की 10.8 PS और Pulsar 125 की 12.1 PS",
+      "वज़न कम से कम 147.8 kg है, जबकि Honda Shine 125 का 113 kg"
+    ],
+    "bn": [
+      "সিট 825 mm উঁচু, এখানকার তিনটে প্রতিদ্বন্দ্বী বাইকে 785 থেকে 791 mm",
+      "পাওয়ার 9.5 PS, Honda Shine 125-এ 10.8 PS আর Pulsar 125-এ 12.1 PS",
+      "ওজন কমপক্ষে 147.8 kg, Honda Shine 125-এর ওজন 113 kg"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "How far can the Freedom 125 go on full CNG and petrol tanks?",
+        "hi": "CNG और पेट्रोल दोनों फ़ुल होने पर Freedom 125 कितना चलती है?",
+        "bn": "CNG আর পেট্রোল দুটোই ভরা থাকলে Freedom 125 কত দূর যায়?"
+      },
+      "a": {
+        "en": "ZigWheels lists a claimed 330 km: 200 km on 2 kg of CNG and 130 km on 2 litres of petrol. In daily traffic, plan for less.",
+        "hi": "ZigWheels पर 330 km का दावा दिया है: 2 kg CNG पर 200 km और 2 लीटर पेट्रोल पर 130 km। रोज़ के ट्रैफ़िक में इससे कम मानकर चलें।",
+        "bn": "ZigWheels-এ 330 km-এর দাবি দেওয়া আছে: 2 kg CNG-তে 200 km আর 2 লিটার পেট্রোলে 130 km। রোজকার যানজটে এর চেয়ে কম ধরে রাখুন।"
+      }
+    },
+    {
+      "q": {
+        "en": "How do I work out the CNG cost of the Freedom 125?",
+        "hi": "Freedom 125 का CNG खर्च कैसे निकालें?",
+        "bn": "Freedom 125-এর CNG খরচ কীভাবে হিসাব করব?"
+      },
+      "a": {
+        "en": "Divide the distance by 100, which is the claimed km/kg, and multiply by your local CNG price per kg. Our fuel cost calculator does not do this, because it takes a petrol mileage in km/l. This bike also costs more to buy than the petrol bikes compared here, so the saving depends on how much you ride.",
+        "hi": "जितने km चलाते हैं उसे 100 से भाग दें, जो कंपनी का km/kg का दावा है, और फिर अपने शहर में 1 kg CNG की कीमत से गुणा करें। हमारा पेट्रोल खर्च कैलकुलेटर यह हिसाब नहीं करता, क्योंकि उसमें पेट्रोल का माइलेज km/l में डालना होता है। यह बाइक यहाँ दी गई पेट्रोल बाइकों से महँगी भी है, इसलिए बचत इस पर निर्भर है कि आप कितना चलाते हैं।",
+        "bn": "যত km চালান তাকে 100 দিয়ে ভাগ করুন, এটাই কোম্পানির km/kg-র দাবি, তারপর আপনার শহরে 1 kg CNG-র দাম দিয়ে গুণ করুন। আমাদের জ্বালানি খরচ ক্যালকুলেটর এই হিসাব করে না, কারণ তাতে পেট্রোলের মাইলেজ km/l-এ দিতে হয়। এখানকার পেট্রোল বাইকগুলোর চেয়ে এই বাইকের দামও বেশি, তাই কত সাশ্রয় হবে তা নির্ভর করে আপনি কতটা চালান তার উপর।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can the Freedom 125 run on petrol alone?",
+        "hi": "क्या Freedom 125 सिर्फ़ पेट्रोल पर चल सकती है?",
+        "bn": "Freedom 125 কি শুধু পেট্রোলে চলতে পারে?"
+      },
+      "a": {
+        "en": "Yes, but the petrol tank holds only 2 litres, so you would have to fill up often. Bajaj describes it as an auxiliary tank.",
+        "hi": "हाँ, लेकिन पेट्रोल टैंक सिर्फ़ 2 लीटर का है, इसलिए बार-बार भरवाना पड़ेगा। Bajaj इसे सहायक टैंक बताती है।",
+        "bn": "হ্যাঁ, তবে পেট্রোল ট্যাঙ্কে মাত্র 2 লিটার ধরে, তাই বারবার ভরতে হবে। Bajaj এটাকে সহায়ক ট্যাঙ্ক বলে।"
+      }
+    },
+    {
+      "q": {
+        "en": "How is the CNG cylinder protected on the Freedom 125?",
+        "hi": "Freedom 125 में CNG सिलेंडर की सुरक्षा के लिए क्या है?",
+        "bn": "Freedom 125-এর CNG সিলিন্ডার সুরক্ষিত রাখতে কী আছে?"
+      },
+      "a": {
+        "en": "Bajaj says the trellis frame is designed to protect the cylinder, with an extra shield, and that the cylinder is certified by PESO, the government body for explosives safety. Get the CNG system checked at a Bajaj service centre.",
+        "hi": "Bajaj के मुताबिक ट्रेलिस फ़्रेम सिलेंडर को बचाने के लिए बनाया गया है, उस पर अलग से शील्ड भी है, और सिलेंडर PESO से प्रमाणित है, जो विस्फोटक सुरक्षा की सरकारी संस्था है। CNG सिस्टम की जाँच Bajaj के सर्विस सेंटर में ही करवाएँ।",
+        "bn": "Bajaj জানিয়েছে, ট্রেলিস ফ্রেমটা সিলিন্ডারকে রক্ষা করার মতো করে তৈরি, সঙ্গে আলাদা শিল্ডও আছে, আর সিলিন্ডার PESO-র সার্টিফিকেট পাওয়া, যা বিস্ফোরক নিরাপত্তার সরকারি সংস্থা। CNG সিস্টেম Bajaj-এর সার্ভিস সেন্টারেই পরীক্ষা করান।"
+      }
+    }
+  ],
+  "rivals": [
+    "honda-shine-125",
+    "hero-splendor-plus",
+    "bajaj-pulsar-125"
+  ],
+  "owner_note": "New page. Price 1,19,776 read in a browser from Bajaj's page (Delhi, one variant, five colours, same price for each); brand row, ZigWheels and Autocar India agree. ZigWheels still lists the NG04 Drum LED (1,04,058) and NG04 Drum (1,10,220); Autocar India (23 December 2026) says both are discontinued, with some dealer stock left. The data format has no CNG fuel type, so fuel is petrol. Petrol 65 km/l is called ARAI by ZigWheels and the official figure by Autocar India; 100 km/kg is Bajaj's own claim and also Autocar India's. headline.tank_l is null on purpose: a bare 2 L in the facts box and comparisons would hide the 2 kg CNG cylinder. headline.kerb_kg is null because ZigWheels says 147.8 kg and Autocar India 149 kg; Bajaj gives no weight. Autocar India's specification table says 130 mm for the front disc, which is the old drum size; Bajaj says 240 mm. ZigWheels also lists navigation; Bajaj mentions only call alerts, so navigation is left out. No page opened states a warranty for this bike, so it is left out. Sources z2, a2 and a3 are cited in the price note and the weight row.",
+  "cng": true
+}

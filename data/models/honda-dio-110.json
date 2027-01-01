@@ -68,9 +68,9 @@
     }
   ],
   "price_note": {
-    "en": "Prices are the Delhi ex-showroom figures in the price box on Honda's Dio 110 page on 2 January 2027. ZigWheels and Autocar India show slightly lower prices for both versions, all within 2 percent. The Dio 125 is a separate scooter and is not covered here.",
-    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 2 जनवरी 2027 को Honda के Dio 110 पेज के प्राइस बॉक्स में दी गई थीं। ZigWheels और Autocar India पर दोनों वेरिएंट की कीमतें थोड़ी कम हैं, फ़र्क 2 प्रतिशत के अंदर है। Dio 125 अलग स्कूटर है और इस पेज में शामिल नहीं है।",
-    "bn": "দামগুলো 2 জানুয়ারি 2027-এ Honda-র Dio 110 পেজের দামের বক্সে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels ও Autocar India-তে দুটো ভ্যারিয়েন্টের দামই একটু কম, তফাত 2 শতাংশের মধ্যে। Dio 125 আলাদা স্কুটার, এই পেজে সেটা নেই।"
+    "en": "Prices are the Delhi ex-showroom figures in the price box on Honda's Dio 110 page on 2 January 2027. ZigWheels and Autocar India show slightly lower prices for both versions, all within 2 percent. The Dio 125 is a separate scooter with its own page here.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 2 जनवरी 2027 को Honda के Dio 110 पेज के प्राइस बॉक्स में दी गई थीं। ZigWheels और Autocar India पर दोनों वेरिएंट की कीमतें थोड़ी कम हैं, फ़र्क 2 प्रतिशत के अंदर है। Dio 125 अलग स्कूटर है और उसका पेज यहाँ अलग है।",
+    "bn": "দামগুলো 2 জানুয়ারি 2027-এ Honda-র Dio 110 পেজের দামের বক্সে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels ও Autocar India-তে দুটো ভ্যারিয়েন্টের দামই একটু কম, তফাত 2 শতাংশের মধ্যে। Dio 125 আলাদা স্কুটার, এখানে তার আলাদা পেজ আছে।"
   },
   "headline": {
     "cc": 109.51,
@@ -406,16 +406,17 @@
         "bn": "Dio 110 আর Dio 125 কি একই স্কুটার?"
       },
       "a": {
-        "en": "No. The Dio 125 is a separate model with a 123.92 cc engine and its own price list. This page covers only the 109.51 cc Dio 110, which ZigWheels and Autocar India simply call the Dio.",
-        "hi": "नहीं। Dio 125 अलग मॉडल है, जिसमें 123.92 cc का इंजन है और कीमतें भी अलग हैं। यह पेज सिर्फ़ 109.51 cc वाले Dio 110 के बारे में है, जिसे ZigWheels और Autocar India सिर्फ़ Dio लिखते हैं।",
-        "bn": "না। Dio 125 আলাদা মডেল, ইঞ্জিন 123.92 cc, দামের তালিকাও আলাদা। এই পেজটা শুধু 109.51 cc Dio 110 নিয়ে, ZigWheels আর Autocar India যাকে শুধু Dio লেখে।"
+        "en": "No. The Dio 125 is a separate model with a 123.92 cc engine, a front disc brake on every version and its own page here. This page covers only the 109.51 cc Dio 110, which ZigWheels and Autocar India simply call the Dio.",
+        "hi": "नहीं। Dio 125 अलग मॉडल है, जिसमें 123.92 cc का इंजन है और हर वेरिएंट में आगे डिस्क ब्रेक है। उसका पेज यहाँ अलग है। यह पेज सिर्फ़ 109.51 cc वाले Dio 110 के बारे में है, जिसे ZigWheels और Autocar India सिर्फ़ Dio लिखते हैं।",
+        "bn": "না। Dio 125 আলাদা মডেল, ইঞ্জিন 123.92 cc, সব ভ্যারিয়েন্টেই সামনে ডিস্ক ব্রেক। এখানে তার আলাদা পেজ আছে। এই পেজটা শুধু 109.51 cc Dio 110 নিয়ে, ZigWheels আর Autocar India যাকে শুধু Dio লেখে।"
       }
     }
   ],
   "rivals": [
     "honda-activa-110",
     "tvs-jupiter",
-    "hero-xoom-110"
+    "hero-xoom-110",
+    "honda-dio-125"
   ],
   "owner_note": "New page. Delhi prices read in a browser from Honda's own price box: DLX 83,920 by default, STD 71,360 after choosing DIO STD; the lowest agrees with the brand row. ZigWheels (January 2027): 71,085 and 83,512. Autocar India: about 70,310 and 82,360 (rounded on the page). All under 2 percent apart, so no second figure. Honda calls the lower version Standard in its tables and DIO STD in the price box; STD is used. Honda's own table on the page prints N/A for both prices. Honda's table: 5.85 kW; ZigWheels 7.95 PS; the ZigWheels expert text says 7.85 PS. Mileage: 50 as ARAI on ZigWheels and in Autocar India's FAQ; user figures not used. Front disc on the DLX in a ZigWheels answer is wrong against Honda's 130 mm drum. Phone connectivity on the DLX is unclear: the ZigWheels expert text says none, Autocar India's table ticks it, and Honda's Dio 110 page does not list it, so the page leaves it out. Steel wheels on the STD are from Autocar India and ZigWheels; the 18 litre storage is from the ZigWheels expert section only. Idling stop on both versions is stated by Autocar India. Honda lists the same five colours for both versions. PS converted from kW. The Dio 125 engine size in the FAQ is from Honda's Dio 125 X-Edition page. Autocar India calls the STD meter a negative LCD; Honda and ZigWheels say analogue, and Honda is followed."
 }

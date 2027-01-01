@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Check the built site: links, anchors, tags, structured data, languages, old addresses, repeat build."""
+"""Check the built site: links, anchors, tags, structured data, languages, old addresses, repeat build.
+It rebuilds public/, so do not run it while the browser tests are reading the site."""
 import hashlib, html, json, re, subprocess, sys
 from collections import Counter
 from html.parser import HTMLParser

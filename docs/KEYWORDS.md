@@ -19,7 +19,7 @@ One page, one main search. Before adding a page, check that no row here already 
 | `/125cc-bikes`, `/150cc-160cc-bikes`, `/350cc-bikes` | 125cc bikes, 150cc / 160cc bikes, 350cc bikes | 125cc बाइक | 125cc বাইক |
 | `/bike-mileage-list` | bike mileage list | माइलेज के हिसाब से बाइक | মাইলেজ অনুযায়ী বাইক |
 | `/bike-seat-height-list` | bike seat height | बाइक की सीट की ऊँचाई | বাইকের সিটের উচ্চতা |
-| `/…-vs-…` (17 pages) | {a} vs {b} | {a} vs {b} | {a} vs {b} |
+| `/…-vs-…` (22 pages) | {a} vs {b} | {a} vs {b} | {a} vs {b} |
 | `/compare-bikes` | compare bikes | बाइक की तुलना | বাইকের তুলনা |
 | Calculators | bike loan EMI, bike fuel cost, electric vs petrol | बाइक लोन EMI, पेट्रोल खर्च | বাইক লোন EMI, পেট্রোল খরচ |
 | `/faq-page` | ex-showroom vs on-road price | एक्स-शोरूम और ऑन-रोड कीमत में अंतर | এক্স-শোরুম ও অন-রোড দামের পার্থক্য |

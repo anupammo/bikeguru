@@ -1,0 +1,458 @@
+{
+  "slug": "royal-enfield-meteor-350",
+  "brand": "royal-enfield",
+  "name": "Royal Enfield Meteor 350",
+  "short": "Meteor 350",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "cruiser",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Royal Enfield India: Meteor 350",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/meteor/",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Royal Enfield India: Meteor 350 brochure (PDF)",
+      "url": "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-meteor-technical-specification-india.pdf",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s3",
+      "title": "Royal Enfield India: Super Meteor 650",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/super-meteor-650/",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Royal Enfield Meteor 350",
+      "url": "https://www.autocarindia.com/bikes/royal-enfield/meteor-350",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Royal Enfield Meteor 350 specifications",
+      "url": "https://www.autocarindia.com/bikes/royal-enfield/meteor-350/specifications",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Royal Enfield Meteor 350",
+      "url": "https://www.zigwheels.com/royal-enfield-bikes/meteor-350/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Royal Enfield Meteor 350 specifications",
+      "url": "https://www.zigwheels.com/royal-enfield-bikes/meteor-350/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Chennai",
+  "variants": [
+    {
+      "name": "Fireball",
+      "price": 204110,
+      "source": "s1",
+      "note": {
+        "en": "Fireball Orange or Fireball Grey; alloy wheels, black engine and exhaust",
+        "hi": "Fireball Orange या Fireball Grey; अलॉय व्हील, काला इंजन और एग्ज़ॉस्ट",
+        "bn": "Fireball Orange বা Fireball Grey; অ্যালয় হুইল, কালো ইঞ্জিন ও এগজস্ট"
+      }
+    },
+    {
+      "name": "Stellar",
+      "price": 212830,
+      "source": "s1",
+      "note": {
+        "en": "Stellar Marine Blue or Stellar Matt Grey; alloy wheels, side panels and rear fender in body colour",
+        "hi": "Stellar Marine Blue या Stellar Matt Grey; अलॉय व्हील, साइड पैनल और पिछला फ़ेंडर बॉडी के रंग में",
+        "bn": "Stellar Marine Blue বা Stellar Matt Grey; অ্যালয় হুইল, সাইড প্যানেল আর পিছনের ফেন্ডার বডির রঙে"
+      }
+    },
+    {
+      "name": "Aurora",
+      "price": 215831,
+      "source": "s1",
+      "note": {
+        "en": "Aurora Retro Green or Aurora Red; spoke wheels, two-tone paint, chrome engine and exhaust, adjustable levers",
+        "hi": "Aurora Retro Green या Aurora Red; स्पोक व्हील, दो रंगों वाला पेंट, क्रोम इंजन और एग्ज़ॉस्ट, एडजस्टेबल लीवर",
+        "bn": "Aurora Retro Green বা Aurora Red; স্পোক হুইল, দু-রঙা পেন্ট, ক্রোম ইঞ্জিন ও এগজস্ট, অ্যাডজাস্টেবল লিভার"
+      }
+    },
+    {
+      "name": "Supernova",
+      "price": 225866,
+      "source": "s1",
+      "note": {
+        "en": "Supernova Black; machined alloy wheels, two-tone paint, chrome exhaust, adjustable levers",
+        "hi": "Supernova Black; मशीन्ड अलॉय व्हील, दो रंगों वाला पेंट, क्रोम एग्ज़ॉस्ट, एडजस्टेबल लीवर",
+        "bn": "Supernova Black; মেশিনড অ্যালয় হুইল, দু-রঙা পেন্ট, ক্রোম এগজস্ট, অ্যাডজাস্টেবল লিভার"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "These are the colour prices on Royal Enfield's own page on 2 January 2027, labelled ex-showroom Chennai. A line of text on the same page still gives a lower starting price. For Delhi, ZigWheels lists about 1 percent less and Autocar India about 4 percent less, so confirm the amount with the dealer.",
+    "hi": "ये रंगों के हिसाब से दी गई कीमतें हैं, जो 2 जनवरी 2027 को Royal Enfield के अपने पेज पर एक्स-शोरूम चेन्नई के तौर पर लिखी थीं। उसी पेज की एक लाइन में अब भी इससे कम शुरुआती कीमत लिखी है। दिल्ली के लिए ZigWheels पर कीमत करीब 1 प्रतिशत और Autocar India पर करीब 4 प्रतिशत कम है, इसलिए डीलर से सही कीमत पक्की कर लें।",
+    "bn": "এগুলো রং অনুযায়ী দেওয়া দাম, 2 জানুয়ারি 2027-এ Royal Enfield-এর নিজের পেজে চেন্নাইয়ের এক্স-শোরুম দাম বলে লেখা ছিল। ওই পেজেরই একটা লাইনে এখনও এর চেয়ে কম শুরুর দাম লেখা আছে। দিল্লির জন্য ZigWheels-এ দাম প্রায় 1 শতাংশ আর Autocar India-তে প্রায় 4 শতাংশ কম, তাই ডিলারের কাছে ঠিক দামটা জেনে নিন।"
+  },
+  "headline": {
+    "cc": 349,
+    "power_ps": 20.2,
+    "torque_nm": 27,
+    "kerb_kg": 191,
+    "seat_mm": 765,
+    "tank_l": 15,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "36.2 km/l, ARAI figure as listed by Autocar India. ZigWheels lists 41.88 km/l as the ARAI figure. Each site gives one figure for all four versions, and Royal Enfield's Meteor page gives no km/l figure.",
+      "hi": "36.2 km/l, Autocar India पर दिया गया ARAI का आँकड़ा। ZigWheels पर ARAI का आँकड़ा 41.88 km/l दिया है। दोनों साइटें चारों वेरिएंट के लिए एक ही आँकड़ा देती हैं, और Royal Enfield के Meteor पेज पर km/l में कोई आँकड़ा नहीं है।",
+      "bn": "36.2 km/l, Autocar India-তে দেওয়া ARAI মাইলেজ। ZigWheels-এ ARAI মাইলেজ লেখা 41.88 km/l। দুটো সাইটই চারটে ভ্যারিয়েন্টের জন্য একটাই মাইলেজ দেয়, আর Royal Enfield-এর Meteor পেজে km/l-এ কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "a1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4-stroke, SOHC, fuel injection",
+        "hi": "सिंगल सिलेंडर, 4-स्ट्रोक, SOHC, फ़्यूल इंजेक्शन",
+        "bn": "সিঙ্গল সিলিন্ডার, 4-স্ট্রোক, SOHC, ফুয়েল ইনজেকশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "349 cc",
+        "hi": "349 cc",
+        "bn": "349 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "14.87 kW (20.2 PS) at 6,100 rpm",
+        "hi": "14.87 kW (20.2 PS), 6,100 rpm पर",
+        "bn": "6,100 rpm-এ 14.87 kW (20.2 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "27 Nm at 4,000 rpm",
+        "hi": "27 Nm, 4,000 rpm पर",
+        "bn": "4,000 rpm-এ 27 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed, assist and slipper clutch on all four versions",
+        "hi": "5-स्पीड, चारों वेरिएंट में असिस्ट और स्लिपर क्लच",
+        "bn": "5-স্পিড, চারটে ভ্যারিয়েন্টেই অ্যাসিস্ট ও স্লিপার ক্লাচ"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air and oil cooled",
+        "hi": "एयर और ऑयल कूल्ड",
+        "bn": "এয়ার ও অয়েল কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "15 litres",
+        "hi": "15 लीटर",
+        "bn": "15 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "114 km/h claimed, as listed by ZigWheels",
+        "hi": "114 km/h, ZigWheels पर दिया गया कंपनी का दावा",
+        "bn": "114 km/h, ZigWheels-এ দেওয়া কোম্পানির দাবি"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "191 kg, with 90% fuel and oil",
+        "hi": "191 kg, 90% फ़्यूल और ऑयल के साथ",
+        "bn": "191 kg, 90% ফুয়েল ও অয়েল সহ"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "765 mm",
+        "hi": "765 mm",
+        "bn": "765 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "170 mm",
+        "hi": "170 mm",
+        "bn": "170 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,400 mm",
+        "hi": "1,400 mm",
+        "bn": "1,400 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,140 x 845 x 1,140 mm, without mirrors; 1,310 mm high with a windscreen",
+        "hi": "2,140 x 845 x 1,140 mm, बिना मिरर के; विंडस्क्रीन के साथ ऊँचाई 1,310 mm",
+        "bn": "2,140 x 845 x 1,140 mm, মিরর ছাড়া; উইন্ডস্ক্রিন সহ উচ্চতা 1,310 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "300 mm disc, twin-piston caliper",
+        "hi": "300 mm डिस्क, ट्विन-पिस्टन कैलिपर",
+        "bn": "300 mm ডিস্ক, টুইন-পিস্টন ক্যালিপার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "270 mm disc, single-piston caliper",
+        "hi": "270 mm डिस्क, सिंगल-पिस्टन कैलिपर",
+        "bn": "270 mm ডিস্ক, সিঙ্গল-পিস্টন ক্যালিপার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel on all four versions",
+        "hi": "चारों वेरिएंट में डुअल-चैनल",
+        "bn": "চারটে ভ্যারিয়েন্টেই ডুয়াল-চ্যানেল"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "41 mm telescopic forks, 130 mm travel",
+        "hi": "41 mm टेलिस्कोपिक फ़ोर्क, 130 mm ट्रैवल",
+        "bn": "41 mm টেলিস্কোপিক ফর্ক, 130 mm ট্র্যাভেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Twin shock absorbers, 6-step preload",
+        "hi": "ट्विन शॉक एब्ज़ॉर्बर, 6-स्टेप प्रीलोड",
+        "bn": "টুইন শক অ্যাবজর্বার, 6 ধাপের প্রিলোড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "100/90-19: Royal Enfield lists tubeless tyres for both alloy and spoke wheels; Autocar India says the spoke wheels of the Aurora use tube-type tyres",
+        "hi": "100/90-19: Royal Enfield ने अलॉय और स्पोक, दोनों व्हील के लिए ट्यूबलेस टायर लिखे हैं; Autocar India के मुताबिक Aurora के स्पोक व्हील में ट्यूब वाले टायर हैं",
+        "bn": "100/90-19: Royal Enfield অ্যালয় ও স্পোক, দু-রকম হুইলের জন্যই টিউবলেস টায়ার লিখেছে; Autocar India-র মতে Aurora-র স্পোক হুইলে টিউব টায়ার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "140/70-17, with the same difference between sources on the Aurora",
+        "hi": "140/70-17, Aurora के बारे में यहाँ भी दोनों की जानकारी अलग है",
+        "bn": "140/70-17, Aurora নিয়ে এখানেও দুই জায়গার তথ্য আলাদা"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "All four: LED headlamp, tail lamp and indicators, digital and analogue display with Tripper navigation, USB Type-C fast charging. Alloy wheels on the Fireball, Stellar and Supernova, spoke wheels on the Aurora. Adjustable levers on the Aurora and Supernova",
+        "hi": "चारों में: LED हेडलैंप, टेललैंप और इंडिकेटर, Tripper नेविगेशन वाला डिजिटल और एनालॉग डिस्प्ले, USB Type-C फ़ास्ट चार्जिंग। Fireball, Stellar और Supernova में अलॉय व्हील, Aurora में स्पोक व्हील। Aurora और Supernova में एडजस्टेबल लीवर",
+        "bn": "চারটেতেই: LED হেডল্যাম্প, টেলল্যাম্প ও ইন্ডিকেটর, Tripper নেভিগেশন সহ ডিজিটাল ও অ্যানালগ ডিসপ্লে, USB Type-C ফাস্ট চার্জিং। Fireball, Stellar ও Supernova-তে অ্যালয় হুইল, Aurora-তে স্পোক হুইল। Aurora ও Supernova-তে অ্যাডজাস্টেবল লিভার"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 30,000 km, as listed by ZigWheels",
+        "hi": "3 साल या 30,000 km, जैसा ZigWheels पर दिया है",
+        "bn": "3 বছর বা 30,000 km, ZigWheels-এর তালিকা অনুযায়ী"
+      },
+      "source": "z2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Fireball Orange",
+      "Fireball Grey",
+      "Stellar Marine Blue",
+      "Stellar Matt Grey",
+      "Aurora Retro Green",
+      "Aurora Red",
+      "Supernova Black"
+    ],
+    "source": "s2"
+  },
+  "summary": {
+    "en": "The Meteor 350 is Royal Enfield's 349 cc cruiser, with a 765 mm seat, forward-set footpegs and a 15-litre tank. It comes as the Fireball, Stellar, Aurora and Supernova, which share the same engine and brakes and differ in paint, wheels and fittings. It suits riders who like to cover distance at an easy pace.",
+    "hi": "Meteor 350, Royal Enfield की 349 cc वाली क्रूज़र है, जिसमें 765 mm की सीट, आगे की तरफ़ लगे फ़ुटपेग और 15 लीटर का टैंक है। यह Fireball, Stellar, Aurora और Supernova वेरिएंट में आती है; इंजन और ब्रेक सबमें एक जैसे हैं, फ़र्क पेंट, व्हील और फ़िटिंग का है। यह उनके लिए ठीक है जो आराम की रफ़्तार से लंबा सफ़र करना पसंद करते हैं।",
+    "bn": "Meteor 350 হল Royal Enfield-এর 349 cc ক্রুজার, এতে আছে 765 mm উঁচু সিট, সামনের দিকে বসানো ফুটপেগ আর 15 লিটারের ট্যাঙ্ক। Fireball, Stellar, Aurora আর Supernova, এই চার ভ্যারিয়েন্টে পাওয়া যায়; ইঞ্জিন আর ব্রেক সবগুলোতে এক, তফাত পেন্ট, হুইল আর ফিটিংসে। যাঁরা ধীরেসুস্থে লম্বা পথ চলতে ভালোবাসেন, তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Riders who take relaxed weekend and highway trips",
+      "Shorter riders who find the 805 mm seat of the Classic 350 high",
+      "Riders who want navigation fitted from the lowest-priced version"
+    ],
+    "hi": [
+      "जो छुट्टी के दिन या हाईवे पर आराम से घूमना पसंद करते हैं",
+      "कम कद वाले राइडर, जिन्हें Classic 350 की 805 mm की सीट ऊँची लगती है",
+      "जिन्हें सबसे कम कीमत वाले वेरिएंट से ही नेविगेशन चाहिए"
+    ],
+    "bn": [
+      "যাঁরা ছুটির দিনে বা হাইওয়েতে ধীরেসুস্থে ঘুরতে ভালোবাসেন",
+      "কম উচ্চতার রাইডার, যাঁদের Classic 350-এর 805 mm সিট উঁচু লাগে",
+      "যাঁরা সবচেয়ে কম দামের ভ্যারিয়েন্ট থেকেই নেভিগেশন চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "765 mm seat, lower than the 805 mm of the Classic 350 and Bullet 350",
+      "15-litre tank, against 13 litres on the Classic 350, Bullet 350 and Hunter 350",
+      "Dual-channel ABS on every version, while the lowest-priced Classic 350, Bullet 350 and Hunter 350 have single-channel",
+      "LED headlamp, Tripper navigation and USB Type-C charging from the Fireball up"
+    ],
+    "hi": [
+      "765 mm की सीट, जो Classic 350 और Bullet 350 की 805 mm की सीट से नीची है",
+      "15 लीटर का टैंक, जबकि Classic 350, Bullet 350 और Hunter 350 में 13 लीटर का है",
+      "हर वेरिएंट में डुअल-चैनल ABS, जबकि सबसे कम कीमत वाली Classic 350, Bullet 350 और Hunter 350 में सिंगल-चैनल है",
+      "LED हेडलैंप, Tripper नेविगेशन और USB Type-C चार्जिंग Fireball से ही मिलती है"
+    ],
+    "bn": [
+      "765 mm সিট, Classic 350 আর Bullet 350-এর 805 mm-এর চেয়ে নিচু",
+      "15 লিটারের ট্যাঙ্ক, Classic 350, Bullet 350 আর Hunter 350-এ সেটা 13 লিটার",
+      "সব ভ্যারিয়েন্টেই ডুয়াল-চ্যানেল ABS, অথচ সবচেয়ে কম দামের Classic 350, Bullet 350 আর Hunter 350-এ সিঙ্গল-চ্যানেল",
+      "Fireball থেকেই LED হেডল্যাম্প, Tripper নেভিগেশন আর USB Type-C চার্জিং পাওয়া যায়"
+    ]
+  },
+  "cons": {
+    "en": [
+      "20.2 PS and a 5-speed gearbox, against 29.9 PS and 6 speeds on the Jawa Perak",
+      "Starts at a higher price than the Classic 350, Bullet 350 and Hunter 350, which share the same engine",
+      "At 191 kg it is heavier than the Hunter 350, which weighs 177 to 181 kg"
+    ],
+    "hi": [
+      "20.2 PS और 5-स्पीड गियरबॉक्स, जबकि Jawa Perak में 29.9 PS और 6 गियर हैं",
+      "शुरुआती कीमत Classic 350, Bullet 350 और Hunter 350 से ज़्यादा है, जबकि इंजन वही है",
+      "191 kg वज़न के साथ यह Hunter 350 से भारी है, जिसका वज़न 177 से 181 kg है"
+    ],
+    "bn": [
+      "20.2 PS আর 5-স্পিড গিয়ারবক্স, Jawa Perak-এ 29.9 PS আর 6টা গিয়ার",
+      "শুরুর দাম Classic 350, Bullet 350 আর Hunter 350-এর চেয়ে বেশি, অথচ ইঞ্জিন একই",
+      "ওজন 191 kg, Hunter 350-এর চেয়ে ভারী, যার ওজন 177 থেকে 181 kg"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Meteor 350 Fireball, Stellar, Aurora and Supernova?",
+        "hi": "Meteor 350 के Fireball, Stellar, Aurora और Supernova में क्या फ़र्क है?",
+        "bn": "Meteor 350-এর Fireball, Stellar, Aurora আর Supernova-র মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine, brakes and suspension are the same. The Fireball has alloy wheels and a black engine, and the Stellar adds side panels and a rear fender in body colour. The Aurora has spoke wheels, two-tone paint and chrome, and the Supernova has machined alloy wheels with two-tone paint and chrome. Royal Enfield's brochure pictures show a pillion backrest on the Stellar, Aurora and Supernova and a windscreen on the Aurora and Supernova.",
+        "hi": "इंजन, ब्रेक और सस्पेंशन एक जैसे हैं। Fireball में अलॉय व्हील और काला इंजन है, और Stellar में साइड पैनल और पिछला फ़ेंडर बॉडी के रंग में मिलते हैं। Aurora में स्पोक व्हील, दो रंगों वाला पेंट और क्रोम है, और Supernova में मशीन्ड अलॉय व्हील के साथ दो रंगों वाला पेंट और क्रोम। Royal Enfield के ब्रोशर की तस्वीरों में Stellar, Aurora और Supernova में पीछे बैठने वाले के लिए बैकरेस्ट और Aurora व Supernova में विंडस्क्रीन दिखती है।",
+        "bn": "ইঞ্জিন, ব্রেক আর সাসপেনশন একই। Fireball-এ অ্যালয় হুইল আর কালো ইঞ্জিন, Stellar-এ তার সঙ্গে সাইড প্যানেল আর পিছনের ফেন্ডার বডির রঙে। Aurora-তে স্পোক হুইল, দু-রঙা পেন্ট আর ক্রোম, Supernova-তে মেশিনড অ্যালয় হুইলের সঙ্গে দু-রঙা পেন্ট আর ক্রোম। Royal Enfield-এর ব্রোশিওরের ছবিতে Stellar, Aurora ও Supernova-তে পিছনের যাত্রীর ব্যাকরেস্ট আর Aurora ও Supernova-তে উইন্ডস্ক্রিন দেখা যায়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Meteor 350 have tubeless tyres?",
+        "hi": "क्या Meteor 350 में ट्यूबलेस टायर आते हैं?",
+        "bn": "Meteor 350-এ কি টিউবলেস টায়ার আছে?"
+      },
+      "a": {
+        "en": "Yes on the Fireball, Stellar and Supernova, which have alloy wheels. For the Aurora the sources differ: Royal Enfield's specification table lists tubeless tyres for spoke wheels too, while Autocar India says they are tube type. Check the wheels at the dealer before you choose the Aurora.",
+        "hi": "Fireball, Stellar और Supernova में हाँ, क्योंकि इनमें अलॉय व्हील हैं। Aurora के बारे में जानकारी अलग-अलग है: Royal Enfield की स्पेसिफ़िकेशन टेबल में स्पोक व्हील के लिए भी ट्यूबलेस टायर लिखे हैं, जबकि Autocar India के मुताबिक वे ट्यूब वाले हैं। Aurora लेने से पहले डीलर के यहाँ व्हील देख लें।",
+        "bn": "Fireball, Stellar আর Supernova-তে আছে, এগুলোতে অ্যালয় হুইল। Aurora নিয়ে তথ্য দু-রকম: Royal Enfield-এর স্পেসিফিকেশন টেবিলে স্পোক হুইলের জন্যও টিউবলেস টায়ার লেখা, কিন্তু Autocar India বলছে ওগুলো টিউব টায়ার। Aurora নেওয়ার আগে ডিলারের কাছে হুইল দেখে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Meteor 350 or Classic 350?",
+        "hi": "Meteor 350 लें या Classic 350?",
+        "bn": "Meteor 350 নাকি Classic 350?"
+      },
+      "a": {
+        "en": "Both have the same 20.2 PS, 27 Nm engine. The Meteor is a cruiser with a 765 mm seat, forward-set footpegs, a 15-litre tank and Tripper navigation on every version. The Classic has a more upright riding position, an 805 mm seat and a 13-litre tank, and its starting price is lower. Sit on both, because the riding position is the main difference.",
+        "hi": "दोनों में 20.2 PS और 27 Nm वाला एक ही इंजन है। Meteor क्रूज़र है, जिसमें 765 mm की सीट, आगे की तरफ़ लगे फ़ुटपेग, 15 लीटर का टैंक और हर वेरिएंट में Tripper नेविगेशन है। Classic में ज़्यादा सीधे बैठते हैं, सीट 805 mm की और टैंक 13 लीटर का है, और उसकी शुरुआती कीमत कम है। दोनों पर बैठकर देखें, क्योंकि असली फ़र्क बैठने के तरीके का है।",
+        "bn": "দুটোতেই 20.2 PS আর 27 Nm-এর একই ইঞ্জিন। Meteor ক্রুজার, এতে 765 mm সিট, সামনের দিকে বসানো ফুটপেগ, 15 লিটারের ট্যাঙ্ক আর সব ভ্যারিয়েন্টে Tripper নেভিগেশন। Classic-এ বেশি সোজা হয়ে বসতে হয়, সিট 805 mm, ট্যাঙ্ক 13 লিটার, আর শুরুর দাম কম। দুটোতেই বসে দেখুন, কারণ আসল তফাত বসার ভঙ্গিতে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Meteor 350 the same as the Super Meteor 650?",
+        "hi": "क्या Meteor 350 और Super Meteor 650 एक ही बाइक हैं?",
+        "bn": "Meteor 350 আর Super Meteor 650 কি একই বাইক?"
+      },
+      "a": {
+        "en": "No. The Super Meteor 650 is a separate, costlier cruiser with a 648 cc twin-cylinder engine and 52.3 Nm of torque. The Meteor 350 has a 349 cc single-cylinder engine with 27 Nm. This page covers only the Meteor 350.",
+        "hi": "नहीं। Super Meteor 650 एक अलग और ज़्यादा महँगी क्रूज़र है, जिसमें दो सिलेंडर वाला 648 cc का इंजन और 52.3 Nm का टॉर्क है। Meteor 350 में 27 Nm वाला 349 cc का सिंगल सिलेंडर इंजन है। यह पेज सिर्फ़ Meteor 350 के बारे में है।",
+        "bn": "না। Super Meteor 650 আলাদা, বেশি দামের ক্রুজার, এতে দুই সিলিন্ডারের 648 cc ইঞ্জিন, টর্ক 52.3 Nm। Meteor 350-এ 349 cc সিঙ্গল সিলিন্ডার ইঞ্জিন, টর্ক 27 Nm। এই পেজটা শুধু Meteor 350 নিয়ে।"
+      }
+    }
+  ],
+  "rivals": [
+    "royal-enfield-classic-350",
+    "royal-enfield-bullet-350",
+    "royal-enfield-hunter-350",
+    "jawa-perak"
+  ],
+  "owner_note": "New page. Prices read on Royal Enfield's own page on 2 January 2027, ex-showroom Chennai (the page holds the same amounts for Delhi and Mumbai): Fireball 2,04,110, Stellar 2,12,830, Aurora 2,15,831, Supernova 2,25,866; both colours of a version cost the same. The brand row agrees (2,04,110). The page description still says 2.01L. ZigWheels Delhi: 2,01,590, 2,10,201, 2,13,167, 2,23,077 (about 1 percent lower). Autocar India Delhi: 1,95,762, 2,03,419, 2,06,290, 2,15,882 (4.1 to 4.4 percent lower), under the 5 percent limit, so no second figures. CONFLICT on mileage: Autocar India 36.2 (called ARAI-certified and company-claimed), ZigWheels 41.88 (ARAI); headline mileage empty. Road-test and owner figures not used. CONFLICT on Aurora tyres: Royal Enfield's table and brochure say tubeless for spoke and alloy wheels, Autocar India's specification page says tube type. Headlamp: the table on Royal Enfield's web page still says halogen, but its highlights, the brochure table (LED) and both press sites say LED, so LED is used. Power: Royal Enfield prints 20.2 BHP (14.87 kW); 14.87 kW is 20.2 PS, as on our other 350 pages. Backrest and windscreen by version are read from the brochure's colour pictures; no text source lists them by version, and the FAQ says they are pictures. Rave Red appears only in hidden page data without a price, and Sundowner Orange was a limited run that Royal Enfield does not list now, so both are left out. ZigWheels expects a 2027 Meteor 350 around September 2027; not on this page. Warranty and top speed are from ZigWheels only. Jawa Perak has a lower 750 mm seat, so the seat advantage names only the Classic and Bullet. The Super Meteor 650 figures are from Royal Enfield's own page. Supernova: the brochure picture shows a chrome exhaust with a black engine, so the variant note says chrome exhaust."
+}

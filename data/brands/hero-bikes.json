@@ -309,7 +309,7 @@
       "price_from": 170245,
       "city": "Delhi",
       "source": "s9",
-      "model": null
+      "model": "hero-xpulse-210"
     },
     {
       "name": "Xtreme 250R",
@@ -369,7 +369,7 @@
       "price_from": 81888,
       "city": "Delhi",
       "source": "s16",
-      "model": null
+      "model": "hero-destini-125"
     },
     {
       "name": "Xoom 125",
@@ -524,9 +524,9 @@
         "bn": "Hero-র ওয়ারেন্টি কত দিনের?"
       },
       "a": {
-        "en": "Hero states 5 years or 70,000 km, whichever comes first, for its motorcycles. For the Xoom 110 scooter it is 5 years or 50,000 km.",
-        "hi": "Hero अपनी बाइकों पर 5 साल या 70,000 km की वारंटी बताती है, जो भी पहले हो। Xoom 110 स्कूटर पर यह 5 साल या 50,000 km है।",
-        "bn": "Hero-র কথা অনুযায়ী, তাদের মোটরসাইকেলের ওয়ারেন্টি 5 বছর বা 70,000 km, যেটা আগে হয়। Xoom 110 স্কুটারের ক্ষেত্রে এটা 5 বছর বা 50,000 km।"
+        "en": "Hero states 5 years or 70,000 km, whichever comes first, for its motorcycles. For the Xoom 110 and Destini 125 scooters it is 5 years or 50,000 km.",
+        "hi": "Hero अपनी बाइकों पर 5 साल या 70,000 km की वारंटी बताती है, जो भी पहले हो। Xoom 110 और Destini 125 स्कूटर पर यह 5 साल या 50,000 km है।",
+        "bn": "Hero-র কথা অনুযায়ী, তাদের মোটরসাইকেলের ওয়ারেন্টি 5 বছর বা 70,000 km, যেটা আগে হয়। Xoom 110 ও Destini 125 স্কুটারের ক্ষেত্রে এটা 5 বছর বা 50,000 km।"
       }
     }
   ],
