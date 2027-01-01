@@ -7,7 +7,11 @@ const CORE = __CORE__;
 const keep = async (name, key, res) => { const c = await caches.open(name); await c.put(key, res); const k = await c.keys(); for (const x of k.slice(0, Math.max(0, k.length - MAX[name]))) await c.delete(x); };
 const from = async (name, key) => (await caches.open(name)).match(key);
 self.addEventListener('install', (e) => e.waitUntil(caches.open(VERSION).then((c) => c.addAll(CORE)).then(() => self.skipWaiting())));
-self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((x) => ![VERSION, PAGES, FILES].includes(x)).map((x) => caches.delete(x)))).then(() => self.clients.claim())));
+// Saved pages still name the old CSS and JS, so those files move to the photo store before the old version goes
+const retire = async (name) => { const c = await caches.open(name); for (const r of await c.keys()) { const key = new URL(r.url).pathname; if (/^\/assets\/.+\.(css|js|woff2)$/.test(key) && !CORE.includes(key)) await keep(FILES, key, await c.match(r)); } await caches.delete(name); };
+// The page that installed the worker was loaded without it, so save it now
+const first = async () => { for (const w of await self.clients.matchAll()) { const key = new URL(w.url).pathname; if (!CORE.includes(key) && !(await from(PAGES, key))) { const res = await fetch(key); if (res.ok && !res.redirected) await keep(PAGES, key, res); } } };
+self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((x) => ![VERSION, PAGES, FILES].includes(x)).map((x) => retire(x).catch(() => caches.delete(x))))).then(() => self.clients.claim()).then(() => first().catch(() => { }))));
 self.addEventListener('fetch', (e) => {
   const r = e.request, u = new URL(r.url), key = u.pathname;
   if (r.method !== 'GET' || u.origin !== self.location.origin) return;
@@ -15,6 +19,7 @@ self.addEventListener('fetch', (e) => {
   if (r.mode === 'navigate') {
     const saved = async () => (await from(PAGES, key)) || (await from(VERSION, key));
     const net = fetch(r).then(save(PAGES));
+    e.waitUntil(net.catch(() => { }));
     const slow = new Promise((ok) => setTimeout(ok, 4000)).then(saved).then((h) => h || net);
     e.respondWith(Promise.race([net, slow]).catch(() => saved().then((h) => h || from(VERSION, '/offline'))));
     return;

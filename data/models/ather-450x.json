@@ -73,7 +73,7 @@
   "mileage": {
     "text": {
       "en": "126 km (2.9 kWh) or 161 km (3.5 kWh), IDC figures. Ather's own TrueRange estimate is 105 km or 130 km.",
-      "hi": "126 km (2.9 kWh) या 161 km (3.5 kWh), ये IDC के आंकड़े हैं। Ather का अपना TrueRange अनुमान 105 km या 130 km है।",
+      "hi": "126 km (2.9 kWh) या 161 km (3.5 kWh), ये IDC के आँकड़े हैं। Ather का अपना TrueRange अनुमान 105 km या 130 km है।",
       "bn": "126 km (2.9 kWh) বা 161 km (3.5 kWh), IDC রেঞ্জ। Ather-এর নিজের TrueRange হিসেবে আনুমানিক 105 km বা 130 km।"
     },
     "kind": "claimed",
@@ -338,7 +338,7 @@
       },
       "a": {
         "en": "The 2.9 kWh battery has a 126 km IDC range and the 3.5 kWh battery has 161 km. Ather's own TrueRange estimates are 105 km and 130 km, so use those to plan your week.",
-        "hi": "2.9 kWh बैटरी की IDC रेंज 126 km है और 3.5 kWh बैटरी की 161 km। Ather का अपना TrueRange अनुमान 105 km और 130 km है, इसलिए अपने हफ़्ते की प्लानिंग इन्हीं आंकड़ों से करें।",
+        "hi": "2.9 kWh बैटरी की IDC रेंज 126 km है और 3.5 kWh बैटरी की 161 km। Ather का अपना TrueRange अनुमान 105 km और 130 km है, इसलिए अपने हफ़्ते की प्लानिंग इन्हीं आँकड़ों से करें।",
         "bn": "2.9 kWh ব্যাটারির IDC রেঞ্জ 126 km, আর 3.5 kWh ব্যাটারির 161 km। Ather-এর নিজের TrueRange হিসেবে আনুমানিক 105 km আর 130 km, তাই সারা সপ্তাহের হিসেব এগুলো ধরেই করুন।"
       }
     },

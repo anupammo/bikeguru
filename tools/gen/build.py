@@ -30,10 +30,11 @@ ORDER = 'yamaha-bikes royal-enfield tvs-bikes bajaj-auto hero-bikes honda-bikes 
 BR = [b for b in ORDER if b in BRANDS]
 EVB = {'ather-scooter', 'ola-scooter'}
 
+def bn_gen(x): return re.sub(r'\b(Honda|Hero|Ola|Yamaha|Suzuki|Jawa|Yezdi|Rizta|BMW|S1 Pro)-এর', r'\1-র', x)   # Bengali: -র after a vowel sound
 class L:
     """Text in one language. Missing translations stop the build unless --draft is given."""
     def __init__(s, lang): s.l, s.i = lang, LANGS.index(lang)
-    def __call__(s, key, **kw): return s.t(S[key]).format(**kw)
+    def __call__(s, key, **kw): return bn_gen(s.t(S[key]).format(**kw))
     def t(s, v):
         if isinstance(v, (str, list)): return v
         if isinstance(v, tuple): return v[s.i]
@@ -53,8 +54,8 @@ def tname(s): return NAMES['seo'].get(s, MODELS[s]['name'])   # the name people 
 def fit(t, v, iso, room=60, **kw):
     """A title; the month gives way to the year when it would not fit."""
     v = t.t(v) if isinstance(v, (str, tuple)) else v; y = iso[:4]
-    x = v.format(m=t.month(iso), y=y, **kw)
-    return x if len(x) <= room else v.format(m=y, y=y, **kw)
+    x = bn_gen(v.format(m=t.month(iso), y=y, **kw))
+    return x if len(x) <= room else bn_gen(v.format(m=y, y=y, **kw))
 def label(b): return BRAND_LABEL.get(b, BRANDS[b]['name'])
 def inr(n):
     s = str(int(round(n)))
@@ -127,7 +128,7 @@ def page(t, slug, title, desc, body, kind='page', crumbs=(), extra_ld=(), og=Non
         extra_ld = [{'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': BASE + u} for i, (n, u) in enumerate(tr)]}] + list(extra_ld)
     if index:
         photo = og.get('photo') if og.get('photo') in PHOTO and kind in ('model', 'brand') else None
-        extra_ld = [{'@context': 'https://schema.org', '@type': 'CollectionPage' if kind in ('brand', 'list') else 'WebPage', '@id': canon + '#page', 'name': title, 'description': desc, 'url': canon, 'inLanguage': lang, 'dateModified': lastmod or SITE['updated'], 'isPartOf': {'@id': BASE + '/#website'}, 'publisher': {'@id': BASE + '/#org'},
+        extra_ld = [{'@context': 'https://schema.org', '@type': 'CollectionPage' if kind in ('brand', 'list') else 'WebPage', '@id': canon + '#page', 'name': title, 'description': desc, 'url': canon, 'inLanguage': lang, 'dateModified': lastmod or SITE['updated'], 'isPartOf': {'@type': 'WebSite', '@id': BASE + '/#website', 'name': NAME, 'url': BASE + '/'}, 'publisher': {'@type': 'Organization', '@id': BASE + '/#org', 'name': NAME, 'url': BASE + '/'},
             **({'primaryImageOfPage': {'@type': 'ImageObject', 'url': BASE + A[f'/assets/img/{photo}.webp'], 'width': PHOTO[photo][0], 'height': PHOTO[photo][1]}} if photo else {})}] + list(extra_ld)
     langm = ''.join(f'<a href="{L(l).url(slug if l in langs else "")}" lang="{l}" hreflang="{l}"{" aria-current=true" if l == lang else ""}>{LANG_NAME[l]}</a>' for l in LANGS)
     i18n = json.dumps({k: t(k) for k in ('none', 'offline', 'copied', 'copy', 'ios_t', 'ios_p', 'close')}, ensure_ascii=False)
@@ -331,7 +332,7 @@ def listing(t, slug, limit):
     elif not lower: parts = [(t('bikes'), [r for r in rows if r['seg'] != 'scooter']), (t('scooters'), [r for r in rows if r['seg'] == 'scooter'])]
     else:   # the part only this page has comes first
         v = lower[-1]; z = l_kw(t, v); parts = [(t('l_band', a=z['p'], xa=z['x'], **kw), [r for r in rows if r['price'] >= v]), (t('l_short', **z), [r for r in rows if r['price'] < v])]
-    o = f'<section class="hero wrap"><div><h1>{e(h1)}</h1><p class="lead" data-share>{t("l_lead", n=len(rows))} {t("checked", d=d)}.</p></div></section>'
+    o = f'<section class="hero wrap"><div><h1>{e(h1)}</h1><p class="lead" data-share>{t("l_lead", n=len(rows))} {t("checked", d=d)}{"." if t.l == "en" else "।"}</p></div></section>'
     o += ''.join(sec(f'{h} <span class="muted">({len(x)})</span>', price_table(t, x)) if h else f'<section class="wrap">{price_table(t, x)}</section>' for h, x in parts) + f'<section class="wrap">{note_onroad(t)}</section>'
     if ev: o += f'<section class="wrap"><p class="note">{t("ev_more")} <a href="{t.url("ola-scooter")}">{t("ev_link")}</a></p></section>' + sec(t('h_models'), grid(t, [s for s in MODELS if MODELS[s]['fuel'] == 'electric'])) + sec(t('h_popular'), pop_links(t, True))
     o += sec(t('h_budget'), links(t, [x for x in bands(t) if x[0] != t.url(slug)])) + sec(t('h_cc'), cc_links(t)) + sec(t('h_tools'), tool_tiles(t))
@@ -342,7 +343,10 @@ def detail_table(t, slugs, order):
     """Checked figures for models that have a page. order: headline fields, main one first."""
     C = {'kmpl': (t('spec_kmpl'), 'mileage_kmpl', 'km/l'), 'seat': (t('spec_seat'), 'seat_mm', 'mm'), 'kerb': (t('spec_weight'), 'kerb_kg', 'kg'), 'power': (t.t(SPEC['power']), 'power_ps', 'PS')}
     h = ''.join(f'<th scope="col">{C[k][0]}</th>' for k in order)
-    def row(s): H = MODELS[s]['headline']; return f'<tr><th scope="row"><a href="{t.url(s)}">{e(MODELS[s]["name"])}</a></th>' + ''.join(f'<td class="num">{num(H[C[k][1]]) + " " + C[k][2] if H[C[k][1]] else "–"}</td>' for k in order) + f'<td class="num">{inr(low(MODELS[s]))}</td></tr>'
+    def row(s):
+        H = MODELS[s]['headline']; n, p = MODELS[s]['name'], low(MODELS[s])
+        if s == 'tvs-rtr': n = 'TVS Apache RTR 160 4V'; p = next(v['price'] for v in MODELS[s]['variants'] if v['name'] == 'Apache RTR 160 4V')   # the headline figures are for this bike only
+        return f'<tr><th scope="row"><a href="{t.url(s)}">{e(n)}</a></th>' + ''.join(f'<td class="num">{num(H[C[k][1]]) + " " + C[k][2] if H[C[k][1]] else "–"}</td>' for k in order) + f'<td class="num">{inr(p)}</td></tr>'
     return f'<div class="tbl"><table><thead><tr><th scope="col">{t("model")}</th>{h}<th scope="col">{t("start_price")}</th></tr></thead><tbody>' + ''.join(row(s) for s in slugs) + '</tbody></table></div>'
 def mileage_rows(t):
     """Petrol models on sale with a claimed figure, and who stated it. The X440 and RTR figures belong to one version each."""

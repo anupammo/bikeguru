@@ -44,7 +44,7 @@ COMPARE = {
  'icon': 'cmp', 'name': ('Compare bikes and scooters', 'बाइक और स्कूटर की तुलना', 'বাইক ও স্কুটারের তুলনা'),
  'sub': ('Two models side by side', 'दो मॉडल साथ-साथ', 'দুটি মডেল পাশাপাশি'),
  'desc': ('Pick any two bikes or scooters and compare ex-showroom price, engine or battery, power, weight, seat height and mileage side by side.', 'कोई भी दो बाइक या स्कूटर चुनें और एक्स-शोरूम कीमत, इंजन या बैटरी, पावर, वज़न, सीट की ऊँचाई और माइलेज साथ-साथ देखें।', 'যে কোনও দুটি বাইক বা স্কুটার বাছুন, এক্স-শোরুম দাম, ইঞ্জিন বা ব্যাটারি, পাওয়ার, ওজন, সিটের উচ্চতা ও মাইলেজ পাশাপাশি দেখুন।'),
- 'lead': ('Choose two models. A dash means we could not find an official figure.', 'दो मॉडल चुनें। जहाँ – लिखा है, वहाँ आधिकारिक आँकड़ा नहीं मिला।', 'দুটি মডেল বাছুন। যেখানে – আছে, সেখানে সরকারি সংখ্যা পাওয়া যায়নি।'),
+ 'lead': ('Choose two models. A dash means we could not find an official figure.', 'दो मॉडल चुनें। जहाँ – लिखा है, वहाँ आधिकारिक आँकड़ा नहीं मिला।', 'দুটি মডেল বাছুন। যেখানে – আছে, সেখানে কোম্পানির দেওয়া সংখ্যা পাওয়া যায়নি।'),
 }
 HUB = {'name': ('Bike cost calculators', 'बाइक खर्च के कैलकुलेटर', 'বাইকের খরচের ক্যালকুলেটর'),
  'desc': ('Free tools for bike and scooter buyers in India: loan EMI, petrol cost, electric vs petrol, and side-by-side comparison.', 'भारत में बाइक और स्कूटर खरीदने वालों के लिए मुफ़्त टूल: लोन EMI, पेट्रोल खर्च, इलेक्ट्रिक बनाम पेट्रोल, और साथ-साथ तुलना।', 'ভারতে বাইক ও স্কুটার ক্রেতাদের জন্য বিনামূল্যের টুল: লোন EMI, পেট্রোল খরচ, ইলেকট্রিক বনাম পেট্রোল, ও পাশাপাশি তুলনা।'),

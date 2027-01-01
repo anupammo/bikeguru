@@ -145,7 +145,7 @@
   "mileage": {
     "text": {
       "en": "41 km/l (RTR 160 4V, ARAI figure reported by ZigWheels)",
-      "hi": "41 km/l (RTR 160 4V, ZigWheels पर दिया गया ARAI का आंकड़ा)",
+      "hi": "41 km/l (RTR 160 4V, ZigWheels पर दिया गया ARAI का आँकड़ा)",
       "bn": "41 km/l (RTR 160 4V, ZigWheels-এ দেওয়া ARAI মাইলেজ)"
     },
     "kind": "claimed",
@@ -354,7 +354,7 @@
   },
   "summary": {
     "en": "The Apache RTR series is TVS's line of naked street motorcycles. It has five bikes: the RTR 160, RTR 160 4V, RTR 180, RTR 200 4V and RTR 310. The specifications on this page are for the RTR 160 4V, a 159.7 cc bike for riders who want a sporty daily machine.",
-    "hi": "Apache RTR सीरीज़ TVS की नेकेड स्ट्रीट बाइकों की रेंज है। इसमें पांच बाइक हैं: RTR 160, RTR 160 4V, RTR 180, RTR 200 4V और RTR 310। इस पेज पर दिए गए स्पेसिफ़िकेशन RTR 160 4V के हैं, जो 159.7 cc की बाइक है और उनके लिए है जिन्हें रोज़ चलाने के लिए स्पोर्टी बाइक चाहिए।",
+    "hi": "Apache RTR सीरीज़ TVS की नेकेड स्ट्रीट बाइकों की रेंज है। इसमें पाँच बाइक हैं: RTR 160, RTR 160 4V, RTR 180, RTR 200 4V और RTR 310। इस पेज पर दिए गए स्पेसिफ़िकेशन RTR 160 4V के हैं, जो 159.7 cc की बाइक है और उनके लिए है जिन्हें रोज़ चलाने के लिए स्पोर्टी बाइक चाहिए।",
     "bn": "Apache RTR সিরিজ হল TVS-এর নেকেড স্ট্রিট মোটরসাইকেলের রেঞ্জ। এতে পাঁচটা বাইক আছে: RTR 160, RTR 160 4V, RTR 180, RTR 200 4V আর RTR 310। এই পেজের স্পেসিফিকেশন RTR 160 4V-এর। এটা 159.7 cc বাইক, যাঁরা রোজ চালানোর জন্য স্পোর্টি বাইক চান তাঁদের জন্য।"
   },
   "suits": {
@@ -385,7 +385,7 @@
       "RTR 160 4V, Sport मोड में 17.55 PS की पावर देती है",
       "RTR 160 4V में तीन राइड मोड और स्लिपर क्लच हैं",
       "RTR 160 4V में अपसाइड-डाउन फ़ोर्क और डुअल-चैनल ABS वाले वेरिएंट भी मिलते हैं",
-      "159.7 cc से 312.2 cc तक की पांच बाइक, जो कई तरह की ज़रूरतें पूरी करती हैं"
+      "159.7 cc से 312.2 cc तक की पाँच बाइक, जो कई तरह की ज़रूरतें पूरी करती हैं"
     ],
     "bn": [
       "RTR 160 4V Sport মোডে 17.55 PS পাওয়ার দেয়",
@@ -420,7 +420,7 @@
       },
       "a": {
         "en": "Five: the RTR 160, RTR 160 4V, RTR 180, RTR 200 4V and RTR 310. TVS also sells the fully faired Apache RR 310 and the adventure-style Apache RTX, which are not RTR models.",
-        "hi": "पांच: RTR 160, RTR 160 4V, RTR 180, RTR 200 4V और RTR 310। TVS फ़ुल फ़ेयरिंग वाली Apache RR 310 और एडवेंचर स्टाइल वाली Apache RTX भी बेचती है, जो RTR मॉडल नहीं हैं।",
+        "hi": "पाँच: RTR 160, RTR 160 4V, RTR 180, RTR 200 4V और RTR 310। TVS फ़ुल फ़ेयरिंग वाली Apache RR 310 और एडवेंचर स्टाइल वाली Apache RTX भी बेचती है, जो RTR मॉडल नहीं हैं।",
         "bn": "পাঁচটা: RTR 160, RTR 160 4V, RTR 180, RTR 200 4V আর RTR 310। TVS ফুল ফেয়ারিং দেওয়া Apache RR 310 আর অ্যাডভেঞ্চার স্টাইলের Apache RTX-ও বিক্রি করে, তবে সেগুলো RTR মডেল নয়।"
       }
     },

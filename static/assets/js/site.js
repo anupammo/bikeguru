@@ -95,7 +95,7 @@
   inst.addEventListener('click', function () { if (!ev) return; ev.prompt(); ev.userChoice.then(function (r) { track('pwa_prompt_result', { outcome: r.outcome }); ev = null; inst.hidden = true; }); });
   // iPhone and iPad have no install prompt, so the button explains the two taps
   var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  if (ios && !navigator.standalone && !matchMedia('(display-mode: standalone)').matches) {
+  if (ios && !read('wg-ios') && !navigator.standalone && !matchMedia('(display-mode: standalone)').matches) {
     inst.hidden = false;
     inst.addEventListener('click', function () {
       var x = $('#ios');
@@ -104,9 +104,13 @@
         x.innerHTML = '<div class="sheet"><h2 id="iost" style="font-size:1.1rem">' + esc(T.ios_t) + '</h2><p>' + esc(T.ios_p) + '</p><button type="button" class="btn">' + esc(T.close) + '</button></div>';
         x.addEventListener('click', function (e) { if (e.target === x || e.target.closest('button')) x.close(); }); d.body.appendChild(x);
       }
-      x.showModal(); track('pwa_ios_help');
+      x.showModal(); track('pwa_ios_help'); store('wg-ios', '1'); inst.hidden = true;
     });
   }
   addEventListener('appinstalled', function () { inst.hidden = true; track('pwa_installed'); });
-  if ('serviceWorker' in navigator) addEventListener('load', function () { navigator.serviceWorker.register('/serviceWorker.js').catch(function () { }); });
+  if ('serviceWorker' in navigator) addEventListener('load', function () {
+    // First visit: the photos loaded before the worker took over, so ask for them once more (from the browser cache) to save them
+    if (!navigator.serviceWorker.controller) navigator.serviceWorker.addEventListener('controllerchange', function () { d.querySelectorAll('main img').forEach(function (i) { if (i.complete && i.currentSrc) fetch(i.currentSrc).catch(function () { }); }); }, { once: true });
+    navigator.serviceWorker.register('/serviceWorker.js').catch(function () { });
+  });
 })();
