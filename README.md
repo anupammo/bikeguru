@@ -24,7 +24,7 @@ The data format and its rules are in [docs/DATA.md](docs/DATA.md).
 
 ## Moving to another domain
 
-Change `site_url` in `site.json`, take the new domain out of `other_own_hosts`, put the old one in, and rebuild. The build stops if another of our domains is left anywhere in the output.
+Steps are in [docs/LAUNCH.md](docs/LAUNCH.md).
 
 `ads` in `site.json` turns AdSense on or off for every page, and the privacy policy follows it.
 
@@ -40,7 +40,7 @@ Change `site_url` in `site.json`, take the new domain out of `other_own_hosts`, 
 | `tools/og/shots.cjs` | Screenshots shown when the app is installed. Run while `public/` is being served, then build again |
 | `tools/og/` | Share image and icon drawing |
 | `verification/` | `ads.txt` and site verification files, copied unchanged |
-| `docs/` | Data format and the list of old addresses |
+| `docs/` | Data format, keyword map, launch steps and the list of old addresses |
 | `public/` | The built site. Never edit it by hand |
 
 The HTML pages, `images/`, `res/` and `misc/` in the top folder are the old site. They are not published.

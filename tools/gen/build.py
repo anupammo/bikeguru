@@ -321,7 +321,7 @@ def item_list(t, title, rows):
     for r in x:
         if r['slug'] not in [q['slug'] for q in seen]: seen.append(r)
     return {'@context': 'https://schema.org', '@type': 'ItemList', 'name': title, 'numberOfItems': len(seen), 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': r['name'], 'url': BASE + t.url(r['slug'])} for i, r in enumerate(seen)]} if seen else None
-def note_onroad(t): return f'<p class="note">{t("onroad_note")} <a href="{t.url("faq-page")}">{t("see_onroad")}</a></p>'
+def note_onroad(t): return f'<p class="note">{t("onroad_note")} <a href="{t.url("faq-page")}">{t("see_onroad")}</a> {t("src_where")}</p>'
 def is_bike(r): return r['seg'] != 'scooter' and not r['ev']
 def listing(t, slug, limit):
     ev = limit is None; rows = [r for r in rows_all() if (r['ev'] and r['seg'] == 'scooter' if ev else r['price'] < limit)]
@@ -470,7 +470,7 @@ def legalp(s):
     t = L('en'); n, desc, parts = legal(SITE['ads'])[s]
     page(t, s, n, desc, f'<section class="hero wrap"><div><h1>{n}</h1><p class="src">Last updated {t.date(SITE["updated"])}</p></div></section><section class="wrap"><div class="prose">{prose(t, parts)}</div></section>', 'page', [(n, t.url(s))], langs=('en',), og={'support': desc}, share=False)
 def sitemapp(t):
-    g = lambda h, it: f'<section class="sec wrap"><h2>{h}</h2><div class="card"><ul class="list" style="columns:16rem">' + ''.join(f'<li><a href="{t.url(s)}" style="display:inline-flex;align-items:center;min-height:36px">{e(n)}</a></li>' for s, n in it) + '</ul></div></section>'
+    g = lambda h, it: f'<section class="sec wrap"><h2>{h}</h2><div class="card"><ul class="list" style="columns:16rem">' + ''.join(f'<li><a href="{t.url(s)}" style="display:inline-flex;align-items:center;min-height:44px">{e(n)}</a></li>' for s, n in it) + '</ul></div></section>'
     o = f'<section class="hero wrap"><h1>{t("sitemap")}</h1></section>' + g(t('brands'), [(b, BRANDS[b]['name']) for b in BR]) + g(t('model'), [(s, MODELS[s]['name']) for s in sorted(MODELS, key=lambda s: MODELS[s]['name'])]) + g(t('tools'), [(s, t.t(x['name'])) for s, x in TOOLS.items()] + [('compare-bikes', t.t(COMPARE['name'])), ('electric-scooters', t('ev_h1'))] + [(s, t('l_h1', **l_kw(t, v))) for s, v in BANDS] + [(s, t.t(x['short'])) for s, x in LISTS.items()]) + g(t('h_popular'), [(s, f"{x['na']} vs {x['nb']}") for s, x in PAIRS.items()]) + g(t('f_legal'), [('about-us', t('about')), ('contact-us', t('contact')), ('faq-page', t('faq'))])
     page(t, 'sitemap', t.t(TITLES['sitemap']), t.t(SITEMAP_DESC), o, 'page', [(t('sitemap'), t.url('sitemap'))], og={'title': t('sitemap'), 'support': t.t(SITEMAP_DESC)}, share=False)
 def small(slug, h1, p):
