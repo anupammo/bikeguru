@@ -1,0 +1,119 @@
+{
+  "slug": "benelli-bikes",
+  "name": "Benelli",
+  "site": "https://india.benelli.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: Benelli Leoncino 500",
+      "url": "https://www.zigwheels.com/benelli-bikes/leoncino/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Benelli 502C",
+      "url": "https://www.zigwheels.com/benelli-bikes/502-c/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: Benelli TRK 552",
+      "url": "https://www.zigwheels.com/benelli-bikes/trk-552/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Autocar India: Benelli TRK 552 and TRK 552X launched",
+      "url": "https://www.autocarindia.com/bike-news/benelli-trk-552-and-trk-552-x-launched-prices-start-at-rs-722-lakh-441110",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "Autocar India: Benelli bikes",
+      "url": "https://www.autocarindia.com/bikes/benelli",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Benelli's India range is small and all of it has twin-cylinder petrol engines. The Leoncino 500 is a roadster with scrambler looks, the 502C is a low cruiser, and the TRK 552 is for touring. The TRK 552 was launched in October 2026.",
+    "hi": "भारत में Benelli की रेंज छोटी है और सभी बाइकों में दो सिलेंडर वाले पेट्रोल इंजन हैं। Leoncino 500 स्क्रैम्बलर जैसी दिखने वाली रोडस्टर है, 502C नीची सीट वाली क्रूज़र है और TRK 552 टूरिंग के लिए है। TRK 552 अक्टूबर 2026 में लॉन्च हुई थी।",
+    "bn": "ভারতে Benelli-র রেঞ্জ ছোট, আর সব বাইকেই দুই সিলিন্ডারের পেট্রোল ইঞ্জিন। Leoncino 500 স্ক্র্যাম্বলারের মতো দেখতে একটা রোডস্টার, 502C নিচু সিটের ক্রুজার, আর TRK 552 ট্যুরিংয়ের জন্য। TRK 552 লঞ্চ হয়েছে 2026-এর অক্টোবরে।"
+  },
+  "range": [
+    {
+      "name": "Leoncino 500",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 500,
+      "price_from": 560000,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "502C",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 500,
+      "price_from": 580000,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    },
+    {
+      "name": "TRK 552",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 554,
+      "price_from": 722000,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Which Benelli has the lowest starting price in India?",
+        "hi": "भारत में किस Benelli की शुरुआती कीमत सबसे कम है?",
+        "bn": "ভারতে কোন Benelli-র শুরুর দাম সবচেয়ে কম?"
+      },
+      "a": {
+        "en": "The Leoncino 500. Benelli has no small-engine bike on sale in India now.",
+        "hi": "Leoncino 500 की। भारत में अभी Benelli की कोई छोटे इंजन वाली बाइक नहीं बिक रही है।",
+        "bn": "Leoncino 500-এর। ভারতে এখন Benelli-র ছোট ইঞ্জিনের কোনও বাইক বিক্রি হচ্ছে না।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the difference between the TRK 552 and the TRK 552X?",
+        "hi": "TRK 552 और TRK 552X में क्या फ़र्क है?",
+        "bn": "TRK 552 আর TRK 552X-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine is the same. The TRK 552 has 17-inch alloy wheels and an 835 mm seat for road use. The TRK 552X has a 19-inch front wheel, spoked wheels and an 860 mm seat for rougher roads, and it costs more.",
+        "hi": "इंजन दोनों में एक ही है। TRK 552 सड़क के लिए है, इसमें 17 इंच के अलॉय व्हील और 835 mm ऊँची सीट है। TRK 552X खराब रास्तों के लिए है, इसमें आगे 19 इंच का पहिया, स्पोक वाले व्हील और 860 mm ऊँची सीट है, और इसकी कीमत ज़्यादा है।",
+        "bn": "ইঞ্জিন দুটোতেই এক। TRK 552 রাস্তার জন্য, এতে 17 ইঞ্চির অ্যালয় হুইল আর 835 mm উঁচু সিট। TRK 552X খারাপ রাস্তার কথা ভেবে তৈরি, এতে সামনে 19 ইঞ্চির চাকা, স্পোক হুইল আর 860 mm উঁচু সিট, দামও বেশি।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can I still buy the TRK 502?",
+        "hi": "क्या TRK 502 अब भी मिलती है?",
+        "bn": "TRK 502 কি এখনও পাওয়া যায়?"
+      },
+      "a": {
+        "en": "The TRK 552 range has replaced it, according to Autocar India. Some price lists still show the TRK 502, so ask a dealer if any stock is left.",
+        "hi": "Autocar India के मुताबिक उसकी जगह TRK 552 रेंज आ गई है। कुछ प्राइस लिस्ट में TRK 502 अब भी दिखती है, इसलिए डीलर से पूछ लें कि स्टॉक बचा है या नहीं।",
+        "bn": "Autocar India-র খবর অনুযায়ী তার জায়গায় TRK 552 রেঞ্জ এসেছে। কিছু প্রাইস লিস্টে TRK 502 এখনও দেখা যায়, তাই স্টক আছে কি না ডিলারের কাছে জেনে নিন।"
+      }
+    }
+  ],
+  "owner_note": "New page. No official price was read; prices are from ZigWheels pages marked January 2027 and Autocar India shows the same figures. TRK 502 (6,62,000 on ZigWheels) is left out because Autocar India reports that the TRK 552 range replaced it in October 2026. The TRK 552X starts at 7,74,000 and is covered under the TRK 552 row. The \"site\" address could not be opened from here; please click it once before publishing."
+}

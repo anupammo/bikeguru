@@ -82,13 +82,6 @@
       "seen": "2027-01-01"
     },
     {
-      "id": "s12",
-      "title": "Hero MotoCorp: Harley-Davidson X440 price in Delhi",
-      "url": "https://www.heromotocorp.com/en-in/motorcycles/harley-x440-price-in-delhi-in-del.html",
-      "official": true,
-      "seen": "2027-01-01"
-    },
-    {
       "id": "s13",
       "title": "Hero MotoCorp: Pleasure+ price in Delhi",
       "url": "https://www.heromotocorp.com/en-in/scooters/pleasure-plus-xtec-price-in-delhi-in-del.html",
@@ -150,12 +143,82 @@
       "url": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus.html",
       "official": true,
       "seen": "2027-01-01"
+    },
+    {
+      "id": "n1",
+      "title": "Hero MotoCorp: HF 100 price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/hf-100-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n2",
+      "title": "ZigWheels: Hero HF Deluxe Flex Fuel",
+      "url": "https://www.zigwheels.com/hero-bikes/hf-deluxe-flex-fuel/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n3",
+      "title": "Hero MotoCorp: Splendor+ XTEC price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus-xtec-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n4",
+      "title": "ZigWheels: Hero Splendor Plus Flex Fuel",
+      "url": "https://www.zigwheels.com/hero-bikes/splendor-plus-flex-fuel/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n5",
+      "title": "Hero MotoCorp: Splendor+ XTEC 2.0 price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/splendor-plus-xtec-2-0-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n6",
+      "title": "Hero MotoCorp: Super Splendor XTEC price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/super-splendor-xtec-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n7",
+      "title": "Hero MotoCorp: Glamour price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/glamour-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n8",
+      "title": "Hero MotoCorp: Glamour X ABS price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/glamour-x-abs-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n9",
+      "title": "Hero MotoCorp: Xtreme 160R price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-160r-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n11",
+      "title": "Hero MotoCorp: Destini Prime price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/scooters/destini-prime-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
     }
   ],
   "intro": {
-    "en": "Hero MotoCorp sells commuter bikes, sportier motorcycles, adventure bikes and scooters in India. Its petrol range runs from the 97.2 cc HF Deluxe and Splendor+ to the 210 cc Karizma XMR and the Xtreme 250R. Hero also sells the Harley-Davidson X440, and its electric scooters carry the Vida name.",
-    "hi": "Hero MotoCorp भारत में कम्यूटर बाइक, ज़्यादा स्पोर्टी बाइक, एडवेंचर बाइक और स्कूटर बेचती है। इसकी पेट्रोल रेंज 97.2 cc की HF Deluxe और Splendor+ से लेकर 210 cc की Karizma XMR और Xtreme 250R तक जाती है। Hero, Harley-Davidson X440 भी बेचती है, और इसके इलेक्ट्रिक स्कूटर Vida नाम से आते हैं।",
-    "bn": "Hero MotoCorp ভারতে কমিউটার বাইক, স্পোর্টি মোটরসাইকেল, অ্যাডভেঞ্চার বাইক আর স্কুটার বিক্রি করে। এর পেট্রোল রেঞ্জ 97.2 cc-র HF Deluxe ও Splendor+ থেকে 210 cc-র Karizma XMR আর Xtreme 250R পর্যন্ত। Harley-Davidson X440-ও Hero বিক্রি করে, আর কোম্পানির ইলেকট্রিক স্কুটারগুলো Vida নামে আসে।"
+    "en": "Hero MotoCorp sells commuter bikes, sportier motorcycles, adventure bikes and scooters in India. Its petrol range runs from the 97.2 cc HF Deluxe and Splendor+ to the 210 cc Karizma XMR and the Xtreme 250R. Hero also sells the Harley-Davidson X440 and X440 T, and its electric scooters carry the Vida name.",
+    "hi": "Hero MotoCorp भारत में कम्यूटर बाइक, ज़्यादा स्पोर्टी बाइक, एडवेंचर बाइक और स्कूटर बेचती है। इसकी पेट्रोल रेंज 97.2 cc की HF Deluxe और Splendor+ से लेकर 210 cc की Karizma XMR और Xtreme 250R तक जाती है। Hero, Harley-Davidson X440 और X440 T भी बेचती है, और इसके इलेक्ट्रिक स्कूटर Vida नाम से आते हैं।",
+    "bn": "Hero MotoCorp ভারতে কমিউটার বাইক, স্পোর্টি মোটরসাইকেল, অ্যাডভেঞ্চার বাইক আর স্কুটার বিক্রি করে। এর পেট্রোল রেঞ্জ 97.2 cc-র HF Deluxe ও Splendor+ থেকে 210 cc-র Karizma XMR আর Xtreme 250R পর্যন্ত। Harley-Davidson X440 আর X440 T-ও Hero বিক্রি করে, আর কোম্পানির ইলেকট্রিক স্কুটারগুলো Vida নামে আসে।"
   },
   "range": [
     {
@@ -269,16 +332,6 @@
       "model": null
     },
     {
-      "name": "Harley-Davidson X440",
-      "segment": "roadster",
-      "fuel": "petrol",
-      "cc": 440,
-      "price_from": 235000,
-      "city": "Delhi",
-      "source": "s12",
-      "model": "harley-davidson-x440"
-    },
-    {
       "name": "Pleasure+",
       "segment": "scooter",
       "fuel": "petrol",
@@ -337,6 +390,106 @@
       "city": "Delhi",
       "source": "s18",
       "model": null
+    },
+    {
+      "name": "HF 100",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 97.2,
+      "price_from": 59839,
+      "city": "Delhi",
+      "source": "n1",
+      "model": null
+    },
+    {
+      "name": "HF Deluxe Flex Fuel",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 97.2,
+      "price_from": 68792,
+      "city": "Delhi",
+      "source": "n2",
+      "model": null
+    },
+    {
+      "name": "Splendor+ XTEC",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 97.2,
+      "price_from": 82418,
+      "city": "Delhi",
+      "source": "n3",
+      "model": null
+    },
+    {
+      "name": "Splendor+ Flex Fuel",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 97.2,
+      "price_from": 84045,
+      "city": "Delhi",
+      "source": "n4",
+      "model": null
+    },
+    {
+      "name": "Splendor+ XTEC 2.0",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 97.2,
+      "price_from": 84549,
+      "city": "Delhi",
+      "source": "n5",
+      "model": null
+    },
+    {
+      "name": "Super Splendor XTEC",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 124.7,
+      "price_from": 85448,
+      "city": "Delhi",
+      "source": "n6",
+      "model": null
+    },
+    {
+      "name": "Glamour",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 124.7,
+      "price_from": 85463,
+      "city": "Delhi",
+      "source": "n7",
+      "model": null
+    },
+    {
+      "name": "Glamour X ABS",
+      "segment": "commuter",
+      "fuel": "petrol",
+      "cc": 124.7,
+      "price_from": 102000,
+      "city": "Delhi",
+      "source": "n8",
+      "model": null
+    },
+    {
+      "name": "Xtreme 160R",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 163.2,
+      "price_from": 114829,
+      "city": "Delhi",
+      "source": "n9",
+      "model": null
+    },
+    {
+      "name": "Destini Prime",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 124.6,
+      "price_from": 75460,
+      "city": "Delhi",
+      "source": "n11",
+      "model": null
     }
   ],
   "faqs": [
@@ -377,5 +530,5 @@
       }
     }
   ],
-  "owner_note": "Grid rebuilt from Hero's own Delhi price pages. Dropped old or unlisted models (Passion Pro, Maestro Edge 125, Xpulse 200T, duplicate Xtreme 160R). Also on sale but left out for length: HF 100, HF Deluxe Flex, Splendor+ Flex, Super Splendor XTEC, Glamour, Glamour X ABS, Xtreme 160R, Destini Prime, X440 T. Hero's summary feed differs slightly from its city pages for some models; the city pages were used. Vida models were not priced. Checker, 1 January 2027: all 18 prices re-read on Hero's Delhi pages. Engine size corrected to 124.7 cc for the Glamour X and 124.6 cc for the Xoom 125. Warranty source added."
+  "owner_note": "Grid rebuilt from Hero's own Delhi price pages. Dropped old or unlisted models (Passion Pro, Maestro Edge 125, Xpulse 200T, duplicate Xtreme 160R). Also on sale but left out for length: HF 100, HF Deluxe Flex, Splendor+ Flex, Super Splendor XTEC, Glamour, Glamour X ABS, Xtreme 160R, Destini Prime, X440 T. Hero's summary feed differs slightly from its city pages for some models; the city pages were used. Vida models were not priced. Checker, 1 January 2027: all 18 prices re-read on Hero's Delhi pages. Engine size corrected to 124.7 cc for the Glamour X and 124.6 cc for the Xoom 125. Warranty source added. Added 1 January 2027: Nine rows are from Hero's own Delhi price pages. The two Flex Fuel rows are ZigWheels Delhi prices marked January 2027, not official, because Hero's flex page shows no price without a location choice; the HF Deluxe Flex figure is the same as Hero's price for the normal HF Deluxe Self Cast, so check it with a dealer. X440 T is the Delhi price shown on the brand's own site; two lower figures of 2,84,000 sit hidden in that page's code and were not used; ZigWheels and Autocar India also show 2,86,000 or a rounded match. Xtreme 160R is 1,13,829 on ZigWheels (under 1 percent lower). HF Deluxe Pro left out: it is a variant on Hero's HF Deluxe page. Vida scooters are not included here."
 }

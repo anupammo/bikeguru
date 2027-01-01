@@ -122,12 +122,19 @@
       "url": "https://www.royalenfield.com/in/en/motorcycles/himalayan-750/",
       "official": true,
       "seen": "2027-01-01"
+    },
+    {
+      "id": "n1",
+      "title": "ZigWheels: Royal Enfield Flying Flea C6",
+      "url": "https://www.zigwheels.com/royal-enfield-bikes/flying-flea-c6/",
+      "official": false,
+      "seen": "2027-01-01"
     }
   ],
   "intro": {
-    "en": "Royal Enfield sells mid-size petrol motorcycles in India, from the 349 cc Hunter 350 to the 743 cc Himalayan 750. The range covers city roadsters, retro bikes, cruisers and adventure bikes. The 350 cc models are single-cylinder, and the 650 cc and 750 cc models are twins.",
-    "hi": "Royal Enfield भारत में मिड-साइज़ पेट्रोल बाइक बेचती है, 349 cc की Hunter 350 से लेकर 743 cc की Himalayan 750 तक। इनमें सिटी रोडस्टर, रेट्रो बाइक, क्रूज़र और एडवेंचर बाइक शामिल हैं। 350 cc वाले मॉडल सिंगल सिलेंडर हैं, और 650 cc और 750 cc वाले मॉडल दो सिलेंडर वाले हैं।",
-    "bn": "Royal Enfield ভারতে মাঝারি সাইজের পেট্রোল মোটরসাইকেল বিক্রি করে, 349 cc-র Hunter 350 থেকে 743 cc-র Himalayan 750 পর্যন্ত। এর মধ্যে আছে সিটি রোডস্টার, রেট্রো বাইক, ক্রুজার আর অ্যাডভেঞ্চার বাইক। 350 cc মডেলগুলো সিঙ্গল সিলিন্ডার, আর 650 cc ও 750 cc মডেলগুলো টুইন সিলিন্ডার।"
+    "en": "Royal Enfield sells mid-size petrol motorcycles in India, from the 349 cc Hunter 350 to the 743 cc Himalayan 750. It also sells an electric bike, the Flying Flea C6. The range covers city roadsters, retro bikes, cruisers and adventure bikes. The 350 cc models are single-cylinder, and the 650 cc and 750 cc models are twins.",
+    "hi": "Royal Enfield भारत में मिड-साइज़ पेट्रोल बाइक बेचती है, 349 cc की Hunter 350 से लेकर 743 cc की Himalayan 750 तक। इसकी एक इलेक्ट्रिक बाइक भी है, Flying Flea C6। इसकी रेंज में सिटी रोडस्टर, रेट्रो बाइक, क्रूज़र और एडवेंचर बाइक शामिल हैं। 350 cc वाले मॉडल सिंगल सिलेंडर हैं, और 650 cc और 750 cc वाले मॉडल दो सिलेंडर वाले हैं।",
+    "bn": "Royal Enfield ভারতে মাঝারি সাইজের পেট্রোল মোটরসাইকেল বিক্রি করে, 349 cc-র Hunter 350 থেকে 743 cc-র Himalayan 750 পর্যন্ত। একটা ইলেকট্রিক বাইকও আছে, Flying Flea C6। রেঞ্জে আছে সিটি রোডস্টার, রেট্রো বাইক, ক্রুজার আর অ্যাডভেঞ্চার বাইক। 350 cc মডেলগুলো সিঙ্গল সিলিন্ডার, আর 650 cc ও 750 cc মডেলগুলো টুইন সিলিন্ডার।"
   },
   "range": [
     {
@@ -299,6 +306,16 @@
       "city": "Chennai",
       "source": "s17",
       "model": null
+    },
+    {
+      "name": "Flying Flea C6 (battery included)",
+      "segment": "roadster",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 279000,
+      "city": "Delhi",
+      "source": "n1",
+      "model": null
     }
   ],
   "faqs": [
@@ -339,5 +356,5 @@
       }
     }
   ],
-  "owner_note": "Added a full price table; the old hub had none and carried a KTM heading. Every price is the lowest colour price on the model's own official page, which labels it ex-showroom Chennai. Most are higher than ZigWheels, which still lists the late-2026 prices. The Interceptor page's FAQ text still has an older, lower figure; the colour price was used. The electric Flying Flea C6 appears on ZigWheels but not in the official line-up opened, so it is left out."
+  "owner_note": "Added a full price table; the old hub had none and carried a KTM heading. Every price is the lowest colour price on the model's own official page, which labels it ex-showroom Chennai. Most are higher than ZigWheels, which still lists the late-2026 prices. The Interceptor page's FAQ text still has an older, lower figure; the colour price was used. The electric Flying Flea C6 appears on ZigWheels but not in the official line-up opened, so it is left out. Added 1 January 2027: C6 price is for Delhi, from ZigWheels (January 2027), not official, while the other rows are for Chennai. Royal Enfield's own site links to the C6, but that page is on an address that could not be opened. ZigWheels also lists a lower entry price of 1,99,000 with the battery on a separate plan (BaaS). It does not include the battery, so the row uses the full price and its name says so; change it if you prefer the lower figure. The Flying Flea S6 is not launched yet and is in the upcoming list."
 }

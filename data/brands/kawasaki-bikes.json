@@ -1,0 +1,401 @@
+{
+  "slug": "kawasaki-bikes",
+  "name": "Kawasaki",
+  "site": "https://www.kawasaki-india.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: Kawasaki W175",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/w175/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Kawasaki KLX230",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/klx-230/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: Kawasaki Z300",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/z300/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "ZigWheels: Kawasaki Ninja 300",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/ninja-300/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "ZigWheels: Kawasaki Versys-X 300",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/versys-x300/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "ZigWheels: Kawasaki Ninja 500",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/ninja-500/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "ZigWheels: Kawasaki Eliminator",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/eliminator-400/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s8",
+      "title": "ZigWheels: Kawasaki KLE500",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/kle500/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s9",
+      "title": "ZigWheels: Kawasaki Z650",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/2020-kawasaki-z650/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s10",
+      "title": "ZigWheels: Kawasaki Z650RS",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/z650rs/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s11",
+      "title": "ZigWheels: Kawasaki Ninja 650",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/2020-ninja-650/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s12",
+      "title": "ZigWheels: Kawasaki Vulcan S",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/vulcan-s/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s13",
+      "title": "ZigWheels: Kawasaki Versys 650",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/versys-650/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s14",
+      "title": "ZigWheels: Kawasaki Z900",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/z900/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s15",
+      "title": "ZigWheels: Kawasaki Ninja ZX-6R",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/ninja-zx-6r/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s16",
+      "title": "ZigWheels: Kawasaki Z1100",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/z1100/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s17",
+      "title": "ZigWheels: Kawasaki Versys 1100",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/versys-1100/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s18",
+      "title": "ZigWheels: Kawasaki Ninja 1100SX",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/ninja-1100sx/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s19",
+      "title": "ZigWheels: Kawasaki Ninja ZX-10R",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/ninja-zx-10r/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s20",
+      "title": "ZigWheels: Kawasaki Ninja H2",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/2027-ninja-h2/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s21",
+      "title": "Autocar India: 2027 Kawasaki KLX230 range",
+      "url": "https://www.autocarindia.com/bike-news/2027-kawasaki-klx230-prices-start-at-rs-189-lakh-440044",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Kawasaki's India range includes Ninja sports bikes, Z naked bikes, Versys and KLE adventure bikes, and the Eliminator and Vulcan S cruisers. Engines in the table run from 177 cc in the W175 to 1099 cc in the Z1100, Versys 1100 and Ninja 1100SX. Kawasaki also sells off-road-only bikes, which are not in the table.",
+    "hi": "भारत में Kawasaki की रेंज में Ninja स्पोर्ट्स बाइकें, Z नेकेड बाइकें, Versys और KLE एडवेंचर बाइकें, और Eliminator व Vulcan S क्रूज़र शामिल हैं। टेबल में इंजन W175 के 177 cc से लेकर Z1100, Versys 1100 और Ninja 1100SX के 1099 cc तक हैं। Kawasaki सिर्फ़ ऑफ़-रोड चलने वाली बाइकें भी बेचती है, जो टेबल में नहीं हैं।",
+    "bn": "ভারতে Kawasaki-র রেঞ্জে আছে Ninja স্পোর্টস বাইক, Z নেকেড বাইক, Versys ও KLE অ্যাডভেঞ্চার বাইক, আর Eliminator ও Vulcan S ক্রুজার। টেবিলে ইঞ্জিন W175-এর 177 cc থেকে Z1100, Versys 1100 আর Ninja 1100SX-এর 1099 cc পর্যন্ত। Kawasaki শুধু অফ-রোডে চালানোর বাইকও বিক্রি করে, সেগুলো টেবিলে নেই।"
+  },
+  "range": [
+    {
+      "name": "W175",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 177,
+      "price_from": 121000,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "KLX230",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 233,
+      "price_from": 219000,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    },
+    {
+      "name": "Z300",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 296,
+      "price_from": 324000,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null
+    },
+    {
+      "name": "Ninja 300",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 296,
+      "price_from": 334000,
+      "city": "Delhi",
+      "source": "s4",
+      "model": null
+    },
+    {
+      "name": "Versys-X 300",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 296,
+      "price_from": 349000,
+      "city": "Delhi",
+      "source": "s5",
+      "model": null
+    },
+    {
+      "name": "Ninja 500",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 451,
+      "price_from": 576000,
+      "city": "Delhi",
+      "source": "s6",
+      "model": null
+    },
+    {
+      "name": "Eliminator",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 451,
+      "price_from": 616000,
+      "city": "Delhi",
+      "source": "s7",
+      "model": null
+    },
+    {
+      "name": "KLE500",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 451,
+      "price_from": 670000,
+      "city": "Delhi",
+      "source": "s8",
+      "model": null
+    },
+    {
+      "name": "Z650",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 649,
+      "price_from": 726000,
+      "city": "Delhi",
+      "source": "s9",
+      "model": null
+    },
+    {
+      "name": "Z650RS",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 649,
+      "price_from": 783000,
+      "city": "Delhi",
+      "source": "s10",
+      "model": null
+    },
+    {
+      "name": "Ninja 650",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 649,
+      "price_from": 791000,
+      "city": "Delhi",
+      "source": "s11",
+      "model": null
+    },
+    {
+      "name": "Vulcan S",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 649,
+      "price_from": 823000,
+      "city": "Delhi",
+      "source": "s12",
+      "model": null
+    },
+    {
+      "name": "Versys 650",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 649,
+      "price_from": 863000,
+      "city": "Delhi",
+      "source": "s13",
+      "model": null
+    },
+    {
+      "name": "Z900",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 948,
+      "price_from": 999000,
+      "city": "Delhi",
+      "source": "s14",
+      "model": null
+    },
+    {
+      "name": "Ninja ZX-6R",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 636,
+      "price_from": 1249000,
+      "city": "Delhi",
+      "source": "s15",
+      "model": null
+    },
+    {
+      "name": "Z1100",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 1099,
+      "price_from": 1279000,
+      "city": "Delhi",
+      "source": "s16",
+      "model": null
+    },
+    {
+      "name": "Versys 1100",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 1099,
+      "price_from": 1389000,
+      "city": "Delhi",
+      "source": "s17",
+      "model": null
+    },
+    {
+      "name": "Ninja 1100SX",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 1099,
+      "price_from": 1442000,
+      "city": "Delhi",
+      "source": "s18",
+      "model": null
+    },
+    {
+      "name": "Ninja ZX-10R",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 998,
+      "price_from": 2079000,
+      "city": "Delhi",
+      "source": "s19",
+      "model": null
+    },
+    {
+      "name": "Ninja H2",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 998,
+      "price_from": 4080000,
+      "city": "Delhi",
+      "source": "s20",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Which is the lowest-priced Kawasaki bike in India?",
+        "hi": "भारत में सबसे कम कीमत वाली Kawasaki बाइक कौन सी है?",
+        "bn": "ভারতে সবচেয়ে কম দামের Kawasaki বাইক কোনটা?"
+      },
+      "a": {
+        "en": "The W175 has the lowest starting price. Among the Ninja sports bikes, it is the Ninja 300.",
+        "hi": "सबसे कम शुरुआती कीमत W175 की है। Ninja स्पोर्ट्स बाइकों में सबसे कम कीमत Ninja 300 की है।",
+        "bn": "W175-এর শুরুর দাম সবচেয়ে কম। Ninja স্পোর্টস বাইকের মধ্যে সবচেয়ে কম দাম Ninja 300-এর।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the difference between the Kawasaki KLX230, KLX230 S and KLX230R S?",
+        "hi": "Kawasaki KLX230, KLX230 S और KLX230R S में क्या फ़र्क है?",
+        "bn": "Kawasaki KLX230, KLX230 S আর KLX230R S-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "All three have the same 233 cc engine. The KLX230 S has a lower seat, at 830 mm against 880 mm on the KLX230. The KLX230R S is for off-road use only and has no headlamp.",
+        "hi": "तीनों में 233 cc का एक ही इंजन है। KLX230 S की सीट नीची है: 830 mm, जबकि KLX230 की 880 mm है। KLX230R S सिर्फ़ ऑफ़-रोड के लिए है और इसमें हेडलैंप नहीं है।",
+        "bn": "তিনটেতেই 233 cc-র একই ইঞ্জিন। KLX230 S-এর সিট নিচু, 830 mm; KLX230-র সিট 880 mm। KLX230R S শুধু অফ-রোডের জন্য, এতে হেডল্যাম্প নেই।"
+      }
+    },
+    {
+      "q": {
+        "en": "Are these prices from Kawasaki?",
+        "hi": "क्या ये कीमतें Kawasaki से ली गई हैं?",
+        "bn": "এই দামগুলো কি Kawasaki-র দেওয়া?"
+      },
+      "a": {
+        "en": "No. They come from ZigWheels and apply to Delhi. We could not open Kawasaki's own site. Where ZigWheels lists older model years too, the table uses the newer price. Ask a Kawasaki dealer for the current price.",
+        "hi": "नहीं। ये कीमतें ZigWheels से ली गई हैं और दिल्ली की हैं। हम Kawasaki की अपनी साइट नहीं खोल पाए। जहाँ ZigWheels पर पुराने मॉडल ईयर भी हैं, वहाँ टेबल में नई कीमत दी गई है। मौजूदा कीमत Kawasaki डीलर से पूछ लें।",
+        "bn": "না। দামগুলো ZigWheels থেকে নেওয়া, আর এগুলো দিল্লির দাম। Kawasaki-র নিজের সাইট আমরা খুলতে পারিনি। ZigWheels-এ যেখানে পুরোনো মডেল ইয়ারও আছে, সেখানে টেবিলে নতুন দামটাই দেওয়া হয়েছে। এখনকার দাম Kawasaki ডিলারের কাছে জেনে নিন।"
+      }
+    }
+  ],
+  "owner_note": "New brand file. All prices are ZigWheels Delhi ex-showroom prices marked January 2027, not official; Kawasaki's India site is outside this environment's network rules, so its address was not opened and should be clicked once. ZigWheels still lists older model years at lower prices; the table uses the newer version's price, which is also the one Autocar India shows. Lower older-year figures on ZigWheels: KLX230 1,84,000 (Autocar India reported the rise to 2,19,000), W175 1,15,000 (2023 colour; 1,21,000 used), Ninja 500 5,66,000, Ninja 650 7,77,000, Z650RS 7,69,000. The first two differ by more than 3 percent. Small gaps on Autocar India: Vulcan S 8,13,000 and Versys 1100 13,79,000. All other models agree on both sites; the Ninja H2 was checked against an Autocar India launch report that gives only the rounded figure. Autocar India's Ninja 300 page was last updated on 5 November 2026, the other model pages used for checking in December 2026. Left out: KLX230R S, KLX110R L, KLX140R F, KLX450R, KX85, KX112 and KX450 (off-road or track bikes, and the 20-model limit). Ninja H2: Autocar India says it will be sold in limited numbers and that the first booking window runs from 25 December 2026 to 3 January 2027, so check its status again after that date."
+}

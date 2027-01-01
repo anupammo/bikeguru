@@ -142,6 +142,90 @@
   "yezdi-bikes": {
    "hi": "येज्दी",
    "bn": "ইয়েজদি"
+  },
+  "vida-scooters": {
+   "hi": "विडा",
+   "bn": "ভিডা"
+  },
+  "ampere-scooters": {
+   "hi": "एम्पीयर",
+   "bn": "অ্যাম্পিয়ার"
+  },
+  "river-scooters": {
+   "hi": "रिवर",
+   "bn": "রিভার"
+  },
+  "simple-energy": {
+   "hi": "सिंपल एनर्जी",
+   "bn": "সিম্পল এনার্জি"
+  },
+  "bgauss-scooters": {
+   "hi": "बीगॉस",
+   "bn": "বিগাউস"
+  },
+  "revolt-bikes": {
+   "hi": "रिवोल्ट",
+   "bn": "রিভোল্ট"
+  },
+  "ultraviolette-bikes": {
+   "hi": "अल्ट्रावायलेट",
+   "bn": "আলট্রাভায়োলেট"
+  },
+  "oben-bikes": {
+   "hi": "ओबेन",
+   "bn": "ওবেন"
+  },
+  "matter-bikes": {
+   "hi": "मैटर",
+   "bn": "ম্যাটার"
+  },
+  "kinetic-green": {
+   "hi": "काइनेटिक ग्रीन",
+   "bn": "কাইনেটিক গ্রিন"
+  },
+  "kinetic-scooters": {
+   "hi": "काइनेटिक",
+   "bn": "কাইনেটিক"
+  },
+  "triumph-bikes": {
+   "hi": "ट्रायम्फ",
+   "bn": "ট্রায়াম্ফ"
+  },
+  "harley-davidson-bikes": {
+   "hi": "हार्ले-डेविडसन",
+   "bn": "হার্লে-ডেভিডসন"
+  },
+  "kawasaki-bikes": {
+   "hi": "कावासाकी",
+   "bn": "কাওয়াসাকি"
+  },
+  "bsa-bikes": {
+   "hi": "बीएसए",
+   "bn": "বিএসএ"
+  },
+  "husqvarna-bikes": {
+   "hi": "हस्कवर्ना",
+   "bn": "হাস্কভার্না"
+  },
+  "aprilia-bikes": {
+   "hi": "अप्रिलिया",
+   "bn": "এপ্রিলিয়া"
+  },
+  "vespa-scooters": {
+   "hi": "वेस्पा",
+   "bn": "ভেসপা"
+  },
+  "ducati-bikes": {
+   "hi": "डुकाटी",
+   "bn": "ডুকাটি"
+  },
+  "benelli-bikes": {
+   "hi": "बेनेली",
+   "bn": "বেনেলি"
+  },
+  "keeway-bikes": {
+   "hi": "कीवे",
+   "bn": "কিওয়ে"
   }
  },
  "seo": {

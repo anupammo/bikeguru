@@ -87,6 +87,62 @@
       "url": "https://www.yamaha-motor-india.com/yamaha-aerox.html",
       "official": true,
       "seen": "2027-01-01"
+    },
+    {
+      "id": "n1",
+      "title": "Yamaha India: FZ Blue Flex",
+      "url": "https://www.yamaha-motor-india.com/yamaha-fz-flex.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n2",
+      "title": "Yamaha India: FZ-S Fi Hybrid",
+      "url": "https://www.yamaha-motor-india.com/yamaha-fzs-fi-hybrid.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n3",
+      "title": "Yamaha India: FZ-X Hybrid",
+      "url": "https://www.yamaha-motor-india.com/yamaha-fzxhybrid.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n4",
+      "title": "Yamaha India: R15M",
+      "url": "https://www.yamaha-motor-india.com/yamaha-r15m.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n5",
+      "title": "Yamaha India: RayZR Street Rally 125 Fi Hybrid",
+      "url": "https://www.yamaha-motor-india.com/yamaha-ray-zrstreetrally125fihybrid.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n6",
+      "title": "Yamaha India: Aerox 155 Version S",
+      "url": "https://www.yamaha-motor-india.com/yamaha-aerox155versions.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n7",
+      "title": "ZigWheels: Yamaha EC-06",
+      "url": "https://www.zigwheels.com/yamaha-bikes/ec-06/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n8",
+      "title": "ZigWheels: Yamaha Aerox-E",
+      "url": "https://www.zigwheels.com/yamaha-bikes/aerox-e/",
+      "official": false,
+      "seen": "2027-01-01"
     }
   ],
   "intro": {
@@ -214,6 +270,86 @@
       "city": "Delhi",
       "source": "s12",
       "model": null
+    },
+    {
+      "name": "FZ Blue Flex",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 149,
+      "price_from": 128740,
+      "city": "Delhi",
+      "source": "n1",
+      "model": null
+    },
+    {
+      "name": "FZ-S Fi Hybrid",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 149,
+      "price_from": 144640,
+      "city": "Delhi",
+      "source": "n2",
+      "model": null
+    },
+    {
+      "name": "FZ-X Hybrid",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 149,
+      "price_from": 148150,
+      "city": "Delhi",
+      "source": "n3",
+      "model": null
+    },
+    {
+      "name": "R15M",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 155,
+      "price_from": 194030,
+      "city": "Delhi",
+      "source": "n4",
+      "model": null
+    },
+    {
+      "name": "RayZR Street Rally 125 Fi Hybrid",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 125,
+      "price_from": 97360,
+      "city": "Delhi",
+      "source": "n5",
+      "model": null
+    },
+    {
+      "name": "Aerox 155 Version S",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 155,
+      "price_from": 153080,
+      "city": "Delhi",
+      "source": "n6",
+      "model": null
+    },
+    {
+      "name": "EC-06",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 171200,
+      "city": "Delhi",
+      "source": "n7",
+      "model": null
+    },
+    {
+      "name": "Aerox E",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 281600,
+      "city": "Delhi",
+      "source": "n8",
+      "model": null
     }
   ],
   "faqs": [
@@ -248,11 +384,11 @@
         "bn": "Yamaha কি ভারতে ইলেকট্রিক স্কুটার বিক্রি করে?"
       },
       "a": {
-        "en": "Yes. Yamaha's site lists the EC-06 and the Aerox E. They are not in our table because we could not confirm a price on the pages we opened.",
-        "hi": "हाँ। Yamaha की वेबसाइट पर EC-06 और Aerox E दिए गए हैं। ये हमारी टेबल में नहीं हैं, क्योंकि हमने जो पेज खोले, उनसे हम कीमत की पुष्टि नहीं कर पाए।",
-        "bn": "হ্যাঁ। Yamaha-র সাইটে EC-06 আর Aerox E আছে। আমরা যে পেজগুলো খুলেছি সেখানে এগুলোর দাম নিশ্চিত করতে পারিনি, তাই আমাদের টেবিলে এগুলো নেই।"
+        "en": "Yes. Yamaha's site lists the EC-06 and the Aerox E. Their prices in our table come from ZigWheels, not from Yamaha, so check with a dealer.",
+        "hi": "हाँ। Yamaha की वेबसाइट पर EC-06 और Aerox E दिए गए हैं। हमारी टेबल में इनकी कीमतें Yamaha से नहीं, ZigWheels से ली गई हैं, इसलिए डीलर से पूछ लें।",
+        "bn": "হ্যাঁ। Yamaha-র সাইটে EC-06 আর Aerox E আছে। আমাদের টেবিলে এগুলোর দাম Yamaha-র নয়, ZigWheels থেকে নেওয়া, তাই ডিলারের কাছে জেনে নিন।"
       }
     }
   ],
-  "owner_note": "Old hub had no visible prices, a Royal Enfield section and global models not sold here. All prices are the lowest Delhi figure served by the price box on each model page. The XSR155 starting price applies to the blue colour only; the other colours cost more. Not in the table: R15M, FZ-S Fi Hybrid, FZ-X Hybrid, FZ Blue Flex, Aerox 155 Version S, RayZR Street Rally and the two electric scooters."
+  "owner_note": "Old hub had no visible prices, a Royal Enfield section and global models not sold here. All prices are the lowest Delhi figure served by the price box on each model page. The XSR155 starting price applies to the blue colour only; the other colours cost more. Not in the table: R15M, FZ-S Fi Hybrid, FZ-X Hybrid, FZ Blue Flex, Aerox 155 Version S, RayZR Street Rally and the two electric scooters. Added 1 January 2027: The six petrol rows are the lowest Delhi figure from the price box on each Yamaha page. R15M: the Metallic Grey price; the Carbon Fibre Pattern costs 2,04,240. Street Rally: the LCD version; the TFT costs 1,03,940. FZ Blue Flex is 1,26,750 on ZigWheels (under 2 percent lower). EC-06 and Aerox-E are ZigWheels Delhi prices marked January 2027, not official, because Yamaha's EV pages are on a separate address that could not be opened. Autocar India has 1,67,600 for the EC-06 (2 percent lower) and the same Aerox-E price."
 }

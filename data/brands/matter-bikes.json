@@ -1,0 +1,78 @@
+{
+  "slug": "matter-bikes",
+  "name": "Matter",
+  "site": "https://www.matter.in",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: Matter Aera",
+      "url": "https://www.zigwheels.com/matter-ev-bikes/electric-bike/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Autocar India: Matter bikes",
+      "url": "https://www.autocarindia.com/bikes/matter",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Matter sells one electric motorcycle in India, the Aera. Unlike most electric bikes it has a four-speed gearbox. It comes as the Aera 5000 and the Aera 5000+, both with a 5 kWh battery and a claimed range of 172 km.",
+    "hi": "Matter भारत में एक इलेक्ट्रिक बाइक बेचती है, जिसका नाम Aera है। ज़्यादातर इलेक्ट्रिक बाइकों से अलग, इसमें 4-स्पीड गियरबॉक्स है। यह Aera 5000 और Aera 5000+ में आती है। दोनों में 5 kWh की बैटरी है और क्लेम की गई रेंज 172 km है।",
+    "bn": "Matter ভারতে একটাই ইলেকট্রিক বাইক বিক্রি করে, তার নাম Aera। বেশিরভাগ ইলেকট্রিক বাইকের মতো নয়, এতে 4-স্পিড গিয়ারবক্স আছে। এটা Aera 5000 আর Aera 5000+, এই দুই ভ্যারিয়েন্টে পাওয়া যায়। দুটোতেই 5 kWh ব্যাটারি, দাবি করা রেঞ্জ 172 km।"
+  },
+  "range": [
+    {
+      "name": "Aera",
+      "segment": "naked",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 183308,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Does the Matter Aera have gears?",
+        "hi": "क्या Matter Aera में गियर हैं?",
+        "bn": "Matter Aera-তে কি গিয়ার আছে?"
+      },
+      "a": {
+        "en": "Yes. It has a four-speed gearbox with a clutch, so you change gears yourself while riding.",
+        "hi": "हाँ। इसमें क्लच के साथ 4-स्पीड गियरबॉक्स है, इसलिए चलाते समय गियर खुद बदलने होते हैं।",
+        "bn": "হ্যাঁ। এতে ক্লাচ সহ 4-স্পিড গিয়ারবক্স আছে, তাই চালানোর সময় নিজেকেই গিয়ার বদলাতে হয়।"
+      }
+    },
+    {
+      "q": {
+        "en": "How long does the Aera take to charge?",
+        "hi": "Aera चार्ज होने में कितना समय लगता है?",
+        "bn": "Aera চার্জ হতে কত সময় লাগে?"
+      },
+      "a": {
+        "en": "ZigWheels lists about 6 hours for a full charge. It also supports fast charging, which is listed at about 2 hours.",
+        "hi": "ZigWheels के मुताबिक फ़ुल चार्ज में करीब 6 घंटे लगते हैं। इसमें फ़ास्ट चार्जिंग भी है, जिसमें करीब 2 घंटे लगते हैं।",
+        "bn": "ZigWheels-এর হিসেবে ফুল চার্জ হতে প্রায় 6 ঘণ্টা লাগে। এতে ফাস্ট চার্জিংও আছে, তাতে প্রায় 2 ঘণ্টা লাগে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is a new Matter Aera coming?",
+        "hi": "क्या नई Matter Aera आने वाली है?",
+        "bn": "নতুন Matter Aera কি আসছে?"
+      },
+      "a": {
+        "en": "ZigWheels lists an Aera 2027 as upcoming. It is not on sale yet, so it is not in our table.",
+        "hi": "ZigWheels पर Aera 2027 आने वाले मॉडल के रूप में दर्ज है। यह अभी बिक्री पर नहीं है, इसलिए हमारी टेबल में नहीं है।",
+        "bn": "ZigWheels-এ Aera 2027 আসন্ন মডেল হিসেবে দেখানো আছে। এটা এখনও বিক্রি হচ্ছে না, তাই আমাদের তালিকায় নেই।"
+      }
+    }
+  ],
+  "owner_note": "New brand file, one model. The price is ZigWheels' Delhi ex-showroom figure for the Aera 5000, marked January 2027, not official, because Matter's own site cannot be opened from here. Autocar India (17 December 2026) shows 1,81,308 for Delhi, which is within 3 percent. The Aera 5000+ is 1,93,826 on ZigWheels. ZigWheels also shows an upcoming Aera 2027 inside the same variant list; its price is only an expectation and is not used. Segment 'naked' is our choice; ZigWheels calls it a sports bike. Site address is from general knowledge: this environment could not open it, so check the link before publishing."
+}

@@ -1,0 +1,113 @@
+{
+  "slug": "oben-bikes",
+  "name": "Oben Electric",
+  "site": "https://www.obenelectric.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: Oben Rorr EZ Sigma",
+      "url": "https://www.zigwheels.com/oben-bikes/rorr-ez-sigma/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Oben Rorr Evo",
+      "url": "https://www.zigwheels.com/oben-bikes/rorr-evo/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Autocar India: Oben Electric bikes",
+      "url": "https://www.autocarindia.com/bikes/oben-electric",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Autocar India: Oben Rorr Evo deliveries begin",
+      "url": "https://www.autocarindia.com/bike-news/oben-rorr-evo-deliveries-begin-440131",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Oben Rorr Evo price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/oben-electric/rorr-evo/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Oben Electric is a Bengaluru company that makes only electric motorcycles. Its current range has two bikes, the Rorr EZ Sigma and the Rorr Evo. Deliveries of the Rorr Evo began in July 2026.",
+    "hi": "Oben Electric बेंगलुरु की कंपनी है और सिर्फ़ इलेक्ट्रिक बाइक बनाती है। अभी इसकी रेंज में दो बाइकें हैं, Rorr EZ Sigma और Rorr Evo। Rorr Evo की डिलीवरी जुलाई 2026 में शुरू हुई।",
+    "bn": "Oben Electric বেঙ্গালুরুর কোম্পানি, শুধু ইলেকট্রিক বাইক তৈরি করে। এখন এদের রেঞ্জে দুটো বাইক আছে, Rorr EZ Sigma আর Rorr Evo। Rorr Evo-র ডেলিভারি শুরু হয়েছে 2026-এর জুলাইয়ে।"
+  },
+  "range": [
+    {
+      "name": "Rorr EZ Sigma",
+      "segment": "commuter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 109999,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "Rorr Evo",
+      "segment": "commuter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 139999,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null,
+      "also": {
+        "price": 124999,
+        "source": "a1"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Rorr EZ Sigma and the Rorr Evo?",
+        "hi": "Rorr EZ Sigma और Rorr Evo में क्या फ़र्क है?",
+        "bn": "Rorr EZ Sigma আর Rorr Evo-র মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The Rorr Evo has a 9 kW motor and a 3.4 kWh battery, with a claimed range of 180 km. The Rorr EZ Sigma has a 7.5 kW motor and a choice of a 3.4 kWh or 4.4 kWh battery, with a claimed range of 140 km or 175 km. The EZ Sigma has the lower starting price.",
+        "hi": "Rorr Evo में 9 kW की मोटर और 3.4 kWh की बैटरी है, और क्लेम की गई रेंज 180 km है। Rorr EZ Sigma में 7.5 kW की मोटर है और बैटरी 3.4 kWh या 4.4 kWh की चुन सकते हैं, जिनकी क्लेम की गई रेंज 140 km और 175 km है। शुरुआती कीमत EZ Sigma की कम है।",
+        "bn": "Rorr Evo-তে আছে 9 kW মোটর আর 3.4 kWh ব্যাটারি, দাবি করা রেঞ্জ 180 km। Rorr EZ Sigma-তে আছে 7.5 kW মোটর, আর ব্যাটারি 3.4 kWh বা 4.4 kWh বেছে নেওয়া যায়, দাবি করা রেঞ্জ 140 km বা 175 km। EZ Sigma-র শুরুর দাম কম।"
+      }
+    },
+    {
+      "q": {
+        "en": "How long does an Oben bike take to charge?",
+        "hi": "Oben की बाइक चार्ज होने में कितना समय लगता है?",
+        "bn": "Oben-এর বাইক চার্জ হতে কত সময় লাগে?"
+      },
+      "a": {
+        "en": "ZigWheels lists about 5 hours for a full charge with the 3.4 kWh battery and about 7 hours with the 4.4 kWh battery. With fast charging, the 3.4 kWh battery is listed at 90 minutes for 0 to 80 percent.",
+        "hi": "ZigWheels के मुताबिक 3.4 kWh बैटरी को फ़ुल चार्ज होने में करीब 5 घंटे और 4.4 kWh बैटरी को करीब 7 घंटे लगते हैं। फ़ास्ट चार्जिंग से 3.4 kWh बैटरी 0 से 80 प्रतिशत तक 90 मिनट में चार्ज होती है।",
+        "bn": "ZigWheels-এর হিসেবে 3.4 kWh ব্যাটারি ফুল চার্জ হতে প্রায় 5 ঘণ্টা আর 4.4 kWh ব্যাটারি প্রায় 7 ঘণ্টা লাগে। ফাস্ট চার্জিংয়ে 3.4 kWh ব্যাটারি 0 থেকে 80 শতাংশ হতে 90 মিনিট লাগে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Are these prices from Oben?",
+        "hi": "क्या ये कीमतें Oben से ली गई हैं?",
+        "bn": "এই দামগুলো কি Oben-এর দেওয়া?"
+      },
+      "a": {
+        "en": "No. They come from ZigWheels and apply to Delhi. Autocar India shows a lower price for the Rorr Evo, so ask an Oben showroom for the current price before you book.",
+        "hi": "नहीं। ये कीमतें ZigWheels से ली गई हैं और दिल्ली की हैं। Autocar India पर Rorr Evo की कीमत इससे कम है, इसलिए बुक करने से पहले Oben के शोरूम से मौजूदा कीमत पूछ लें।",
+        "bn": "না। দামগুলো ZigWheels থেকে নেওয়া, আর এগুলো দিল্লির দাম। Autocar India-তে Rorr Evo-র দাম আরও কম দেখাচ্ছে, তাই বুক করার আগে Oben শোরুমে এখনকার দাম জেনে নিন।"
+      }
+    }
+  ],
+  "owner_note": "New brand file. Prices are ZigWheels Delhi ex-showroom figures marked January 2027, not official, because Oben's own site cannot be opened from here. The Rorr Evo differs by more than 3 percent: 1,39,999 on ZigWheels against 1,24,999 on Autocar India (page updated 25 December 2026). The Rorr EZ Sigma is 1,09,999 on both sites, but a search result for Oben's own home page (not opened) showed it from 1,16,499, so check that price with Oben. Autocar India's brand page still has old text naming a Rorr and a Rorr EZ, and showing the EZ Sigma from 1.18 lakh; neither is in its current list nor on ZigWheels, so they are left out. Site address is from general knowledge: this environment could not open it, so check the link before publishing."
+}

@@ -1,0 +1,1147 @@
+{
+  "checked": "2027-01-01",
+  "owner_note": "Windows: 'early 2027' is stored as January to March, 'late 2027' and 'end of the year' as October to December, 'festive season' as September to November. Price estimates that differ by more than 3 percent: Flying Flea S6 (ZigWheels 3.00 lakh, Autocar India 3.30 to 3.50); Harley X350 T (ZigWheels 1.99, Autocar India 2.20 to 2.30); Norton Atlas (ZigWheels 6.00 to 7.25, Autocar India 5.70 to 6.70). Left null because the estimates conflict: Continental GT 750 (Autocar India 4.00 to 4.20 and 4.30 to 4.60 on one page, ZigWheels 3.90), Norton Manx R (Autocar India 24 to 26, ZigWheels 30 to 42), Bajaj dual-sport (ZigWheels 2.00, Autocar India near the Pulsar N250 SS). ZigWheels gives later months than Autocar India for the BMW F 450 R (June) and F 450 RR (August) and for the Shockwave (March, inside the maker's window). VinFast: ZigWheels expects March 2027, the maker only says 2027. The Norton date is called official by Autocar India, but no statement from Norton itself was read, so the basis is press; ZigWheels gives April 2027 for the Manx R. The basis is also press for the Vida UBX and VXZ: in August 2026 Hero said its electric motorcycles would come from 2027, but Autocar India wrote in November 2026 that Vida had given no launch timeline for either model. Autocar India's list pages give other months for the Shockwave (June 2027), Continental GT 750 (April 2027) and Xpulse 450 (July 2027). Autocar India expects the Flying Flea S6 in late 2026 or early 2027; it was not on sale on 1 January. Italjet scooters have prices and open bookings, and ZigWheels lists them as available, but deliveries start only in April to June 2027. All sources are trade press because the makers' own sites were not reachable or do not list these models.",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Autocar India: updated Ultraviolette Shockwave and Tesseract showcased",
+      "url": "https://www.autocarindia.com/bike-news/updated-ultraviolette-shockwave-and-tesseract-showcased-441247",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Autocar India: Ultraviolette Shockwave to get a 100V architecture",
+      "url": "https://www.autocarindia.com/bike-news/ultraviolette-shockwave-to-get-a-new-100v-architecture-440871",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Autocar India: India-bound bikes and scooters from EICMA 2026",
+      "url": "https://www.autocarindia.com/auto-features/india-bound-bikes-and-scooters-from-eicma-2026-441268",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Autocar India: electric bikes in India",
+      "url": "https://www.autocarindia.com/bikes/electric-bikes-in-india",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "Autocar India: upcoming bikes list",
+      "url": "https://www.autocarindia.com/upcoming-bikes",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "Autocar India: Royal Enfield Continental GT 750",
+      "url": "https://www.autocarindia.com/bikes/royal-enfield/continental-gt-750",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "Autocar India: Royal Enfield 250cc bike likely to debut by end of 2027",
+      "url": "https://www.autocarindia.com/bike-news/scoop-royal-enfield-250cc-bike-likely-to-debut-by-end-2027-441692",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s8",
+      "title": "Autocar India: Norton Motorcycles India launch on January 28",
+      "url": "https://www.autocarindia.com/bike-news/norton-motorcycles-india-launch-on-january-28-441698",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s9",
+      "title": "Autocar India: Harley-Davidson X350 T to be launched in the first half of January 2027",
+      "url": "https://www.autocarindia.com/bike-news/harley-davidson-x350-t-to-be-launched-in-the-first-half-of-january-2027-441622",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s10",
+      "title": "Autocar India: Harley-Davidson X350 T",
+      "url": "https://www.autocarindia.com/bikes/harley-davidson/x350-t",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s11",
+      "title": "Autocar India: Hero Xpulse 450",
+      "url": "https://www.autocarindia.com/bikes/hero-motocorp/xpulse-450",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s12",
+      "title": "Autocar India: Hero MotoCorp to launch its first electric motorcycle in 2027",
+      "url": "https://www.autocarindia.com/bike-news/hero-motocorp-to-launch-its-first-electric-motorcycle-in-2027-440437",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s13",
+      "title": "Autocar India: Vida UBX spotted testing",
+      "url": "https://www.autocarindia.com/bike-news/vida-ubx-electric-motorcycle-spotted-testing-for-the-first-time-441339",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s14",
+      "title": "ZigWheels: Hero UBEX and VXZ launch timeline",
+      "url": "https://www.zigwheels.com/news-features/ev-news/hero-electric-motorcycles-ubex-and-vxz-concepts-launch-timeline-announced/58161/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s15",
+      "title": "Autocar India: upcoming scooters list",
+      "url": "https://www.autocarindia.com/upcoming-scooters",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s16",
+      "title": "Autocar India: Bajaj dual-sport India launch in early 2027",
+      "url": "https://www.autocarindia.com/bike-news/scoop-upcoming-bajaj-dual-sport-india-launch-confirmed-for-early-2027-441687",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s17",
+      "title": "Autocar India: new Bajaj Pulsar 220F to launch in early 2027",
+      "url": "https://www.autocarindia.com/bike-news/scoop-new-bajaj-pulsar-220f-to-launch-in-early-2027-441686",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s18",
+      "title": "Autocar India: updated Yamaha MT-15 India launch soon",
+      "url": "https://www.autocarindia.com/bike-news/updated-yamaha-mt-15-india-launch-soon-441597",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s19",
+      "title": "Autocar India: Yamaha NMax 155 India launch likely by 2027",
+      "url": "https://www.autocarindia.com/bike-news/yamaha-nmax-155-india-launch-likely-by-2027-439896",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s20",
+      "title": "Autocar India: TVS M1-S and electric moped expected in 2027",
+      "url": "https://www.autocarindia.com/bike-news/scoop-tvs-orbiter-with-front-disc-brake-and-m1-s-launch-expected-in-2027-441676",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s21",
+      "title": "Autocar India: TVS Apache all-new generation in the works",
+      "url": "https://www.autocarindia.com/bike-news/scoop-tvs-apache-20-all-new-generation-in-the-works-441680",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s22",
+      "title": "ZigWheels: new 160cc maxi scooters from TVS, Honda and Yamaha",
+      "url": "https://www.zigwheels.com/news-features/general-news/new-160cc-maxi-scooters-coming-from-tvs-honda-and-yamaha/57966/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s23",
+      "title": "Autocar India: Piaggio to launch new petrol and electric commuter range in 2027",
+      "url": "https://www.autocarindia.com/bike-news/piaggio-to-launch-new-commuter-range-in-india-in-2027-with-both-ice-and-ev-models-441681",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s24",
+      "title": "Autocar India: three made-for-India VinFast e-scooters launching next year",
+      "url": "https://www.autocarindia.com/bike-news/three-made-for-india-vinfast-e-scooters-launching-next-year-441355",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s25",
+      "title": "ZigWheels: VinFast Evo",
+      "url": "https://www.zigwheels.com/vinfast-bikes/evo/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s26",
+      "title": "ZigWheels: VinFast Kyo",
+      "url": "https://www.zigwheels.com/vinfast-bikes/kyo/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s27",
+      "title": "ZigWheels: VinFast Kinet",
+      "url": "https://www.zigwheels.com/vinfast-bikes/kinet/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s28",
+      "title": "Autocar India: upcoming River e-scooter spotted testing",
+      "url": "https://www.autocarindia.com/bike-news/upcoming-river-e-scooter-spotted-testing-before-launch-441378",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s29",
+      "title": "Autocar India: new Ampere electric two-wheeler codenamed Icebreaker",
+      "url": "https://www.autocarindia.com/bike-news/ampere-to-launch-a-new-e-2w-in-three-months-codenamed-icebreaker-441439",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s30",
+      "title": "Autocar India: BMW F 450 RR sportbike revealed",
+      "url": "https://www.autocarindia.com/bike-news/bmw-f-450-rr-sportbike-revealed-441054",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s31",
+      "title": "ZigWheels: BMW F 450 R",
+      "url": "https://www.zigwheels.com/bmw-bikes/f-450-r/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s32",
+      "title": "ZigWheels: BMW F 450 RR",
+      "url": "https://www.zigwheels.com/bmw-bikes/f-450-rr/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s33",
+      "title": "ZigWheels: KTM 490 Duke spotted testing",
+      "url": "https://www.zigwheels.com/news-features/general-news/upcoming-ktm-490-duke-is-a-big-step-up-from-the-390-duke-r/58514/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s34",
+      "title": "Autocar India: KTM 450 RC and 490 Duke timeline",
+      "url": "https://www.autocarindia.com/bike-news/ktm-450-rc-to-launch-in-europe-in-2028-441242",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s35",
+      "title": "Autocar India: Kawasaki Versys 900 teaser",
+      "url": "https://www.autocarindia.com/bike-news/new-kawasaki-versys-900-teaser-gives-first-glimpse-of-upcoming-sport-tourer-440976",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s36",
+      "title": "ZigWheels: Kawasaki Versys 900",
+      "url": "https://www.zigwheels.com/kawasaki-bikes/versys-900/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s37",
+      "title": "Autocar India: Italjet Dragster range launched",
+      "url": "https://www.autocarindia.com/bike-news/italjet-dragster-range-launched-prices-starts-from-rs-599-lakh-441516",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s38",
+      "title": "Autocar India: next-gen Suzuki Gixxer models in the works",
+      "url": "https://www.autocarindia.com/bike-news/next-gen-suzuki-gixxer-models-in-the-works-438718",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s39",
+      "title": "Autocar India: Ultraviolette Tesseract bookings cross 50,000",
+      "url": "https://www.autocarindia.com/bike-news/ultraviolette-tesseract-electric-scooter-surpasses-50000-bookings-434877",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s40",
+      "title": "Autocar India: electric two-wheeler sales in 2026",
+      "url": "https://www.autocarindia.com/bike-news/record-22-lakh-electric-two-wheelers-sold-in-2026-441733",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s41",
+      "title": "Ola Electric: S1 Z",
+      "url": "https://www.olaelectric.com/s1-z",
+      "official": true,
+      "seen": "2027-01-01"
+    }
+  ],
+  "items": [
+    {
+      "name": "Ultraviolette Tesseract",
+      "brand": "Ultraviolette",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "basis": "maker",
+      "price": 145000,
+      "price_to": null,
+      "price_basis": "maker",
+      "sources": [
+        "s1",
+        "s2",
+        "s39"
+      ],
+      "note": {
+        "en": "An electric scooter first shown in March 2025 and since moved to a new 100V system. Ultraviolette has already taken bookings; the starting price shown is the one it announced, and this may change at launch.",
+        "hi": "यह इलेक्ट्रिक स्कूटर पहली बार मार्च 2025 में दिखाया गया था और अब इसमें नया 100V सिस्टम होगा। Ultraviolette इसकी बुकिंग ले चुकी है। यहाँ दी गई शुरुआती कीमत Ultraviolette की बताई हुई है और लॉन्च पर बदल सकती है।",
+        "bn": "এই ইলেকট্রিক স্কুটারটি প্রথম দেখানো হয়েছিল 2025 সালের মার্চে, এখন এতে নতুন 100V সিস্টেম থাকবে। Ultraviolette এর বুকিং নিয়েছে। এখানে দেওয়া শুরুর দাম Ultraviolette-এর জানানো, লঞ্চের সময় তা বদলাতে পারে।"
+      }
+    },
+    {
+      "name": "Ultraviolette Shockwave",
+      "brand": "Ultraviolette",
+      "segment": "adventure",
+      "fuel": "electric",
+      "cc": null,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "basis": "maker",
+      "price": 175000,
+      "price_to": null,
+      "price_basis": "maker",
+      "sources": [
+        "s1",
+        "s2"
+      ],
+      "note": {
+        "en": "A light electric dual-sport bike that is expected before the Tesseract scooter. The starting price shown was announced by Ultraviolette; the final price and full details are still to come.",
+        "hi": "यह हल्की इलेक्ट्रिक डुअल-स्पोर्ट बाइक है, जिसके Tesseract स्कूटर से पहले आने की उम्मीद है। यहाँ दी गई शुरुआती कीमत Ultraviolette ने बताई थी। अंतिम कीमत और पूरी जानकारी अभी आनी बाकी है।",
+        "bn": "এটি একটি হালকা ইলেকট্রিক ডুয়াল-স্পোর্ট বাইক, Tesseract স্কুটারের আগে আসার কথা। এখানে দেওয়া শুরুর দাম Ultraviolette জানিয়েছিল। চূড়ান্ত দাম আর পুরো তথ্য এখনও জানানো হয়নি।"
+      }
+    },
+    {
+      "name": "Royal Enfield Flying Flea S6",
+      "brand": "Royal Enfield",
+      "segment": "adventure",
+      "fuel": "electric",
+      "cc": null,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "basis": "press",
+      "price": 330000,
+      "price_to": 350000,
+      "price_basis": "press",
+      "sources": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "note": {
+        "en": "A scrambler-style electric bike, related to the Flying Flea C6 that is already on sale. Royal Enfield showed the production version at EICMA in November 2026; the launch window and price are Autocar India's estimates.",
+        "hi": "यह स्क्रैम्बलर स्टाइल की इलेक्ट्रिक बाइक है और पहले से बिक रही Flying Flea C6 के परिवार की है। Royal Enfield ने इसका प्रोडक्शन मॉडल नवंबर 2026 में EICMA में दिखाया। लॉन्च का समय और कीमत Autocar India का अनुमान है।",
+        "bn": "এটি স্ক্র্যাম্বলার ধাঁচের ইলেকট্রিক বাইক, আগে থেকেই বিক্রি হওয়া Flying Flea C6-এর সঙ্গে এর মিল আছে। Royal Enfield 2026 সালের নভেম্বরে EICMA-তে এর প্রোডাকশন মডেল দেখিয়েছে। লঞ্চের সময় আর দাম Autocar India-র অনুমান।"
+      }
+    },
+    {
+      "name": "Royal Enfield Continental GT 750",
+      "brand": "Royal Enfield",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 743,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-12"
+      },
+      "basis": "press",
+      "price": null,
+      "price_to": null,
+      "price_basis": null,
+      "sources": [
+        "s3",
+        "s6"
+      ],
+      "note": {
+        "en": "A cafe racer with the same 743 cc twin-cylinder engine as the Himalayan 750. It was shown at EICMA in November 2026; Autocar India expects it in 2027, but there is no official India date or price.",
+        "hi": "यह कैफ़े रेसर बाइक है, जिसमें Himalayan 750 वाला 743 cc ट्विन-सिलेंडर इंजन है। इसे नवंबर 2026 में EICMA में दिखाया गया। Autocar India को इसके 2027 में आने की उम्मीद है, पर कंपनी ने भारत के लिए तारीख या कीमत नहीं बताई है।",
+        "bn": "এটি একটি ক্যাফে রেসার বাইক, এতে Himalayan 750-এর 743 cc টুইন-সিলিন্ডার ইঞ্জিন আছে। 2026 সালের নভেম্বরে EICMA-তে এটি দেখানো হয়। Autocar India 2027 সালে এটি আসার আশা করছে, তবে কোম্পানি ভারতের জন্য তারিখ বা দাম জানায়নি।"
+      }
+    },
+    {
+      "name": "Royal Enfield 250",
+      "brand": "Royal Enfield",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 250,
+      "when": null,
+      "basis": "press",
+      "price": null,
+      "price_to": null,
+      "price_basis": null,
+      "sources": [
+        "s7"
+      ],
+      "note": {
+        "en": "A 250 cc bike that Autocar India expects to sit below the Hunter 350 and to be shown by the end of 2027. It may go on sale in Brazil before India, and the final name is not known.",
+        "hi": "यह 250 cc की बाइक है, जो Autocar India के मुताबिक रेंज में Hunter 350 से नीचे होगी और 2027 के आखिर तक दिखाई जा सकती है। यह भारत से पहले ब्राज़ील में आ सकती है। इसका अंतिम नाम अभी पता नहीं है।",
+        "bn": "এটি 250 cc-র বাইক। Autocar India-র মতে এটি রেঞ্জে Hunter 350-এর নিচে থাকবে আর 2027 সালের শেষের মধ্যে দেখানো হতে পারে। ভারতের আগে এটি ব্রাজিলে আসতে পারে। চূড়ান্ত নাম এখনও জানা যায়নি।"
+      }
+    },
+    {
+      "name": "Norton Manx R",
+      "brand": "Norton",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 1200,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-01"
+      },
+      "basis": "press",
+      "price": null,
+      "price_to": null,
+      "price_basis": null,
+      "sources": [
+        "s8"
+      ],
+      "note": {
+        "en": "A sports bike with a 1,200 cc V4 engine. Autocar India reports that it is one of the first two models for Norton's India debut on 28 January 2027; the India price is not announced.",
+        "hi": "यह 1,200 cc V4 इंजन वाली स्पोर्ट्स बाइक है। Autocar India के मुताबिक Norton 28 जनवरी 2027 को भारत में शुरुआत करेगी और यह उसकी पहली दो बाइकों में से एक है। भारत की कीमत अभी नहीं बताई गई है।",
+        "bn": "এটি 1,200 cc V4 ইঞ্জিনের স্পোর্টস বাইক। Autocar India জানিয়েছে, Norton 2027 সালের 28 জানুয়ারি ভারতে আসছে, আর এটি তাদের প্রথম দুটি বাইকের একটি। ভারতের দাম এখনও জানানো হয়নি।"
+      }
+    },
+    {
+      "name": "Norton Atlas",
+      "brand": "Norton",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 585,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-01"
+      },
+      "basis": "press",
+      "price": 570000,
+      "price_to": 670000,
+      "price_basis": "press",
+      "sources": [
+        "s8",
+        "s5"
+      ],
+      "note": {
+        "en": "A 585 cc twin-cylinder adventure bike made at the TVS plant in Hosur. It is due at Norton's India debut on 28 January 2027; the date comes from Autocar India, and the price range is its estimate.",
+        "hi": "यह 585 cc की ट्विन-सिलेंडर एडवेंचर बाइक है, जो TVS के होसुर प्लांट में बनती है। यह 28 जनवरी 2027 को Norton की भारत में शुरुआत के साथ आनी है। यह तारीख Autocar India ने बताई है और कीमत भी उसी का अनुमान है।",
+        "bn": "এটি 585 cc-র টুইন-সিলিন্ডার অ্যাডভেঞ্চার বাইক, TVS-এর হোসুর কারখানায় তৈরি হয়। 2027 সালের 28 জানুয়ারি Norton ভারতে আসার সময় এটি আসার কথা। তারিখটা Autocar India জানিয়েছে, দামটাও তাদেরই অনুমান।"
+      }
+    },
+    {
+      "name": "Norton Atlas GT",
+      "brand": "Norton",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 585,
+      "when": {
+        "from": "2027-03",
+        "to": "2027-03"
+      },
+      "basis": "press",
+      "price": 500000,
+      "price_to": 600000,
+      "price_basis": "press",
+      "sources": [
+        "s8",
+        "s5"
+      ],
+      "note": {
+        "en": "The more road-focused version of the Atlas, with 17-inch wheels. The month and price shown are Autocar India's estimates.",
+        "hi": "यह Atlas का ऐसा मॉडल है, जो पक्की सड़क के हिसाब से ज़्यादा ढाला गया है। इसमें 17 इंच के पहिये हैं। यहाँ दिया गया महीना और कीमत Autocar India का अनुमान है।",
+        "bn": "এটি Atlas-এর এমন সংস্করণ, যা পাকা রাস্তার কথা বেশি ভেবে তৈরি। এতে 17 ইঞ্চির চাকা আছে। এখানে দেওয়া মাস আর দাম Autocar India-র অনুমান।"
+      }
+    },
+    {
+      "name": "Harley-Davidson X350 T",
+      "brand": "Harley-Davidson",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 350,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-01"
+      },
+      "basis": "press",
+      "price": 220000,
+      "price_to": 230000,
+      "price_basis": "press",
+      "sources": [
+        "s9",
+        "s10"
+      ],
+      "note": {
+        "en": "A smaller-engined version of the X440 T, shown at India Bike Week in December 2026. Autocar India reports a launch in the first half of January 2027, with its own price estimate.",
+        "hi": "यह X440 T का छोटे इंजन वाला मॉडल है, जिसे दिसंबर 2026 में India Bike Week में दिखाया गया। Autocar India के मुताबिक यह जनवरी 2027 के पहले 15 दिनों में लॉन्च होगी। कीमत भी उसी का अनुमान है।",
+        "bn": "এটি X440 T-র ছোট ইঞ্জিনের সংস্করণ, 2026 সালের ডিসেম্বরে India Bike Week-এ দেখানো হয়েছে। Autocar India জানিয়েছে, 2027 সালের জানুয়ারির প্রথম 15 দিনের মধ্যে এটি লঞ্চ হবে। দামটাও তাদেরই অনুমান।"
+      }
+    },
+    {
+      "name": "Hero Xpulse 450",
+      "brand": "Hero",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 421,
+      "when": null,
+      "basis": "maker",
+      "price": 280000,
+      "price_to": 310000,
+      "price_basis": "press",
+      "sources": [
+        "s3",
+        "s11"
+      ],
+      "note": {
+        "en": "An adventure bike with a new 421 cc engine, shown at EICMA in November 2026. Hero says it will come to India shortly after other markets but has given no date; the price is Autocar India's estimate.",
+        "hi": "यह नए 421 cc इंजन वाली एडवेंचर बाइक है, जिसे नवंबर 2026 में EICMA में दिखाया गया। Hero का कहना है कि यह दूसरे देशों के कुछ समय बाद भारत आएगी, पर तारीख नहीं बताई है। कीमत Autocar India का अनुमान है।",
+        "bn": "এটি নতুন 421 cc ইঞ্জিনের অ্যাডভেঞ্চার বাইক, 2026 সালের নভেম্বরে EICMA-তে দেখানো হয়েছে। Hero বলেছে, অন্য দেশে আসার অল্প পরেই এটি ভারতে আসবে, তবে তারিখ জানায়নি। দামটা Autocar India-র অনুমান।"
+      }
+    },
+    {
+      "name": "Vida UBX",
+      "brand": "Vida",
+      "segment": "naked",
+      "fuel": "electric",
+      "cc": null,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-12"
+      },
+      "basis": "press",
+      "price": null,
+      "price_to": null,
+      "price_basis": null,
+      "sources": [
+        "s12",
+        "s13",
+        "s14"
+      ],
+      "note": {
+        "en": "An electric city bike from Hero's Vida brand, seen on test in November 2026. Hero has said its first electric motorcycle will come in 2027, without giving a date for this model.",
+        "hi": "यह Hero के Vida ब्रांड की शहर के लिए बनी इलेक्ट्रिक बाइक है, जो नवंबर 2026 में टेस्टिंग के दौरान देखी गई। Hero ने कहा है कि उसकी पहली इलेक्ट्रिक मोटरसाइकल 2027 में आएगी, पर इस मॉडल की अलग तारीख नहीं दी है।",
+        "bn": "এটি Hero-র Vida ব্র্যান্ডের শহরে চালানোর ইলেকট্রিক বাইক, 2026 সালের নভেম্বরে পরীক্ষার সময় দেখা গেছে। Hero বলেছে তাদের প্রথম ইলেকট্রিক মোটরসাইকেল 2027 সালে আসবে, তবে এই মডেলের আলাদা তারিখ দেয়নি।"
+      }
+    },
+    {
+      "name": "Vida VXZ",
+      "brand": "Vida",
+      "segment": "naked",
+      "fuel": "electric",
+      "cc": null,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-12"
+      },
+      "basis": "press",
+      "price": 300000,
+      "price_to": 350000,
+      "price_basis": "press",
+      "sources": [
+        "s12",
+        "s14",
+        "s15"
+      ],
+      "note": {
+        "en": "An electric bike that Hero is developing with Zero Motorcycles of the USA. ZigWheels reports a 2027 launch window from Hero; the price is Autocar India's estimate and the final name is not confirmed.",
+        "hi": "Hero यह इलेक्ट्रिक बाइक अमेरिका की Zero Motorcycles के साथ मिलकर बना रही है। ZigWheels के मुताबिक Hero ने इसके लिए 2027 का समय रखा है। कीमत Autocar India का अनुमान है और अंतिम नाम अभी तय नहीं है।",
+        "bn": "এই ইলেকট্রিক বাইকটি Hero আমেরিকার Zero Motorcycles-এর সঙ্গে মিলে তৈরি করছে। ZigWheels জানিয়েছে, Hero এর জন্য 2027 সাল ঠিক করেছে। দামটা Autocar India-র অনুমান, আর চূড়ান্ত নাম এখনও ঠিক হয়নি।"
+      }
+    },
+    {
+      "name": "Bajaj dual-sport",
+      "brand": "Bajaj",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 249,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "basis": "press",
+      "price": null,
+      "price_to": null,
+      "price_basis": null,
+      "sources": [
+        "s16"
+      ],
+      "note": {
+        "en": "Bajaj's first dual-sport bike, seen on test several times. Autocar India expects it to use an engine based on the 249 cc unit of the Pulsar N250 SS; the name and price are not announced.",
+        "hi": "यह Bajaj की पहली डुअल-स्पोर्ट बाइक होगी और टेस्टिंग के दौरान कई बार देखी गई है। Autocar India को उम्मीद है कि इसका इंजन Pulsar N250 SS के 249 cc इंजन पर आधारित होगा। नाम और कीमत अभी नहीं बताई गई है।",
+        "bn": "এটি Bajaj-এর প্রথম ডুয়াল-স্পোর্ট বাইক হবে, পরীক্ষার সময় কয়েকবার দেখা গেছে। Autocar India-র ধারণা, এর ইঞ্জিন Pulsar N250 SS-এর 249 cc ইঞ্জিনের ওপর ভিত্তি করে তৈরি। নাম আর দাম এখনও জানানো হয়নি।"
+      }
+    },
+    {
+      "name": "Bajaj Pulsar 220F (new generation)",
+      "brand": "Bajaj",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": null,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-02"
+      },
+      "basis": "press",
+      "price": 135000,
+      "price_to": 150000,
+      "price_basis": "press",
+      "sources": [
+        "s17",
+        "s5"
+      ],
+      "note": {
+        "en": "A redesigned Pulsar 220F that would replace the bike on sale today. Autocar India expects new mechanical parts and a colour display; Bajaj has not announced it.",
+        "hi": "यह Pulsar 220F का नया मॉडल है, जो आज बिक रही बाइक की जगह ले सकता है। Autocar India को नए मैकेनिकल पार्ट्स और कलर डिस्प्ले की उम्मीद है। Bajaj ने अभी इसकी घोषणा नहीं की है।",
+        "bn": "এটি Pulsar 220F-এর নতুন রূপ, এখন যে বাইক বিক্রি হচ্ছে তার জায়গা নিতে পারে। Autocar India নতুন যন্ত্রাংশ আর রঙিন ডিসপ্লে আশা করছে। Bajaj এখনও এর ঘোষণা করেনি।"
+      }
+    },
+    {
+      "name": "Yamaha MT-15 (updated)",
+      "brand": "Yamaha",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 155,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "basis": "press",
+      "price": 170000,
+      "price_to": 185000,
+      "price_basis": "press",
+      "sources": [
+        "s18",
+        "s5"
+      ],
+      "note": {
+        "en": "An MT-15 with a new face and bodywork. Autocar India reported in December 2026 that it had been shown to dealers. The 155 cc engine is expected to stay the same.",
+        "hi": "यह MT-15 का अपडेट है, जिसमें सामने का नया डिज़ाइन और नई बॉडी है। Autocar India ने दिसंबर 2026 में बताया कि इसे डीलरों को दिखाया जा चुका है। 155 cc इंजन के वही रहने की उम्मीद है।",
+        "bn": "এটি MT-15-এর আপডেট, এতে সামনের দিকের নতুন ডিজাইন আর নতুন বডি আছে। Autocar India 2026 সালের ডিসেম্বরে জানিয়েছে, এটি ডিলারদের দেখানো হয়ে গেছে। 155 cc ইঞ্জিন একই থাকার কথা।"
+      }
+    },
+    {
+      "name": "Yamaha NMax 155",
+      "brand": "Yamaha",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 155,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-06"
+      },
+      "basis": "press",
+      "price": 150000,
+      "price_to": 160000,
+      "price_basis": "press",
+      "sources": [
+        "s19",
+        "s18",
+        "s15"
+      ],
+      "note": {
+        "en": "A 155 cc maxi-scooter that shares its engine with the Aerox 155 and is already sold in other countries. Autocar India expects it in the first half of 2027.",
+        "hi": "यह 155 cc का मैक्सी-स्कूटर है, जिसका इंजन Aerox 155 जैसा है और जो दूसरे देशों में पहले से बिकता है। Autocar India को इसके 2027 की पहली छमाही में आने की उम्मीद है।",
+        "bn": "এটি 155 cc-র ম্যাক্সি-স্কুটার, ইঞ্জিন Aerox 155-এর মতোই, অন্য দেশে আগে থেকেই বিক্রি হয়। Autocar India 2027 সালের প্রথম ছয় মাসে এটি আসার আশা করছে।"
+      }
+    },
+    {
+      "name": "TVS M1-S",
+      "brand": "TVS",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-12"
+      },
+      "basis": "press",
+      "price": 150000,
+      "price_to": 170000,
+      "price_basis": "press",
+      "sources": [
+        "s20",
+        "s15"
+      ],
+      "note": {
+        "en": "An electric maxi-scooter that TVS has confirmed for Europe, where it has a 4.2 kWh battery. Autocar India reports that it will also come to India; TVS has not said so.",
+        "hi": "यह इलेक्ट्रिक मैक्सी-स्कूटर है, जिसे यूरोप में लाने की पुष्टि TVS ने की है। वहाँ इसमें 4.2 kWh बैटरी है। Autocar India के मुताबिक यह भारत भी आएगा, पर TVS ने ऐसा नहीं कहा है।",
+        "bn": "এটি একটি ইলেকট্রিক ম্যাক্সি-স্কুটার, TVS এটি ইউরোপের জন্য নিশ্চিত করেছে। সেখানে এতে 4.2 kWh ব্যাটারি আছে। Autocar India জানিয়েছে এটি ভারতেও আসবে, তবে TVS তা বলেনি।"
+      }
+    },
+    {
+      "name": "TVS XL EV",
+      "brand": "TVS",
+      "segment": "commuter",
+      "fuel": "electric",
+      "cc": null,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-12"
+      },
+      "basis": "press",
+      "price": 60000,
+      "price_to": 70000,
+      "price_basis": "press",
+      "sources": [
+        "s20",
+        "s4"
+      ],
+      "note": {
+        "en": "An electric moped that Autocar India expects from TVS in 2027. TVS registered the names XL EV and E-XL in 2024, so the final name and details are still open.",
+        "hi": "यह इलेक्ट्रिक मोपेड है, जिसके 2027 में आने की उम्मीद Autocar India को है। TVS ने 2024 में XL EV और E-XL, ये दो नाम रजिस्टर कराए थे, इसलिए अंतिम नाम और बाकी जानकारी अभी तय नहीं है।",
+        "bn": "এটি একটি ইলেকট্রিক মোপেড, Autocar India 2027 সালে এটি আসার আশা করছে। TVS 2024 সালে XL EV আর E-XL নাম দুটি নথিভুক্ত করেছিল, তাই চূড়ান্ত নাম আর খুঁটিনাটি এখনও ঠিক হয়নি।"
+      }
+    },
+    {
+      "name": "TVS Apache RTR 160 4V (new generation)",
+      "brand": "TVS",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": null,
+      "when": {
+        "from": "2027-09",
+        "to": "2027-11"
+      },
+      "basis": "press",
+      "price": null,
+      "price_to": null,
+      "price_basis": null,
+      "sources": [
+        "s21"
+      ],
+      "note": {
+        "en": "TVS is working on a new generation of the Apache, and Autocar India thinks the RTR 160 4V and 200 4V are likely to get it. The first model is expected around the 2027 festive season.",
+        "hi": "TVS, Apache की नई पीढ़ी पर काम कर रही है। Autocar India को लगता है कि यह RTR 160 4V और 200 4V को मिल सकती है। पहला मॉडल 2027 के त्योहारों के आसपास आने की उम्मीद है।",
+        "bn": "TVS, Apache-র নতুন প্রজন্ম নিয়ে কাজ করছে। Autocar India-র ধারণা, RTR 160 4V আর 200 4V এটি পেতে পারে। প্রথম মডেলটি 2027 সালের উৎসবের মরসুমের কাছাকাছি আসার কথা।"
+      }
+    },
+    {
+      "name": "TVS 160 maxi-scooter",
+      "brand": "TVS",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 160,
+      "when": {
+        "from": "2027-10",
+        "to": "2027-12"
+      },
+      "basis": "press",
+      "price": 140000,
+      "price_to": 160000,
+      "price_basis": "press",
+      "sources": [
+        "s22",
+        "s15"
+      ],
+      "note": {
+        "en": "A maxi-scooter with a liquid-cooled 160 cc engine that would sit above the Ntorq scooters. ZigWheels expects it in late 2027; TVS has not announced it and the name is not known.",
+        "hi": "यह लिक्विड-कूल्ड 160 cc इंजन वाला मैक्सी-स्कूटर है, जो रेंज में Ntorq स्कूटरों से ऊपर होगा। ZigWheels को इसके 2027 के आखिर में आने की उम्मीद है। TVS ने इसकी घोषणा नहीं की है और नाम पता नहीं है।",
+        "bn": "এটি লিকুইড-কুলড 160 cc ইঞ্জিনের ম্যাক্সি-স্কুটার, রেঞ্জে Ntorq স্কুটারগুলোর ওপরে থাকবে। ZigWheels 2027 সালের শেষ দিকে এটি আসার আশা করছে। TVS এর ঘোষণা করেনি, নামও জানা নেই।"
+      }
+    },
+    {
+      "name": "Piaggio 125 family scooter",
+      "brand": "Piaggio",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 125,
+      "when": {
+        "from": "2027-07",
+        "to": "2027-12"
+      },
+      "basis": "press",
+      "price": null,
+      "price_to": null,
+      "price_basis": null,
+      "sources": [
+        "s23"
+      ],
+      "note": {
+        "en": "Piaggio is developing an India-only platform for everyday scooters, according to Autocar India. The petrol models are expected to use a 125 cc engine; names and prices are not known.",
+        "hi": "Autocar India के मुताबिक Piaggio रोज़ के इस्तेमाल वाले स्कूटरों का एक प्लेटफ़ॉर्म बना रही है, जो सिर्फ़ भारत के लिए होगा। पेट्रोल मॉडल में 125 cc इंजन की उम्मीद है। नाम और कीमत अभी पता नहीं है।",
+        "bn": "Autocar India জানিয়েছে, Piaggio রোজকার ব্যবহারের স্কুটারের একটি প্ল্যাটফর্ম তৈরি করছে, যা শুধু ভারতের জন্য। পেট্রোল মডেলে 125 cc ইঞ্জিন থাকার কথা। নাম আর দাম এখনও জানা যায়নি।"
+      }
+    },
+    {
+      "name": "Piaggio electric scooter",
+      "brand": "Piaggio",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "when": {
+        "from": "2027-07",
+        "to": "2027-12"
+      },
+      "basis": "press",
+      "price": null,
+      "price_to": null,
+      "price_basis": null,
+      "sources": [
+        "s23"
+      ],
+      "note": {
+        "en": "The electric side of the same new Piaggio range for India. Battery size, range and price are not known yet.",
+        "hi": "यह भारत के लिए Piaggio की उसी नई रेंज का इलेक्ट्रिक स्कूटर है। बैटरी, रेंज और कीमत की जानकारी अभी नहीं है।",
+        "bn": "এটি ভারতের জন্য Piaggio-র সেই একই নতুন রেঞ্জের ইলেকট্রিক স্কুটার। ব্যাটারি, রেঞ্জ আর দাম এখনও জানা যায়নি।"
+      }
+    },
+    {
+      "name": "VinFast Evo",
+      "brand": "VinFast",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-12"
+      },
+      "basis": "maker",
+      "price": 100000,
+      "price_to": null,
+      "price_basis": "press",
+      "sources": [
+        "s24",
+        "s25"
+      ],
+      "note": {
+        "en": "The budget model among three electric scooters that VinFast plans to make in India. The Vietnamese version can use two batteries, the second one optional; the India version and its name may differ, and the price is ZigWheels' estimate.",
+        "hi": "यह VinFast के उन तीन इलेक्ट्रिक स्कूटरों में कम कीमत वाला है, जो भारत में बनेंगे। वियतनाम के मॉडल में दो बैटरियाँ लग सकती हैं, जिनमें दूसरी वैकल्पिक है। भारत का मॉडल और नाम अलग हो सकता है। कीमत ZigWheels का अनुमान है।",
+        "bn": "VinFast ভারতে যে তিনটি ইলেকট্রিক স্কুটার তৈরি করবে, এটি তার মধ্যে কম দামের। ভিয়েতনামের মডেলে দুটি ব্যাটারি লাগানো যায়, দ্বিতীয়টি ঐচ্ছিক। ভারতের মডেল আর নাম আলাদা হতে পারে। দামটা ZigWheels-এর অনুমান।"
+      }
+    },
+    {
+      "name": "VinFast Kyo",
+      "brand": "VinFast",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-12"
+      },
+      "basis": "maker",
+      "price": 125000,
+      "price_to": null,
+      "price_basis": "press",
+      "sources": [
+        "s24",
+        "s26"
+      ],
+      "note": {
+        "en": "A family electric scooter with 14-inch wheels in its Vietnamese form. VinFast says it will be made in India and launched in 2027, with changes for local roads; the price is ZigWheels' estimate.",
+        "hi": "यह फ़ैमिली इलेक्ट्रिक स्कूटर है, जिसके वियतनाम वाले मॉडल में 14 इंच के पहिये हैं। VinFast के मुताबिक यह भारत में बनेगा और यहाँ की सड़कों के हिसाब से बदलावों के साथ 2027 में लॉन्च होगा। कीमत ZigWheels का अनुमान है।",
+        "bn": "এটি ফ্যামিলি ইলেকট্রিক স্কুটার, ভিয়েতনামের মডেলে 14 ইঞ্চির চাকা আছে। VinFast জানিয়েছে এটি ভারতে তৈরি হবে আর এখানকার রাস্তার জন্য কিছু বদল করে 2027 সালে লঞ্চ হবে। দামটা ZigWheels-এর অনুমান।"
+      }
+    },
+    {
+      "name": "VinFast Kinet",
+      "brand": "VinFast",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-12"
+      },
+      "basis": "maker",
+      "price": 150000,
+      "price_to": null,
+      "price_basis": "press",
+      "sources": [
+        "s24",
+        "s27"
+      ],
+      "note": {
+        "en": "The sporty one of VinFast's three planned scooters, with a stronger motor than the Evo and Kyo in Vietnam. The India version and its name may differ; the price is ZigWheels' estimate.",
+        "hi": "यह VinFast के तीन आने वाले स्कूटरों में स्पोर्टी मॉडल है। वियतनाम में इसकी मोटर Evo और Kyo से ज़्यादा ताकतवर है। भारत का मॉडल और नाम अलग हो सकता है। कीमत ZigWheels का अनुमान है।",
+        "bn": "VinFast-এর তিনটি আসন্ন স্কুটারের মধ্যে এটি স্পোর্টি মডেল। ভিয়েতনামে এর মোটর Evo আর Kyo-র চেয়ে বেশি শক্তিশালী। ভারতের মডেল আর নাম আলাদা হতে পারে। দামটা ZigWheels-এর অনুমান।"
+      }
+    },
+    {
+      "name": "River RX02 / RX03",
+      "brand": "River",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "basis": "press",
+      "price": null,
+      "price_to": null,
+      "price_basis": null,
+      "sources": [
+        "s28",
+        "s40"
+      ],
+      "note": {
+        "en": "Two new electric scooters that River is working on; these are internal names. Test scooters were seen in November 2026. Autocar India expects two new River models in early 2027; River itself has not given a date.",
+        "hi": "ये दो नए इलेक्ट्रिक स्कूटर हैं, जिन पर River काम कर रही है। ये नाम कंपनी के अंदरूनी नाम हैं। टेस्टिंग वाले स्कूटर नवंबर 2026 में देखे गए। Autocar India के मुताबिक River के दो नए मॉडल 2027 की शुरुआत में आ सकते हैं। River ने खुद तारीख नहीं बताई है।",
+        "bn": "River এই দুটি নতুন ইলেকট্রিক স্কুটার নিয়ে কাজ করছে; এগুলো কোম্পানির ভেতরের নাম। 2026 সালের নভেম্বরে পরীক্ষার স্কুটার দেখা গেছে। Autocar India জানিয়েছে, 2027 সালের শুরুর দিকে River-এর দুটি নতুন মডেল আসতে পারে। River নিজে তারিখ জানায়নি।"
+      }
+    },
+    {
+      "name": "Ola S1 Z",
+      "brand": "Ola Electric",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "when": {
+        "from": "2027-04",
+        "to": "2027-04"
+      },
+      "basis": "maker",
+      "price": null,
+      "price_to": null,
+      "price_basis": null,
+      "sources": [
+        "s41"
+      ],
+      "note": {
+        "en": "An electric scooter that can be reserved on Ola's site but is not delivered yet. Ola gives April 2027 as the delivery month for both battery sizes.",
+        "hi": "यह इलेक्ट्रिक स्कूटर Ola की वेबसाइट पर रिज़र्व हो सकता है, पर डिलीवरी अभी शुरू नहीं हुई। Ola ने दोनों बैटरी वाले मॉडल की डिलीवरी का महीना अप्रैल 2027 बताया है।",
+        "bn": "এই ইলেকট্রিক স্কুটার Ola-র সাইটে রিজার্ভ করা যায়, তবে ডেলিভারি এখনও শুরু হয়নি। Ola দুটি ব্যাটারির জন্যই ডেলিভারির মাস বলেছে এপ্রিল 2027।"
+      }
+    },
+    {
+      "name": "Ampere Icebreaker",
+      "brand": "Ampere",
+      "segment": "commuter",
+      "fuel": "electric",
+      "cc": null,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-02"
+      },
+      "basis": "maker",
+      "price": null,
+      "price_to": null,
+      "price_basis": null,
+      "sources": [
+        "s29"
+      ],
+      "note": {
+        "en": "The code name of a new electric two-wheeler for people who ride petrol models today. In late November 2026 Ampere's parent company said it should launch in about three months.",
+        "hi": "यह एक नए इलेक्ट्रिक दोपहिया का कोड नाम है, जो आज पेट्रोल मॉडल चलाने वालों के लिए है। नवंबर 2026 के आखिर में Ampere की मूल कंपनी ने कहा था कि यह करीब तीन महीने में लॉन्च होगा।",
+        "bn": "এটি একটি নতুন ইলেকট্রিক দু-চাকার গাড়ির কোড নাম, যাঁরা এখন পেট্রোল মডেল চালান তাঁদের জন্য। 2026 সালের নভেম্বরের শেষে Ampere-এর মূল কোম্পানি বলেছিল, প্রায় তিন মাসের মধ্যে এটি লঞ্চ হওয়ার কথা।"
+      }
+    },
+    {
+      "name": "BMW F 450 R",
+      "brand": "BMW",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 420,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "basis": "press",
+      "price": 460000,
+      "price_to": null,
+      "price_basis": "press",
+      "sources": [
+        "s30",
+        "s31"
+      ],
+      "note": {
+        "en": "A naked bike with the 420 cc twin-cylinder engine of the F 450 GS, built by TVS in Hosur. BMW has not given an India date; the window is Autocar India's and the price is ZigWheels' estimate.",
+        "hi": "यह F 450 GS वाले 420 cc ट्विन-सिलेंडर इंजन की नेकेड बाइक है, जिसे TVS होसुर में बनाती है। BMW ने भारत में लॉन्च की तारीख नहीं बताई है। समय Autocar India का और कीमत ZigWheels का अनुमान है।",
+        "bn": "এটি F 450 GS-এর 420 cc টুইন-সিলিন্ডার ইঞ্জিনের নেকেড বাইক, TVS হোসুরে তৈরি করে। BMW ভারতে লঞ্চের তারিখ জানায়নি। সময়টা Autocar India-র আর দামটা ZigWheels-এর অনুমান।"
+      }
+    },
+    {
+      "name": "BMW F 450 RR",
+      "brand": "BMW",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 420,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "basis": "press",
+      "price": 475000,
+      "price_to": null,
+      "price_basis": "press",
+      "sources": [
+        "s30",
+        "s32"
+      ],
+      "note": {
+        "en": "The fully faired sports version of the F 450 R, shown in October 2026. BMW has not given an India date; Autocar India expects early 2027, while ZigWheels expects August 2027. The price is ZigWheels' estimate.",
+        "hi": "यह F 450 R का पूरी फ़ेयरिंग वाला स्पोर्ट्स मॉडल है, जिसे अक्टूबर 2026 में दिखाया गया। BMW ने भारत में लॉन्च की तारीख नहीं बताई है। Autocar India को 2027 की शुरुआत की और ZigWheels को अगस्त 2027 की उम्मीद है। कीमत ZigWheels का अनुमान है।",
+        "bn": "এটি F 450 R-এর পুরো ফেয়ারিং দেওয়া স্পোর্টস সংস্করণ, 2026 সালের অক্টোবরে দেখানো হয়েছে। BMW ভারতে লঞ্চের তারিখ জানায়নি। Autocar India-র অনুমান 2027 সালের শুরু, আর ZigWheels-এর অনুমান 2027 সালের আগস্ট। দামটা ZigWheels-এর অনুমান।"
+      }
+    },
+    {
+      "name": "KTM 490 Duke",
+      "brand": "KTM",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 490,
+      "when": {
+        "from": "2027-10",
+        "to": "2027-12"
+      },
+      "basis": "press",
+      "price": 400000,
+      "price_to": null,
+      "price_basis": "press",
+      "sources": [
+        "s33",
+        "s34"
+      ],
+      "note": {
+        "en": "A naked bike with a new 490 cc twin-cylinder engine, seen on test overseas. It is expected to be shown at EICMA in late 2027; the launch window and price are ZigWheels' estimates.",
+        "hi": "यह नए 490 cc ट्विन-सिलेंडर इंजन वाली नेकेड बाइक है, जो विदेश में टेस्टिंग के दौरान देखी गई है। इसके 2027 के आखिर में EICMA में दिखाए जाने की उम्मीद है। लॉन्च का समय और कीमत ZigWheels का अनुमान है।",
+        "bn": "এটি নতুন 490 cc টুইন-সিলিন্ডার ইঞ্জিনের নেকেড বাইক, বিদেশে পরীক্ষার সময় দেখা গেছে। 2027 সালের শেষ দিকে EICMA-তে এটি দেখানোর কথা। লঞ্চের সময় আর দাম ZigWheels-এর অনুমান।"
+      }
+    },
+    {
+      "name": "Kawasaki Versys 900",
+      "brand": "Kawasaki",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 948,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-12"
+      },
+      "basis": "press",
+      "price": 1150000,
+      "price_to": null,
+      "price_basis": "press",
+      "sources": [
+        "s3",
+        "s35",
+        "s36"
+      ],
+      "note": {
+        "en": "A touring bike based on the Z900 and its 948 cc four-cylinder engine, shown at EICMA in November 2026. Autocar India sees an India launch in 2027 as likely, but Kawasaki has not confirmed it. The price is ZigWheels' estimate.",
+        "hi": "यह Z900 और उसके 948 cc चार-सिलेंडर इंजन पर आधारित टूरिंग बाइक है, जिसे नवंबर 2026 में EICMA में दिखाया गया। Autocar India के मुताबिक इसका 2027 में भारत आना मुमकिन है, पर Kawasaki ने पुष्टि नहीं की है। कीमत ZigWheels का अनुमान है।",
+        "bn": "এটি Z900 আর তার 948 cc চার-সিলিন্ডার ইঞ্জিনের ওপর ভিত্তি করে তৈরি ট্যুরিং বাইক, 2026 সালের নভেম্বরে EICMA-তে দেখানো হয়েছে। Autocar India-র মতে 2027 সালে এটি ভারতে আসার সম্ভাবনা আছে, তবে Kawasaki তা নিশ্চিত করেনি। দামটা ZigWheels-এর অনুমান।"
+      }
+    },
+    {
+      "name": "Italjet Dragster 300",
+      "brand": "Italjet",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 278,
+      "when": {
+        "from": "2027-04",
+        "to": "2027-06"
+      },
+      "basis": "maker",
+      "price": 599000,
+      "price_to": null,
+      "price_basis": "maker",
+      "sources": [
+        "s37"
+      ],
+      "note": {
+        "en": "A performance scooter with a 278 cc engine and a single-arm front suspension. Bookings are open, and deliveries are planned to start between April and June 2027.",
+        "hi": "यह 278 cc इंजन और सिंगल-आर्म फ़्रंट सस्पेंशन वाला परफ़ॉर्मेंस स्कूटर है। बुकिंग खुली है और डिलीवरी अप्रैल से जून 2027 के बीच शुरू होनी है।",
+        "bn": "এটি 278 cc ইঞ্জিন আর সিঙ্গল-আর্ম ফ্রন্ট সাসপেনশনের পারফরম্যান্স স্কুটার। বুকিং খোলা আছে, ডেলিভারি 2027 সালের এপ্রিল থেকে জুনের মধ্যে শুরু হওয়ার কথা।"
+      }
+    },
+    {
+      "name": "Italjet Dragster 459",
+      "brand": "Italjet",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 449,
+      "when": {
+        "from": "2027-04",
+        "to": "2027-06"
+      },
+      "basis": "maker",
+      "price": 1099000,
+      "price_to": null,
+      "price_basis": "maker",
+      "sources": [
+        "s37"
+      ],
+      "note": {
+        "en": "A twin-cylinder 449 cc scooter with a 6-speed gearbox and 15-inch wheels. It will be assembled in Kolhapur; bookings are open and deliveries have not started.",
+        "hi": "यह 449 cc ट्विन-सिलेंडर इंजन, 6-स्पीड गियरबॉक्स और 15 इंच के पहियों वाला स्कूटर है। इसे कोल्हापुर में असेंबल किया जाएगा। बुकिंग खुली है, डिलीवरी अभी शुरू नहीं हुई है।",
+        "bn": "এটি 449 cc টুইন-সিলিন্ডার ইঞ্জিন, 6-স্পিড গিয়ারবক্স আর 15 ইঞ্চির চাকার স্কুটার। কোলহাপুরে এটি অ্যাসেম্বল হবে। বুকিং খোলা আছে, ডেলিভারি এখনও শুরু হয়নি।"
+      }
+    },
+    {
+      "name": "Italjet Dragster 700",
+      "brand": "Italjet",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 698,
+      "when": {
+        "from": "2027-04",
+        "to": "2027-06"
+      },
+      "basis": "maker",
+      "price": 1420000,
+      "price_to": null,
+      "price_basis": "maker",
+      "sources": [
+        "s37"
+      ],
+      "note": {
+        "en": "The largest Dragster, with a 698 cc twin-cylinder engine and the same suspension and brakes as the 459. Bookings are open and deliveries have not started.",
+        "hi": "यह सबसे बड़ा Dragster है, जिसमें 698 cc ट्विन-सिलेंडर इंजन है। सस्पेंशन और ब्रेक 459 जैसे ही हैं। बुकिंग खुली है, डिलीवरी अभी शुरू नहीं हुई है।",
+        "bn": "এটি সবচেয়ে বড় Dragster, এতে 698 cc টুইন-সিলিন্ডার ইঞ্জিন আছে। সাসপেনশন আর ব্রেক 459-এর মতোই। বুকিং খোলা আছে, ডেলিভারি এখনও শুরু হয়নি।"
+      }
+    },
+    {
+      "name": "Suzuki Gixxer range (new generation)",
+      "brand": "Suzuki",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": null,
+      "when": {
+        "from": "2027-01",
+        "to": "2027-03"
+      },
+      "basis": "press",
+      "price": null,
+      "price_to": null,
+      "price_basis": null,
+      "sources": [
+        "s38"
+      ],
+      "note": {
+        "en": "New 150 cc and 250 cc Gixxer models on a fresh platform, reported by Autocar India in January 2026. It gave end-2026 or early 2027 as the likely time; Suzuki has not announced them.",
+        "hi": "ये नए प्लेटफ़ॉर्म पर बनी 150 cc और 250 cc की Gixxer बाइकें हैं, जिनकी खबर Autocar India ने जनवरी 2026 में दी थी। उसने 2026 के आखिर या 2027 की शुरुआत का समय बताया था। Suzuki ने इनकी घोषणा नहीं की है।",
+        "bn": "এগুলো নতুন প্ল্যাটফর্মে তৈরি 150 cc আর 250 cc-র Gixxer বাইক, Autocar India 2026 সালের জানুয়ারিতে খবরটি দিয়েছিল। তারা 2026 সালের শেষ বা 2027 সালের শুরুর কথা বলেছিল। Suzuki এগুলোর ঘোষণা করেনি।"
+      }
+    }
+  ]
+}

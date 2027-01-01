@@ -1,0 +1,168 @@
+{
+  "slug": "revolt-bikes",
+  "name": "Revolt",
+  "site": "https://www.revoltmotors.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: Revolt RV1",
+      "url": "https://www.zigwheels.com/revolt-bikes/rv1/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Revolt RV400 BRZ",
+      "url": "https://www.zigwheels.com/revolt-bikes/rv400-brz/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: Revolt RV BlazeX",
+      "url": "https://www.zigwheels.com/revolt-bikes/rv-blazex/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "ZigWheels: Revolt RV400",
+      "url": "https://www.zigwheels.com/revolt-bikes/rv-400/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "ZigWheels: Revolt RVX",
+      "url": "https://www.zigwheels.com/revolt-bikes/rvx/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "Autocar India: Revolt bikes",
+      "url": "https://www.autocarindia.com/bikes/revolt",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Revolt RV BlazeX price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/revolt/rv-blazex/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Revolt RVX price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/revolt/rvx/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Revolt makes only electric motorcycles, and it has no petrol model. Its India range has five bikes: RV1, RV400 BRZ, RV BlazeX, RV400 and RVX. Claimed range is between 100 and 160 km on a full charge, depending on the model and battery.",
+    "hi": "Revolt सिर्फ़ इलेक्ट्रिक बाइक बनाती है, इसकी कोई पेट्रोल बाइक नहीं है। भारत में इसकी पाँच बाइकें हैं: RV1, RV400 BRZ, RV BlazeX, RV400 और RVX। मॉडल और बैटरी के हिसाब से फ़ुल चार्ज पर क्लेम की गई रेंज 100 से 160 km तक है।",
+    "bn": "Revolt শুধু ইলেকট্রিক বাইক তৈরি করে, এদের কোনও পেট্রোল মডেল নেই। ভারতে এদের পাঁচটা বাইক আছে: RV1, RV400 BRZ, RV BlazeX, RV400 আর RVX। মডেল আর ব্যাটারি অনুযায়ী ফুল চার্জে কোম্পানির দাবি করা রেঞ্জ 100 থেকে 160 km।"
+  },
+  "range": [
+    {
+      "name": "RV1",
+      "segment": "commuter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 99999,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "RV400 BRZ",
+      "segment": "commuter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 129950,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    },
+    {
+      "name": "RV BlazeX",
+      "segment": "commuter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 134990,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null,
+      "also": {
+        "price": 119990,
+        "source": "a1"
+      }
+    },
+    {
+      "name": "RV400",
+      "segment": "commuter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 139950,
+      "city": "Delhi",
+      "source": "s4",
+      "model": null
+    },
+    {
+      "name": "RVX",
+      "segment": "commuter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 139990,
+      "city": "Delhi",
+      "source": "s5",
+      "model": null,
+      "also": {
+        "price": 129990,
+        "source": "a2"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Revolt RV1 and RV1 Plus?",
+        "hi": "Revolt RV1 और RV1 Plus में क्या फ़र्क है?",
+        "bn": "Revolt RV1 আর RV1 Plus-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Mainly the battery. The standard RV1 has a 2.2 kWh battery and a claimed range of 100 km. The RV1 Plus has a 3.24 kWh battery and a claimed range of 160 km. Both use a 2.8 kW motor.",
+        "hi": "मुख्य फ़र्क बैटरी का है। स्टैंडर्ड RV1 में 2.2 kWh की बैटरी है और क्लेम की गई रेंज 100 km है। RV1 Plus में 3.24 kWh की बैटरी है और क्लेम की गई रेंज 160 km है। दोनों में 2.8 kW की मोटर है।",
+        "bn": "মূল তফাত ব্যাটারিতে। স্ট্যান্ডার্ড RV1-এ আছে 2.2 kWh ব্যাটারি, দাবি করা রেঞ্জ 100 km। RV1 Plus-এ আছে 3.24 kWh ব্যাটারি, দাবি করা রেঞ্জ 160 km। দুটোতেই 2.8 kW মোটর।"
+      }
+    },
+    {
+      "q": {
+        "en": "Do Revolt bikes have gears?",
+        "hi": "क्या Revolt की बाइकों में गियर होते हैं?",
+        "bn": "Revolt-এর বাইকে কি গিয়ার আছে?"
+      },
+      "a": {
+        "en": "No. Autocar India lists all Revolt bikes as automatic, so there is no gear to change while riding.",
+        "hi": "नहीं। Autocar India के मुताबिक Revolt की सभी बाइकें ऑटोमैटिक हैं, यानी चलाते समय गियर बदलने की ज़रूरत नहीं होती।",
+        "bn": "না। Autocar India-র তালিকায় Revolt-এর সব বাইকই অটোমেটিক, তাই চালানোর সময় গিয়ার বদলাতে হয় না।"
+      }
+    },
+    {
+      "q": {
+        "en": "Are these prices from Revolt?",
+        "hi": "क्या ये कीमतें Revolt से ली गई हैं?",
+        "bn": "এই দামগুলো কি Revolt-এর দেওয়া?"
+      },
+      "a": {
+        "en": "No. They come from ZigWheels and apply to Delhi. Autocar India shows lower prices for the RV BlazeX and the RVX, so ask a Revolt dealer for the current price before you book.",
+        "hi": "नहीं। ये कीमतें ZigWheels से ली गई हैं और दिल्ली की हैं। Autocar India पर RV BlazeX और RVX की कीमतें इससे कम हैं, इसलिए बुक करने से पहले Revolt डीलर से मौजूदा कीमत पूछ लें।",
+        "bn": "না। দামগুলো ZigWheels থেকে নেওয়া, আর এগুলো দিল্লির দাম। Autocar India-তে RV BlazeX আর RVX-এর দাম আরও কম দেখাচ্ছে, তাই বুক করার আগে Revolt ডিলারের কাছে এখনকার দাম জেনে নিন।"
+      }
+    }
+  ],
+  "owner_note": "New brand file. All prices are ZigWheels Delhi ex-showroom figures marked January 2027, not official, because Revolt's own site cannot be opened from here. Two differ by more than 3 percent from Autocar India (pages updated 25 December 2026): RV BlazeX 1,34,990 on ZigWheels against 1,19,990 on Autocar India, and RVX 1,39,990 against 1,29,990. Check both with Revolt. RV1 is 99,999 on both sites; RV400 (1,39,950) and RV400 BRZ (1,29,950) are the same on both sites. The RV1 Plus is a variant of the RV1 on ZigWheels (1,19,990) and a separate bike on Autocar India (rounded 1.05 lakh), so it is not a row of its own. ZigWheels gives the RV400 BRZ range by riding mode (150, 100 and 80 km), so 80 km is the figure for one mode only and not the full claim; Autocar India says 150 km. The intro therefore counts from the RV1's 100 km. Site address is from general knowledge: this environment could not open it, so check the link before publishing."
+}

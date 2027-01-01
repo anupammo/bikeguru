@@ -58,4 +58,18 @@ front_suspension rear_suspension front_tyre rear_tyre features warranty
   "owner_note": "..."
 }
 ```
+A range row may carry a second figure when two price sites are far apart (5 percent or more). The table then shows both:
+`"also": {"price": 74490, "source": "a1"}`. The part of the source title before the colon is printed as its name.
+
 `range` lists models on sale now whose starting price was read from a source; `model` is the slug when we have a page.
+
+## Upcoming: `data/upcoming.json`
+Models that are announced or reported but not yet delivered. Each item has:
+- `brand`: if it matches the `name` of a brand file, the card also shows on that brand's page.
+- `when`: `{"from": "2027-01", "to": "2027-03"}`, only as a source states it, or `null`.
+- `basis`: `maker` if the company announced the model or its timing, `press` for everything else.
+- `price`, `price_to`, `price_basis`: an expected price only if a source gives one, with whose figure it is.
+- `sources` and a short `note` in three languages.
+
+`validate.py` warns when a launch window has passed or the list is more than 30 days old, and fails if a model is
+already in a price list. When a model goes on sale: delete it here and add a row to its brand file.

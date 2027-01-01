@@ -87,12 +87,131 @@
       "url": "https://www.honda2wheelersindia.com/motorcycle/shine-100-dx",
       "official": true,
       "seen": "2027-01-01"
+    },
+    {
+      "id": "n1",
+      "title": "Honda Motorcycle and Scooter India: Dio 110",
+      "url": "https://www.honda2wheelersindia.com/scooter/dio-110",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n2",
+      "title": "Honda Motorcycle and Scooter India: Activa 110",
+      "url": "https://www.honda2wheelersindia.com/scooter/activa110",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n3",
+      "title": "Honda Motorcycle and Scooter India: Dio 125 X-Edition",
+      "url": "https://www.honda2wheelersindia.com/scooter/dio125-x-edition",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n4",
+      "title": "Honda Motorcycle and Scooter India: ADV160",
+      "url": "https://www.honda2wheelersindia.com/scooter/adv160-new",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n5",
+      "title": "Honda Motorcycle and Scooter India: CB350",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/CB350",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n6",
+      "title": "Honda Motorcycle and Scooter India: CB350RS",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/CB350RS",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n7",
+      "title": "Honda Motorcycle and Scooter India: CB350C",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/CB350C",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n8",
+      "title": "Honda Motorcycle and Scooter India: Rebel 300",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/rebel300-bigwing",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n9",
+      "title": "Honda Motorcycle and Scooter India: NX500 E-Clutch",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/nx-500-E-Clutch",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n10",
+      "title": "Honda Motorcycle and Scooter India: CB750 Hornet E-Clutch",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/CB750-Hornet-E-Clutch",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n11",
+      "title": "Honda Motorcycle and Scooter India: XL750 Transalp E-Clutch",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/xl750-transalp-E-Clutch",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n12",
+      "title": "ZigWheels: Honda CB1000 Hornet SP",
+      "url": "https://www.zigwheels.com/honda-bikes/cb-1000-hornet/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n13",
+      "title": "Honda Motorcycle and Scooter India: CBR1000RR-R SP",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/cbr1000rr-r-sp",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n14",
+      "title": "Honda Motorcycle and Scooter India: Gold Wing Tour",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/gold-wing-tour",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n15",
+      "title": "Honda Motorcycle and Scooter India: QC1",
+      "url": "https://www.honda2wheelersindia.com/e2w/products/qc1",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n16",
+      "title": "Honda Motorcycle and Scooter India: Activa e:",
+      "url": "https://www.honda2wheelersindia.com/e2w/products/activa-e",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n17",
+      "title": "Honda Motorcycle and Scooter India: QC3",
+      "url": "https://www.honda2wheelersindia.com/e2w/products/qc3",
+      "official": true,
+      "seen": "2027-01-01"
     }
   ],
   "intro": {
-    "en": "Honda sells commuter bikes from 99 cc, mid-size street bikes and the 348 cc CB350 family in India, along with the Activa and Dio scooters. Larger bikes are sold through its BigWing showrooms. It also offers two electric scooters, the Activa e: and the QC1.",
-    "hi": "Honda भारत में 99 cc से शुरू होने वाली कम्यूटर बाइक, मिड-साइज़ स्ट्रीट बाइक और 348 cc की CB350 फ़ैमिली बेचती है, साथ में Activa और Dio स्कूटर भी। बड़ी बाइक इसके BigWing शोरूम से बिकती हैं। इसके दो इलेक्ट्रिक स्कूटर भी हैं, Activa e: और QC1।",
-    "bn": "Honda ভারতে 99 cc থেকে শুরু করে কমিউটার বাইক, মাঝারি সাইজের স্ট্রিট বাইক আর 348 cc-র CB350 ফ্যামিলি বিক্রি করে, সঙ্গে Activa ও Dio স্কুটার। বড় বাইকগুলো BigWing শোরুমে বিক্রি হয়। দুটো ইলেকট্রিক স্কুটারও আছে, Activa e: আর QC1।"
+    "en": "Honda sells commuter bikes from 99 cc, mid-size street bikes and the 348 cc CB350 family in India, along with the Activa and Dio scooters. Larger bikes are sold through its BigWing showrooms. It also offers three electric scooters: the Activa e:, the QC1 and the QC3.",
+    "hi": "Honda भारत में 99 cc से शुरू होने वाली कम्यूटर बाइक, मिड-साइज़ स्ट्रीट बाइक और 348 cc की CB350 फ़ैमिली बेचती है, साथ में Activa और Dio स्कूटर भी। बड़ी बाइक इसके BigWing शोरूम से बिकती हैं। इसके तीन इलेक्ट्रिक स्कूटर भी हैं: Activa e:, QC1 और QC3।",
+    "bn": "Honda ভারতে 99 cc থেকে শুরু করে কমিউটার বাইক, মাঝারি সাইজের স্ট্রিট বাইক আর 348 cc-র CB350 ফ্যামিলি বিক্রি করে, সঙ্গে Activa ও Dio স্কুটার। বড় বাইকগুলো BigWing শোরুমে বিক্রি হয়। তিনটে ইলেকট্রিক স্কুটারও আছে: Activa e:, QC1 আর QC3।"
   },
   "range": [
     {
@@ -214,6 +333,176 @@
       "city": "Delhi",
       "source": "s11",
       "model": null
+    },
+    {
+      "name": "Dio 110",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 109.51,
+      "price_from": 71360,
+      "city": "Delhi",
+      "source": "n1",
+      "model": null
+    },
+    {
+      "name": "Activa 110",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 109.51,
+      "price_from": 76940,
+      "city": "Delhi",
+      "source": "n2",
+      "model": null
+    },
+    {
+      "name": "Dio 125",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 124,
+      "price_from": 88133,
+      "city": "Delhi",
+      "source": "n3",
+      "model": null
+    },
+    {
+      "name": "ADV160",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 157,
+      "price_from": 170000,
+      "city": "Delhi",
+      "source": "n4",
+      "model": null
+    },
+    {
+      "name": "CB350",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 348,
+      "price_from": 197003,
+      "city": "Delhi",
+      "source": "n5",
+      "model": null
+    },
+    {
+      "name": "CB350RS",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 348,
+      "price_from": 197939,
+      "city": "Delhi",
+      "source": "n6",
+      "model": null
+    },
+    {
+      "name": "CB350C",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 348,
+      "price_from": 198239,
+      "city": "Delhi",
+      "source": "n7",
+      "model": null
+    },
+    {
+      "name": "Rebel 300",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 286,
+      "price_from": 222000,
+      "city": "Delhi",
+      "source": "n8",
+      "model": null
+    },
+    {
+      "name": "NX500 E-Clutch",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 471,
+      "price_from": 743900,
+      "city": "Delhi",
+      "source": "n9",
+      "model": null
+    },
+    {
+      "name": "CB750 Hornet E-Clutch",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 755,
+      "price_from": 1049000,
+      "city": "Delhi",
+      "source": "n10",
+      "model": null
+    },
+    {
+      "name": "XL750 Transalp E-Clutch",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 755,
+      "price_from": 1320000,
+      "city": "Delhi",
+      "source": "n11",
+      "model": null
+    },
+    {
+      "name": "CB1000 Hornet SP",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 1000,
+      "price_from": 1329390,
+      "city": "Delhi",
+      "source": "n12",
+      "model": null
+    },
+    {
+      "name": "CBR1000RR-R SP",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 1000,
+      "price_from": 3350000,
+      "city": "Delhi",
+      "source": "n13",
+      "model": null
+    },
+    {
+      "name": "Gold Wing Tour",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 1833,
+      "price_from": 4430000,
+      "city": "Delhi",
+      "source": "n14",
+      "model": null
+    },
+    {
+      "name": "QC1",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 90708,
+      "city": "India",
+      "source": "n15",
+      "model": null
+    },
+    {
+      "name": "Activa e:",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 120133,
+      "city": "India",
+      "source": "n16",
+      "model": null
+    },
+    {
+      "name": "QC3",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 135000,
+      "city": "Delhi",
+      "source": "n17",
+      "model": null
     }
   ],
   "faqs": [
@@ -243,16 +532,16 @@
     },
     {
       "q": {
-        "en": "Why is the Activa 110 not in the table?",
-        "hi": "Activa 110 टेबल में क्यों नहीं है?",
-        "bn": "Activa 110 টেবিলে নেই কেন?"
+        "en": "Where is the Honda QC3 electric scooter sold?",
+        "hi": "Honda QC3 इलेक्ट्रिक स्कूटर कहाँ मिलता है?",
+        "bn": "Honda QC3 ইলেকট্রিক স্কুটার কোথায় পাওয়া যায়?"
       },
       "a": {
-        "en": "Honda's page showed a Delhi price for the DLX variant but not for the lower STD variant, so we could not confirm a starting price.",
-        "hi": "Honda के पेज पर DLX वेरिएंट की दिल्ली की कीमत थी, लेकिन उससे नीचे वाले STD वेरिएंट की नहीं, इसलिए हम शुरुआती कीमत की पुष्टि नहीं कर पाए।",
-        "bn": "Honda-র পেজে DLX ভ্যারিয়েন্টের দিল্লির দাম ছিল, কিন্তু নিচের STD ভ্যারিয়েন্টের ছিল না, তাই শুরুর দাম আমরা নিশ্চিত করতে পারিনি।"
+        "en": "Honda's page names five cities for the QC3: Agra, Cuttack, Delhi, Kollam and Surat. Ask a Honda dealer if you live elsewhere.",
+        "hi": "Honda के पेज पर QC3 के लिए पाँच शहरों के नाम हैं: आगरा, कटक, दिल्ली, कोल्लम और सूरत। आप किसी और शहर में हैं, तो Honda डीलर से पूछ लें।",
+        "bn": "Honda-র পেজে QC3-র জন্য পাঁচটা শহরের নাম আছে: আগ্রা, কটক, দিল্লি, কোল্লাম আর সুরাট। অন্য শহরে থাকলে Honda ডিলারের কাছে জেনে নিন।"
       }
     }
   ],
-  "owner_note": "Old hub had no prices and linked the SP125 under the name Shine 125. All prices are Delhi figures from Honda's live price tables. Activa 110 showed only the DLX price, Dio 110 only the DLX, Dio 125 only the Smart and CB350 only the Chrome, so their starting prices are unconfirmed and they are left out."
+  "owner_note": "Old hub had no prices and linked the SP125 under the name Shine 125. All prices are Delhi figures from Honda's live price tables. Activa 110 showed only the DLX price, Dio 110 only the DLX, Dio 125 only the Smart and CB350 only the Chrome, so their starting prices are unconfirmed and they are left out. Added 1 January 2027: All rows except one are from Honda's own pages; choosing the lower variant in Honda's price box now gives the Delhi figure (Activa STD, Dio STD). Dio 125 starts with the X-Edition (88,133); the STD is 89,510. CB350, CB350RS and CB350C: Honda lists two versions of each; the row is the lower price, from the earlier version still in Honda's menu. The newer versions start at 1,98,200, 2,02,900 and 2,03,300. Activa e: and QC1 show 'From' prices with no city, so the city is India; ZigWheels shows the same figures for Delhi. CB1000 Hornet SP: Honda shows no Delhi price, so ZigWheels is used. ZigWheels shows slightly lower prices for the Activa 110 (76,358) and Dio 110 (71,085), both under 1 percent apart. Left out because Honda's menu still marks them Pre-Book: CB500 (2,75,000), Rebel 500 (4,49,900), XR300L (1,83,000) and XR300 Rally (2,08,000 on ZigWheels and Autocar India); they fit the upcoming list. CB300R left out: not in Honda's menu or on ZigWheels' current list."
 }

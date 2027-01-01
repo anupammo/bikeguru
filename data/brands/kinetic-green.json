@@ -1,0 +1,83 @@
+{
+  "slug": "kinetic-green",
+  "name": "Kinetic Green",
+  "site": "https://www.kineticgreenvehicles.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: Kinetic Green E Luna",
+      "url": "https://www.zigwheels.com/kinetic-green-bikes/e-luna/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Kinetic Green Zing",
+      "url": "https://www.zigwheels.com/kinetic-green-bikes/zing/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Autocar India: Kinetic scooters",
+      "url": "https://www.autocarindia.com/bikes/kinetic",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Kinetic Green sells two electric two-wheelers that we could price: the E Luna moped and the Zing scooter. The E Luna has a claimed top speed of 50 km/h and a 2.3 kWh battery. The Zing is a low-speed scooter with a claimed top speed of 25 km/h.",
+    "hi": "Kinetic Green के दो इलेक्ट्रिक दोपहिया वाहनों की कीमतें हम देख पाए: E Luna मोपेड और Zing स्कूटर। E Luna की क्लेम की गई टॉप स्पीड 50 km/h है और इसमें 2.3 kWh की बैटरी है। Zing कम स्पीड वाला स्कूटर है, जिसकी क्लेम की गई टॉप स्पीड 25 km/h है।",
+    "bn": "Kinetic Green-এর দুটো ইলেকট্রিক টু-হুইলারের দাম আমরা দেখতে পেয়েছি: E Luna মোপেড আর Zing স্কুটার। E Luna-র দাবি করা টপ স্পিড 50 km/h, ব্যাটারি 2.3 kWh। Zing কম গতির স্কুটার, দাবি করা টপ স্পিড 25 km/h।"
+  },
+  "range": [
+    {
+      "name": "E Luna",
+      "segment": "commuter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 69990,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "Zing",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 71990,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Is the Kinetic DX made by Kinetic Green?",
+        "hi": "क्या Kinetic DX को Kinetic Green बनाती है?",
+        "bn": "Kinetic DX কি Kinetic Green তৈরি করে?"
+      },
+      "a": {
+        "en": "No. The Kinetic DX scooter comes from Kinetic Watts & Volts, a company under Kinetic Engineering. Autocar India notes that it is separate from Kinetic Green.",
+        "hi": "नहीं। Kinetic DX स्कूटर Kinetic Watts & Volts का है, जो Kinetic Engineering की कंपनी है। Autocar India के मुताबिक यह Kinetic Green से अलग है।",
+        "bn": "না। Kinetic DX স্কুটার আসে Kinetic Watts & Volts থেকে, যেটা Kinetic Engineering-এর কোম্পানি। Autocar India জানিয়েছে, এটা Kinetic Green থেকে আলাদা।"
+      }
+    },
+    {
+      "q": {
+        "en": "What range do the E Luna and the Zing have?",
+        "hi": "E Luna और Zing की रेंज कितनी है?",
+        "bn": "E Luna আর Zing-এর রেঞ্জ কত?"
+      },
+      "a": {
+        "en": "The claimed range of the E Luna is 105 to 110 km, depending on the variant. For the Zing it is 70 km with the 1.4 kWh battery and 100 km with the 1.7 kWh battery.",
+        "hi": "E Luna की क्लेम की गई रेंज वेरिएंट के हिसाब से 105 से 110 km है। Zing की रेंज 1.4 kWh बैटरी के साथ 70 km और 1.7 kWh बैटरी के साथ 100 km क्लेम की गई है।",
+        "bn": "E Luna-র দাবি করা রেঞ্জ ভ্যারিয়েন্ট অনুযায়ী 105 থেকে 110 km। Zing-এর দাবি করা রেঞ্জ 1.4 kWh ব্যাটারিতে 70 km আর 1.7 kWh ব্যাটারিতে 100 km।"
+      }
+    }
+  ],
+  "owner_note": "New brand file. Both prices are ZigWheels Delhi ex-showroom figures marked January 2027, not official, because Kinetic Green's own site cannot be opened from here. Only one source: Autocar India has no Kinetic Green page that we found, so neither price could be cross-checked. The E Luna is a moped; it is filed under 'commuter' like the TVS XL100 because there is no moped segment. The Kinetic DX is from a different company and has its own file, kinetic-scooters.json. Site address is from general knowledge: this environment could not open it, so check the link before publishing."
+}

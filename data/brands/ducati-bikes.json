@@ -1,0 +1,323 @@
+{
+  "slug": "ducati-bikes",
+  "name": "Ducati",
+  "site": "https://www.ducati.com/in/en/home",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: Ducati Scrambler 800",
+      "url": "https://www.zigwheels.com/ducati-bikes/scrambler/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Ducati Monster",
+      "url": "https://www.zigwheels.com/ducati-bikes/monster/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: Ducati Hypermotard V2",
+      "url": "https://www.zigwheels.com/ducati-bikes/hypermotard-v2/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "ZigWheels: Ducati SuperSport 950",
+      "url": "https://www.zigwheels.com/ducati-bikes/supersport/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "ZigWheels: Ducati Streetfighter V2",
+      "url": "https://www.zigwheels.com/ducati-bikes/streetfighter-v2/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "ZigWheels: Ducati Hypermotard 698 Mono",
+      "url": "https://www.zigwheels.com/ducati-bikes/hypermotard-698/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "ZigWheels: Ducati Multistrada V2",
+      "url": "https://www.zigwheels.com/ducati-bikes/multistrada-v2/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s8",
+      "title": "ZigWheels: Ducati Panigale V2",
+      "url": "https://www.zigwheels.com/ducati-bikes/panigale-v2/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s9",
+      "title": "ZigWheels: Ducati DesertX",
+      "url": "https://www.zigwheels.com/ducati-bikes/desertx/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s10",
+      "title": "ZigWheels: Ducati Formula 73",
+      "url": "https://www.zigwheels.com/ducati-bikes/formula-73/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s11",
+      "title": "ZigWheels: Ducati Multistrada V4",
+      "url": "https://www.zigwheels.com/ducati-bikes/multistrada-v4/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s12",
+      "title": "ZigWheels: Ducati Streetfighter V4",
+      "url": "https://www.zigwheels.com/ducati-bikes/streetfighter-v4/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s13",
+      "title": "ZigWheels: Ducati Diavel V4",
+      "url": "https://www.zigwheels.com/ducati-bikes/diavel-v4/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s14",
+      "title": "ZigWheels: Ducati XDiavel V4",
+      "url": "https://www.zigwheels.com/ducati-bikes/xdiavel-v4/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s15",
+      "title": "ZigWheels: Ducati Panigale V4",
+      "url": "https://www.zigwheels.com/ducati-bikes/2025-panigale-v4/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s16",
+      "title": "Autocar India: Ducati DesertX V2 launched",
+      "url": "https://www.autocarindia.com/bike-news/ducati-desertx-v2-launched-at-rs-1999-lakh-441435",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s17",
+      "title": "Autocar India: Ducati bikes",
+      "url": "https://www.autocarindia.com/bikes/ducati",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Ducati sells petrol motorcycles in India, and all the bikes in our table have large engines. They run from the 659 cc Hypermotard 698 Mono to the 1158 cc Multistrada V4, Diavel V4 and XDiavel V4. Autocar India says Ducati has no factory in India and imports its bikes fully built, mostly from Thailand.",
+    "hi": "Ducati भारत में पेट्रोल बाइकें बेचती है, और हमारी टेबल की सभी बाइकों में बड़े इंजन हैं। ये 659 cc की Hypermotard 698 Mono से लेकर 1158 cc की Multistrada V4, Diavel V4 और XDiavel V4 तक हैं। Autocar India के मुताबिक भारत में Ducati की फ़ैक्ट्री नहीं है और इसकी बाइकें पूरी तरह बनी हुई आयात होती हैं, ज़्यादातर थाईलैंड से।",
+    "bn": "Ducati ভারতে পেট্রোল বাইক বিক্রি করে, আর আমাদের তালিকার সব বাইকেরই ইঞ্জিন বড়। 659 cc-র Hypermotard 698 Mono থেকে 1158 cc-র Multistrada V4, Diavel V4 আর XDiavel V4 পর্যন্ত বাইক এতে আছে। Autocar India জানাচ্ছে, ভারতে Ducati-র কারখানা নেই, বাইকগুলো পুরো তৈরি অবস্থায় আমদানি করা হয়, বেশিরভাগই থাইল্যান্ড থেকে।"
+  },
+  "range": [
+    {
+      "name": "Scrambler 800",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 803,
+      "price_from": 1087000,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "Monster",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 890,
+      "price_from": 1399000,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    },
+    {
+      "name": "Hypermotard V2",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 890,
+      "price_from": 1653000,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null
+    },
+    {
+      "name": "SuperSport 950",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 937,
+      "price_from": 1716100,
+      "city": "Delhi",
+      "source": "s4",
+      "model": null
+    },
+    {
+      "name": "Streetfighter V2",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 890,
+      "price_from": 1786000,
+      "city": "Delhi",
+      "source": "s5",
+      "model": null
+    },
+    {
+      "name": "Hypermotard 698 Mono",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 659,
+      "price_from": 1799000,
+      "city": "Delhi",
+      "source": "s6",
+      "model": null
+    },
+    {
+      "name": "Multistrada V2",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 890,
+      "price_from": 1926000,
+      "city": "Delhi",
+      "source": "s7",
+      "model": null
+    },
+    {
+      "name": "Panigale V2",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 890,
+      "price_from": 1951000,
+      "city": "Delhi",
+      "source": "s8",
+      "model": null
+    },
+    {
+      "name": "DesertX V2",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 890,
+      "price_from": 1999000,
+      "city": "Delhi",
+      "source": "s9",
+      "model": null
+    },
+    {
+      "name": "Formula 73",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 803,
+      "price_from": 2000000,
+      "city": "Delhi",
+      "source": "s10",
+      "model": null
+    },
+    {
+      "name": "Multistrada V4",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 1158,
+      "price_from": 2506000,
+      "city": "Delhi",
+      "source": "s11",
+      "model": null
+    },
+    {
+      "name": "Streetfighter V4",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 1103,
+      "price_from": 2926000,
+      "city": "Delhi",
+      "source": "s12",
+      "model": null
+    },
+    {
+      "name": "Diavel V4",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 1158,
+      "price_from": 2966000,
+      "city": "Delhi",
+      "source": "s13",
+      "model": null
+    },
+    {
+      "name": "XDiavel V4",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 1158,
+      "price_from": 3151000,
+      "city": "Delhi",
+      "source": "s14",
+      "model": null
+    },
+    {
+      "name": "Panigale V4",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 1103,
+      "price_from": 3270000,
+      "city": "Delhi",
+      "source": "s15",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Which Ducati has the lowest starting price in India?",
+        "hi": "भारत में किस Ducati की शुरुआती कीमत सबसे कम है?",
+        "bn": "ভারতে কোন Ducati-র শুরুর দাম সবচেয়ে কম?"
+      },
+      "a": {
+        "en": "The Scrambler 800, in its Icon Dark version. It has an air-cooled 803 cc engine.",
+        "hi": "Scrambler 800 के Icon Dark वेरिएंट की। इसमें 803 cc का एयर-कूल्ड इंजन है।",
+        "bn": "Scrambler 800-এর Icon Dark ভ্যারিয়েন্টের। এতে 803 cc-র এয়ার-কুলড ইঞ্জিন আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Ducati bikes share the 890 cc engine?",
+        "hi": "Ducati की किन बाइकों में 890 cc वाला इंजन है?",
+        "bn": "Ducati-র কোন কোন বাইকে 890 cc-র ইঞ্জিন আছে?"
+      },
+      "a": {
+        "en": "Six models in India use it: the Monster, Multistrada V2, Panigale V2, Streetfighter V2, Hypermotard V2 and DesertX V2.",
+        "hi": "भारत में छह मॉडलों में यह इंजन है: Monster, Multistrada V2, Panigale V2, Streetfighter V2, Hypermotard V2 और DesertX V2।",
+        "bn": "ভারতে ছটা মডেলে এই ইঞ্জিন আছে: Monster, Multistrada V2, Panigale V2, Streetfighter V2, Hypermotard V2 আর DesertX V2।"
+      }
+    },
+    {
+      "q": {
+        "en": "What changed in the new DesertX V2?",
+        "hi": "नई DesertX V2 में क्या बदला है?",
+        "bn": "নতুন DesertX V2-তে কী বদলেছে?"
+      },
+      "a": {
+        "en": "It moved from a 937 cc engine to the 890 cc V-twin, with the same claimed peak power and torque. It also has a new monocoque frame, and the seat is 880 mm high.",
+        "hi": "इसमें 937 cc के इंजन की जगह 890 cc का V-twin इंजन आया है, पर कंपनी की बताई अधिकतम ताकत और टॉर्क उतने ही हैं। फ़्रेम भी नया मोनोकॉक है और सीट की ऊँचाई 880 mm है।",
+        "bn": "937 cc ইঞ্জিনের বদলে এসেছে 890 cc-র V-twin, তবে কোম্পানির দাবি করা সর্বোচ্চ পাওয়ার আর টর্ক একই আছে। ফ্রেমও নতুন, মোনোকক ধরনের, আর সিটের উচ্চতা 880 mm।"
+      }
+    }
+  ],
+  "owner_note": "New page. No official price was read; all prices are from ZigWheels pages marked January 2027. Autocar India shows the same starting prices for every model in the table. DesertX V2: ZigWheels still prints 937 cc; we use 890 cc from Autocar India's launch report (27 November 2026). SuperSport 950: please check with a dealer that it is still on sale, as it dates from 2021, though both sites list it as current. Desmo450 MX (17,23,600 on ZigWheels) is left out because it is an off-road motocross bike and none of our segments fits. Autocar India lists a 2027 Panigale V4 and a Diavel V4 RS as upcoming. ZigWheels lists a Monster Dark variant as upcoming with an expected price lower than the current start. The \"site\" address could not be opened from here; please click it once before publishing."
+}

@@ -1,0 +1,143 @@
+{
+  "slug": "ampere-scooters",
+  "name": "Ampere",
+  "site": "https://ampere.greaveselectricmobility.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: Ampere Reo",
+      "url": "https://www.zigwheels.com/ampere-bikes/reo/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Ampere Magnus Neo",
+      "url": "https://www.zigwheels.com/ampere-bikes/magnus-neo/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: Ampere Magnus G Max",
+      "url": "https://www.zigwheels.com/ampere-bikes/magnus-g-max/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "ZigWheels: Ampere Nexus",
+      "url": "https://www.zigwheels.com/ampere-bikes/nexus/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "Autocar India: Ampere electric scooters",
+      "url": "https://www.autocarindia.com/bikes/ampere",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "Autocar India: Ampere Magnus price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/ampere/magnus/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "ZigWheels: Ampere Magnus Grand",
+      "url": "https://www.zigwheels.com/ampere-bikes/magnus-grand/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Ampere is the electric scooter brand of Greaves Electric Mobility. Its range has the low-speed Reo, the Magnus Neo and Magnus G Max family scooters, and the faster Nexus.",
+    "hi": "Ampere, Greaves Electric Mobility का इलेक्ट्रिक स्कूटर ब्रांड है। इसकी रेंज में कम स्पीड वाला Reo, फ़ैमिली स्कूटर Magnus Neo और Magnus G Max, और ज़्यादा स्पीड वाला Nexus है।",
+    "bn": "Ampere হল Greaves Electric Mobility-র ইলেকট্রিক স্কুটার ব্র্যান্ড। এর রেঞ্জে আছে কম গতির Reo, ফ্যামিলি স্কুটার Magnus Neo আর Magnus G Max, আর বেশি গতির Nexus।"
+  },
+  "range": [
+    {
+      "name": "Reo",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 71999,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "Magnus Neo",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 92999,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    },
+    {
+      "name": "Magnus G Max",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 107999,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null
+    },
+    {
+      "name": "Nexus",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 129999,
+      "city": "Delhi",
+      "source": "s4",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Magnus Neo and the Magnus G Max?",
+        "hi": "Magnus Neo और Magnus G Max में क्या फ़र्क है?",
+        "bn": "Magnus Neo আর Magnus G Max-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The G Max has a bigger battery, 3 kWh against 2.3 kWh, and more space under the seat, 33 litres against 22 litres. Both have a claimed top speed of 65 km/h.",
+        "hi": "G Max की बैटरी बड़ी है, 2.3 kWh के मुकाबले 3 kWh। सीट के नीचे जगह भी ज़्यादा है, 22 लीटर के मुकाबले 33 लीटर। कंपनी के मुताबिक दोनों की टॉप स्पीड 65 km/h है।",
+        "bn": "G Max-এর ব্যাটারি বড়, 2.3 kWh-এর জায়গায় 3 kWh। সিটের নিচে জায়গাও বেশি, 22 লিটারের জায়গায় 33 লিটার। কোম্পানির দাবি অনুযায়ী দুটোরই টপ স্পিড 65 km/h।"
+      }
+    },
+    {
+      "q": {
+        "en": "How fast is the Ampere Reo?",
+        "hi": "Ampere Reo की स्पीड कितनी है?",
+        "bn": "Ampere Reo-র গতি কত?"
+      },
+      "a": {
+        "en": "Its claimed top speed is 25 km/h, so it suits short local trips. The Nexus has a claimed top speed of 93 km/h.",
+        "hi": "कंपनी के मुताबिक इसकी टॉप स्पीड 25 km/h है, इसलिए यह आस-पास के छोटे सफ़र के लिए ठीक है। Nexus की टॉप स्पीड कंपनी 93 km/h बताती है।",
+        "bn": "কোম্পানির দাবি অনুযায়ী এর টপ স্পিড 25 km/h, তাই এটা কাছাকাছি ছোট যাতায়াতের জন্য ঠিক। Nexus-এর টপ স্পিড কোম্পানি বলছে 93 km/h।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Ampere Magnus Grand still sold?",
+        "hi": "क्या Ampere Magnus Grand अब भी बिकता है?",
+        "bn": "Ampere Magnus Grand কি এখনও বিক্রি হয়?"
+      },
+      "a": {
+        "en": "ZigWheels lists it as discontinued since July 2026. The Magnus Neo and the Magnus G Max are still on sale.",
+        "hi": "ZigWheels के मुताबिक यह जुलाई 2026 से बंद है। Magnus Neo और Magnus G Max अब भी बिक रहे हैं।",
+        "bn": "ZigWheels জানিয়েছে, এটা জুলাই 2026 থেকে বন্ধ। Magnus Neo আর Magnus G Max এখনও বিক্রি হচ্ছে।"
+      }
+    }
+  ],
+  "owner_note": "All prices are from ZigWheels pages marked January 2027 (Delhi), not official. Autocar India agrees on the Reo and the Nexus. For the Magnus Neo it shows 90,999 (about 2 percent lower) and for the Magnus G Max 1,02,999 (about 5 percent lower) in Delhi, updated 26 December 2026. The sites also disagree on the Magnus Neo's claimed range (125 km on ZigWheels, 95 km on Autocar India), so range is not mentioned. Site address is from general knowledge: this environment could not open it, so check the link before publishing."
+}

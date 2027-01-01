@@ -90,7 +90,33 @@ def check(d, kind, langs, slugs):
             if r.get('segment') not in SEG: e.append(f"range {r.get('name')}: bad segment")
             if not isinstance(r.get('price_from'), int): e.append(f"range {r.get('name')}: price_from must be an integer")
             src(r.get('source'), f"range {r.get('name')}")
+            if r.get('also'):
+                src(r['also'].get('source'), f"range {r.get('name')}: second price")
+                if not isinstance(r['also'].get('price'), int): e.append(f"range {r.get('name')}: second price must be an integer")
             if not r.get('city'): e.append(f"range {r.get('name')}: no city")
+    return e, w
+
+
+def check_upcoming(d, langs):
+    """data/upcoming.json: models that are announced or reported but not yet delivered."""
+    e, w = [], []; ids = {s['id'] for s in d['sources']}; today = date.today().isoformat(); off = {s['id'] for s in d['sources'] if s['official']}
+    if (date.today() - date.fromisoformat(d['checked'])).days > 30: w.append('launch news is more than 30 days old: read the sources again')
+    for s in d['sources']:
+        if not s['url'].startswith('https://') or not all(k in s for k in ('title', 'official', 'seen')): e.append(f'source {s["id"]}: incomplete')
+    sold = {r['name'].lower() for p in (ROOT / 'data/brands').glob('*.json') for r in json.loads(p.read_text(encoding='utf-8'))['range']}
+    for r in d['items']:
+        n = r['name']; x = r.get('when')
+        if r['segment'] not in SEG or r['fuel'] not in ('petrol', 'electric'): e.append(f'{n}: bad segment or fuel')
+        if r['basis'] not in ('maker', 'press'): e.append(f'{n}: basis must be maker or press')
+        if not r['sources'] or not set(r['sources']) <= ids: e.append(f'{n}: needs a known source')
+        if x and not (re.fullmatch(r'\d{4}-\d\d', x['from']) and re.fullmatch(r'\d{4}-\d\d', x['to']) and x['from'] <= x['to']): e.append(f'{n}: bad launch window')
+        elif x and x['to'] < today[:7]: w.append(f'{n}: launch window has passed')
+        if bool(r.get('price')) != bool(r.get('price_basis')) or not isinstance(r.get('price') or 0, int): e.append(f'{n}: a price needs price_basis, and both must be present or null')
+        if n.lower() in sold or n.lower().replace(r['brand'].lower() + ' ', '', 1) in sold: e.append(f'{n}: already in a price list')
+        for l in langs:
+            v = r['note'].get(l, '')
+            if not v: e.append(f'{n}: no {l} note')
+            if MONEY.search(v) or HYPE.search(v) or re.search(r'[०-९০-৯]', v): e.append(f'{n}.{l}: rupee amount, hype or non 0-9 digits in the note')
     return e, w
 
 
@@ -109,6 +135,11 @@ def main():
             for x in e: print(f'FAIL {kind}/{p.stem}: {x}')
             for x in w: print(f'warn {kind}/{p.stem}: {x}')
             bad += bool(e)
+    if not a:
+        e, w = check_upcoming(json.loads((ROOT / 'data/upcoming.json').read_text(encoding='utf-8')), langs)
+        for x in e: print(f'FAIL upcoming: {x}')
+        for x in w: print(f'warn upcoming: {x}')
+        bad += bool(e)
     print('files with errors:', bad)
     return bad
 

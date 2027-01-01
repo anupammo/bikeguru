@@ -363,7 +363,7 @@
 {
 "name": "en-bajaj-auto",
 "spec": {
-"title": "Bajaj bikes price list in India",
+"title": "Bajaj bikes and scooters price list in India",
 "support": "From ₹71,238",
 "eyebrow": "Checked 1 January 2027",
 "art": "cruiser",
@@ -372,7 +372,7 @@
 "url": "wheelguru.anupammondal.in",
 "photo": "bajaj-dominar-400"
 },
-"hash": "2047de260f"
+"hash": "2201202e6d"
 },
 {
 "name": "en-hero-bikes",
@@ -384,9 +384,9 @@
 "ev": false,
 "lang": "en",
 "url": "wheelguru.anupammondal.in",
-"photo": "harley-davidson-x440"
+"photo": "hero-splendor-plus"
 },
-"hash": "8df5257df5"
+"hash": "00181f141f"
 },
 {
 "name": "en-honda-bikes",
@@ -472,10 +472,36 @@
 "hash": "81ec780628"
 },
 {
+"name": "en-ampere-scooters",
+"spec": {
+"title": "Ampere electric scooters price list in India",
+"support": "From ₹71,999",
+"eyebrow": "Checked 1 January 2027",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "644541fc89"
+},
+{
+"name": "en-aprilia-bikes",
+"spec": {
+"title": "Aprilia bikes and scooters price list in India",
+"support": "From ₹1,09,999",
+"eyebrow": "Checked 1 January 2027",
+"art": "scooter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "138a91d76e"
+},
+{
 "name": "en-ather-scooter",
 "spec": {
 "title": "Ather electric scooter price list in India",
-"support": "From ₹1,21,999",
+"support": "From ₹1,21,549",
 "eyebrow": "Checked 1 January 2027",
 "art": "scooter",
 "ev": true,
@@ -483,7 +509,164 @@
 "url": "wheelguru.anupammondal.in",
 "photo": "ather-450x"
 },
-"hash": "ed25f50d27"
+"hash": "7496484f1a"
+},
+{
+"name": "en-bgauss-scooters",
+"spec": {
+"title": "BGauss electric scooters price list in India",
+"support": "From ₹96,990",
+"eyebrow": "Checked 1 January 2027",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "50769aa66a"
+},
+{
+"name": "en-bsa-bikes",
+"spec": {
+"title": "BSA bikes price list in India",
+"support": "From ₹3,24,950",
+"eyebrow": "Checked 1 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "a7228a1f15"
+},
+{
+"name": "en-benelli-bikes",
+"spec": {
+"title": "Benelli bikes price list in India",
+"support": "From ₹5,60,000",
+"eyebrow": "Checked 1 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "94567c3ef6"
+},
+{
+"name": "en-ducati-bikes",
+"spec": {
+"title": "Ducati bikes price list in India",
+"support": "From ₹10,87,000",
+"eyebrow": "Checked 1 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "a6b6cea06f"
+},
+{
+"name": "en-harley-davidson-bikes",
+"spec": {
+"title": "Harley-Davidson bikes price list in India",
+"support": "From ₹2,35,000",
+"eyebrow": "Checked 1 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"photo": "harley-davidson-x440"
+},
+"hash": "3da6c9e626"
+},
+{
+"name": "en-husqvarna-bikes",
+"spec": {
+"title": "Husqvarna bikes price list in India",
+"support": "From ₹2,27,944",
+"eyebrow": "Checked 1 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "aeb937b84a"
+},
+{
+"name": "en-kawasaki-bikes",
+"spec": {
+"title": "Kawasaki bikes price list in India",
+"support": "From ₹1,21,000",
+"eyebrow": "Checked 1 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "9d0f354c9d"
+},
+{
+"name": "en-keeway-bikes",
+"spec": {
+"title": "Keeway bikes and scooters price list in India",
+"support": "From ₹1,29,000",
+"eyebrow": "Checked 1 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "94f735f5fe"
+},
+{
+"name": "en-kinetic-scooters",
+"spec": {
+"title": "Kinetic electric scooters price list in India",
+"support": "From ₹1,16,499",
+"eyebrow": "Checked 1 January 2027",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "7e6cd45603"
+},
+{
+"name": "en-kinetic-green",
+"spec": {
+"title": "Kinetic Green electric bikes and scooters price list in India",
+"support": "From ₹69,990",
+"eyebrow": "Checked 1 January 2027",
+"art": "commuter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "37581b0add"
+},
+{
+"name": "en-matter-bikes",
+"spec": {
+"title": "Matter electric bikes price list in India",
+"support": "From ₹1,83,308",
+"eyebrow": "Checked 1 January 2027",
+"art": "naked",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "999c1226b9"
+},
+{
+"name": "en-oben-bikes",
+"spec": {
+"title": "Oben electric bikes price list in India",
+"support": "From ₹1,09,999",
+"eyebrow": "Checked 1 January 2027",
+"art": "commuter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "b0b0d6af55"
 },
 {
 "name": "en-ola-scooter",
@@ -498,6 +681,98 @@
 "photo": "ola-s1-pro"
 },
 "hash": "239b93e98b"
+},
+{
+"name": "en-revolt-bikes",
+"spec": {
+"title": "Revolt electric bikes price list in India",
+"support": "From ₹99,999",
+"eyebrow": "Checked 1 January 2027",
+"art": "commuter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "c62b48ef14"
+},
+{
+"name": "en-river-scooters",
+"spec": {
+"title": "River electric scooters price list in India",
+"support": "From ₹1,57,499",
+"eyebrow": "Checked 1 January 2027",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "b92cf7b7a8"
+},
+{
+"name": "en-simple-energy",
+"spec": {
+"title": "Simple Energy electric scooters price list in India",
+"support": "From ₹1,09,999",
+"eyebrow": "Checked 1 January 2027",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "fe10556e23"
+},
+{
+"name": "en-triumph-bikes",
+"spec": {
+"title": "Triumph bikes price list in India",
+"support": "From ₹2,10,158",
+"eyebrow": "Checked 1 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"photo": "triumph-speed-400"
+},
+"hash": "f5512f50c4"
+},
+{
+"name": "en-ultraviolette-bikes",
+"spec": {
+"title": "Ultraviolette electric bikes price list in India",
+"support": "From ₹2,65,000",
+"eyebrow": "Checked 1 January 2027",
+"art": "adventure",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "1f8c433ca8"
+},
+{
+"name": "en-vespa-scooters",
+"spec": {
+"title": "Vespa scooters price list in India",
+"support": "From ₹1,14,840",
+"eyebrow": "Checked 1 January 2027",
+"art": "scooter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "36e75e5f9c"
+},
+{
+"name": "en-vida-scooters",
+"spec": {
+"title": "Vida electric scooters price list in India",
+"support": "From ₹1,15,990",
+"eyebrow": "Checked 1 January 2027",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "d95f9e599d"
 },
 {
 "name": "en-bikes-under-1-lakh",
@@ -554,6 +829,73 @@
 "photo": "ather-rizta"
 },
 "hash": "337e548c0a"
+},
+{
+"name": "en-bikes-by-type",
+"spec": {
+"title": "Petrol bikes by type",
+"support": "Checked 1 January 2027",
+"eyebrow": "",
+"art": "naked",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"photo": "yamaha-mt-15"
+},
+"hash": "3b7471a32d"
+},
+{
+"name": "en-scooters",
+"spec": {
+"title": "Petrol scooter price list in India",
+"support": "Checked 1 January 2027",
+"eyebrow": "",
+"art": "scooter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "81f7d5c4f8"
+},
+{
+"name": "en-ev",
+"spec": {
+"title": "Electric bikes and scooters in India",
+"support": "Checked 1 January 2027",
+"eyebrow": "",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"photo": "ather-rizta"
+},
+"hash": "f6778760e9"
+},
+{
+"name": "en-electric-bikes",
+"spec": {
+"title": "Electric bike (motorcycle) price list in India",
+"support": "Checked 1 January 2027",
+"eyebrow": "",
+"art": "naked",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "e300b2eb56"
+},
+{
+"name": "en-upcoming-bikes",
+"spec": {
+"title": "Upcoming bikes and scooters in India",
+"support": "Checked 1 January 2027",
+"eyebrow": "",
+"art": "adventure",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "e04a765a97"
 },
 {
 "name": "en-125cc-bikes",
@@ -1229,7 +1571,7 @@
 {
 "name": "hi-bajaj-auto",
 "spec": {
-"title": "Bajaj बाइक: भारत में कीमत सूची",
+"title": "Bajaj बाइक और स्कूटर: भारत में कीमत सूची",
 "support": "₹71,238 से शुरू",
 "eyebrow": "1 जनवरी 2027 को जाँचा गया",
 "art": "cruiser",
@@ -1238,7 +1580,7 @@
 "url": "wheelguru.anupammondal.in",
 "photo": "bajaj-dominar-400"
 },
-"hash": "30db4136ef"
+"hash": "424c6a63f4"
 },
 {
 "name": "hi-hero-bikes",
@@ -1250,9 +1592,9 @@
 "ev": false,
 "lang": "hi",
 "url": "wheelguru.anupammondal.in",
-"photo": "harley-davidson-x440"
+"photo": "hero-splendor-plus"
 },
-"hash": "40cd2c7b25"
+"hash": "9bb0f2f7b3"
 },
 {
 "name": "hi-honda-bikes",
@@ -1338,10 +1680,36 @@
 "hash": "b85b2d8efb"
 },
 {
+"name": "hi-ampere-scooters",
+"spec": {
+"title": "Ampere इलेक्ट्रिक स्कूटर: भारत में कीमत सूची",
+"support": "₹71,999 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "1c1e6bdca3"
+},
+{
+"name": "hi-aprilia-bikes",
+"spec": {
+"title": "Aprilia बाइक और स्कूटर: भारत में कीमत सूची",
+"support": "₹1,09,999 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "2b1c4ce5e9"
+},
+{
 "name": "hi-ather-scooter",
 "spec": {
 "title": "Ather इलेक्ट्रिक स्कूटर: भारत में कीमत सूची",
-"support": "₹1,21,999 से शुरू",
+"support": "₹1,21,549 से शुरू",
 "eyebrow": "1 जनवरी 2027 को जाँचा गया",
 "art": "scooter",
 "ev": true,
@@ -1349,7 +1717,164 @@
 "url": "wheelguru.anupammondal.in",
 "photo": "ather-450x"
 },
-"hash": "e8b3072890"
+"hash": "52df481360"
+},
+{
+"name": "hi-bgauss-scooters",
+"spec": {
+"title": "BGauss इलेक्ट्रिक स्कूटर: भारत में कीमत सूची",
+"support": "₹96,990 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "cd84420c8f"
+},
+{
+"name": "hi-bsa-bikes",
+"spec": {
+"title": "BSA बाइक: भारत में कीमत सूची",
+"support": "₹3,24,950 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "d70c6c3bf3"
+},
+{
+"name": "hi-benelli-bikes",
+"spec": {
+"title": "Benelli बाइक: भारत में कीमत सूची",
+"support": "₹5,60,000 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "59eb02d3ce"
+},
+{
+"name": "hi-ducati-bikes",
+"spec": {
+"title": "Ducati बाइक: भारत में कीमत सूची",
+"support": "₹10,87,000 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "888c8c6aba"
+},
+{
+"name": "hi-harley-davidson-bikes",
+"spec": {
+"title": "Harley-Davidson बाइक: भारत में कीमत सूची",
+"support": "₹2,35,000 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"photo": "harley-davidson-x440"
+},
+"hash": "44d50028c7"
+},
+{
+"name": "hi-husqvarna-bikes",
+"spec": {
+"title": "Husqvarna बाइक: भारत में कीमत सूची",
+"support": "₹2,27,944 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "12772e308a"
+},
+{
+"name": "hi-kawasaki-bikes",
+"spec": {
+"title": "Kawasaki बाइक: भारत में कीमत सूची",
+"support": "₹1,21,000 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "45ec285218"
+},
+{
+"name": "hi-keeway-bikes",
+"spec": {
+"title": "Keeway बाइक और स्कूटर: भारत में कीमत सूची",
+"support": "₹1,29,000 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "d52b256199"
+},
+{
+"name": "hi-kinetic-scooters",
+"spec": {
+"title": "Kinetic इलेक्ट्रिक स्कूटर: भारत में कीमत सूची",
+"support": "₹1,16,499 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "e7b30cf023"
+},
+{
+"name": "hi-kinetic-green",
+"spec": {
+"title": "Kinetic Green इलेक्ट्रिक बाइक और स्कूटर: भारत में कीमत सूची",
+"support": "₹69,990 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "b1b464e037"
+},
+{
+"name": "hi-matter-bikes",
+"spec": {
+"title": "Matter इलेक्ट्रिक बाइक: भारत में कीमत सूची",
+"support": "₹1,83,308 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "naked",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "d28e69345e"
+},
+{
+"name": "hi-oben-bikes",
+"spec": {
+"title": "Oben इलेक्ट्रिक बाइक: भारत में कीमत सूची",
+"support": "₹1,09,999 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "15e5f8479e"
 },
 {
 "name": "hi-ola-scooter",
@@ -1364,6 +1889,98 @@
 "photo": "ola-s1-pro"
 },
 "hash": "49b7e3e950"
+},
+{
+"name": "hi-revolt-bikes",
+"spec": {
+"title": "Revolt इलेक्ट्रिक बाइक: भारत में कीमत सूची",
+"support": "₹99,999 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "ed9e4eb9bc"
+},
+{
+"name": "hi-river-scooters",
+"spec": {
+"title": "River इलेक्ट्रिक स्कूटर: भारत में कीमत सूची",
+"support": "₹1,57,499 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "33d345f672"
+},
+{
+"name": "hi-simple-energy",
+"spec": {
+"title": "Simple Energy इलेक्ट्रिक स्कूटर: भारत में कीमत सूची",
+"support": "₹1,09,999 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "d4fd56ce21"
+},
+{
+"name": "hi-triumph-bikes",
+"spec": {
+"title": "Triumph बाइक: भारत में कीमत सूची",
+"support": "₹2,10,158 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"photo": "triumph-speed-400"
+},
+"hash": "de2d8b927d"
+},
+{
+"name": "hi-ultraviolette-bikes",
+"spec": {
+"title": "Ultraviolette इलेक्ट्रिक बाइक: भारत में कीमत सूची",
+"support": "₹2,65,000 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "adventure",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "405ac81be3"
+},
+{
+"name": "hi-vespa-scooters",
+"spec": {
+"title": "Vespa स्कूटर: भारत में कीमत सूची",
+"support": "₹1,14,840 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "075fe4fed4"
+},
+{
+"name": "hi-vida-scooters",
+"spec": {
+"title": "Vida इलेक्ट्रिक स्कूटर: भारत में कीमत सूची",
+"support": "₹1,15,990 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "1a5beb0e3b"
 },
 {
 "name": "hi-bikes-under-1-lakh",
@@ -1420,6 +2037,73 @@
 "photo": "ather-rizta"
 },
 "hash": "6917b3f59b"
+},
+{
+"name": "hi-bikes-by-type",
+"spec": {
+"title": "टाइप के हिसाब से पेट्रोल बाइक",
+"support": "1 जनवरी 2027 को जाँचा गया",
+"eyebrow": "",
+"art": "naked",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"photo": "yamaha-mt-15"
+},
+"hash": "21e2550ff7"
+},
+{
+"name": "hi-scooters",
+"spec": {
+"title": "भारत में पेट्रोल स्कूटर की कीमत सूची",
+"support": "1 जनवरी 2027 को जाँचा गया",
+"eyebrow": "",
+"art": "scooter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "8eb119d8d3"
+},
+{
+"name": "hi-ev",
+"spec": {
+"title": "भारत में इलेक्ट्रिक बाइक और स्कूटर",
+"support": "1 जनवरी 2027 को जाँचा गया",
+"eyebrow": "",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"photo": "ather-rizta"
+},
+"hash": "f0c1795523"
+},
+{
+"name": "hi-electric-bikes",
+"spec": {
+"title": "भारत में इलेक्ट्रिक बाइक (मोटरसाइकल) की कीमत सूची",
+"support": "1 जनवरी 2027 को जाँचा गया",
+"eyebrow": "",
+"art": "naked",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "fec71c454f"
+},
+{
+"name": "hi-upcoming-bikes",
+"spec": {
+"title": "भारत में आने वाली बाइक और स्कूटर",
+"support": "1 जनवरी 2027 को जाँचा गया",
+"eyebrow": "",
+"art": "adventure",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "91abfa1146"
 },
 {
 "name": "hi-125cc-bikes",
@@ -2095,7 +2779,7 @@
 {
 "name": "bn-bajaj-auto",
 "spec": {
-"title": "Bajaj বাইক: ভারতে দামের তালিকা",
+"title": "Bajaj বাইক ও স্কুটার: ভারতে দামের তালিকা",
 "support": "₹71,238 থেকে শুরু",
 "eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
 "art": "cruiser",
@@ -2104,7 +2788,7 @@
 "url": "wheelguru.anupammondal.in",
 "photo": "bajaj-dominar-400"
 },
-"hash": "e018add5cb"
+"hash": "48a84fdb11"
 },
 {
 "name": "bn-hero-bikes",
@@ -2116,9 +2800,9 @@
 "ev": false,
 "lang": "bn",
 "url": "wheelguru.anupammondal.in",
-"photo": "harley-davidson-x440"
+"photo": "hero-splendor-plus"
 },
-"hash": "e17e1adfbf"
+"hash": "156e1af786"
 },
 {
 "name": "bn-honda-bikes",
@@ -2204,10 +2888,36 @@
 "hash": "e6f0e89bf6"
 },
 {
+"name": "bn-ampere-scooters",
+"spec": {
+"title": "Ampere ইলেকট্রিক স্কুটার: ভারতে দামের তালিকা",
+"support": "₹71,999 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "8270db43e7"
+},
+{
+"name": "bn-aprilia-bikes",
+"spec": {
+"title": "Aprilia বাইক ও স্কুটার: ভারতে দামের তালিকা",
+"support": "₹1,09,999 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "494eb5030c"
+},
+{
 "name": "bn-ather-scooter",
 "spec": {
 "title": "Ather ইলেকট্রিক স্কুটার: ভারতে দামের তালিকা",
-"support": "₹1,21,999 থেকে শুরু",
+"support": "₹1,21,549 থেকে শুরু",
 "eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
 "art": "scooter",
 "ev": true,
@@ -2215,7 +2925,164 @@
 "url": "wheelguru.anupammondal.in",
 "photo": "ather-450x"
 },
-"hash": "c056fa420c"
+"hash": "212272f591"
+},
+{
+"name": "bn-bgauss-scooters",
+"spec": {
+"title": "BGauss ইলেকট্রিক স্কুটার: ভারতে দামের তালিকা",
+"support": "₹96,990 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "a339e0327a"
+},
+{
+"name": "bn-bsa-bikes",
+"spec": {
+"title": "BSA বাইক: ভারতে দামের তালিকা",
+"support": "₹3,24,950 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "2438e7d909"
+},
+{
+"name": "bn-benelli-bikes",
+"spec": {
+"title": "Benelli বাইক: ভারতে দামের তালিকা",
+"support": "₹5,60,000 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "c4aede7f14"
+},
+{
+"name": "bn-ducati-bikes",
+"spec": {
+"title": "Ducati বাইক: ভারতে দামের তালিকা",
+"support": "₹10,87,000 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "ceefb59a8e"
+},
+{
+"name": "bn-harley-davidson-bikes",
+"spec": {
+"title": "Harley-Davidson বাইক: ভারতে দামের তালিকা",
+"support": "₹2,35,000 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"photo": "harley-davidson-x440"
+},
+"hash": "955f97b016"
+},
+{
+"name": "bn-husqvarna-bikes",
+"spec": {
+"title": "Husqvarna বাইক: ভারতে দামের তালিকা",
+"support": "₹2,27,944 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "0239727334"
+},
+{
+"name": "bn-kawasaki-bikes",
+"spec": {
+"title": "Kawasaki বাইক: ভারতে দামের তালিকা",
+"support": "₹1,21,000 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "fc150508cb"
+},
+{
+"name": "bn-keeway-bikes",
+"spec": {
+"title": "Keeway বাইক ও স্কুটার: ভারতে দামের তালিকা",
+"support": "₹1,29,000 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "d148699bab"
+},
+{
+"name": "bn-kinetic-scooters",
+"spec": {
+"title": "Kinetic ইলেকট্রিক স্কুটার: ভারতে দামের তালিকা",
+"support": "₹1,16,499 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "b59e4456e3"
+},
+{
+"name": "bn-kinetic-green",
+"spec": {
+"title": "Kinetic Green ইলেকট্রিক বাইক ও স্কুটার: ভারতে দামের তালিকা",
+"support": "₹69,990 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "2161423d84"
+},
+{
+"name": "bn-matter-bikes",
+"spec": {
+"title": "Matter ইলেকট্রিক বাইক: ভারতে দামের তালিকা",
+"support": "₹1,83,308 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "naked",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "e60b7046cb"
+},
+{
+"name": "bn-oben-bikes",
+"spec": {
+"title": "Oben ইলেকট্রিক বাইক: ভারতে দামের তালিকা",
+"support": "₹1,09,999 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "eae47db7ac"
 },
 {
 "name": "bn-ola-scooter",
@@ -2230,6 +3097,98 @@
 "photo": "ola-s1-pro"
 },
 "hash": "1bf25604e6"
+},
+{
+"name": "bn-revolt-bikes",
+"spec": {
+"title": "Revolt ইলেকট্রিক বাইক: ভারতে দামের তালিকা",
+"support": "₹99,999 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "65a0ac4628"
+},
+{
+"name": "bn-river-scooters",
+"spec": {
+"title": "River ইলেকট্রিক স্কুটার: ভারতে দামের তালিকা",
+"support": "₹1,57,499 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "eab9c1dda1"
+},
+{
+"name": "bn-simple-energy",
+"spec": {
+"title": "Simple Energy ইলেকট্রিক স্কুটার: ভারতে দামের তালিকা",
+"support": "₹1,09,999 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "51d4e5bbad"
+},
+{
+"name": "bn-triumph-bikes",
+"spec": {
+"title": "Triumph বাইক: ভারতে দামের তালিকা",
+"support": "₹2,10,158 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"photo": "triumph-speed-400"
+},
+"hash": "3e79c24fb0"
+},
+{
+"name": "bn-ultraviolette-bikes",
+"spec": {
+"title": "Ultraviolette ইলেকট্রিক বাইক: ভারতে দামের তালিকা",
+"support": "₹2,65,000 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "adventure",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "de5bb398ab"
+},
+{
+"name": "bn-vespa-scooters",
+"spec": {
+"title": "Vespa স্কুটার: ভারতে দামের তালিকা",
+"support": "₹1,14,840 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "c48f1c9177"
+},
+{
+"name": "bn-vida-scooters",
+"spec": {
+"title": "Vida ইলেকট্রিক স্কুটার: ভারতে দামের তালিকা",
+"support": "₹1,15,990 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "39aec6a3a9"
 },
 {
 "name": "bn-bikes-under-1-lakh",
@@ -2286,6 +3245,73 @@
 "photo": "ather-rizta"
 },
 "hash": "e1141945c5"
+},
+{
+"name": "bn-bikes-by-type",
+"spec": {
+"title": "ধরন অনুযায়ী পেট্রোল বাইক",
+"support": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"eyebrow": "",
+"art": "naked",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"photo": "yamaha-mt-15"
+},
+"hash": "1ed85f44e6"
+},
+{
+"name": "bn-scooters",
+"spec": {
+"title": "ভারতে পেট্রোল স্কুটারের দামের তালিকা",
+"support": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"eyebrow": "",
+"art": "scooter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "5fcf157448"
+},
+{
+"name": "bn-ev",
+"spec": {
+"title": "ভারতে ইলেকট্রিক বাইক ও স্কুটার",
+"support": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"eyebrow": "",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"photo": "ather-rizta"
+},
+"hash": "51910bca02"
+},
+{
+"name": "bn-electric-bikes",
+"spec": {
+"title": "ভারতে ইলেকট্রিক বাইক বা মোটরসাইকেলের দামের তালিকা",
+"support": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"eyebrow": "",
+"art": "naked",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "db63cbd9b0"
+},
+{
+"name": "bn-upcoming-bikes",
+"spec": {
+"title": "ভারতে আসছে যেসব বাইক ও স্কুটার",
+"support": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"eyebrow": "",
+"art": "adventure",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "ab6b1db5b5"
 },
 {
 "name": "bn-125cc-bikes",

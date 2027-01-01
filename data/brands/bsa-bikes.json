@@ -1,0 +1,102 @@
+{
+  "slug": "bsa-bikes",
+  "name": "BSA",
+  "site": "https://www.bsamotorcycles.in",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: BSA Scrambler 650",
+      "url": "https://www.zigwheels.com/bsa-bikes/scrambler-650/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: BSA Gold Star 650",
+      "url": "https://www.zigwheels.com/bsa-bikes/gold-star/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Autocar India: BSA Gold Star 650 gets two new colours",
+      "url": "https://www.autocarindia.com/bike-news/bsa-gold-star-650-gets-two-new-colours-441043",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Autocar India: BSA bikes in India",
+      "url": "https://www.autocarindia.com/bikes/bsa",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "BSA sells two bikes in India, the Gold Star 650 and the Scrambler 650. Both have a 652 cc liquid-cooled single-cylinder engine. BSA is an old British name that Classic Legends brought back in 2016.",
+    "hi": "BSA भारत में दो बाइकें बेचती है: Gold Star 650 और Scrambler 650। दोनों में 652 cc का लिक्विड-कूल्ड सिंगल सिलेंडर इंजन है। BSA एक पुराना ब्रिटिश नाम है, जिसे Classic Legends 2016 में वापस लाई।",
+    "bn": "BSA ভারতে দুটো বাইক বিক্রি করে, Gold Star 650 আর Scrambler 650। দুটোতেই 652 cc-র লিকুইড-কুলড সিঙ্গল সিলিন্ডার ইঞ্জিন আছে। BSA একটা পুরোনো ব্রিটিশ নাম, 2016-তে Classic Legends এটাকে ফিরিয়ে আনে।"
+  },
+  "range": [
+    {
+      "name": "Scrambler 650",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 652,
+      "price_from": 324950,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "Gold Star 650",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 652,
+      "price_from": 341950,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Which costs less, the BSA Gold Star 650 or the Scrambler 650?",
+        "hi": "BSA Gold Star 650 और Scrambler 650 में से किसकी कीमत कम है?",
+        "bn": "BSA Gold Star 650 আর Scrambler 650-এর মধ্যে কোনটার দাম কম?"
+      },
+      "a": {
+        "en": "The Scrambler 650 has the lower starting price. The price of both bikes changes with the colour.",
+        "hi": "Scrambler 650 की शुरुआती कीमत कम है। दोनों बाइकों की कीमत रंग के हिसाब से बदलती है।",
+        "bn": "Scrambler 650-এর শুরুর দাম কম। দুটো বাইকেরই দাম রং অনুযায়ী বদলায়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which colours does the BSA Gold Star 650 come in?",
+        "hi": "BSA Gold Star 650 किन रंगों में आती है?",
+        "bn": "BSA Gold Star 650 কোন কোন রঙে পাওয়া যায়?"
+      },
+      "a": {
+        "en": "ZigWheels lists five: Insignia Red, Shadow Black, Birmingham Blue, Sheen Silver and Brooklands Black. Insignia Red has the lowest price.",
+        "hi": "ZigWheels पर पाँच रंग हैं: Insignia Red, Shadow Black, Birmingham Blue, Sheen Silver और Brooklands Black। सबसे कम कीमत Insignia Red की है।",
+        "bn": "ZigWheels-এ পাঁচটা রং আছে: Insignia Red, Shadow Black, Birmingham Blue, Sheen Silver আর Brooklands Black। সবচেয়ে কম দাম Insignia Red-এর।"
+      }
+    },
+    {
+      "q": {
+        "en": "Are these prices from BSA?",
+        "hi": "क्या ये कीमतें BSA से ली गई हैं?",
+        "bn": "এই দামগুলো কি BSA-র দেওয়া?"
+      },
+      "a": {
+        "en": "No. They come from ZigWheels and apply to Delhi. We could not open BSA's own site, so ask a BSA dealer for the current price.",
+        "hi": "नहीं। ये कीमतें ZigWheels से ली गई हैं और दिल्ली की हैं। हम BSA की अपनी साइट नहीं खोल पाए, इसलिए मौजूदा कीमत BSA डीलर से पूछ लें।",
+        "bn": "না। দামগুলো ZigWheels থেকে নেওয়া, আর এগুলো দিল্লির দাম। BSA-র নিজের সাইট আমরা খুলতে পারিনি, তাই এখনকার দাম BSA ডিলারের কাছে জেনে নিন।"
+      }
+    }
+  ],
+  "owner_note": "New brand file. Both prices are ZigWheels Delhi ex-showroom prices marked January 2027, not official; BSA's own site is outside this environment's network rules, so its address was not opened and should be clicked once. The Scrambler 650 price is the same on Autocar India. Gold Star 650: Autocar India's model page (15 December 2026) lists only two dearer versions, from 3,59,950, which is 5.3 percent above the 3,41,950 used here; its own October 2026 news report confirms Insignia Red at about 3.42 lakh, in line with ZigWheels. ZigWheels shows the Bantam 350 as upcoming, so it is not included."
+}

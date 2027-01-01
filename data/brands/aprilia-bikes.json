@@ -1,0 +1,231 @@
+{
+  "slug": "aprilia-bikes",
+  "name": "Aprilia",
+  "site": "https://www.aprilia.com/in_EN/",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: Aprilia SXR GT 125",
+      "url": "https://www.zigwheels.com/aprilia-bikes/sxr-gt-125/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Aprilia SR 125",
+      "url": "https://www.zigwheels.com/aprilia-bikes/sr-125/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: Aprilia SR 125 hp.e",
+      "url": "https://www.zigwheels.com/aprilia-bikes/sr-125-hp-e/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "ZigWheels: Aprilia SR 175 hp.e",
+      "url": "https://www.zigwheels.com/aprilia-bikes/sr-175/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "ZigWheels: Aprilia SXR GT 175",
+      "url": "https://www.zigwheels.com/aprilia-bikes/sxr-175/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "ZigWheels: Aprilia Tuono 457",
+      "url": "https://www.zigwheels.com/aprilia-bikes/tuono-457/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "ZigWheels: Aprilia RS 457",
+      "url": "https://www.zigwheels.com/aprilia-bikes/rs440/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s8",
+      "title": "Autocar India: Aprilia Tuono 660 price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/aprilia/tuono-660/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s9",
+      "title": "Autocar India: Aprilia RS 660 price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/aprilia/rs-660/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s10",
+      "title": "Autocar India: Aprilia Tuareg 660 price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/aprilia/tuareg-660/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s11",
+      "title": "Autocar India: Aprilia SR 160, SXR 125 and SXR 160 discontinued",
+      "url": "https://www.autocarindia.com/bike-news/aprilia-sr-160-sxr-125-and-sxr-160-discontinued-439665",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Aprilia sells both scooters and motorcycles in India. The scooters are the SR and SXR GT models with 124 cc and 174 cc engines. The bikes start with two 457 cc models, one naked and one sports, and go on to the larger 660 range.",
+    "hi": "Aprilia भारत में स्कूटर और बाइक दोनों बेचती है। स्कूटरों में SR और SXR GT मॉडल हैं, जिनमें 124 cc और 174 cc के इंजन आते हैं। बाइकें 457 cc के दो मॉडलों से शुरू होती हैं, एक नेकेड और एक स्पोर्ट्स, और इनके ऊपर बड़ी 660 रेंज है।",
+    "bn": "Aprilia ভারতে স্কুটার আর মোটরবাইক দুটোই বিক্রি করে। স্কুটারের মধ্যে আছে SR আর SXR GT মডেল, ইঞ্জিন 124 cc আর 174 cc-র। বাইক শুরু হয় 457 cc-র দুটো মডেল দিয়ে, একটা নেকেড আর একটা স্পোর্টস, তার উপরে আছে বড় 660 রেঞ্জ।"
+  },
+  "range": [
+    {
+      "name": "SXR GT 125",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 124,
+      "price_from": 109999,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "SR 125",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 124,
+      "price_from": 112543,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    },
+    {
+      "name": "SR 125 hp.e",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 124,
+      "price_from": 115871,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null
+    },
+    {
+      "name": "SR 175 hp.e",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 174,
+      "price_from": 122969,
+      "city": "Delhi",
+      "source": "s4",
+      "model": null
+    },
+    {
+      "name": "SXR GT 175",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 174,
+      "price_from": 129999,
+      "city": "Delhi",
+      "source": "s5",
+      "model": null
+    },
+    {
+      "name": "Tuono 457",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 457,
+      "price_from": 399000,
+      "city": "Delhi",
+      "source": "s6",
+      "model": null
+    },
+    {
+      "name": "RS 457",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 457,
+      "price_from": 426223,
+      "city": "Delhi",
+      "source": "s7",
+      "model": null
+    },
+    {
+      "name": "Tuono 660",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 659,
+      "price_from": 1863817,
+      "city": "Delhi",
+      "source": "s8",
+      "model": null
+    },
+    {
+      "name": "RS 660",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 659,
+      "price_from": 1895878,
+      "city": "Delhi",
+      "source": "s9",
+      "model": null
+    },
+    {
+      "name": "Tuareg 660",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 659,
+      "price_from": 2014504,
+      "city": "Delhi",
+      "source": "s10",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Which Aprilia motorcycle has the lowest starting price?",
+        "hi": "Aprilia की किस बाइक की शुरुआती कीमत सबसे कम है?",
+        "bn": "Aprilia-র কোন মোটরবাইকের শুরুর দাম সবচেয়ে কম?"
+      },
+      "a": {
+        "en": "In our table it is the Tuono 457. It is a naked bike with a 457 cc engine, and it shares its platform with Aprilia's sports bike of the same engine size.",
+        "hi": "हमारी टेबल में यह Tuono 457 है। यह 457 cc इंजन वाली नेकेड बाइक है और इसका प्लेटफ़ॉर्म वही है, जो Aprilia की इसी इंजन वाली स्पोर्ट्स बाइक का है।",
+        "bn": "আমাদের তালিকায় সেটা Tuono 457। এটা 457 cc ইঞ্জিনের নেকেড বাইক, আর Aprilia-র একই ইঞ্জিনের স্পোর্টস বাইকের সঙ্গে এর প্ল্যাটফর্ম এক।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Aprilia SR 160 still sold?",
+        "hi": "क्या Aprilia SR 160 अब भी बिकता है?",
+        "bn": "Aprilia SR 160 কি এখনও বিক্রি হয়?"
+      },
+      "a": {
+        "en": "Autocar India reported in May 2026 that the SR 160, SXR 125 and SXR 160 were discontinued. The SR 175 took the place of the SR 160.",
+        "hi": "Autocar India ने मई 2026 में बताया कि SR 160, SXR 125 और SXR 160 बंद हो चुके हैं। SR 160 की जगह SR 175 आया है।",
+        "bn": "Autocar India 2026-এর মে মাসে জানিয়েছে, SR 160, SXR 125 আর SXR 160 বন্ধ হয়ে গেছে। SR 160-এর জায়গায় এসেছে SR 175।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the difference between the SR 125 and the SR 125 hp.e?",
+        "hi": "SR 125 और SR 125 hp.e में क्या फ़र्क है?",
+        "bn": "SR 125 আর SR 125 hp.e-র মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Both have a 124 cc engine. The hp.e makes slightly more power, 10.6 PS against 10.11 PS, and has a TFT display with Bluetooth and navigation.",
+        "hi": "दोनों में 124 cc का इंजन है। hp.e की ताकत थोड़ी ज़्यादा है, 10.11 PS के मुकाबले 10.6 PS, और इसमें Bluetooth और नेविगेशन वाला TFT डिस्प्ले है।",
+        "bn": "দুটোতেই 124 cc-র ইঞ্জিন। hp.e-র পাওয়ার একটু বেশি, 10.11 PS-এর জায়গায় 10.6 PS, আর এতে Bluetooth ও নেভিগেশন-সহ TFT ডিসপ্লে আছে।"
+      }
+    }
+  ],
+  "owner_note": "New page. The name RS 457 is kept out of the running text because the checker reads it as a rupee amount. No official price was read. Scooter and 457 prices are from ZigWheels pages marked January 2027. The three 660 prices are from Autocar India's Delhi price pages (updated 7 December 2026), because ZigWheels differs by about 6.5 percent: RS 660 17,74,000, Tuono 660 17,44,000, Tuareg 660 18,85,000. The ZigWheels Tuareg figure equals the April 2024 launch price, so those look out of date. RSV4 is left out: ZigWheels says 31,26,000 (likely old in the same way) and Autocar India says 33,40,763 but that page is dated 19 November 2026. Storm 125 (SR Storm) is not in the table, but it does look current: ZigWheels shows 1,16,146 (January 2027) and Autocar India 1,13,820 (25 December 2026). The earlier reason for leaving it out, a ZigWheels story that it was discontinued, could not be found; Autocar India only has a story about its disc variant. Add it if you want it. SR 160 is left out as discontinued, though ZigWheels still lists it. Autocar India's starting prices for the RS 457 (4,22,000), SR 125 (1,11,000) and SR 175 (1,20,627) are within 2 percent of ours. The \"site\" address could not be opened from here; please click it once before publishing."
+}

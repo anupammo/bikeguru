@@ -1,0 +1,138 @@
+{
+  "slug": "vida-scooters",
+  "name": "Vida",
+  "site": "https://www.vidaworld.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: Vida VX2",
+      "url": "https://www.zigwheels.com/vida-bikes/vx2/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Vida V2",
+      "url": "https://www.zigwheels.com/vida-bikes/v2/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Autocar India: Vida VX2 price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/vida/vx2/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Autocar India: Vida V2 price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/vida/v2/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "Autocar India: Vida VX2 variants explained",
+      "url": "https://www.autocarindia.com/auto-features/vida-vx2-price-and-variants-explained-440796",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "Autocar India: Vida V2 variants explained",
+      "url": "https://www.autocarindia.com/auto-features/vida-v2-price-and-variants-explained-440817",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "ZigWheels: Vida Dirt.E K3",
+      "url": "https://www.zigwheels.com/vida-bikes/k3/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s8",
+      "title": "Autocar India: Vida Dirt.E K3",
+      "url": "https://www.autocarindia.com/bikes/vida/dirt.e-k3",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Vida is the electric brand of Hero MotoCorp. It sells two families of electric scooters, the VX2 and the V2. It also sells the Dirt.E K3, a small off-road electric bike for children, which is not in our table.",
+    "hi": "Vida, Hero MotoCorp का इलेक्ट्रिक ब्रांड है। इसमें इलेक्ट्रिक स्कूटर की दो रेंज हैं, VX2 और V2। Vida बच्चों के लिए Dirt.E K3 नाम की छोटी ऑफ़-रोड इलेक्ट्रिक बाइक भी बेचती है, जो हमारी टेबल में नहीं है।",
+    "bn": "Vida হল Hero MotoCorp-এর ইলেকট্রিক ব্র্যান্ড। এর ইলেকট্রিক স্কুটারের দুটো রেঞ্জ আছে, VX2 আর V2। Vida ছোটদের জন্য Dirt.E K3 নামের একটা ছোট অফ-রোড ইলেকট্রিক বাইকও বিক্রি করে, যা আমাদের তালিকায় নেই।"
+  },
+  "range": [
+    {
+      "name": "VX2",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 115990,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null,
+      "also": {
+        "price": 74490,
+        "source": "s3"
+      }
+    },
+    {
+      "name": "V2",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 160999,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null,
+      "also": {
+        "price": 104990,
+        "source": "s4"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the VX2 Go and the VX2 Plus?",
+        "hi": "VX2 Go और VX2 Plus में क्या फ़र्क है?",
+        "bn": "VX2 Go আর VX2 Plus-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The Go has drum brakes, an LCD display and two riding modes. The Plus adds a front disc brake, a TFT display and a Sport mode, and it has a higher top speed.",
+        "hi": "Go में ड्रम ब्रेक, LCD डिस्प्ले और दो राइडिंग मोड हैं। Plus में आगे डिस्क ब्रेक, TFT डिस्प्ले और Sport मोड भी मिलता है, और उसकी टॉप स्पीड ज़्यादा है।",
+        "bn": "Go-তে আছে ড্রাম ব্রেক, LCD ডিসপ্লে আর দুটো রাইডিং মোড। Plus-এ সামনে ডিস্ক ব্রেক, TFT ডিসপ্লে আর Sport মোডও পাওয়া যায়, আর এর টপ স্পিড বেশি।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can the battery of the Vida V2 be taken out?",
+        "hi": "क्या Vida V2 की बैटरी निकाली जा सकती है?",
+        "bn": "Vida V2-র ব্যাটারি কি খুলে নেওয়া যায়?"
+      },
+      "a": {
+        "en": "Yes. Autocar India says the V2 Plus and V2 Pro both have two removable battery units, so you can charge them away from the scooter.",
+        "hi": "हाँ। Autocar India के मुताबिक V2 Plus और V2 Pro दोनों में दो बैटरी यूनिट हैं, जिन्हें निकाला जा सकता है। इसलिए इन्हें स्कूटर से अलग रखकर भी चार्ज कर सकते हैं।",
+        "bn": "হ্যাঁ। Autocar India জানিয়েছে, V2 Plus আর V2 Pro দুটোতেই দুটো করে ব্যাটারি ইউনিট আছে, যা খুলে নেওয়া যায়। তাই স্কুটার থেকে আলাদা করেও চার্জ দেওয়া যায়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Are these prices from Vida?",
+        "hi": "क्या ये कीमतें Vida से ली गई हैं?",
+        "bn": "এই দামগুলো কি Vida-র দেওয়া?"
+      },
+      "a": {
+        "en": "No. Vida's site could not be opened, so the prices come from ZigWheels and apply to Delhi. The VX2 price is for the VX2 Plus KKR Limited Edition; the regular VX2 variants cost more there. Autocar India shows much lower starting prices for both scooters. Ask a Vida dealer for the current price and the subsidy.",
+        "hi": "नहीं। Vida की वेबसाइट नहीं खुल पाई, इसलिए ये कीमतें ZigWheels से ली गई हैं और दिल्ली की हैं। VX2 की कीमत VX2 Plus KKR Limited Edition की है; वहाँ VX2 के आम वेरिएंट इससे महँगे हैं। Autocar India पर दोनों स्कूटर की शुरुआती कीमतें इससे काफ़ी कम हैं। मौजूदा कीमत और सब्सिडी के बारे में Vida डीलर से पूछ लें।",
+        "bn": "না। Vida-র সাইট খোলা যায়নি, তাই দামগুলো ZigWheels থেকে নেওয়া, আর এগুলো দিল্লির দাম। VX2-র দামটা VX2 Plus KKR Limited Edition-এর; সেখানে VX2-র সাধারণ ভ্যারিয়েন্টগুলোর দাম আরও বেশি। Autocar India-তে দুটো স্কুটারেরই শুরুর দাম অনেক কম দেখাচ্ছে। এখনকার দাম আর ভর্তুকির কথা Vida ডিলারের কাছে জেনে নিন।"
+      }
+    }
+  ],
+  "owner_note": "Prices are from ZigWheels pages marked January 2027, not official. BIG CONFLICT, please confirm with Vida: Autocar India (Delhi, updated 26 and 28 December 2026) starts the VX2 at 74,490 and the V2 at 1,04,990, against 1,15,990 and 1,60,999 on ZigWheels. Autocar's own July 2026 article gave 99,490 for the VX2 Go 2.2 before subsidy, so its price table may be old or after subsidy. Its July 2026 V2 article says the V2 prices (1.05 and 1.10 lakh) include the subsidy. The sites also disagree on the VX2 Plus 4.4 front brake: Autocar India says disc, ZigWheels says drum; the FAQ follows Autocar India, so check it with Vida. Also, the ZigWheels VX2 starting price belongs to the VX2 Plus KKR Limited Edition; the lowest regular variant there is the VX2 Go 2.2 at 1,19,990. Dirt.E K3 (69,990 on both sites) is left out of the table: it is a children's off-road bike that ZigWheels says is not road-legal, and no segment in the format fits it. Site address is the one Hero MotoCorp's own site links to; it could not be opened here."
+}

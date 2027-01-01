@@ -1,0 +1,126 @@
+{
+  "slug": "ultraviolette-bikes",
+  "name": "Ultraviolette",
+  "site": "https://www.ultraviolette.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: Ultraviolette X47 Venom",
+      "url": "https://www.zigwheels.com/ultraviolette-bikes/x47-venom/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Ultraviolette F77",
+      "url": "https://www.zigwheels.com/ultraviolette-bikes/f77/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: Ultraviolette F77 SuperStreet",
+      "url": "https://www.zigwheels.com/ultraviolette-bikes/f77-superstreet/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Autocar India: Ultraviolette X-47 Venom deliveries begin",
+      "url": "https://www.autocarindia.com/bike-news/ultraviolette-x-47-venom-deliveries-begin-in-phased-manner-441411",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "Autocar India: Ultraviolette battery subscription",
+      "url": "https://www.autocarindia.com/bike-news/ultraviolette-x-47-and-f77-prices-reduced-with-baas-439150",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "Autocar India: Ultraviolette bikes",
+      "url": "https://www.autocarindia.com/bikes/ultraviolette-automotive",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Ultraviolette is an electric motorcycle maker based in Bengaluru. It sells the F77 sports bike, the F77 SuperStreet and the newer X47 Venom, which replaced the X47 Crossover in late 2026. Two more models, the Tesseract scooter and the Shockwave bike, have been shown but are not on sale yet.",
+    "hi": "Ultraviolette बेंगलुरु की इलेक्ट्रिक बाइक कंपनी है। यह F77 स्पोर्ट्स बाइक, F77 SuperStreet और नई X47 Venom बेचती है, जिसने 2026 के आखिर में X47 Crossover की जगह ली। दो और मॉडल, Tesseract स्कूटर और Shockwave बाइक, दिखाए जा चुके हैं, लेकिन अभी बिक्री पर नहीं हैं।",
+    "bn": "Ultraviolette বেঙ্গালুরুর ইলেকট্রিক বাইক কোম্পানি। এরা F77 স্পোর্টস বাইক, F77 SuperStreet আর নতুন X47 Venom বিক্রি করে। X47 Venom 2026-এর শেষ দিকে X47 Crossover-এর জায়গা নিয়েছে। আরও দুটো মডেল, Tesseract স্কুটার আর Shockwave বাইক, দেখানো হয়েছে, কিন্তু এখনও বিক্রি শুরু হয়নি।"
+  },
+  "range": [
+    {
+      "name": "X47 Venom",
+      "segment": "adventure",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 265000,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "F77",
+      "segment": "sports",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 309000,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    },
+    {
+      "name": "F77 SuperStreet",
+      "segment": "sports",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 309000,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "What range does Ultraviolette claim for its bikes?",
+        "hi": "Ultraviolette अपनी बाइकों की कितनी रेंज क्लेम करती है?",
+        "bn": "Ultraviolette নিজের বাইকের কত রেঞ্জ দাবি করে?"
+      },
+      "a": {
+        "en": "The F77 and F77 SuperStreet have a claimed range of 211 km with the 7.1 kWh battery and 323 km with the 10.3 kWh battery. The X47 Venom has a claimed range of 227 km with the 7.5 kWh battery and 343 km with the 11 kWh battery.",
+        "hi": "F77 और F77 SuperStreet की क्लेम की गई रेंज 7.1 kWh बैटरी के साथ 211 km और 10.3 kWh बैटरी के साथ 323 km है। X47 Venom की क्लेम की गई रेंज 7.5 kWh बैटरी के साथ 227 km और 11 kWh बैटरी के साथ 343 km है।",
+        "bn": "F77 আর F77 SuperStreet-এর দাবি করা রেঞ্জ 7.1 kWh ব্যাটারিতে 211 km আর 10.3 kWh ব্যাটারিতে 323 km। X47 Venom-এর দাবি করা রেঞ্জ 7.5 kWh ব্যাটারিতে 227 km আর 11 kWh ব্যাটারিতে 343 km।"
+      }
+    },
+    {
+      "q": {
+        "en": "Will the X47 Venom price go up?",
+        "hi": "क्या X47 Venom की कीमत बढ़ेगी?",
+        "bn": "X47 Venom-এর দাম কি বাড়বে?"
+      },
+      "a": {
+        "en": "Yes, according to Autocar India. The present price is introductory and is set to rise after the first 5,000 customers. Ask the dealer whether the introductory price still applies.",
+        "hi": "हाँ, Autocar India के मुताबिक बढ़ेगी। अभी की कीमत शुरुआती ऑफ़र वाली है और पहले 5,000 ग्राहकों के बाद बढ़नी है। डीलर से पूछ लें कि यह कीमत अभी लागू है या नहीं।",
+        "bn": "হ্যাঁ, Autocar India তেমনই জানিয়েছে। এখনকার দামটা শুরুর অফারের দাম, প্রথম 5,000 ক্রেতার পর তা বাড়ার কথা। এই দাম এখনও চলছে কি না, ডিলারের কাছে জেনে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can I pay for the battery separately?",
+        "hi": "क्या बैटरी के पैसे अलग से दे सकते हैं?",
+        "bn": "ব্যাটারির টাকা কি আলাদা করে দেওয়া যায়?"
+      },
+      "a": {
+        "en": "Autocar India reported in March 2026 that Ultraviolette started a plan called Battery Flex for the X47 and F77. You pay less for the bike at the start and pay for the battery every month for five years, after which the battery is yours. The prices in our table are for the bike with its battery. Ask the dealer if the plan covers the X47 Venom.",
+        "hi": "Autocar India ने मार्च 2026 में बताया था कि Ultraviolette ने X47 और F77 के लिए Battery Flex नाम का प्लान शुरू किया है। इसमें बाइक के लिए शुरू में कम पैसे देने होते हैं और बैटरी के पैसे पाँच साल तक हर महीने देने होते हैं, उसके बाद बैटरी आपकी हो जाती है। हमारी टेबल की कीमतें बैटरी के साथ बाइक की हैं। यह प्लान X47 Venom पर मिलता है या नहीं, डीलर से पूछ लें।",
+        "bn": "Autocar India 2026-এর মার্চে জানিয়েছিল, Ultraviolette X47 আর F77-এর জন্য Battery Flex নামে একটা প্ল্যান চালু করেছে। এতে শুরুতে বাইকের জন্য কম টাকা দিতে হয়, আর ব্যাটারির টাকা পাঁচ বছর ধরে মাসে মাসে দিতে হয়। তারপর ব্যাটারিটা আপনার হয়ে যায়। আমাদের তালিকার দাম ব্যাটারি সহ বাইকের। X47 Venom-এ এই প্ল্যান আছে কি না, ডিলারের কাছে জেনে নিন।"
+      }
+    }
+  ],
+  "owner_note": "New brand file. All prices are ZigWheels Delhi ex-showroom figures marked January 2027, not official, because Ultraviolette's own site cannot be opened from here. Autocar India gives 2,65,000 for the X-47 Venom in Delhi (updated 27 November 2026) and a rounded 3.09 lakh for both F77 bikes. The X47 Venom price is introductory: Autocar India (25 November 2026) says all variants go up by 35,000 after the first 5,000 customers (that story quotes Bengaluru prices), so re-check this row often. That the table prices include the battery is read from the gap between them and the separate Battery Flex prices, not from a line on ZigWheels. Autocar India writes the name as X-47. Segment for the X47 Venom is our choice: Autocar India calls the earlier X-47 a crossover, ZigWheels calls it a sports bike. Tesseract and Shockwave belong in the upcoming list. Site address is from general knowledge: this environment could not open it, so check the link before publishing."
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "river-scooters",
+  "name": "River",
+  "site": "https://www.rideriver.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: River Indie",
+      "url": "https://www.zigwheels.com/river-bikes/indie/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Autocar India: River Indie price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/river/indie/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Autocar India: electric two-wheeler sales in 2026",
+      "url": "https://www.autocarindia.com/bike-news/record-22-lakh-electric-two-wheelers-sold-in-2026-441733",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "River makes electric scooters and sells one model in India, the Indie. It has a 4 kWh battery, 14-inch wheels and disc brakes at both ends. Autocar India reports that two new River models are due in early 2027.",
+    "hi": "River इलेक्ट्रिक स्कूटर बनाती है और भारत में उसका एक ही मॉडल बिकता है, Indie। इसमें 4 kWh की बैटरी, 14 इंच के पहिये और आगे-पीछे दोनों तरफ़ डिस्क ब्रेक हैं। Autocar India के मुताबिक River के दो नए मॉडल 2027 की शुरुआत में आने वाले हैं।",
+    "bn": "River ইলেকট্রিক স্কুটার তৈরি করে, আর ভারতে এর একটাই মডেল বিক্রি হয়, Indie। এতে আছে 4 kWh-এর ব্যাটারি, 14 ইঞ্চির চাকা আর সামনে-পিছনে দুদিকেই ডিস্ক ব্রেক। Autocar India জানিয়েছে, 2027-এর শুরুর দিকে River-এর দুটো নতুন মডেল আসার কথা।"
+  },
+  "range": [
+    {
+      "name": "Indie",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 157499,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "How far does the River Indie go on one charge?",
+        "hi": "River Indie एक बार चार्ज करने पर कितना चलता है?",
+        "bn": "River Indie একবার চার্জে কত দূর যায়?"
+      },
+      "a": {
+        "en": "ZigWheels lists a claimed range of 163 km, and Autocar India lists 160 km. Range on the road is usually lower than the claimed figure.",
+        "hi": "ZigWheels पर इसकी कंपनी द्वारा बताई गई रेंज 163 km है और Autocar India पर 160 km। सड़क पर रेंज आम तौर पर इससे कम मिलती है।",
+        "bn": "ZigWheels-এ কোম্পানির দাবি করা রেঞ্জ 163 km, আর Autocar India-তে 160 km। রাস্তায় রেঞ্জ সাধারণত এর চেয়ে কম হয়।"
+      }
+    },
+    {
+      "q": {
+        "en": "How many variants does the River Indie have?",
+        "hi": "River Indie के कितने वेरिएंट हैं?",
+        "bn": "River Indie-র কটা ভ্যারিয়েন্ট আছে?"
+      },
+      "a": {
+        "en": "There is one variant, and it comes in five colours.",
+        "hi": "इसका एक ही वेरिएंट है, जो पाँच रंगों में आता है।",
+        "bn": "একটাই ভ্যারিয়েন্ট আছে, পাঁচটা রঙে পাওয়া যায়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Are these prices from River?",
+        "hi": "क्या ये कीमतें River से ली गई हैं?",
+        "bn": "এই দামগুলো কি River-এর দেওয়া?"
+      },
+      "a": {
+        "en": "No. River's site could not be opened, so the price comes from ZigWheels and applies to Delhi. Autocar India shows a slightly lower price. Ask a River store for the current price.",
+        "hi": "नहीं। River की वेबसाइट नहीं खुल पाई, इसलिए कीमत ZigWheels से ली गई है और दिल्ली की है। Autocar India पर कीमत इससे थोड़ी कम है। मौजूदा कीमत River के स्टोर से पूछ लें।",
+        "bn": "না। River-এর সাইট খোলা যায়নি, তাই দামটা ZigWheels থেকে নেওয়া, আর এটা দিল্লির দাম। Autocar India-তে দাম একটু কম দেখাচ্ছে। এখনকার দাম River-এর স্টোরে জেনে নিন।"
+      }
+    }
+  ],
+  "owner_note": "Price is from ZigWheels (Delhi, January 2027), not official. Autocar India shows 1,52,499 for Delhi (updated 28 December 2026), and a news story there dated 1 January 2027 also says about 1.52 lakh. The gap is a little over 3 percent, so please confirm with River. Site address is from general knowledge: this environment could not open it, so check the link before publishing."
+}

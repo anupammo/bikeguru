@@ -1,0 +1,92 @@
+{
+  "slug": "kinetic-scooters",
+  "name": "Kinetic",
+  "site": "https://kineticev.in",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: Kinetic DX EV",
+      "url": "https://www.zigwheels.com/kinetic-bikes/dx/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Autocar India: Kinetic scooters",
+      "url": "https://www.autocarindia.com/bikes/kinetic",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Autocar India: Kinetic DX gets bigger batteries",
+      "url": "https://www.autocarindia.com/bike-news/kinetic-dx-range-gets-bigger-batteries-up-to-132km-range-440692",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "ZigWheels: Kinetic scooters",
+      "url": "https://www.zigwheels.com/kinetic-scooters/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Kinetic Watts & Volts, a company under Kinetic Engineering, sells one electric scooter, the Kinetic DX. Its name and shape come from the old petrol Kinetic Honda DX. It is sold as the DX and the DX Plus, and each has two battery sizes.",
+    "hi": "Kinetic Engineering की कंपनी Kinetic Watts & Volts एक इलेक्ट्रिक स्कूटर बेचती है, जिसका नाम Kinetic DX है। इसका नाम और आकार पुराने पेट्रोल स्कूटर Kinetic Honda DX से लिया गया है। यह DX और DX Plus में आता है, और दोनों में बैटरी के दो साइज़ मिलते हैं।",
+    "bn": "Kinetic Engineering-এর কোম্পানি Kinetic Watts & Volts একটাই ইলেকট্রিক স্কুটার বিক্রি করে, তার নাম Kinetic DX। এর নাম আর গড়ন এসেছে পুরনো পেট্রোল স্কুটার Kinetic Honda DX থেকে। এটা DX আর DX Plus, এই দুই ভার্সনে পাওয়া যায়, দুটোতেই ব্যাটারির দুটো সাইজ আছে।"
+  },
+  "range": [
+    {
+      "name": "DX",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 116499,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the range of the Kinetic DX?",
+        "hi": "Kinetic DX की रेंज कितनी है?",
+        "bn": "Kinetic DX-এর রেঞ্জ কত?"
+      },
+      "a": {
+        "en": "With the 2.6 kWh battery the claimed range is 102 km for the DX and 105 km for the DX Plus. The DX Plus with the 3.1 kWh battery has a claimed range of 132 km.",
+        "hi": "2.6 kWh बैटरी के साथ क्लेम की गई रेंज DX की 102 km और DX Plus की 105 km है। 3.1 kWh बैटरी वाले DX Plus की क्लेम की गई रेंज 132 km है।",
+        "bn": "2.6 kWh ব্যাটারিতে দাবি করা রেঞ্জ DX-এর 102 km আর DX Plus-এর 105 km। 3.1 kWh ব্যাটারির DX Plus-এর দাবি করা রেঞ্জ 132 km।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can I take the battery out to charge it?",
+        "hi": "क्या चार्ज करने के लिए बैटरी निकाल सकते हैं?",
+        "bn": "চার্জ দেওয়ার জন্য ব্যাটারি কি খোলা যায়?"
+      },
+      "a": {
+        "en": "No. ZigWheels says the 2.6 kWh battery is fixed in the scooter, so you need a charging point where you park.",
+        "hi": "नहीं। ZigWheels के मुताबिक 2.6 kWh की बैटरी स्कूटर में फ़िक्स है, इसलिए पार्किंग की जगह पर चार्जिंग पॉइंट चाहिए।",
+        "bn": "না। ZigWheels জানিয়েছে, 2.6 kWh ব্যাটারিটা স্কুটারে ফিক্স করা, তাই যেখানে স্কুটার রাখেন সেখানে চার্জিং পয়েন্ট লাগবে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is this price from Kinetic?",
+        "hi": "क्या यह कीमत Kinetic से ली गई है?",
+        "bn": "এই দামটা কি Kinetic-এর দেওয়া?"
+      },
+      "a": {
+        "en": "No. It comes from ZigWheels and applies to Delhi. Autocar India shows a lower starting price, so ask a Kinetic dealer for the current price.",
+        "hi": "नहीं। यह कीमत ZigWheels से ली गई है और दिल्ली की है। Autocar India पर शुरुआती कीमत इससे कम है, इसलिए Kinetic डीलर से मौजूदा कीमत पूछ लें।",
+        "bn": "না। দামটা ZigWheels থেকে নেওয়া, আর এটা দিল্লির দাম। Autocar India-তে শুরুর দাম আরও কম দেখাচ্ছে, তাই এখনকার দাম Kinetic ডিলারের কাছে জেনে নিন।"
+      }
+    }
+  ],
+  "owner_note": "New brand file, one scooter, kept apart from Kinetic Green because the two are separate companies. The price is ZigWheels' Delhi ex-showroom figure for the DX 2.6 kWh, marked January 2027, not official, because Kinetic's own site cannot be opened from here. It differs by more than 3 percent from Autocar India, which has 1,11,499 (page updated 25 December 2026). The DX Plus is a variant here: ZigWheels 1,22,499. Autocar India's September 2026 news calls the larger DX battery 3 kWh while ZigWheels and Autocar India's price page say 3.1 kWh, and range for that variant was not announced then, so the text leaves it out. The no-removable-battery answer comes from the Q&A on ZigWheels' Kinetic brand page. Site address is from general knowledge: this environment could not open it, so check the link before publishing."
+}

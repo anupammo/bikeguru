@@ -1,0 +1,394 @@
+{
+  "slug": "triumph-bikes",
+  "name": "Triumph",
+  "site": "https://www.triumphmotorcycles.in",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Triumph India: Speed T4",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/classic/speed/speed-t4",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Triumph India: Speed 400",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/classic/speed-400",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Triumph India: Tracker 400",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/classic/tracker/tracker-400",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Triumph India: Bonneville T4",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/classic/bonneville/bonneville-t4",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "Triumph India: Scrambler 400 X",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/classic/scrambler/scrambler-400-x",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "Triumph India: Thruxton 400",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/classic/thruxton/thruxton-400",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "Triumph India: Bonneville T40",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/classic/bonneville/bonneville-t40",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s8",
+      "title": "Triumph India: Scrambler 400 XC",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/classic/scrambler/scrambler-400-xc",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s9",
+      "title": "Triumph India: Trident 660",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/roadsters/trident",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s10",
+      "title": "Triumph India: Bonneville T100",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/classic/bonneville/bonneville-t100",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s11",
+      "title": "Triumph India: Daytona 660",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/sport/daytona-660",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s12",
+      "title": "Triumph India: Speed Twin 900",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/classic/speed/speed-twin-900",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s13",
+      "title": "Triumph India: Trident 800",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/roadsters/trident/trident-800",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s14",
+      "title": "Triumph India: Street Triple 765 R",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/roadsters/street-triple/street-triple-765-r-2023",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s15",
+      "title": "Triumph India: Bonneville T120",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/classic/bonneville/bonneville-t120",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s16",
+      "title": "Triumph India: Scrambler 1200 X",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/classic/scrambler/scrambler-1200-x",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s17",
+      "title": "Triumph India: Speed Twin 1200",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/classic/speed/speed-twin-1200",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s18",
+      "title": "Triumph India: Tiger 900 GT",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/adventure/tiger-900/tiger-900-gt",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s19",
+      "title": "Triumph India: Tiger 1200 GT Pro",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/adventure/tiger-1200/tiger-1200-gt-pro-2024",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s20",
+      "title": "Triumph India: Rocket 3 Storm",
+      "url": "https://www.triumphmotorcycles.in/motorcycles/rocket/rocket-3/rocket-3-r-storm",
+      "official": true,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Triumph's India range starts with 349 cc and 350 cc single-cylinder bikes such as the Speed T4, Speed 400 and Bonneville T40. Above them are 660 cc to 1200 cc roadsters and classics, the Tiger adventure bikes and the 2458 cc Rocket 3 Storm. The table shows 20 models; Triumph also sells others, such as the Bonneville Bobber and the Speed Triple 1200.",
+    "hi": "भारत में Triumph की रेंज 349 cc और 350 cc की सिंगल सिलेंडर बाइकों से शुरू होती है, जैसे Speed T4, Speed 400 और Bonneville T40। इनके ऊपर 660 cc से 1200 cc तक की रोडस्टर और क्लासिक बाइकें, Tiger एडवेंचर बाइकें और 2458 cc की Rocket 3 Storm हैं। टेबल में 20 मॉडल हैं। इनके अलावा Triumph दूसरी बाइकें भी बेचती है, जैसे Bonneville Bobber और Speed Triple 1200।",
+    "bn": "ভারতে Triumph-এর রেঞ্জ শুরু হয় 349 cc আর 350 cc-র সিঙ্গল সিলিন্ডার বাইক দিয়ে, যেমন Speed T4, Speed 400 আর Bonneville T40। এর উপরে আছে 660 cc থেকে 1200 cc-র রোডস্টার ও ক্লাসিক বাইক, Tiger অ্যাডভেঞ্চার বাইক আর 2458 cc-র Rocket 3 Storm। টেবিলে 20টা মডেল আছে; Triumph আরও বাইক বিক্রি করে, যেমন Bonneville Bobber আর Speed Triple 1200।"
+  },
+  "range": [
+    {
+      "name": "Speed T4",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 349,
+      "price_from": 210158,
+      "city": "India",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "Speed 400",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 349,
+      "price_from": 235327,
+      "city": "India",
+      "source": "s2",
+      "model": "triumph-speed-400"
+    },
+    {
+      "name": "Tracker 400",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 349,
+      "price_from": 243069,
+      "city": "India",
+      "source": "s3",
+      "model": null
+    },
+    {
+      "name": "Bonneville T4",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 350,
+      "price_from": 254999,
+      "city": "India",
+      "source": "s4",
+      "model": null
+    },
+    {
+      "name": "Scrambler 400 X",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 349,
+      "price_from": 266166,
+      "city": "India",
+      "source": "s5",
+      "model": null
+    },
+    {
+      "name": "Thruxton 400",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 349,
+      "price_from": 276522,
+      "city": "India",
+      "source": "s6",
+      "model": null
+    },
+    {
+      "name": "Bonneville T40",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 350,
+      "price_from": 279999,
+      "city": "India",
+      "source": "s7",
+      "model": null
+    },
+    {
+      "name": "Scrambler 400 XC",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 349,
+      "price_from": 300667,
+      "city": "India",
+      "source": "s8",
+      "model": null
+    },
+    {
+      "name": "Trident 660",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 660,
+      "price_from": 899000,
+      "city": "India",
+      "source": "s9",
+      "model": null
+    },
+    {
+      "name": "Bonneville T100",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 900,
+      "price_from": 969000,
+      "city": "India",
+      "source": "s10",
+      "model": null
+    },
+    {
+      "name": "Daytona 660",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 660,
+      "price_from": 988400,
+      "city": "India",
+      "source": "s11",
+      "model": null
+    },
+    {
+      "name": "Speed Twin 900",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 900,
+      "price_from": 993000,
+      "city": "India",
+      "source": "s12",
+      "model": null
+    },
+    {
+      "name": "Trident 800",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 798,
+      "price_from": 1095000,
+      "city": "India",
+      "source": "s13",
+      "model": null
+    },
+    {
+      "name": "Street Triple 765 R",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 765,
+      "price_from": 1107000,
+      "city": "India",
+      "source": "s14",
+      "model": null
+    },
+    {
+      "name": "Bonneville T120",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 1200,
+      "price_from": 1247000,
+      "city": "India",
+      "source": "s15",
+      "model": null
+    },
+    {
+      "name": "Scrambler 1200 X",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 1200,
+      "price_from": 1289000,
+      "city": "India",
+      "source": "s16",
+      "model": null
+    },
+    {
+      "name": "Speed Twin 1200",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 1200,
+      "price_from": 1399000,
+      "city": "India",
+      "source": "s17",
+      "model": null
+    },
+    {
+      "name": "Tiger 900",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 888,
+      "price_from": 1475000,
+      "city": "India",
+      "source": "s18",
+      "model": null
+    },
+    {
+      "name": "Tiger 1200",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 1160,
+      "price_from": 1939000,
+      "city": "India",
+      "source": "s19",
+      "model": null
+    },
+    {
+      "name": "Rocket 3 Storm",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 2458,
+      "price_from": 2452000,
+      "city": "India",
+      "source": "s20",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Which is the lowest-priced Triumph bike in India?",
+        "hi": "भारत में सबसे कम कीमत वाली Triumph बाइक कौन सी है?",
+        "bn": "ভারতে সবচেয়ে কম দামের Triumph বাইক কোনটা?"
+      },
+      "a": {
+        "en": "The Speed T4 has the lowest starting price in Triumph's India range. The Speed 400 comes next.",
+        "hi": "भारत में Triumph की रेंज में सबसे कम शुरुआती कीमत Speed T4 की है। इसके बाद Speed 400 आती है।",
+        "bn": "Triumph-এর ভারতের রেঞ্জে Speed T4-এর শুরুর দাম সবচেয়ে কম। তার পরেই Speed 400।"
+      }
+    },
+    {
+      "q": {
+        "en": "What engine does the Triumph Bonneville T40 have?",
+        "hi": "Triumph Bonneville T40 में कौन सा इंजन है?",
+        "bn": "Triumph Bonneville T40-তে কোন ইঞ্জিন আছে?"
+      },
+      "a": {
+        "en": "It has a 350 cc TR Series engine, not the 1200 cc twin of the Bonneville T120. The lower-priced Bonneville T4 also has a 350 cc TR Series engine.",
+        "hi": "इसमें 350 cc का TR Series इंजन है, Bonneville T120 वाला 1200 cc का ट्विन इंजन नहीं। इससे कम कीमत वाली Bonneville T4 में भी 350 cc का TR Series इंजन है।",
+        "bn": "এতে 350 cc-র TR Series ইঞ্জিন আছে, Bonneville T120-র 1200 cc টুইন ইঞ্জিন নয়। এর চেয়ে কম দামের Bonneville T4-এও 350 cc-র TR Series ইঞ্জিন আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Where do these Triumph prices come from?",
+        "hi": "Triumph की ये कीमतें कहाँ से ली गई हैं?",
+        "bn": "Triumph-এর এই দামগুলো কোথা থেকে নেওয়া?"
+      },
+      "a": {
+        "en": "They come from Triumph India. The Speed 400 figure is on its Delhi price list. The pages for the other models name no city, so the table shows India. Ask a Triumph dealer for the price in your city.",
+        "hi": "ये कीमतें Triumph India से ली गई हैं। Speed 400 की कीमत उसकी दिल्ली वाली प्राइस लिस्ट में है। बाकी मॉडलों के पेज पर किसी शहर का नाम नहीं है, इसलिए टेबल में भारत लिखा है। अपने शहर की कीमत Triumph डीलर से पूछ लें।",
+        "bn": "দামগুলো Triumph India থেকে নেওয়া। Speed 400-এর দামটা তাদের দিল্লির দামের তালিকায় আছে। বাকি মডেলগুলোর পাতায় কোনও শহরের নাম নেই, তাই তালিকায় ভারত লেখা। আপনার শহরের দাম Triumph ডিলারের কাছে জেনে নিন।"
+      }
+    }
+  ],
+  "owner_note": "New brand file. All 20 prices were read on Triumph India model pages on 1 January 2027; those pages show a 'From' price without naming a city, a date or the words ex-showroom, so the city is India. Most match ZigWheels' Delhi ex-showroom prices for January 2027 exactly. The Speed 400 row now cites Triumph's Speed 400 page, which shows the same figure as the model file but no city. The model file cites triumphmotorcyclesindia.com for Delhi; that host is outside the list of sites checked here, so it was not opened. cc figures are from ZigWheels where Triumph's page did not state them. DIFFERENCE OVER 3 PERCENT: Tiger 1200. Triumph's site shows 19,39,000 for the GT Pro MY26 and 20,99,000 for the newer GT Pro; ZigWheels and Autocar India both start the Tiger 1200 at 20,79,000. The lower figure may be a price on remaining 2026 stock, so check it with a dealer. Tiger 900 is the MY27 GT: 14,75,000 on Triumph and Autocar India, 14,40,000 on ZigWheels (2.4 percent). Bonneville T4: its own page and both press sites show 2,54,999, but one menu card on Triumph's home page still says 'Price coming soon'. Left out to keep to 20: Bonneville Bobber (Triumph 13,79,000; ZigWheels 12,87,500; Autocar India 13,51,600), Bonneville Speedmaster, Speed Triple 1200 RS, Street Triple 798 RS, Scrambler 900. No price was found on the Tiger Sport 660 and 800 pages."
+}

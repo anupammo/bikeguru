@@ -1,0 +1,282 @@
+{
+  "slug": "harley-davidson-bikes",
+  "name": "Harley-Davidson",
+  "site": "https://www.harley-davidson.com/in/en/index.html",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Hero MotoCorp: Harley-Davidson X440 price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/harley-x440-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Hero MotoCorp: Harley-Davidson X440 T price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/x440-t-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: Harley-Davidson Nightster",
+      "url": "https://www.zigwheels.com/harley-davidson-bikes/nightster/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "ZigWheels: Harley-Davidson Sportster S",
+      "url": "https://www.zigwheels.com/harley-davidson-bikes/sportster-s/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "ZigWheels: Harley-Davidson Street Bob",
+      "url": "https://www.zigwheels.com/harley-davidson-bikes/street-bob/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "ZigWheels: Harley-Davidson Heritage Classic",
+      "url": "https://www.zigwheels.com/harley-davidson-bikes/heritage-classic/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "ZigWheels: Harley-Davidson Pan America 1250 Special",
+      "url": "https://www.zigwheels.com/harley-davidson-bikes/pan-america-1250/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s8",
+      "title": "ZigWheels: Harley-Davidson Fat Boy",
+      "url": "https://www.zigwheels.com/harley-davidson-bikes/fat-boy/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s9",
+      "title": "ZigWheels: Harley-Davidson Breakout",
+      "url": "https://www.zigwheels.com/harley-davidson-bikes/breakout/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s10",
+      "title": "ZigWheels: Harley-Davidson Street Glide",
+      "url": "https://www.zigwheels.com/harley-davidson-bikes/street-glide/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s11",
+      "title": "ZigWheels: Harley-Davidson Road Glide",
+      "url": "https://www.zigwheels.com/harley-davidson-bikes/road-glide/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s12",
+      "title": "ZigWheels: Harley-Davidson CVO Street Glide",
+      "url": "https://www.zigwheels.com/harley-davidson-bikes/cvo-street-glide/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s13",
+      "title": "ZigWheels: Harley-Davidson CVO Road Glide",
+      "url": "https://www.zigwheels.com/harley-davidson-bikes/cvo-road-glide/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s14",
+      "title": "Autocar India: Harley-Davidson bikes in India",
+      "url": "https://www.autocarindia.com/bikes/harley-davidson",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Harley-Davidson's India range runs from the 440 cc X440 and X440 T to large cruisers and touring bikes of up to 1982 cc. It also includes the Pan America 1250 Special adventure bike. Hero MotoCorp is Harley-Davidson's partner in India and makes the X440 here.",
+    "hi": "भारत में Harley-Davidson की रेंज 440 cc की X440 और X440 T से लेकर 1982 cc तक की बड़ी क्रूज़र और टूरिंग बाइकों तक जाती है। इसमें एडवेंचर बाइक Pan America 1250 Special भी है। भारत में Harley-Davidson की पार्टनर Hero MotoCorp है, जो X440 यहीं बनाती है।",
+    "bn": "ভারতে Harley-Davidson-এর রেঞ্জ 440 cc-র X440 ও X440 T থেকে 1982 cc পর্যন্ত বড় ক্রুজার ও ট্যুরিং বাইক পর্যন্ত। এর মধ্যে Pan America 1250 Special অ্যাডভেঞ্চার বাইকও আছে। ভারতে Harley-Davidson-এর পার্টনার Hero MotoCorp, X440 তারাই এখানে তৈরি করে।"
+  },
+  "range": [
+    {
+      "name": "X440",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 440,
+      "price_from": 235000,
+      "city": "Delhi",
+      "source": "s1",
+      "model": "harley-davidson-x440"
+    },
+    {
+      "name": "X440 T",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 440,
+      "price_from": 286000,
+      "city": "Delhi",
+      "source": "s2",
+      "model": "harley-davidson-x440"
+    },
+    {
+      "name": "Nightster",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 975,
+      "price_from": 1454000,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null
+    },
+    {
+      "name": "Sportster S",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 1252,
+      "price_from": 1805000,
+      "city": "Delhi",
+      "source": "s4",
+      "model": null
+    },
+    {
+      "name": "Street Bob",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 1923,
+      "price_from": 2023000,
+      "city": "Delhi",
+      "source": "s5",
+      "model": null
+    },
+    {
+      "name": "Heritage Classic",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 1923,
+      "price_from": 2571000,
+      "city": "Delhi",
+      "source": "s6",
+      "model": null
+    },
+    {
+      "name": "Pan America 1250 Special",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 1252,
+      "price_from": 2716000,
+      "city": "Delhi",
+      "source": "s7",
+      "model": null
+    },
+    {
+      "name": "Fat Boy",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 1923,
+      "price_from": 2803000,
+      "city": "Delhi",
+      "source": "s8",
+      "model": null
+    },
+    {
+      "name": "Breakout",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 1923,
+      "price_from": 3436000,
+      "city": "Delhi",
+      "source": "s9",
+      "model": null
+    },
+    {
+      "name": "Street Glide",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 1923,
+      "price_from": 4250000,
+      "city": "Delhi",
+      "source": "s10",
+      "model": null
+    },
+    {
+      "name": "Road Glide",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 1923,
+      "price_from": 4575000,
+      "city": "Delhi",
+      "source": "s11",
+      "model": null
+    },
+    {
+      "name": "CVO Street Glide",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 1982,
+      "price_from": 6303142,
+      "city": "Delhi",
+      "source": "s12",
+      "model": null
+    },
+    {
+      "name": "CVO Road Glide",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 1982,
+      "price_from": 6736720,
+      "city": "Delhi",
+      "source": "s13",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Which is the lowest-priced Harley-Davidson in India?",
+        "hi": "भारत में सबसे कम कीमत वाली Harley-Davidson कौन सी है?",
+        "bn": "ভারতে সবচেয়ে কম দামের Harley-Davidson কোনটা?"
+      },
+      "a": {
+        "en": "The X440 has the lowest starting price, followed by the X440 T. Of the larger bikes, the 975 cc Nightster costs the least.",
+        "hi": "सबसे कम शुरुआती कीमत X440 की है, उसके बाद X440 T आती है। बड़ी बाइकों में सबसे कम कीमत 975 cc की Nightster की है।",
+        "bn": "X440-র শুরুর দাম সবচেয়ে কম, তার পরে X440 T। বড় বাইকের মধ্যে সবচেয়ে কম দাম 975 cc-র Nightster-এর।"
+      }
+    },
+    {
+      "q": {
+        "en": "Are Harley-Davidson bikes made in India?",
+        "hi": "क्या Harley-Davidson की बाइकें भारत में बनती हैं?",
+        "bn": "Harley-Davidson-এর বাইক কি ভারতে তৈরি হয়?"
+      },
+      "a": {
+        "en": "The X440 is. Autocar India says Hero MotoCorp builds it at Neemrana in Rajasthan. Larger models such as the Fat Boy and Pan America 1250 are imported fully built.",
+        "hi": "X440 भारत में बनती है। Autocar India के मुताबिक Hero MotoCorp इसे राजस्थान के नीमराना में बनाती है। Fat Boy और Pan America 1250 जैसे बड़े मॉडल पूरी तरह बने हुए विदेश से आते हैं।",
+        "bn": "X440 ভারতে তৈরি হয়। Autocar India জানাচ্ছে, Hero MotoCorp এটা রাজস্থানের নিমরানায় তৈরি করে। Fat Boy আর Pan America 1250-এর মতো বড় মডেল পুরো তৈরি অবস্থায় বিদেশ থেকে আসে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Are these prices from Harley-Davidson?",
+        "hi": "क्या ये कीमतें Harley-Davidson से ली गई हैं?",
+        "bn": "এই দামগুলো কি Harley-Davidson-এর দেওয়া?"
+      },
+      "a": {
+        "en": "The X440 and X440 T prices come from Hero MotoCorp, which sells them. The other prices come from ZigWheels. All are for Delhi, so check with a dealer before you book.",
+        "hi": "X440 और X440 T की कीमतें इन्हें बेचने वाली Hero MotoCorp से ली गई हैं। बाकी कीमतें ZigWheels से हैं। सभी कीमतें दिल्ली की हैं, इसलिए बुकिंग से पहले डीलर से पूछ लें।",
+        "bn": "X440 আর X440 T-র দাম Hero MotoCorp-এর, তারাই এগুলো বিক্রি করে। বাকি দাম ZigWheels থেকে নেওয়া। সব দামই দিল্লির, তাই বুকিংয়ের আগে ডিলারের কাছে জেনে নিন।"
+      }
+    }
+  ],
+  "owner_note": "New brand file. The X440 row repeats the price, city and source of its model file. X440 T is a variant inside the X440 model file, so its model is left null as asked; you may prefer to link it to harley-davidson-x440. The other 11 prices are ZigWheels Delhi ex-showroom prices marked January 2027, not official; Autocar India's model pages, updated in December 2026, show the same figures. Harley-Davidson's own India site is outside this environment's network rules, so its address was not opened and should be clicked once. An Autocar India report on an earlier X440 price rise gives slightly different rounded figures; Hero's own page is used. Nightster Special (15,38,000) is a dearer version of the Nightster. The X350 T is listed as upcoming and is not included."
+}

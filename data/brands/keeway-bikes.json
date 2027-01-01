@@ -1,0 +1,147 @@
+{
+  "slug": "keeway-bikes",
+  "name": "Keeway",
+  "site": "https://www.keeway.com/in-en",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: Keeway SR 125",
+      "url": "https://www.zigwheels.com/keeway-bikes/sr125/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Keeway SR 250",
+      "url": "https://www.zigwheels.com/keeway-bikes/sr-250/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: Keeway Hypevolt-R",
+      "url": "https://www.zigwheels.com/keeway-bikes/hypevolt-r/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "ZigWheels: Keeway V302C",
+      "url": "https://www.zigwheels.com/keeway-bikes/v302c/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "Autocar India: Keeway Hypevolt-R launched",
+      "url": "https://www.autocarindia.com/bike-news/keeway-hypevolt-r-launched-in-india-440115",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "Autocar India: Keeway bikes",
+      "url": "https://www.autocarindia.com/bikes/keeway",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Keeway Hypevolt-R price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/keeway/hypevolt-r/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Keeway sells four models in India. The SR 125 and SR 250 are retro-style bikes, and the V302C is a bobber-style cruiser with a 298 cc V-twin engine. The Hypevolt-R is an electric scooter, launched in July 2026.",
+    "hi": "Keeway भारत में चार मॉडल बेचती है। SR 125 और SR 250 रेट्रो स्टाइल की बाइकें हैं, और V302C 298 cc के V-twin इंजन वाली बॉबर स्टाइल की क्रूज़र है। Hypevolt-R एक इलेक्ट्रिक स्कूटर है, जो जुलाई 2026 में लॉन्च हुआ था।",
+    "bn": "Keeway ভারতে চারটে মডেল বিক্রি করে। SR 125 আর SR 250 রেট্রো স্টাইলের বাইক, আর V302C হল 298 cc-র V-twin ইঞ্জিনের ববার স্টাইলের ক্রুজার। Hypevolt-R ইলেকট্রিক স্কুটার, লঞ্চ হয়েছে 2026-এর জুলাইয়ে।"
+  },
+  "range": [
+    {
+      "name": "SR 125",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 125,
+      "price_from": 129000,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "SR 250",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 223,
+      "price_from": 159000,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    },
+    {
+      "name": "Hypevolt-R",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 210000,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null,
+      "also": {
+        "price": 199000,
+        "source": "a1"
+      }
+    },
+    {
+      "name": "V302C",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 298,
+      "price_from": 449000,
+      "city": "Delhi",
+      "source": "s4",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the claimed range of the Keeway Hypevolt-R?",
+        "hi": "Keeway Hypevolt-R की क्लेम की गई रेंज कितनी है?",
+        "bn": "Keeway Hypevolt-R-এর দাবি করা রেঞ্জ কত?"
+      },
+      "a": {
+        "en": "Keeway claims an IDC range of 180 km and a top speed of 115 km/h. The two batteries together hold about 5 kWh and can be taken out for charging.",
+        "hi": "Keeway 180 km की IDC रेंज और 115 km/h की टॉप स्पीड का दावा करती है। इसमें दो बैटरियाँ हैं, जो मिलकर करीब 5 kWh की हैं और चार्ज करने के लिए निकाली जा सकती हैं।",
+        "bn": "Keeway 180 km IDC রেঞ্জ আর 115 km/h টপ স্পিডের দাবি করে। এতে দুটো ব্যাটারি আছে, মিলিয়ে প্রায় 5 kWh, আর চার্জ দেওয়ার জন্য সেগুলো খুলে নেওয়া যায়।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the difference between the SR 125 and the SR 250?",
+        "hi": "SR 125 और SR 250 में क्या फ़र्क है?",
+        "bn": "SR 125 আর SR 250-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The SR 125 has a 125 cc engine and weighs 120 kg. The SR 250 has a 223 cc engine with more power, and dual-channel ABS.",
+        "hi": "SR 125 में 125 cc का इंजन है और इसका वज़न 120 kg है। SR 250 में ज़्यादा ताकत वाला 223 cc का इंजन और डुअल-चैनल ABS है।",
+        "bn": "SR 125-এ 125 cc-র ইঞ্জিন, ওজন 120 kg। SR 250-তে বেশি পাওয়ারের 223 cc-র ইঞ্জিন আর ডুয়াল-চ্যানেল ABS আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Keeway has the lowest seat?",
+        "hi": "किस Keeway की सीट सबसे नीची है?",
+        "bn": "কোন Keeway-র সিট সবচেয়ে নিচু?"
+      },
+      "a": {
+        "en": "The V302C, with a 690 mm seat. The SR 125 and SR 250 seats are 780 mm high.",
+        "hi": "V302C की, जिसकी सीट 690 mm ऊँची है। SR 125 और SR 250 की सीट 780 mm ऊँची है।",
+        "bn": "V302C-র, সিটের উচ্চতা 690 mm। SR 125 আর SR 250-এর সিট 780 mm উঁচু।"
+      }
+    }
+  ],
+  "owner_note": "New page. No official price was read; prices are from ZigWheels pages marked January 2027. Hypevolt-R conflict (about 5.5 percent): ZigWheels says 2,10,000, Autocar India says 1,99,000 on a page updated 17 December 2026. Autocar India's July 2026 launch report called 1,99,000 an introductory price, so the higher, newer figure is used; please confirm with a dealer. Autocar India agrees on the other three models. The \"site\" address could not be opened from here; please click it once before publishing."
+}

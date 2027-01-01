@@ -1,0 +1,136 @@
+{
+  "slug": "vespa-scooters",
+  "name": "Vespa",
+  "site": "https://vespaindia.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: Vespa ZX",
+      "url": "https://www.zigwheels.com/vespa-bikes/zx-125/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Vespa 125",
+      "url": "https://www.zigwheels.com/vespa-bikes/125/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: Vespa S",
+      "url": "https://www.zigwheels.com/vespa-bikes/s/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "ZigWheels: Vespa 150",
+      "url": "https://www.zigwheels.com/vespa-bikes/150/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "ZigWheels: Vespa scooters in India",
+      "url": "https://www.zigwheels.com/vespa-scooters/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "Autocar India: Vespa scooters",
+      "url": "https://www.autocarindia.com/bikes/vespa",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Vespa sells only petrol scooters in India. The ZX and the 125 have a 124 cc engine, the 150 has a 149 cc engine, and the S comes with either one. The Officina 8, Qala and Tech are versions of these models, not separate scooters in our table.",
+    "hi": "Vespa भारत में सिर्फ़ पेट्रोल स्कूटर बेचती है। ZX और 125 में 124 cc का इंजन है, 150 में 149 cc का, और S दोनों इंजनों के साथ आता है। Officina 8, Qala और Tech इन्हीं मॉडलों के वेरिएंट हैं, इसलिए हमारी टेबल में अलग से नहीं दिए गए हैं।",
+    "bn": "Vespa ভারতে শুধু পেট্রোল স্কুটার বিক্রি করে। ZX আর 125-এ আছে 124 cc-র ইঞ্জিন, 150-তে 149 cc-র, আর S দুটো ইঞ্জিনেই পাওয়া যায়। Officina 8, Qala আর Tech এই মডেলগুলোরই ভ্যারিয়েন্ট, তাই আমাদের তালিকায় আলাদা করে দেওয়া হয়নি।"
+  },
+  "range": [
+    {
+      "name": "ZX",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 124,
+      "price_from": 114840,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "125",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 124,
+      "price_from": 127038,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    },
+    {
+      "name": "S",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 124,
+      "price_from": 130620,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null
+    },
+    {
+      "name": "150",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 149,
+      "price_from": 140885,
+      "city": "Delhi",
+      "source": "s4",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Which Vespa has the lowest starting price in India?",
+        "hi": "भारत में किस Vespa की शुरुआती कीमत सबसे कम है?",
+        "bn": "ভারতে কোন Vespa-র শুরুর দাম সবচেয়ে কম?"
+      },
+      "a": {
+        "en": "The Vespa ZX. It has a 124 cc engine and is sold in one variant.",
+        "hi": "Vespa ZX की। इसमें 124 cc का इंजन है और यह एक ही वेरिएंट में आता है।",
+        "bn": "Vespa ZX-এর। এতে 124 cc-র ইঞ্জিন আছে, আর এটা একটাই ভ্যারিয়েন্টে পাওয়া যায়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can I buy the Vespa S with the bigger engine?",
+        "hi": "क्या Vespa S बड़े इंजन के साथ मिलता है?",
+        "bn": "Vespa S কি বড় ইঞ্জিনে পাওয়া যায়?"
+      },
+      "a": {
+        "en": "Yes. ZigWheels lists the S as both S 125 and S 150. The starting price in our table is for the S 125.",
+        "hi": "हाँ। ZigWheels पर S के दो रूप हैं, S 125 और S 150। हमारी टेबल में शुरुआती कीमत S 125 की है।",
+        "bn": "হ্যাঁ। ZigWheels-এ S 125 আর S 150 দুটোই আছে। আমাদের তালিকার শুরুর দামটা S 125-এর।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is there an electric Vespa in India?",
+        "hi": "क्या भारत में इलेक्ट्रिक Vespa मिलता है?",
+        "bn": "ভারতে কি ইলেকট্রিক Vespa পাওয়া যায়?"
+      },
+      "a": {
+        "en": "Not yet. ZigWheels lists an electric Vespa as upcoming, without a launch date. All the models in our table run on petrol.",
+        "hi": "अभी नहीं। ZigWheels पर इलेक्ट्रिक Vespa आने वाले मॉडलों में है, लेकिन लॉन्च की तारीख नहीं दी गई है। हमारी टेबल के सभी मॉडल पेट्रोल से चलते हैं।",
+        "bn": "এখনও না। ZigWheels-এ ইলেকট্রিক Vespa আসন্ন মডেলের তালিকায় আছে, তবে লঞ্চের তারিখ দেওয়া নেই। আমাদের তালিকার সব মডেলই পেট্রোলে চলে।"
+      }
+    }
+  ],
+  "owner_note": "New page. No official price was read; all prices are from ZigWheels pages marked January 2027. Autocar India agrees within about 2 percent (ZX about 1.13 lakh, 125 about 1.26 lakh, S about 1.29 lakh, 150 about 1.40 lakh, pages updated 25 December 2026). Autocar India lists Officina 8, Tech and S Tech as separate models; ZigWheels treats them as variants, and we follow ZigWheels. The Tech 80th versions have no price yet. The \"site\" address could not be opened from here; please click it once before publishing."
+}

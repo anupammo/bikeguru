@@ -11,6 +11,11 @@ One page, one main search. Before adding a page, check that no row here already 
 | Brand | {brand} bikes price list | {brand} बाइक की कीमत | {brand} বাইকের দাম |
 | `/bikes-under-…` | bikes under ₹1, 1.5, 2 lakh | ₹1 लाख से कम की बाइक | 1 লাখ টাকার মধ্যে বাইক |
 | `/electric-scooters` | electric scooter price list | इलेक्ट्रिक स्कूटर की कीमत | ইলেকট্রিক স্কুটারের দাম |
+| `/ev` | electric bikes and scooters | इलेक्ट्रिक बाइक और स्कूटर | ইলেকট্রিক বাইক ও স্কুটার |
+| `/electric-bikes` | electric bike price list | इलेक्ट्रिक बाइक की कीमत | ইলেকট্রিক বাইকের দাম |
+| `/scooters` | petrol scooter price list | पेट्रोल स्कूटर की कीमत | পেট্রোল স্কুটারের দাম |
+| `/bikes-by-type` | commuter / sports / cruiser bikes price list | कम्यूटर, स्पोर्ट्स, क्रूज़र बाइक | কমিউটার, স্পোর্টস, ক্রুজার বাইক |
+| `/upcoming-bikes` | upcoming bikes, upcoming scooters | आने वाली बाइक | আসছে যেসব বাইক |
 | `/125cc-bikes`, `/150cc-160cc-bikes`, `/350cc-bikes` | 125cc bikes, 150cc / 160cc bikes, 350cc bikes | 125cc बाइक | 125cc বাইক |
 | `/bike-mileage-list` | bike mileage list | माइलेज के हिसाब से बाइक | মাইলেজ অনুযায়ী বাইক |
 | `/bike-seat-height-list` | bike seat height | बाइक की सीट की ऊँचाई | বাইকের সিটের উচ্চতা |

@@ -1,0 +1,169 @@
+{
+  "slug": "bgauss-scooters",
+  "name": "BGauss",
+  "site": "https://www.bgauss.com",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: BGauss OoWah",
+      "url": "https://www.zigwheels.com/bgauss-bikes/oowah/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: BGauss Max C12",
+      "url": "https://www.zigwheels.com/bgauss-bikes/c12i-max/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: BGauss RUV 350",
+      "url": "https://www.zigwheels.com/bgauss-bikes/ruv350/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "ZigWheels: BGauss C12 MaxR",
+      "url": "https://www.zigwheels.com/bgauss-bikes/c12-maxr/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "Autocar India: BGauss electric scooters",
+      "url": "https://www.autocarindia.com/bikes/bgauss",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "Autocar India: BGauss RUV 350 price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/bgauss/ruv-350/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "Autocar India: electric two-wheeler sales in 2026",
+      "url": "https://www.autocarindia.com/bike-news/record-22-lakh-electric-two-wheelers-sold-in-2026-441733",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: BGauss OoWah price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/bgauss/oowah/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: BGauss Max C12 price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/bgauss/max-c12/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "BGauss sells only electric scooters in India. The range has four models: the OoWah, the Max C12, the RUV 350 with 16-inch wheels, and the C12 MaxR with a 3.8 kWh battery.",
+    "hi": "BGauss भारत में सिर्फ़ इलेक्ट्रिक स्कूटर बेचती है। इसकी रेंज में चार मॉडल हैं: OoWah, Max C12, 16 इंच के पहियों वाला RUV 350 और 3.8 kWh बैटरी वाला C12 MaxR।",
+    "bn": "BGauss ভারতে শুধু ইলেকট্রিক স্কুটার বিক্রি করে। এর রেঞ্জে চারটে মডেল আছে: OoWah, Max C12, 16 ইঞ্চি চাকার RUV 350 আর 3.8 kWh ব্যাটারির C12 MaxR।"
+  },
+  "range": [
+    {
+      "name": "OoWah",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 96990,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null,
+      "also": {
+        "price": 89990,
+        "source": "a1"
+      }
+    },
+    {
+      "name": "Max C12",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 109990,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null,
+      "also": {
+        "price": 99990,
+        "source": "a2"
+      }
+    },
+    {
+      "name": "RUV 350",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 146990,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null,
+      "also": {
+        "price": 114990,
+        "source": "s6"
+      }
+    },
+    {
+      "name": "C12 MaxR",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 159990,
+      "city": "Delhi",
+      "source": "s4",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "What is different about the BGauss RUV 350?",
+        "hi": "BGauss RUV 350 में अलग क्या है?",
+        "bn": "BGauss RUV 350-তে আলাদা কী আছে?"
+      },
+      "a": {
+        "en": "It has 16-inch wheels, while the C12 MaxR has 12-inch wheels. Its battery is 3 kWh, and the claimed top speed is 75 km/h.",
+        "hi": "इसमें 16 इंच के पहिये हैं, जबकि C12 MaxR में 12 इंच के। इसकी बैटरी 3 kWh की है और कंपनी के मुताबिक टॉप स्पीड 75 km/h है।",
+        "bn": "এতে 16 ইঞ্চির চাকা আছে, আর C12 MaxR-এ 12 ইঞ্চির। এর ব্যাটারি 3 kWh-এর, আর কোম্পানির দাবি অনুযায়ী টপ স্পিড 75 km/h।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can the battery be taken out to charge at home?",
+        "hi": "क्या घर पर चार्ज करने के लिए बैटरी निकाली जा सकती है?",
+        "bn": "বাড়িতে চার্জ দেওয়ার জন্য ব্যাটারি কি খুলে নেওয়া যায়?"
+      },
+      "a": {
+        "en": "Not on the RUV 350 or the C12 MaxR. ZigWheels lists no removable battery for these two, so you need a charging point where you park.",
+        "hi": "RUV 350 और C12 MaxR में नहीं। ZigWheels के मुताबिक इन दोनों की बैटरी निकाली नहीं जा सकती, इसलिए जहाँ स्कूटर खड़ा करते हैं वहीं चार्जिंग पॉइंट चाहिए।",
+        "bn": "RUV 350 আর C12 MaxR-এ যায় না। ZigWheels জানিয়েছে, এই দুটোর ব্যাটারি খোলা যায় না, তাই যেখানে স্কুটার রাখবেন সেখানেই চার্জিং পয়েন্ট লাগবে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Are these prices from BGauss?",
+        "hi": "क्या ये कीमतें BGauss से ली गई हैं?",
+        "bn": "এই দামগুলো কি BGauss-এর দেওয়া?"
+      },
+      "a": {
+        "en": "No. The maker's site could not be opened, so the prices come from ZigWheels and apply to Delhi. Autocar India shows lower starting prices for every model except the C12 MaxR. Ask a BGauss dealer for the current price.",
+        "hi": "नहीं। कंपनी की वेबसाइट नहीं खुल पाई, इसलिए ये कीमतें ZigWheels से ली गई हैं और दिल्ली की हैं। C12 MaxR को छोड़कर बाकी सभी मॉडल की शुरुआती कीमतें Autocar India पर इससे कम हैं। मौजूदा कीमत BGauss डीलर से पूछ लें।",
+        "bn": "না। কোম্পানির সাইট খোলা যায়নি, তাই দামগুলো ZigWheels থেকে নেওয়া, আর এগুলো দিল্লির দাম। C12 MaxR ছাড়া বাকি সব মডেলের শুরুর দাম Autocar India-তে কম দেখাচ্ছে। এখনকার দাম BGauss ডিলারের কাছে জেনে নিন।"
+      }
+    }
+  ],
+  "owner_note": "Prices are from ZigWheels (Delhi, January 2027), not official. Autocar India (Delhi, updated 25 and 26 December 2026) is lower on three models: OoWah 89,990, Max C12 99,990, RUV 350 1,14,990 for a smaller-battery variant that ZigWheels no longer lists (its top variant is 1,34,990 against 1,46,990 on ZigWheels). C12 MaxR agrees at 1,59,990. ZigWheels marks the C12 MaxR battery as not removable but also lists a 'removable battery weight' of 32 kg, so confirm that answer too. One more doubt: an Autocar India story of 1 January 2027 says BGauss has no model below 1 lakh, which does not fit either site's OoWah price. Please confirm with a dealer. Site address is from general knowledge: this environment could not open it, so check the link before publishing."
+}

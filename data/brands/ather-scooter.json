@@ -31,12 +31,19 @@
       "url": "https://www.atherenergy.com/450/specifications",
       "official": true,
       "seen": "2027-01-01"
+    },
+    {
+      "id": "n1",
+      "title": "ZigWheels: Ather Konarc",
+      "url": "https://www.zigwheels.com/ather-energy-bikes/konarc/",
+      "official": false,
+      "seen": "2027-01-01"
     }
   ],
   "intro": {
-    "en": "Ather makes only electric scooters. The 450 range is the sporty one and the Rizta is the family scooter. The newer Konarc is on sale only in select cities, so it is not in our table yet. Prices here are for Bengaluru, after the offers and incentive that Ather takes off on its site.",
-    "hi": "Ather सिर्फ़ इलेक्ट्रिक स्कूटर बनाती है। 450 रेंज स्पोर्टी है और Rizta फ़ैमिली स्कूटर है। नया Konarc अभी सिर्फ़ चुनिंदा शहरों में मिल रहा है, इसलिए वह हमारी टेबल में नहीं है। यहाँ दी गई कीमतें बेंगलुरु की हैं। इनमें से वे ऑफ़र और इंसेंटिव घटा दिए गए हैं, जो Ather अपनी वेबसाइट पर घटाती है।",
-    "bn": "Ather শুধু ইলেকট্রিক স্কুটার তৈরি করে। 450 রেঞ্জ হল স্পোর্টি, আর Rizta ফ্যামিলি স্কুটার। নতুন Konarc এখন শুধু বাছাই করা কিছু শহরে পাওয়া যাচ্ছে, তাই সেটা এখনও আমাদের তালিকায় নেই। এখানে দেওয়া দামগুলো বেঙ্গালুরুর, Ather নিজের সাইটে অফার আর ইনসেনটিভ বাবদ যতটা কমায় তা বাদ দিয়ে।"
+    "en": "Ather makes only electric scooters. The 450 range is the sporty one and the Rizta is the family scooter. The newer Konarc is on sale only in select cities, and its price here is for Delhi before the state subsidy. The other prices are for Bengaluru, after the offers and incentive that Ather takes off on its site.",
+    "hi": "Ather सिर्फ़ इलेक्ट्रिक स्कूटर बनाती है। 450 रेंज स्पोर्टी है और Rizta फ़ैमिली स्कूटर है। नया Konarc अभी सिर्फ़ चुनिंदा शहरों में मिल रहा है, और यहाँ उसकी कीमत दिल्ली की है, राज्य की सब्सिडी घटाने से पहले की। बाकी कीमतें बेंगलुरु की हैं। इनमें से वे ऑफ़र और इंसेंटिव घटा दिए गए हैं, जो Ather अपनी वेबसाइट पर घटाती है।",
+    "bn": "Ather শুধু ইলেকট্রিক স্কুটার তৈরি করে। 450 রেঞ্জ হল স্পোর্টি, আর Rizta ফ্যামিলি স্কুটার। নতুন Konarc এখন শুধু বাছাই করা কিছু শহরে পাওয়া যাচ্ছে, আর এখানে তার দাম দিল্লির, রাজ্যের ভর্তুকি বাদ দেওয়ার আগের। বাকি দামগুলো বেঙ্গালুরুর, Ather নিজের সাইটে অফার আর ইনসেনটিভ বাবদ যতটা কমায় তা বাদ দিয়ে।"
   },
   "range": [
     {
@@ -78,6 +85,16 @@
       "city": "Bengaluru",
       "source": "s1",
       "model": null
+    },
+    {
+      "name": "Konarc S (125 km)",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 121549,
+      "city": "Delhi",
+      "source": "n1",
+      "model": null
     }
   ],
   "faqs": [
@@ -118,5 +135,5 @@
       }
     }
   ],
-  "owner_note": "Old hub replaced with the current range. Konarc is left out of the table: Ather's advertised introductory price is for the 100 km version, which its own page lists as an upcoming version, and Ather's price data marks Konarc booking as not open in Bengaluru. Add it once it is on sale there."
+  "owner_note": "Old hub replaced with the current range. Konarc is left out of the table: Ather's advertised introductory price is for the 100 km version, which its own page lists as an upcoming version, and Ather's price data marks Konarc booking as not open in Bengaluru. Add it once it is on sale there. Added 1 January 2027: Konarc S 125 km is the lowest version on sale: Ather's own page lists the cheaper 100 km version (advertised from 99,999) as upcoming, due in January to March 2027 (Ather writes Q4 FY27). ZigWheels (1,01,999) and Autocar India (99,999) already show a price for it, but Ather's own page is followed here. The price is ZigWheels' Delhi figure. It equals the price in Ather's own page data for New Delhi before a 27,000 state subsidy (94,549 after it), and that data shows booking as open in New Delhi but not in Bengaluru. Autocar India has 1,21,999, under 1 percent apart."
 }

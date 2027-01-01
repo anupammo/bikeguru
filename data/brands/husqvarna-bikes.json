@@ -1,0 +1,113 @@
+{
+  "slug": "husqvarna-bikes",
+  "name": "Husqvarna",
+  "site": "https://www.husqvarna-motorcycles.com/en-in.html",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: Husqvarna Vitpilen 250",
+      "url": "https://www.zigwheels.com/husqvarna-bikes/vitpilen-250/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Husqvarna Svartpilen 401",
+      "url": "https://www.zigwheels.com/husqvarna-bikes/svartpilen/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Autocar India: Husqvarna bikes in India",
+      "url": "https://www.autocarindia.com/bikes/husqvarna",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Autocar India: Husqvarna Vitpilen 250",
+      "url": "https://www.autocarindia.com/bikes/husqvarna/vitpilen-250",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Husqvarna Vitpilen 250 price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/husqvarna/vitpilen-250/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Husqvarna sells two bikes in India, the 249 cc Vitpilen 250 and the 399 cc Svartpilen 401. Autocar India says Bajaj Auto makes them, and that they share engines and major parts with KTM bikes.",
+    "hi": "Husqvarna भारत में दो बाइकें बेचती है: 249 cc की Vitpilen 250 और 399 cc की Svartpilen 401। Autocar India के मुताबिक इन्हें Bajaj Auto बनाती है, और इनके इंजन व बड़े पार्ट्स KTM की बाइकों जैसे ही हैं।",
+    "bn": "Husqvarna ভারতে দুটো বাইক বিক্রি করে, 249 cc-র Vitpilen 250 আর 399 cc-র Svartpilen 401। Autocar India জানাচ্ছে, এগুলো Bajaj Auto তৈরি করে, আর ইঞ্জিন ও বড় যন্ত্রাংশ KTM বাইকের সঙ্গে এক।"
+  },
+  "range": [
+    {
+      "name": "Vitpilen 250",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 249,
+      "price_from": 227944,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null,
+      "also": {
+        "price": 212963,
+        "source": "a1"
+      }
+    },
+    {
+      "name": "Svartpilen 401",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 399,
+      "price_from": 300330,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "Is the Husqvarna Vitpilen 250 still sold in India?",
+        "hi": "क्या Husqvarna Vitpilen 250 अब भी भारत में बिकती है?",
+        "bn": "Husqvarna Vitpilen 250 কি এখনও ভারতে বিক্রি হয়?"
+      },
+      "a": {
+        "en": "Yes. ZigWheels and Autocar India both list it as on sale. Autocar India adds that some dealers may not stock it, so call before you visit.",
+        "hi": "हाँ। ZigWheels और Autocar India दोनों पर यह बिक्री में है। Autocar India के मुताबिक कुछ डीलरों के पास यह स्टॉक में नहीं भी हो सकती है, इसलिए जाने से पहले फ़ोन कर लें।",
+        "bn": "হ্যাঁ। ZigWheels আর Autocar India, দুই জায়গাতেই এটা বিক্রির তালিকায় আছে। Autocar India জানাচ্ছে, কিছু ডিলারের কাছে এটা স্টকে নাও থাকতে পারে, তাই যাওয়ার আগে ফোন করে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does Husqvarna sell an adventure bike in India?",
+        "hi": "क्या Husqvarna भारत में एडवेंचर बाइक बेचती है?",
+        "bn": "Husqvarna কি ভারতে অ্যাডভেঞ্চার বাইক বিক্রি করে?"
+      },
+      "a": {
+        "en": "No. The India range has only the Vitpilen 250 and the Svartpilen 401.",
+        "hi": "नहीं। भारत की रेंज में सिर्फ़ Vitpilen 250 और Svartpilen 401 हैं।",
+        "bn": "না। ভারতের রেঞ্জে শুধু Vitpilen 250 আর Svartpilen 401 আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Are these prices from Husqvarna?",
+        "hi": "क्या ये कीमतें Husqvarna से ली गई हैं?",
+        "bn": "এই দামগুলো কি Husqvarna-র দেওয়া?"
+      },
+      "a": {
+        "en": "No. They come from ZigWheels and apply to Delhi. Autocar India shows a lower price for the Vitpilen 250, so ask a dealer before you book.",
+        "hi": "नहीं। ये कीमतें ZigWheels से ली गई हैं और दिल्ली की हैं। Autocar India पर Vitpilen 250 की कीमत इससे कम है, इसलिए बुकिंग से पहले डीलर से पूछ लें।",
+        "bn": "না। দামগুলো ZigWheels থেকে নেওয়া, আর এগুলো দিল্লির দাম। Autocar India-তে Vitpilen 250-এর দাম আরও কম দেখাচ্ছে, তাই বুকিংয়ের আগে ডিলারের কাছে জেনে নিন।"
+      }
+    }
+  ],
+  "owner_note": "New brand file. Both prices are ZigWheels Delhi ex-showroom prices marked January 2027, not official; Husqvarna's own site is outside this environment's network rules, so its address was not opened and should be clicked once. DIFFERENCE OVER 3 PERCENT: Vitpilen 250 is 2,27,944 on ZigWheels and 2,12,963 on Autocar India (page updated 3 December 2026), about 7 percent apart. Svartpilen 401 is 3,00,330 on ZigWheels and 2,97,741 on Autocar India (14 December 2026). ZigWheels gives the Svartpilen engine as 398 cc in one place and 399 cc in another; Autocar India says 399 cc."
+}

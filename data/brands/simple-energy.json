@@ -1,0 +1,133 @@
+{
+  "slug": "simple-energy",
+  "name": "Simple Energy",
+  "site": "https://www.simpleenergy.in",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "ZigWheels: Simple Energy Wave",
+      "url": "https://www.zigwheels.com/simple-energy-bikes/wave/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "ZigWheels: Simple Energy One",
+      "url": "https://www.zigwheels.com/simple-energy-bikes/simple-one/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: Simple Energy Ultra",
+      "url": "https://www.zigwheels.com/simple-energy-bikes/simple-ultra/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "Autocar India: Simple Wave variants explained",
+      "url": "https://www.autocarindia.com/auto-features/simple-wave-price-and-variants-explained-441018",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "Autocar India: Simple One price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/simple-energy/simple-one/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s6",
+      "title": "Autocar India: Simple Ultra price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/simple-energy/simple-ultra/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s7",
+      "title": "Autocar India: Simple Energy electric scooters",
+      "url": "https://www.autocarindia.com/bikes/simple-energy",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "intro": {
+    "en": "Simple Energy is an electric scooter maker from Bengaluru. The Wave is its family scooter, the One is the sportier model, and the Ultra has the largest battery in the range at 6.5 kWh.",
+    "hi": "Simple Energy बेंगलुरु की इलेक्ट्रिक स्कूटर कंपनी है। Wave इसका फ़ैमिली स्कूटर है, One ज़्यादा स्पोर्टी मॉडल है, और तीनों में सबसे बड़ी बैटरी Ultra में है, 6.5 kWh की।",
+    "bn": "Simple Energy হল বেঙ্গালুরুর ইলেকট্রিক স্কুটার কোম্পানি। Wave এর ফ্যামিলি স্কুটার, One বেশি স্পোর্টি মডেল, আর তিনটের মধ্যে সবচেয়ে বড় ব্যাটারি Ultra-তে, 6.5 kWh-এর।"
+  },
+  "range": [
+    {
+      "name": "Wave",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 109999,
+      "city": "Delhi",
+      "source": "s1",
+      "model": null
+    },
+    {
+      "name": "One",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 204999,
+      "city": "Delhi",
+      "source": "s2",
+      "model": null
+    },
+    {
+      "name": "Ultra",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 244999,
+      "city": "Delhi",
+      "source": "s3",
+      "model": null
+    }
+  ],
+  "faqs": [
+    {
+      "q": {
+        "en": "How many versions of the Simple Wave are there?",
+        "hi": "Simple Wave के कितने वेरिएंट हैं?",
+        "bn": "Simple Wave-এর কটা ভ্যারিয়েন্ট আছে?"
+      },
+      "a": {
+        "en": "There are six. The battery ranges from 2.2 kWh to 5 kWh, and the claimed range from 110 km to 243 km.",
+        "hi": "छह वेरिएंट हैं। बैटरी 2.2 kWh से 5 kWh तक है, और कंपनी के मुताबिक रेंज 110 km से 243 km तक है।",
+        "bn": "ছটা ভ্যারিয়েন্ট আছে। ব্যাটারি 2.2 kWh থেকে 5 kWh পর্যন্ত, আর কোম্পানির দাবি অনুযায়ী রেঞ্জ 110 km থেকে 243 km পর্যন্ত।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the base Simple Wave slower than the others?",
+        "hi": "क्या Simple Wave का बेस वेरिएंट बाकी से धीमा है?",
+        "bn": "Simple Wave-এর বেস ভ্যারিয়েন্ট কি বাকিগুলোর চেয়ে ধীর?"
+      },
+      "a": {
+        "en": "Yes. The Wave S with the 2.2 kWh battery has a 4.5 kW motor, while the other variants have 6.4 kW. Its claimed top speed is 70 km/h.",
+        "hi": "हाँ। 2.2 kWh बैटरी वाले Wave S में 4.5 kW की मोटर है, जबकि बाकी वेरिएंट में 6.4 kW की। कंपनी के मुताबिक इसकी टॉप स्पीड 70 km/h है।",
+        "bn": "হ্যাঁ। 2.2 kWh ব্যাটারির Wave S-এ আছে 4.5 kW-এর মোটর, বাকি ভ্যারিয়েন্টে 6.4 kW-এর। কোম্পানির দাবি অনুযায়ী এর টপ স্পিড 70 km/h।"
+      }
+    },
+    {
+      "q": {
+        "en": "Are these prices from Simple Energy?",
+        "hi": "क्या ये कीमतें Simple Energy से ली गई हैं?",
+        "bn": "এই দামগুলো কি Simple Energy-র দেওয়া?"
+      },
+      "a": {
+        "en": "No. The maker's site could not be opened, so the prices come from ZigWheels and apply to Delhi. Autocar India shows lower prices for the One and the Ultra. Ask a Simple Energy store for the current price.",
+        "hi": "नहीं। कंपनी की वेबसाइट नहीं खुल पाई, इसलिए ये कीमतें ZigWheels से ली गई हैं और दिल्ली की हैं। Autocar India पर One और Ultra की कीमतें इससे कम हैं। मौजूदा कीमत Simple Energy के स्टोर से पूछ लें।",
+        "bn": "না। কোম্পানির সাইট খোলা যায়নি, তাই দামগুলো ZigWheels থেকে নেওয়া, আর এগুলো দিল্লির দাম। Autocar India-তে One আর Ultra-র দাম কম দেখাচ্ছে। এখনকার দাম Simple Energy-র স্টোরে জেনে নিন।"
+      }
+    }
+  ],
+  "owner_note": "Prices are from ZigWheels (Delhi, January 2027), not official. The Wave agrees with Autocar India (1,09,999 for Delhi, updated 3 December 2026). Autocar India shows the One at 1,94,999 (updated 17 December 2026, about 5 percent lower) and the Ultra at 2,34,999 (updated 7 December 2026, about 4 percent lower). The sites also differ on the One's claimed range (265 km and 248 km), and on the Wave S 2.7 (ZigWheels lists its TFT version with a 3.7 kWh battery, Autocar India with 2.7 kWh), so neither is mentioned. Site address is from general knowledge: this environment could not open it, so check the link before publishing."
+}

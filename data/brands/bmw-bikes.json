@@ -59,12 +59,75 @@
       "url": "https://www.autocarindia.com/bike-news/bmw-g-310-gs-and-g-310-r-discontinued-in-india-435014",
       "official": false,
       "seen": "2027-01-01"
+    },
+    {
+      "id": "n1",
+      "title": "ZigWheels: BMW CE 04",
+      "url": "https://www.zigwheels.com/bmw-bikes/ce-04/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n2",
+      "title": "ZigWheels: BMW S 1000 R",
+      "url": "https://www.zigwheels.com/bmw-bikes/s-1000-r/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n3",
+      "title": "ZigWheels: BMW R 12",
+      "url": "https://www.zigwheels.com/bmw-bikes/r-12/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n4",
+      "title": "ZigWheels: BMW R 12 nineT",
+      "url": "https://www.zigwheels.com/bmw-bikes/r-12-ninet/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n5",
+      "title": "ZigWheels: BMW S 1000 RR",
+      "url": "https://www.zigwheels.com/bmw-bikes/2025-s-1000-rr/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n6",
+      "title": "ZigWheels: BMW R 12 G/S",
+      "url": "https://www.zigwheels.com/bmw-bikes/r-12-gs/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n7",
+      "title": "ZigWheels: BMW M 1000 R",
+      "url": "https://www.zigwheels.com/bmw-bikes/m-1000-r/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n8",
+      "title": "ZigWheels: BMW K 1600 Bagger",
+      "url": "https://www.zigwheels.com/bmw-bikes/k-1600-bagger/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n9",
+      "title": "ZigWheels: BMW K 1600 GTL",
+      "url": "https://www.zigwheels.com/bmw-bikes/1600/",
+      "official": false,
+      "seen": "2027-01-01"
     }
   ],
   "intro": {
-    "en": "BMW Motorrad's India range runs from the 312 cc G 310 RR sports bike to large touring and adventure bikes. It also includes the C 400 GT petrol scooter and the electric CE 02. The table shows the models whose prices we could read; BMW also sells other large bikes such as the S 1000 RR.",
-    "hi": "भारत में BMW Motorrad की रेंज 312 cc की स्पोर्ट्स बाइक G 310 RR से लेकर बड़ी टूरिंग और एडवेंचर बाइक तक जाती है। इसमें पेट्रोल स्कूटर C 400 GT और इलेक्ट्रिक CE 02 भी शामिल हैं। टेबल में वे मॉडल हैं जिनकी कीमतें हम देख पाए; BMW, S 1000 RR जैसी दूसरी बड़ी बाइकें भी बेचती है।",
-    "bn": "ভারতে BMW Motorrad-এর রেঞ্জ 312 cc-র G 310 RR স্পোর্টস বাইক থেকে বড় ট্যুরিং ও অ্যাডভেঞ্চার বাইক পর্যন্ত। এর মধ্যে C 400 GT পেট্রোল স্কুটার আর ইলেকট্রিক CE 02-ও আছে। যে মডেলগুলোর দাম আমরা দেখতে পেয়েছি, টেবিলে সেগুলোই আছে; BMW আরও বড় বাইকও বিক্রি করে, যেমন S 1000 RR।"
+    "en": "BMW Motorrad's India range runs from the 312 cc G 310 RR sports bike to large touring and adventure bikes. It also includes the C 400 GT petrol scooter and the electric CE 02 and CE 04. The table shows the models whose prices we could read.",
+    "hi": "भारत में BMW Motorrad की रेंज 312 cc की स्पोर्ट्स बाइक G 310 RR से लेकर बड़ी टूरिंग और एडवेंचर बाइक तक जाती है। इसमें पेट्रोल स्कूटर C 400 GT और इलेक्ट्रिक CE 02 और CE 04 भी शामिल हैं। टेबल में वे मॉडल हैं जिनकी कीमतें हम देख पाए।",
+    "bn": "ভারতে BMW Motorrad-এর রেঞ্জ 312 cc-র G 310 RR স্পোর্টস বাইক থেকে বড় ট্যুরিং ও অ্যাডভেঞ্চার বাইক পর্যন্ত। এর মধ্যে C 400 GT পেট্রোল স্কুটার আর ইলেকট্রিক CE 02 ও CE 04-ও আছে। যে মডেলগুলোর দাম আমরা দেখতে পেয়েছি, টেবিলে সেগুলোই আছে।"
   },
   "range": [
     {
@@ -136,6 +199,96 @@
       "city": "Delhi",
       "source": "s7",
       "model": null
+    },
+    {
+      "name": "CE 04",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 1525000,
+      "city": "Delhi",
+      "source": "n1",
+      "model": null
+    },
+    {
+      "name": "S 1000 R",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 999,
+      "price_from": 2225000,
+      "city": "Delhi",
+      "source": "n2",
+      "model": null
+    },
+    {
+      "name": "R 12",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 1170,
+      "price_from": 2250000,
+      "city": "Delhi",
+      "source": "n3",
+      "model": null
+    },
+    {
+      "name": "R 12 nineT",
+      "segment": "roadster",
+      "fuel": "petrol",
+      "cc": 1170,
+      "price_from": 2350000,
+      "city": "Delhi",
+      "source": "n4",
+      "model": null
+    },
+    {
+      "name": "S 1000 RR",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 999,
+      "price_from": 2375000,
+      "city": "Delhi",
+      "source": "n5",
+      "model": null
+    },
+    {
+      "name": "R 12 G/S",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 1170,
+      "price_from": 2540000,
+      "city": "Delhi",
+      "source": "n6",
+      "model": null
+    },
+    {
+      "name": "M 1000 R",
+      "segment": "naked",
+      "fuel": "petrol",
+      "cc": 999,
+      "price_from": 3350000,
+      "city": "Delhi",
+      "source": "n7",
+      "model": null
+    },
+    {
+      "name": "K 1600 Bagger",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 1649,
+      "price_from": 3800000,
+      "city": "Delhi",
+      "source": "n8",
+      "model": null
+    },
+    {
+      "name": "K 1600 GTL",
+      "segment": "cruiser",
+      "fuel": "petrol",
+      "cc": 1649,
+      "price_from": 3800000,
+      "city": "Delhi",
+      "source": "n9",
+      "model": null
     }
   ],
   "faqs": [
@@ -176,5 +329,5 @@
       }
     }
   ],
-  "owner_note": "Replaced the US dollar prices and removed older models (R 1250 GS Adventure, F 850 GS, C 400 X). All prices are from ZigWheels pages marked January 2027, not official, because BMW's site did not open. ZigWheels also lists S 1000 RR, S 1000 R, M 1000 R, R 12, R 12 nineT, R 12 G/S, K 1600 GTL and K 1600 Bagger, but only rounded prices were read, so they are left out of the table. Checker: Autocar India starts the C 400 GT at 11,25,000 (7 December 2026) and the R 1300 GS Adventure at 25.75 lakh (undated list page), against 11,50,000 and 26,50,000 on ZigWheels (January 2027). G 310 RR, CE 02, F 450 GS and F 900 GS agree on both sites. R 1300 GS has one source only."
+  "owner_note": "Replaced the US dollar prices and removed older models (R 1250 GS Adventure, F 850 GS, C 400 X). All prices are from ZigWheels pages marked January 2027, not official, because BMW's site did not open. ZigWheels also lists S 1000 RR, S 1000 R, M 1000 R, R 12, R 12 nineT, R 12 G/S, K 1600 GTL and K 1600 Bagger, but only rounded prices were read, so they are left out of the table. Checker: Autocar India starts the C 400 GT at 11,25,000 (7 December 2026) and the R 1300 GS Adventure at 25.75 lakh (undated list page), against 11,50,000 and 26,50,000 on ZigWheels (January 2027). G 310 RR, CE 02, F 450 GS and F 900 GS agree on both sites. R 1300 GS has one source only. Added 1 January 2027: All nine rows are ZigWheels Delhi prices marked January 2027, not official. The full rupee figure is written out in each page's price table, so the earlier 'only rounded' reason no longer holds. No second source was found for these."
 }

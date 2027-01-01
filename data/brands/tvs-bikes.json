@@ -108,6 +108,69 @@
       "url": "https://www.tvsmotor.com/our-products/vehicles",
       "official": true,
       "seen": "2027-01-01"
+    },
+    {
+      "id": "n1",
+      "title": "ZigWheels: TVS Apache RTX 300",
+      "url": "https://www.zigwheels.com/tvs-bikes/apache-rtx-300/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n2",
+      "title": "ZigWheels: TVS Zest 110",
+      "url": "https://www.zigwheels.com/tvs-bikes/scooty-zest/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n3",
+      "title": "ZigWheels: TVS Ntorq 150",
+      "url": "https://www.zigwheels.com/tvs-bikes/ntorq-150/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n4",
+      "title": "ZigWheels: TVS Orbiter",
+      "url": "https://www.zigwheels.com/tvs-bikes/orbiter/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n5",
+      "title": "ZigWheels: TVS iQube",
+      "url": "https://www.zigwheels.com/tvs-bikes/iqube-electric/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n6",
+      "title": "ZigWheels: TVS iQube S",
+      "url": "https://www.zigwheels.com/tvs-bikes/iqube-s/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n7",
+      "title": "ZigWheels: TVS iQube ST",
+      "url": "https://www.zigwheels.com/tvs-bikes/iqube-st/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n8",
+      "title": "ZigWheels: TVS X",
+      "url": "https://www.zigwheels.com/tvs-bikes/x-electric-scooter/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: TVS Orbiter price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/tvs/orbiter/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
     }
   ],
   "intro": {
@@ -255,6 +318,90 @@
       "city": "Delhi",
       "source": "s11",
       "model": null
+    },
+    {
+      "name": "Apache RTX",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 299.1,
+      "price_from": 199500,
+      "city": "Delhi",
+      "source": "n1",
+      "model": null
+    },
+    {
+      "name": "TVS Zest 110",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 109.7,
+      "price_from": 71350,
+      "city": "Delhi",
+      "source": "n2",
+      "model": null
+    },
+    {
+      "name": "TVS Ntorq 150",
+      "segment": "scooter",
+      "fuel": "petrol",
+      "cc": 149.7,
+      "price_from": 113400,
+      "city": "Delhi",
+      "source": "n3",
+      "model": null
+    },
+    {
+      "name": "TVS Orbiter",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 102150,
+      "city": "Delhi",
+      "source": "n4",
+      "model": null,
+      "also": {
+        "price": 88250,
+        "source": "a1"
+      }
+    },
+    {
+      "name": "TVS iQube",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 121874,
+      "city": "Delhi",
+      "source": "n5",
+      "model": null
+    },
+    {
+      "name": "TVS iQube S",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 167840,
+      "city": "Delhi",
+      "source": "n6",
+      "model": null
+    },
+    {
+      "name": "TVS iQube ST",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 178884,
+      "city": "Delhi",
+      "source": "n7",
+      "model": null
+    },
+    {
+      "name": "TVS X",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 266141,
+      "city": "Delhi",
+      "source": "n8",
+      "model": null
     }
   ],
   "faqs": [
@@ -277,9 +424,9 @@
         "bn": "TVS কি ইলেকট্রিক স্কুটার তৈরি করে?"
       },
       "a": {
-        "en": "Yes. TVS sells the iQube, Orbiter and X electric scooters in India.",
-        "hi": "हाँ। TVS भारत में iQube, Orbiter और X इलेक्ट्रिक स्कूटर बेचती है।",
-        "bn": "হ্যাঁ। TVS ভারতে iQube, Orbiter আর X ইলেকট্রিক স্কুটার বিক্রি করে।"
+        "en": "Yes. TVS sells the iQube, Orbiter and X electric scooters in India. Their prices here come from ZigWheels. Autocar India shows a lower price for the Orbiter, so check with a dealer.",
+        "hi": "हाँ। TVS भारत में iQube, Orbiter और X इलेक्ट्रिक स्कूटर बेचती है। यहाँ इनकी कीमतें ZigWheels से ली गई हैं। Autocar India पर Orbiter की कीमत इससे कम है, इसलिए डीलर से पूछ लें।",
+        "bn": "হ্যাঁ। TVS ভারতে iQube, Orbiter আর X ইলেকট্রিক স্কুটার বিক্রি করে। এখানে এগুলোর দাম ZigWheels থেকে নেওয়া। Autocar India-তে Orbiter-এর দাম আরও কম দেখাচ্ছে, তাই ডিলারের কাছে জেনে নিন।"
       }
     },
     {
@@ -289,11 +436,11 @@
         "bn": "কোন TVS মোটরসাইকেলের ইঞ্জিন সবচেয়ে ছোট?"
       },
       "a": {
-        "en": "The TVS Sport and TVS Radeon, both with engines of about 110 cc.",
-        "hi": "TVS Sport और TVS Radeon में, दोनों का इंजन करीब 110 cc का है।",
-        "bn": "TVS Sport আর TVS Radeon-এর, দুটোরই ইঞ্জিন প্রায় 110 cc।"
+        "en": "The TVS Sport and TVS Radeon, both with engines of about 110 cc. The XL100 is smaller, at 99.7 cc, but it is a moped.",
+        "hi": "TVS Sport और TVS Radeon में, दोनों का इंजन करीब 110 cc का है। XL100 का इंजन इससे छोटा, 99.7 cc का है, पर वह मोपेड है।",
+        "bn": "TVS Sport আর TVS Radeon-এর, দুটোরই ইঞ্জিন প্রায় 110 cc। XL100-এর ইঞ্জিন আরও ছোট, 99.7 cc, তবে সেটা মোপেড।"
       }
     }
   ],
-  "owner_note": "Old grid had duplicate RR 310 cards, a Bajaj N250 card and wrong engine sizes. All prices are 'Starting From' figures on TVS's Delhi price pages. Left out because no Delhi ex-showroom price could be read on a TVS price page: iQube, Orbiter and X (pages default to Karnataka or show effective prices). Also left out: Apache RTX (TVS overview page says 1,99,000 but its price service says 1,99,500), Ntorq 150 and Zest 110 (no working Delhi page; price service gives 1,13,400 and 71,350), and StaR City+ (not in TVS's current product menu). Checker: engine sizes are from TVS's all-vehicles page (s15) and its Apache page. TVS's Delhi tables for the Sport, Ronin and XL100 also list cheaper old entries (57,500; 1,24,453; 46,841); TVS's own 'Starting From' figure is higher in each case and ZigWheels agrees with it, so that figure is used."
+  "owner_note": "Old grid had duplicate RR 310 cards, a Bajaj N250 card and wrong engine sizes. All prices are 'Starting From' figures on TVS's Delhi price pages. Left out because no Delhi ex-showroom price could be read on a TVS price page: iQube, Orbiter and X (pages default to Karnataka or show effective prices). Also left out: Apache RTX (TVS overview page says 1,99,000 but its price service says 1,99,500), Ntorq 150 and Zest 110 (no working Delhi page; price service gives 1,13,400 and 71,350), and StaR City+ (not in TVS's current product menu). Checker: engine sizes are from TVS's all-vehicles page (s15) and its Apache page. TVS's Delhi tables for the Sport, Ronin and XL100 also list cheaper old entries (57,500; 1,24,453; 46,841); TVS's own 'Starting From' figure is higher in each case and ZigWheels agrees with it, so that figure is used. Added 1 January 2027: All eight rows are ZigWheels Delhi prices marked January 2027, not official. ZigWheels matches TVS's own price service for the Apache RTX (1,99,500; a TVS overview page says 1,99,000), Ntorq 150 and Zest 110. Autocar India (28 December 2026) has the same iQube, iQube S and iQube ST prices. CONFLICT over 3 percent: Autocar India starts the Orbiter V1 at 88,250 against 1,02,150 on ZigWheels; the newer page is used and the FAQ now says so. TVS X has one source only. StaR City+ left out: it is not in TVS's product menu or on ZigWheels' current list, though the price service still returns 72,500."
 }

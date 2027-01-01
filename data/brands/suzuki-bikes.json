@@ -52,6 +52,41 @@
       "url": "https://www.suzukimotorcycle.co.in/product-details/burgman-street-ex",
       "official": true,
       "seen": "2027-01-01"
+    },
+    {
+      "id": "n1",
+      "title": "ZigWheels: Suzuki Gixxer SF 250 Flex Fuel",
+      "url": "https://www.zigwheels.com/suzuki-bikes/gixxer-sf-250-flex-fuel/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n2",
+      "title": "ZigWheels: Suzuki GSX-8R",
+      "url": "https://www.zigwheels.com/suzuki-bikes/gsx-8r/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n3",
+      "title": "ZigWheels: Suzuki V-Strom 800 DE",
+      "url": "https://www.zigwheels.com/suzuki-bikes/v-strom-800-de/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n4",
+      "title": "ZigWheels: Suzuki Hayabusa",
+      "url": "https://www.zigwheels.com/suzuki-bikes/hayabusa/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "n5",
+      "title": "ZigWheels: Suzuki e-Access",
+      "url": "https://www.zigwheels.com/suzuki-bikes/e-access/",
+      "official": false,
+      "seen": "2027-01-01"
     }
   ],
   "intro": {
@@ -149,6 +184,56 @@
       "city": "Delhi",
       "source": "s7",
       "model": null
+    },
+    {
+      "name": "Gixxer SF 250 Flex Fuel",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 249,
+      "price_from": 198476,
+      "city": "Delhi",
+      "source": "n1",
+      "model": null
+    },
+    {
+      "name": "GSX-8R",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 776,
+      "price_from": 988551,
+      "city": "Delhi",
+      "source": "n2",
+      "model": null
+    },
+    {
+      "name": "V-Strom 800DE",
+      "segment": "adventure",
+      "fuel": "petrol",
+      "cc": 776,
+      "price_from": 1100763,
+      "city": "Delhi",
+      "source": "n3",
+      "model": null
+    },
+    {
+      "name": "Hayabusa",
+      "segment": "sports",
+      "fuel": "petrol",
+      "cc": 1340,
+      "price_from": 1899000,
+      "city": "Delhi",
+      "source": "n4",
+      "model": null
+    },
+    {
+      "name": "e-Access",
+      "segment": "scooter",
+      "fuel": "electric",
+      "cc": null,
+      "price_from": 175200,
+      "city": "Delhi",
+      "source": "n5",
+      "model": null
     }
   ],
   "faqs": [
@@ -178,16 +263,16 @@
     },
     {
       "q": {
-        "en": "Why are the big Suzuki bikes missing from the price table?",
-        "hi": "Suzuki की बड़ी बाइक प्राइस टेबल में क्यों नहीं हैं?",
-        "bn": "দামের টেবিলে Suzuki-র বড় বাইকগুলো নেই কেন?"
+        "en": "Where do the prices of the big Suzuki bikes come from?",
+        "hi": "Suzuki की बड़ी बाइकों की कीमतें कहाँ से ली गई हैं?",
+        "bn": "Suzuki-র বড় বাইকগুলোর দাম কোথা থেকে নেওয়া?"
       },
       "a": {
-        "en": "Suzuki's Delhi price table had no figure for the GSX-8R, V-Strom 800DE, Hayabusa or e-Access when we checked, so we left them out.",
-        "hi": "जब हमने देखा, तब Suzuki की दिल्ली वाली प्राइस टेबल में GSX-8R, V-Strom 800DE, Hayabusa और e-Access की कीमत नहीं थी, इसलिए हमने इन्हें शामिल नहीं किया।",
-        "bn": "আমরা যখন দেখেছি, তখন Suzuki-র দিল্লির দামের টেবিলে GSX-8R, V-Strom 800DE, Hayabusa বা e-Access-এর কোনও দাম ছিল না, তাই এগুলো বাদ রেখেছি।"
+        "en": "Suzuki's Delhi price table had no figure for the GSX-8R, V-Strom 800DE, Hayabusa or e-Access when we checked, so these prices come from ZigWheels. Check with a Suzuki dealer before you buy.",
+        "hi": "जब हमने देखा, तब Suzuki की दिल्ली वाली प्राइस टेबल में GSX-8R, V-Strom 800DE, Hayabusa और e-Access की कीमत नहीं थी, इसलिए ये कीमतें ZigWheels से ली गई हैं। खरीदने से पहले Suzuki डीलर से पूछ लें।",
+        "bn": "আমরা যখন দেখেছি, তখন Suzuki-র দিল্লির দামের টেবিলে GSX-8R, V-Strom 800DE, Hayabusa বা e-Access-এর কোনও দাম ছিল না, তাই এই দামগুলো ZigWheels থেকে নেওয়া। কেনার আগে Suzuki ডিলারের কাছে জেনে নিন।"
       }
     }
   ],
-  "owner_note": "Old hub was global content with no prices and out-of-date racing claims. Every price is from the Delhi price table on Suzuki's model pages. The Access answer text on Suzuki's site is slightly lower than its own price table; the table was used."
+  "owner_note": "Old hub was global content with no prices and out-of-date racing claims. Every price is from the Delhi price table on Suzuki's model pages. The Access answer text on Suzuki's site is slightly lower than its own price table; the table was used. Added 1 January 2027: All five rows are ZigWheels Delhi prices marked January 2027, not official. Suzuki's own text puts the Hayabusa at about the same (rounded) figure. CONFLICT over 3 percent: Autocar India's Delhi page still shows 1,88,490 for the e-Access, but its own news story of 3 December 2026 reports a cut of 14,000 to a rounded 1.78 lakh, under 2 percent from ZigWheels' 1,75,200. The Gixxer SF 250 Flex Fuel has one source only."
 }

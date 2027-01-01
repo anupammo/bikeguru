@@ -2,7 +2,7 @@
  "id": "/",
  "name": "Wheelguru: bike prices and specs",
  "short_name": "Wheelguru",
- "description": "Ex-showroom prices for popular bikes and electric scooters in India, each with a date and a source. Compare models, work out EMI and running cost.",
+ "description": "Ex-showroom prices of petrol and electric bikes and scooters in India, each with a date and a source. Compare models, work out EMI and running cost.",
  "start_url": "/?utm_source=pwa",
  "scope": "/",
  "display": "standalone",
@@ -96,9 +96,9 @@
    ]
   },
   {
-   "name": "Electric scooter prices",
+   "name": "Electric bikes and scooters",
    "short_name": "Electric",
-   "url": "/electric-scooters?utm_source=pwa",
+   "url": "/ev?utm_source=pwa",
    "icons": [
     {
      "src": "/icons/ev.png",
