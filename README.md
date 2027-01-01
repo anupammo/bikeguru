@@ -1,124 +1,45 @@
+# Wheelguru
 
-![Logo](https://wheelguru.in/favicon-48x48.webp)
+Bike and scooter prices, specs and mileage for India, in English, Hindi and Bengali. Every price carries a source and the date it was checked.
 
+Live: https://wheelguru.anupammondal.in
 
-# Discover the Ride of Your Life at Wheelguru
-## 🌏 *Live Site* - [https://wheelguru.in/](https://wheelguru.in/)
+## How it works
 
-Discover the best two-wheeler Bike / EV with excellent mileage, on road prices, detailed specification and info. Compare new bikes, scooters now by Wheelguru.
+Facts live in `data/`, one file per bike and per brand. A small Python script turns them into plain HTML in `public/`, which is the only folder that is published. There is nothing to install.
 
+```bash
+python3 tools/gen/validate.py --langs en,hi,bn   # check the data
+python3 tools/gen/build.py                       # build public/
+python3 tools/og/render.py                       # draw new or changed share images
+python3 tools/gen/check.py                       # check links, tags, languages, old addresses
+```
 
-## Bikes
-### Tvs Bike
+## Updating a price
 
-- [TVS Bikes](https://wheelguru.in/tvs-bikes)
-- [TVS Raider 125](https://wheelguru.in/tvs-raider-125)
+1. Open `data/models/<bike>.json` and change `price`, the source's `seen` date and `checked`.
+2. Run the four commands above and commit `data/` and `public/` together.
 
-### Bajaj Bike 
+The data format and its rules are in [docs/DATA.md](docs/DATA.md).
 
-- [Bajaj Bike](https://wheelguru.in/bajaj-auto)
-- [Bajaj Dominar 400](https://wheelguru.in/bajaj-dominar-400)
-- [Bajaj NS 400Z](https://wheelguru.in/bajaj-ns-400z)  
-- [Triumph Speed 400](https://wheelguru.in/triumph-speed-400)  
+## Moving to another domain
 
-  
-### Hero Bike
+Change `site_url` in `site.json`, take the new domain out of `other_own_hosts`, put the old one in, and rebuild. The build stops if another of our domains is left anywhere in the output.
 
-- [Hero Bike](https://wheelguru.in/hero-bikes)
-- [Harley Davidson x440](https://wheelguru.in/harley-davidson-x440)
-- [Hero Splendor Plus](https://wheelguru.in/hero-splendor-plus)
-- [Hero Xtreme 125R](https://wheelguru.in/hero-xtreme-125r)
+`ads` in `site.json` turns AdSense on or off for every page, and the privacy policy follows it.
 
- 
-### Ktm Bike
+## Folders
 
-- [Ktm Bike](https://wheelguru.in/ktm-bikes)
-- [Ktm Duke 390](https://wheelguru.in/ktm-duke-390)
-- [Ktm Duke 200](https://wheelguru.in/ktm-duke-200)
-  
-  
-### Royal Enfield
+| Folder | What it holds |
+| --- | --- |
+| `data/` | Prices, specs and text for bikes and brands |
+| `static/` | CSS, JavaScript and fonts |
+| `tools/gen/` | The page generator, page text and checks |
+| `tools/og/` | Share image and icon drawing |
+| `verification/` | `ads.txt` and site verification files, copied unchanged |
+| `docs/` | Data format and the list of old addresses |
+| `public/` | The built site. Never edit it by hand |
 
-- [Royal Enfield](https://wheelguru.in/royal-enfield)
-- [Royal Enfield Classic 350](https://wheelguru.in/royal-enfield-classic-350)
-- [Royal Enfield Hunter 350](https://wheelguru.in/royal-enfield-hunter-350)
-  
+The HTML pages, `images/`, `res/` and `misc/` in the top folder are the old site. They are not published.
 
-### Yamaha bike
-
-- [Yamaha bike](https://wheelguru.in/yamaha-bikes)
-- [Yamaha MT-15](https://wheelguru.in/yamaha-mt-15)
-- [Yamaha R15](https://wheelguru.in/yamaha-r-15)
-
-
-### Jawa Bike
-
-- [Jawa Bike](https://wheelguru.in/jawa-bikes)
-- [Jawa Perak](https://wheelguru.in/jawa-perak)
-
-
-### Ather Scooter
-
-- [Ather Scooter](https://wheelguru.in/ather-scooter)
-- [Ather 450 X](https://wheelguru.in/ather-450x)
-- [Ather Rizta Z](https://wheelguru.in/ather-rizta)
-
-
-### Suzuki Bike
-
-- [Suzuki Bike](https://wheelguru.in/suzuki-bikes)
-- [Suzuki Gixxer SF 150](https://wheelguru.in/suzuki-gixxer-sf-150)
-
-
-### Ola Scooter
-
-- [Ola Scooter](https://wheelguru.in/ola-scooter)
-- [Ola S1 Pro](https://wheelguru.in/ola-s1-pro)
-
-
-### Honda Bike
-
-- [Honda Bike](https://wheelguru.in/honda-bikes)
-- [Honda SP 125](https://wheelguru.in/honda-sp-125)
-
-
-### Yezdi Bike
-
-- [Yezdi Bike](https://wheelguru.in/yezdi-bikes)
-
-
-## Tech Stack 
-
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,bootstrap,git,github,svg,ps,vscode&perline=3)](https://skillicons.dev)
-
-## SEO / Optimizations / Page load performance
-
-> [!NOTE]
-> Tools used for optimiation
-- Google Keyword Planner 
-- Google Analytics 
-- Google Lighthouse 
-- Google PageSpeed Insights 
-- Google Search Console 
-- Google Search Central 
-- Google Reach Result Test 
-- Google Structured Data Markup Helper 
-- Progressive Web Apps / PWA 
-
-## Authors
-
-> [!TIP]
-> Contributions from 
-- [@anupammo](https://www.github.com/anupammo)
-- [@bhritick](https://www.github.com/bhritick)
-
-## License 
-
-[![GPLv3 License](https://img.shields.io/badge/License-GPL%20v3-yellow.svg)](https://opensource.org/licenses/)
-
-## Screenshots
-
-<img src="https://wheelguru.in/res/meta-image/index-meta.png" alt="WheelGuru Screenshot 1" width="320">
-<img src="https://wheelguru.in/res/meta-image/tvs-bike.png" alt="WheelGuru Screenshot 2" width="300">
-<img src="https://wheelguru.in/res/meta-image/bajaj-bike.png" alt="WheelGuru Screenshot 2" width="320">
-
+Licensed under GPL-3.0. Inter and Noto Sans fonts are under the SIL Open Font License. Brand and model names belong to their owners.

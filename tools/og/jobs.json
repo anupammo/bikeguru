@@ -1,0 +1,1549 @@
+[
+{
+"name": "en-home",
+"spec": {
+"title": "Know the real price before you visit the showroom",
+"support": "Bike and scooter prices, specs and mileage in India",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "e5d4b5e9ab"
+},
+{
+"name": "en-bajaj-dominar-400",
+"spec": {
+"title": "Bajaj Dominar 400",
+"support": "From ₹2,13,757 · ex-showroom Delhi",
+"eyebrow": "Checked 1 January 2027",
+"art": "cruiser",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "1d0041e262"
+},
+{
+"name": "en-bajaj-ns-400z",
+"spec": {
+"title": "Bajaj Pulsar NS400Z",
+"support": "From ₹1,92,254 · ex-showroom Delhi",
+"eyebrow": "Checked 1 January 2027",
+"art": "naked",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "dcb20fae1a"
+},
+{
+"name": "en-bmw-g310",
+"spec": {
+"title": "BMW G 310 RR",
+"support": "From ₹2,90,000 · ex-showroom Delhi",
+"eyebrow": "Checked 1 January 2027",
+"art": "sports",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "1530b695d3"
+},
+{
+"name": "en-harley-davidson-x440",
+"spec": {
+"title": "Harley-Davidson X440",
+"support": "From ₹2,35,000 · ex-showroom Delhi",
+"eyebrow": "Checked 1 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "cd8bde2622"
+},
+{
+"name": "en-hero-mevaric-440",
+"spec": {
+"title": "Hero Mavrick 440",
+"support": "No longer on sale new",
+"eyebrow": "Checked 1 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "b079520f43"
+},
+{
+"name": "en-hero-splendor-plus",
+"spec": {
+"title": "Hero Splendor+",
+"support": "From ₹78,912 · ex-showroom Delhi",
+"eyebrow": "Checked 1 January 2027",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "c2f0c77d96"
+},
+{
+"name": "en-hero-xtreme-125r",
+"spec": {
+"title": "Hero Xtreme 125R",
+"support": "From ₹91,500 · ex-showroom Delhi",
+"eyebrow": "Checked 1 January 2027",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "e626cb105a"
+},
+{
+"name": "en-jawa-perak",
+"spec": {
+"title": "Jawa Perak",
+"support": "From ₹2,19,950 · ex-showroom Delhi",
+"eyebrow": "Checked 1 January 2027",
+"art": "cruiser",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "61adb431f2"
+},
+{
+"name": "en-ktm-duke-200",
+"spec": {
+"title": "KTM 200 Duke",
+"support": "From ₹2,07,140 · ex-showroom Delhi",
+"eyebrow": "Checked 1 January 2027",
+"art": "naked",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "66c99691f2"
+},
+{
+"name": "en-ktm-duke-390",
+"spec": {
+"title": "KTM 390 Duke",
+"support": "From ₹2,86,924 · ex-showroom Delhi",
+"eyebrow": "Checked 1 January 2027",
+"art": "naked",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "ad073ca555"
+},
+{
+"name": "en-ola-s1-pro",
+"spec": {
+"title": "Ola S1 Pro Gen 3",
+"support": "From ₹1,39,999 · ex-showroom India (Ola states no city)",
+"eyebrow": "Checked 1 January 2027",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "0b075a8bb0"
+},
+{
+"name": "en-royal-enfield-classic-350",
+"spec": {
+"title": "Royal Enfield Classic 350",
+"support": "From ₹1,91,297 · ex-showroom Chennai",
+"eyebrow": "Checked 1 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "38cbb2f42c"
+},
+{
+"name": "en-royal-enfield-hunter-350",
+"spec": {
+"title": "Royal Enfield Hunter 350",
+"support": "From ₹1,39,705 · ex-showroom Chennai",
+"eyebrow": "Checked 1 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "a02be1a0ef"
+},
+{
+"name": "en-triumph-speed-400",
+"spec": {
+"title": "Triumph Speed 400",
+"support": "From ₹2,35,327 · ex-showroom Delhi",
+"eyebrow": "Checked 1 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "c3ec2feb6f"
+},
+{
+"name": "en-tvs-raider-125",
+"spec": {
+"title": "TVS Raider 125",
+"support": "From ₹84,990 · ex-showroom Delhi",
+"eyebrow": "Checked 1 January 2027",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "cf390a1fff"
+},
+{
+"name": "en-tvs-rtr",
+"spec": {
+"title": "TVS Apache RTR series",
+"support": "From ₹1,13,890 · ex-showroom Delhi",
+"eyebrow": "Checked 1 January 2027",
+"art": "naked",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "c4e21d2fa0"
+},
+{
+"name": "en-royal-enfield",
+"spec": {
+"title": "Royal Enfield bikes in India: prices and models",
+"support": "From ₹1,39,705",
+"eyebrow": "Checked 1 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "c618085081"
+},
+{
+"name": "en-tvs-bikes",
+"spec": {
+"title": "TVS bikes in India: prices and models",
+"support": "From ₹48,600",
+"eyebrow": "Checked 1 January 2027",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "0b4b6d65f8"
+},
+{
+"name": "en-bajaj-auto",
+"spec": {
+"title": "Bajaj bikes in India: prices and models",
+"support": "From ₹71,238",
+"eyebrow": "Checked 1 January 2027",
+"art": "cruiser",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "a85e4ca419"
+},
+{
+"name": "en-hero-bikes",
+"spec": {
+"title": "Hero bikes in India: prices and models",
+"support": "From ₹59,477",
+"eyebrow": "Checked 1 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "c1edae9bc2"
+},
+{
+"name": "en-ktm-bikes",
+"spec": {
+"title": "KTM bikes in India: prices and models",
+"support": "From ₹1,91,390",
+"eyebrow": "Checked 1 January 2027",
+"art": "naked",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "4fd81f291f"
+},
+{
+"name": "en-jawa-bikes",
+"spec": {
+"title": "Jawa bikes in India: prices and models",
+"support": "From ₹1,84,942",
+"eyebrow": "Checked 1 January 2027",
+"art": "cruiser",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "a9ae59747e"
+},
+{
+"name": "en-yezdi-bikes",
+"spec": {
+"title": "Yezdi bikes in India: prices and models",
+"support": "From ₹1,99,969",
+"eyebrow": "Checked 1 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "96ed1b5bc3"
+},
+{
+"name": "en-bmw-bikes",
+"spec": {
+"title": "BMW Motorrad bikes in India: prices and models",
+"support": "From ₹2,90,000",
+"eyebrow": "Checked 1 January 2027",
+"art": "sports",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "46b3430879"
+},
+{
+"name": "en-ola-scooter",
+"spec": {
+"title": "Ola Electric electric scooters in India: prices and models",
+"support": "From ₹79,999",
+"eyebrow": "Checked 1 January 2027",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "c669276b37"
+},
+{
+"name": "en-bikes-under-1-lakh",
+"spec": {
+"title": "Bikes under ₹1 lakh",
+"support": "Checked 1 January 2027",
+"eyebrow": "",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "57c3cc0ab7"
+},
+{
+"name": "en-bikes-under-1-5-lakh",
+"spec": {
+"title": "Bikes under ₹1.5 lakh",
+"support": "Checked 1 January 2027",
+"eyebrow": "",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "44e8286552"
+},
+{
+"name": "en-bikes-under-2-lakh",
+"spec": {
+"title": "Bikes under ₹2 lakh",
+"support": "Checked 1 January 2027",
+"eyebrow": "",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "bc2739f473"
+},
+{
+"name": "en-electric-scooters",
+"spec": {
+"title": "Electric scooters in India",
+"support": "Checked 1 January 2027",
+"eyebrow": "",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "7cdaf8185a"
+},
+{
+"name": "en-bike-loan-emi-calculator",
+"spec": {
+"title": "Bike loan EMI calculator",
+"support": "Monthly EMI, interest and total cost",
+"eyebrow": "",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "976a9d4b66"
+},
+{
+"name": "en-fuel-cost-calculator",
+"spec": {
+"title": "Bike fuel cost calculator",
+"support": "Monthly and yearly petrol bill",
+"eyebrow": "",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "2615c14add"
+},
+{
+"name": "en-ev-vs-petrol-calculator",
+"spec": {
+"title": "Electric vs petrol cost calculator",
+"support": "Monthly saving and break-even time",
+"eyebrow": "",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "8392c15d22"
+},
+{
+"name": "en-bike-tools",
+"spec": {
+"title": "Bike cost tools",
+"support": "Free, no sign-up. What you type stays on your phone.",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "2d7151513a"
+},
+{
+"name": "en-compare-bikes",
+"spec": {
+"title": "Compare bikes and scooters",
+"support": "Two models side by side",
+"eyebrow": "",
+"art": "naked",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "7f6aaf2c3a"
+},
+{
+"name": "en-about-us",
+"spec": {
+"title": "About Wheelguru",
+"support": "What Wheelguru is, who runs it, and how we check bike and scooter prices before we publish them.",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "ba6f4329a3"
+},
+{
+"name": "en-contact-us",
+"spec": {
+"title": "Contact Wheelguru",
+"support": "Report a wrong price or spec on Wheelguru, or ask a question about the site.",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "784e761565"
+},
+{
+"name": "en-faq-page",
+"spec": {
+"title": "Questions about bike prices and this site",
+"support": "Plain answers on ex-showroom and on-road prices, claimed mileage, EV range, and how Wheelguru checks its figures.",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "377b12ac75"
+},
+{
+"name": "en-sitemap",
+"spec": {
+"title": "Sitemap",
+"support": "Bike and scooter prices, specs and mileage in India",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "53ae2757f4"
+},
+{
+"name": "hi-home",
+"spec": {
+"title": "शोरूम जाने से पहले सही कीमत जान लें",
+"support": "भारत में बाइक और स्कूटर की कीमत, स्पेसिफ़िकेशन, माइलेज",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "77425cf04e"
+},
+{
+"name": "hi-bajaj-dominar-400",
+"spec": {
+"title": "Bajaj Dominar 400",
+"support": "₹2,13,757 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "cruiser",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "b84bfb995d"
+},
+{
+"name": "hi-bajaj-ns-400z",
+"spec": {
+"title": "Bajaj Pulsar NS400Z",
+"support": "₹1,92,254 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "naked",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "5ae3362568"
+},
+{
+"name": "hi-bmw-g310",
+"spec": {
+"title": "BMW G 310 RR",
+"support": "₹2,90,000 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "sports",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "c90b814c11"
+},
+{
+"name": "hi-harley-davidson-x440",
+"spec": {
+"title": "Harley-Davidson X440",
+"support": "₹2,35,000 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "f1f8467e99"
+},
+{
+"name": "hi-hero-mevaric-440",
+"spec": {
+"title": "Hero Mavrick 440",
+"support": "नई बाइक की बिक्री बंद",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "8f737eccb2"
+},
+{
+"name": "hi-hero-splendor-plus",
+"spec": {
+"title": "Hero Splendor+",
+"support": "₹78,912 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "18e566f32f"
+},
+{
+"name": "hi-hero-xtreme-125r",
+"spec": {
+"title": "Hero Xtreme 125R",
+"support": "₹91,500 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "2fd129d482"
+},
+{
+"name": "hi-jawa-perak",
+"spec": {
+"title": "Jawa Perak",
+"support": "₹2,19,950 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "cruiser",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "e891fa036c"
+},
+{
+"name": "hi-ktm-duke-200",
+"spec": {
+"title": "KTM 200 Duke",
+"support": "₹2,07,140 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "naked",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "a085dfc83e"
+},
+{
+"name": "hi-ktm-duke-390",
+"spec": {
+"title": "KTM 390 Duke",
+"support": "₹2,86,924 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "naked",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "2830648434"
+},
+{
+"name": "hi-ola-s1-pro",
+"spec": {
+"title": "Ola S1 Pro Gen 3",
+"support": "₹1,39,999 से शुरू · एक्स-शोरूम India (Ola states no city)",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "a6b515ebcc"
+},
+{
+"name": "hi-royal-enfield-classic-350",
+"spec": {
+"title": "Royal Enfield Classic 350",
+"support": "₹1,91,297 से शुरू · एक्स-शोरूम चेन्नई",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "830c7241fc"
+},
+{
+"name": "hi-royal-enfield-hunter-350",
+"spec": {
+"title": "Royal Enfield Hunter 350",
+"support": "₹1,39,705 से शुरू · एक्स-शोरूम चेन्नई",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "bfc2c837a7"
+},
+{
+"name": "hi-triumph-speed-400",
+"spec": {
+"title": "Triumph Speed 400",
+"support": "₹2,35,327 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "f1d33be8ad"
+},
+{
+"name": "hi-tvs-raider-125",
+"spec": {
+"title": "TVS Raider 125",
+"support": "₹84,990 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "4278a4fd63"
+},
+{
+"name": "hi-tvs-rtr",
+"spec": {
+"title": "TVS Apache RTR series",
+"support": "₹1,13,890 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "naked",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "189107ddc2"
+},
+{
+"name": "hi-royal-enfield",
+"spec": {
+"title": "भारत में Royal Enfield बाइक: कीमतें और मॉडल",
+"support": "₹1,39,705 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "748c758a02"
+},
+{
+"name": "hi-tvs-bikes",
+"spec": {
+"title": "भारत में TVS बाइक: कीमतें और मॉडल",
+"support": "₹48,600 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "ad341495a9"
+},
+{
+"name": "hi-bajaj-auto",
+"spec": {
+"title": "भारत में Bajaj बाइक: कीमतें और मॉडल",
+"support": "₹71,238 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "cruiser",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "e1dd70247c"
+},
+{
+"name": "hi-hero-bikes",
+"spec": {
+"title": "भारत में Hero बाइक: कीमतें और मॉडल",
+"support": "₹59,477 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "0ea1efb024"
+},
+{
+"name": "hi-ktm-bikes",
+"spec": {
+"title": "भारत में KTM बाइक: कीमतें और मॉडल",
+"support": "₹1,91,390 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "naked",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "ef31e2c619"
+},
+{
+"name": "hi-jawa-bikes",
+"spec": {
+"title": "भारत में Jawa बाइक: कीमतें और मॉडल",
+"support": "₹1,84,942 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "cruiser",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "ea9817a94f"
+},
+{
+"name": "hi-yezdi-bikes",
+"spec": {
+"title": "भारत में Yezdi बाइक: कीमतें और मॉडल",
+"support": "₹1,99,969 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "88c846079f"
+},
+{
+"name": "hi-bmw-bikes",
+"spec": {
+"title": "भारत में BMW Motorrad बाइक: कीमतें और मॉडल",
+"support": "₹2,90,000 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "sports",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "de04393aee"
+},
+{
+"name": "hi-ola-scooter",
+"spec": {
+"title": "भारत में Ola Electric इलेक्ट्रिक स्कूटर: कीमतें और मॉडल",
+"support": "₹79,999 से शुरू",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "94a621400b"
+},
+{
+"name": "hi-bikes-under-1-lakh",
+"spec": {
+"title": "₹1 लाख से कम की बाइक",
+"support": "1 जनवरी 2027 को जाँचा गया",
+"eyebrow": "",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "14820d9666"
+},
+{
+"name": "hi-bikes-under-1-5-lakh",
+"spec": {
+"title": "₹1.5 लाख से कम की बाइक",
+"support": "1 जनवरी 2027 को जाँचा गया",
+"eyebrow": "",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "05e0c4a0d8"
+},
+{
+"name": "hi-bikes-under-2-lakh",
+"spec": {
+"title": "₹2 लाख से कम की बाइक",
+"support": "1 जनवरी 2027 को जाँचा गया",
+"eyebrow": "",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "62438b6a06"
+},
+{
+"name": "hi-electric-scooters",
+"spec": {
+"title": "भारत में इलेक्ट्रिक स्कूटर",
+"support": "1 जनवरी 2027 को जाँचा गया",
+"eyebrow": "",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "9e7851c528"
+},
+{
+"name": "hi-bike-loan-emi-calculator",
+"spec": {
+"title": "बाइक लोन EMI कैलकुलेटर",
+"support": "मासिक EMI, ब्याज और कुल खर्च",
+"eyebrow": "",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "d158ebaaa9"
+},
+{
+"name": "hi-fuel-cost-calculator",
+"spec": {
+"title": "बाइक पेट्रोल खर्च कैलकुलेटर",
+"support": "महीने और साल का पेट्रोल खर्च",
+"eyebrow": "",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "fc81836e52"
+},
+{
+"name": "hi-ev-vs-petrol-calculator",
+"spec": {
+"title": "इलेक्ट्रिक बनाम पेट्रोल खर्च कैलकुलेटर",
+"support": "महीने की बचत और ब्रेक-ईवन समय",
+"eyebrow": "",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "61d232a0b4"
+},
+{
+"name": "hi-bike-tools",
+"spec": {
+"title": "बाइक खर्च के टूल",
+"support": "मुफ़्त, बिना साइन-अप। आप जो लिखते हैं, वह आपके फ़ोन में ही रहता है।",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "2ddcd10baa"
+},
+{
+"name": "hi-compare-bikes",
+"spec": {
+"title": "बाइक और स्कूटर की तुलना",
+"support": "दो मॉडल साथ-साथ",
+"eyebrow": "",
+"art": "naked",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "0f57c1f5ea"
+},
+{
+"name": "hi-about-us",
+"spec": {
+"title": "Wheelguru के बारे में",
+"support": "Wheelguru क्या है, इसे कौन चलाता है और हम कीमतें छापने से पहले कैसे जाँचते हैं।",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "8bd295d309"
+},
+{
+"name": "hi-contact-us",
+"spec": {
+"title": "Wheelguru से संपर्क करें",
+"support": "Wheelguru पर गलत कीमत या स्पेसिफ़िकेशन की जानकारी दें, या साइट के बारे में सवाल पूछें।",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "af4d4511ec"
+},
+{
+"name": "hi-faq-page",
+"spec": {
+"title": "बाइक की कीमत और इस साइट पर सवाल-जवाब",
+"support": "एक्स-शोरूम और ऑन-रोड कीमत, कंपनी के माइलेज, EV रेंज और Wheelguru की जाँच पर सीधे जवाब।",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "775e4c26ba"
+},
+{
+"name": "hi-sitemap",
+"spec": {
+"title": "साइटमैप",
+"support": "भारत में बाइक और स्कूटर की कीमत, स्पेसिफ़िकेशन, माइलेज",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "88afda8c08"
+},
+{
+"name": "bn-home",
+"spec": {
+"title": "শোরুমে যাওয়ার আগে আসল দাম জেনে নিন",
+"support": "ভারতে বাইক ও স্কুটারের দাম, স্পেসিফিকেশন, মাইলেজ",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "9005863a22"
+},
+{
+"name": "bn-bajaj-dominar-400",
+"spec": {
+"title": "Bajaj Dominar 400",
+"support": "₹2,13,757 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "cruiser",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "fe37911d7d"
+},
+{
+"name": "bn-bajaj-ns-400z",
+"spec": {
+"title": "Bajaj Pulsar NS400Z",
+"support": "₹1,92,254 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "naked",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "2f7a952b98"
+},
+{
+"name": "bn-bmw-g310",
+"spec": {
+"title": "BMW G 310 RR",
+"support": "₹2,90,000 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "sports",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "f0c4e3bc2f"
+},
+{
+"name": "bn-harley-davidson-x440",
+"spec": {
+"title": "Harley-Davidson X440",
+"support": "₹2,35,000 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "800ed74821"
+},
+{
+"name": "bn-hero-mevaric-440",
+"spec": {
+"title": "Hero Mavrick 440",
+"support": "নতুন বাইক আর বিক্রি হয় না",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "533c1e81a0"
+},
+{
+"name": "bn-hero-splendor-plus",
+"spec": {
+"title": "Hero Splendor+",
+"support": "₹78,912 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "fd7690f469"
+},
+{
+"name": "bn-hero-xtreme-125r",
+"spec": {
+"title": "Hero Xtreme 125R",
+"support": "₹91,500 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "f8d0a999ad"
+},
+{
+"name": "bn-jawa-perak",
+"spec": {
+"title": "Jawa Perak",
+"support": "₹2,19,950 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "cruiser",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "9d8c777e44"
+},
+{
+"name": "bn-ktm-duke-200",
+"spec": {
+"title": "KTM 200 Duke",
+"support": "₹2,07,140 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "naked",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "9925d0b73e"
+},
+{
+"name": "bn-ktm-duke-390",
+"spec": {
+"title": "KTM 390 Duke",
+"support": "₹2,86,924 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "naked",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "6da9a34ca6"
+},
+{
+"name": "bn-ola-s1-pro",
+"spec": {
+"title": "Ola S1 Pro Gen 3",
+"support": "₹1,39,999 থেকে শুরু · এক্স-শোরুম India (Ola states no city)",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "28b7050ced"
+},
+{
+"name": "bn-royal-enfield-classic-350",
+"spec": {
+"title": "Royal Enfield Classic 350",
+"support": "₹1,91,297 থেকে শুরু · এক্স-শোরুম চেন্নাই",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "b9bff7a696"
+},
+{
+"name": "bn-royal-enfield-hunter-350",
+"spec": {
+"title": "Royal Enfield Hunter 350",
+"support": "₹1,39,705 থেকে শুরু · এক্স-শোরুম চেন্নাই",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "84a8145dfb"
+},
+{
+"name": "bn-triumph-speed-400",
+"spec": {
+"title": "Triumph Speed 400",
+"support": "₹2,35,327 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "22146e8b17"
+},
+{
+"name": "bn-tvs-raider-125",
+"spec": {
+"title": "TVS Raider 125",
+"support": "₹84,990 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "7056ecbc26"
+},
+{
+"name": "bn-tvs-rtr",
+"spec": {
+"title": "TVS Apache RTR series",
+"support": "₹1,13,890 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "naked",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "36c2055a80"
+},
+{
+"name": "bn-royal-enfield",
+"spec": {
+"title": "ভারতে Royal Enfield বাইক: দাম ও মডেল",
+"support": "₹1,39,705 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "e5d22dd452"
+},
+{
+"name": "bn-tvs-bikes",
+"spec": {
+"title": "ভারতে TVS বাইক: দাম ও মডেল",
+"support": "₹48,600 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "533267c893"
+},
+{
+"name": "bn-bajaj-auto",
+"spec": {
+"title": "ভারতে Bajaj বাইক: দাম ও মডেল",
+"support": "₹71,238 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "cruiser",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "1f00147102"
+},
+{
+"name": "bn-hero-bikes",
+"spec": {
+"title": "ভারতে Hero বাইক: দাম ও মডেল",
+"support": "₹59,477 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "921ef6c1ff"
+},
+{
+"name": "bn-ktm-bikes",
+"spec": {
+"title": "ভারতে KTM বাইক: দাম ও মডেল",
+"support": "₹1,91,390 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "naked",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "0291e00c90"
+},
+{
+"name": "bn-jawa-bikes",
+"spec": {
+"title": "ভারতে Jawa বাইক: দাম ও মডেল",
+"support": "₹1,84,942 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "cruiser",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "52eee1aac7"
+},
+{
+"name": "bn-yezdi-bikes",
+"spec": {
+"title": "ভারতে Yezdi বাইক: দাম ও মডেল",
+"support": "₹1,99,969 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "2b100903c6"
+},
+{
+"name": "bn-bmw-bikes",
+"spec": {
+"title": "ভারতে BMW Motorrad বাইক: দাম ও মডেল",
+"support": "₹2,90,000 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "sports",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "2e929e934a"
+},
+{
+"name": "bn-ola-scooter",
+"spec": {
+"title": "ভারতে Ola Electric ইলেকট্রিক স্কুটার: দাম ও মডেল",
+"support": "₹79,999 থেকে শুরু",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "129346f530"
+},
+{
+"name": "bn-bikes-under-1-lakh",
+"spec": {
+"title": "₹1 লাখ-এর কমে বাইক",
+"support": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"eyebrow": "",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "7ed0429254"
+},
+{
+"name": "bn-bikes-under-1-5-lakh",
+"spec": {
+"title": "₹1.5 লাখ-এর কমে বাইক",
+"support": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"eyebrow": "",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "91199f0f14"
+},
+{
+"name": "bn-bikes-under-2-lakh",
+"spec": {
+"title": "₹2 লাখ-এর কমে বাইক",
+"support": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"eyebrow": "",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "fb9a0c6e54"
+},
+{
+"name": "bn-electric-scooters",
+"spec": {
+"title": "ভারতে ইলেকট্রিক স্কুটার",
+"support": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"eyebrow": "",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "c6b2775326"
+},
+{
+"name": "bn-bike-loan-emi-calculator",
+"spec": {
+"title": "বাইক লোন EMI ক্যালকুলেটর",
+"support": "মাসিক EMI, সুদ ও মোট খরচ",
+"eyebrow": "",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "9e231398ec"
+},
+{
+"name": "bn-fuel-cost-calculator",
+"spec": {
+"title": "বাইকের জ্বালানি খরচ ক্যালকুলেটর",
+"support": "মাস ও বছরের পেট্রোল খরচ",
+"eyebrow": "",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "6ec545bbea"
+},
+{
+"name": "bn-ev-vs-petrol-calculator",
+"spec": {
+"title": "ইলেকট্রিক বনাম পেট্রোল খরচ ক্যালকুলেটর",
+"support": "মাসের সাশ্রয় ও ব্রেক-ইভেন সময়",
+"eyebrow": "",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "30bea711a8"
+},
+{
+"name": "bn-bike-tools",
+"spec": {
+"title": "বাইকের খরচের টুল",
+"support": "বিনামূল্যে, সাইন-আপ ছাড়াই। যা লেখেন তা আপনার ফোনেই থাকে।",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "b8b175158a"
+},
+{
+"name": "bn-compare-bikes",
+"spec": {
+"title": "বাইক ও স্কুটারের তুলনা",
+"support": "দুটি মডেল পাশাপাশি",
+"eyebrow": "",
+"art": "naked",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "9dab679abb"
+},
+{
+"name": "bn-about-us",
+"spec": {
+"title": "Wheelguru-র কথা",
+"support": "Wheelguru কী, কে চালায়, আর দাম প্রকাশের আগে আমরা কীভাবে যাচাই করি।",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "30a2b5adcb"
+},
+{
+"name": "bn-contact-us",
+"spec": {
+"title": "Wheelguru-র সঙ্গে যোগাযোগ",
+"support": "Wheelguru-তে ভুল দাম বা স্পেসিফিকেশন জানান, বা সাইট নিয়ে প্রশ্ন করুন।",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "b7a0a12efd"
+},
+{
+"name": "bn-faq-page",
+"spec": {
+"title": "বাইকের দাম ও এই সাইট নিয়ে প্রশ্নোত্তর",
+"support": "এক্স-শোরুম ও অন-রোড দাম, কোম্পানির মাইলেজ, EV রেঞ্জ ও Wheelguru-র যাচাই নিয়ে সোজা উত্তর।",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "9f45ab17ea"
+},
+{
+"name": "bn-sitemap",
+"spec": {
+"title": "সাইটম্যাপ",
+"support": "ভারতে বাইক ও স্কুটারের দাম, স্পেসিফিকেশন, মাইলেজ",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "9d2cfb9e3e"
+},
+{
+"name": "en-privacy-policy",
+"spec": {
+"title": "Privacy policy",
+"support": "What Wheelguru collects, why, and the choices you have.",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "b70bf3ecce"
+},
+{
+"name": "en-terms-and-conditions",
+"spec": {
+"title": "Terms and conditions",
+"support": "The terms for using Wheelguru, including how far you can rely on prices and calculators.",
+"eyebrow": "",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "74edac3d17"
+}
+]

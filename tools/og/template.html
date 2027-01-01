@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;src:url(../../static/assets/fonts/inter-var.woff2) format("woff2");font-weight:100 900}
+@font-face{font-family:Deva;src:url(fonts/noto-sans-devanagari-devanagari-500-normal.woff2);font-weight:400 600}
+@font-face{font-family:Deva;src:url(fonts/noto-sans-devanagari-devanagari-800-normal.woff2);font-weight:700 900}
+@font-face{font-family:Beng;src:url(fonts/noto-sans-bengali-bengali-500-normal.woff2);font-weight:400 600}
+@font-face{font-family:Beng;src:url(fonts/noto-sans-bengali-bengali-800-normal.woff2);font-weight:700 900}
+*{box-sizing:border-box;margin:0}
+body{--primary:#ff8a4c;width:1200px;height:630px;overflow:hidden;font-family:Inter,Deva,Beng,sans-serif;color:#fff;background:radial-gradient(760px 520px at 100% 0,rgba(255,120,50,.32),transparent 70%),linear-gradient(150deg,#26150d,#120b08)}
+.top{position:absolute;left:64px;top:48px;display:flex;align-items:center;gap:16px;font-weight:800;font-size:34px;letter-spacing:-.02em}.top svg{width:60px;height:60px}
+.eye{position:absolute;right:64px;top:62px;font-size:25px;font-weight:600;color:#ffd9c5}
+.mid{position:absolute;left:64px;right:64px;top:136px;bottom:96px;display:grid;grid-template-columns:1fr 400px;gap:36px;align-items:center}
+h1{font-weight:800;letter-spacing:-.03em;line-height:1.1;text-wrap:balance}.ind h1{letter-spacing:0;line-height:1.32}
+p{margin-top:22px;font-size:33px;font-weight:600;line-height:1.4;color:#ffe9dd;text-wrap:balance}
+.art svg{width:100%;height:auto;color:#fff}
+.url{position:absolute;left:64px;bottom:42px;font-size:26px;font-weight:600;color:#ffb48a}.line{position:absolute;left:0;right:0;bottom:0;height:12px;background:#f2692b}
+</style>
+<div class="top"><span id="m"></span>Wheelguru</div><div class="eye" id="e"></div>
+<div class="mid"><div id="tx"><h1 id="t"></h1><p id="s"></p></div><div class="art" id="a"></div></div><div class="url" id="u"></div><div class="line"></div>
+<script>
+window.draw=(s)=>{const $=i=>document.getElementById(i);document.body.className=s.lang==='en'?'':'ind';$('t').textContent=s.title;$('s').textContent=s.support;$('e').textContent=s.eyebrow;$('u').textContent=s.url;$('a').innerHTML=s.artSvg;$('m').innerHTML=s.mark;
+let z=76;const box=document.querySelector('.mid'),tx=$('tx');for(;z>34;z-=2){$('t').style.fontSize=z+'px';if(tx.offsetHeight<=box.clientHeight&&tx.scrollWidth<=tx.clientWidth)break}return {size:z,ok:z>34}}
+</script>
