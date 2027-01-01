@@ -1,7 +1,7 @@
 """Original line illustrations: one per body style, plus the Wheelguru mark and interface icons."""
 def _w(x, r=33): return f'<circle cx="{x}" cy="132" r="{r}"/><circle cx="{x}" cy="132" r="{r-8}" stroke-width="1.5" opacity=".45"/><circle cx="{x}" cy="132" r="5" fill="currentColor"/>'
-ACC = 'stroke="var(--primary,#d9480f)"'
-FILL = 'fill="var(--primary,#d9480f)" fill-opacity=".16"'
+ACC = 'stroke="var(--primary,#dc3545)"'
+FILL = 'fill="var(--primary,#dc3545)" fill-opacity=".16"'
 ENG = '<rect x="132" y="102" width="44" height="31" rx="7"/><path d="M138 110h32M138 117h32" stroke-width="1.5" opacity=".5"/><path d="M170 128l44 6" opacity=".7"/>'
 BODY = {
  'commuter': _w(70)+_w(250)+ENG+f'<path {ACC} {FILL} d="M150 84c8-15 24-21 45-19 9 1 15 8 16 20l-22 12h-36z"/><path {ACC} d="M76 78h70l10 8-8 9H92z"/><path d="M70 132l42-37 30 7M176 118l33-32M250 132l-34-66-6-14M196 50l20 2M216 66l10 4M78 78l-14-7"/><circle cx="226" cy="74" r="8"/>',
@@ -16,7 +16,7 @@ def art(seg, electric=False):
     b = '<path d="M134 82l-12 16h12l-5 14 15-18h-12z" fill="currentColor" stroke="none"/>' if electric else ''
     return f'<svg viewBox="20 24 284 146" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{BODY[seg]}{b}</svg>'
 # The mark: a wheel whose spokes form a W
-def mark(bg='#c2410c', fg='#fff', pad=0, r=15):
+def mark(bg='#dc3545', fg='#fff', pad=0, r=15):
     s = 64 - 2*pad; k = s/64
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="{r}" fill="{bg}"/>'
             f'<g transform="translate({pad} {pad}) scale({k:.4f})" fill="none" stroke="{fg}" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="21" stroke-width="5.5"/>'

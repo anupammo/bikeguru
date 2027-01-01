@@ -31,6 +31,8 @@ S = {
    'অন-রোড দামে রেজিস্ট্রেশন, রোড ট্যাক্স ও বিমা যোগ হয়। রাজ্যভেদে এগুলো আলাদা, তাই ডিলারের কাছ থেকে লিখিত কোটেশন নিন।'),
  'press_note': ('Some prices come from the motoring press, not the manufacturer’s own page.', 'कुछ कीमतें कंपनी की साइट से नहीं, ऑटो मीडिया से ली गई हैं।', 'কিছু দাম কোম্পানির সাইট থেকে নয়, অটো সংবাদমাধ্যম থেকে নেওয়া।'),
  # headings
+ 'slogan': ('<span>Dream until</span><em>your dream</em><span>comes true</span>', '<span>सपने देखते रहिए</span><em>जब तक आपका सपना</em><span>सच न हो जाए</span>', '<span>স্বপ্ন দেখে যান</span><em>যতদিন না আপনার স্বপ্ন</em><span>সত্যি হয়</span>'),
+ 'h_brands': ('Bike and scooter brands in India', 'भारत के बाइक और स्कूटर ब्रांड', 'ভারতের বাইক ও স্কুটার ব্র্যান্ড'), 'h_facts': ('Key figures', 'मुख्य आँकड़े', 'মূল তথ্য'),
  'h_price': ('Price and variants', 'कीमत और वेरिएंट', 'দাম ও ভ্যারিয়েন্ট'), 'h_specs': ('Specifications', 'स्पेसिफ़िकेशन', 'স্পেসিফিকেশন'),
  'h_mileage': ('Mileage', 'माइलेज', 'মাইলেজ'), 'h_range': ('Range', 'रेंज', 'রেঞ্জ'), 'h_colours': ('Colours', 'रंग', 'রং'),
  'h_suits': ('Who it suits', 'किसके लिए सही है', 'কাদের জন্য মানানসই'), 'h_pros': ('Good points', 'खूबियाँ', 'ভালো দিক'), 'h_cons': ('Points to consider', 'ध्यान देने वाली बातें', 'যা ভেবে দেখা দরকার'),
@@ -48,6 +50,7 @@ S = {
  'emi_text': ('For a price of {p}, a 20% down payment of {d} leaves a loan of {l}. At an assumed 10.5% a year for 36 months, the EMI is about {e}.', '{p} की कीमत पर 20% यानी {d} डाउन पेमेंट देने के बाद {l} का लोन बचता है। 10.5% सालाना ब्याज मानें और 36 महीने लें, तो EMI करीब {e} होगी।', '{p} দামে 20% অর্থাৎ {d} ডাউন পেমেন্ট দিলে {l} ঋণ থাকে। বছরে 10.5% সুদ ধরে 36 মাসে EMI হবে প্রায় {e}।'),
  'emi_note': ('This is an example, not a loan offer. The rate is an assumption.', 'यह सिर्फ़ उदाहरण है, लोन का ऑफ़र नहीं। ब्याज दर मानी हुई है।', 'এটি শুধু উদাহরণ, ঋণের প্রস্তাব নয়। সুদের হার ধরে নেওয়া।'), 'emi_cta': ('Calculate your own EMI', 'अपनी EMI निकालें', 'নিজের EMI হিসাব করুন'),
  'cmp_cta': ('Compare {a} and {b}', '{a} और {b} की तुलना करें', '{a} ও {b} তুলনা করুন'), 'vs': ('{a} vs {b}', '{a} बनाम {b}', '{a} বনাম {b}'),
+ 'photo_note': ('Photo for reference. Colours, graphics and details can differ from the bike on sale now.', 'फ़ोटो सिर्फ़ पहचान के लिए है। रंग, ग्राफ़िक्स और दूसरी बारीकियाँ अभी बिक रहे मॉडल से अलग हो सकती हैं।', 'ছবিটি শুধু চেনার জন্য। রং, গ্রাফিক্স ও খুঁটিনাটি এখন বিক্রি হওয়া মডেলের থেকে আলাদা হতে পারে।'),
  'art_note': ('Illustration of the body style, not the exact model.', 'यह बॉडी स्टाइल का चित्र है, असल मॉडल का फ़ोटो नहीं।', 'এটি বডি স্টাইলের আঁকা ছবি, আসল মডেলের ফটো নয়।'),
  'official_site': ('Official {b} website', '{b} की आधिकारिक वेबसाइट', '{b}-এর অফিসিয়াল ওয়েবসাইট'),
  # page titles

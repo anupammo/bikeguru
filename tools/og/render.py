@@ -9,7 +9,7 @@ jobs = json.loads((HERE / 'jobs.json').read_text(encoding='utf-8')); mf = HERE /
 done = json.loads(mf.read_text()) if mf.exists() and '--all' not in sys.argv else {}
 todo = [j for j in jobs if done.get(j['name']) != j['hash'] or not (OUT / 'og' / (j['name'] + '.jpg')).exists()]
 mk = mark()
-work = {'jobs': [{'out': str(OUT / 'og' / (j['name'] + '.jpg')), 'spec': {**j['spec'], 'artSvg': art(j['spec']['art'], j['spec']['ev']), 'mark': mk}} for j in todo], 'icons': []}
+work = {'jobs': [{'out': str(OUT / 'og' / (j['name'] + '.jpg')), 'spec': {**j['spec'], 'artSvg': f'<img src="../../static/assets/img/{j["spec"]["photo"]}.webp">' if j['spec'].get('photo') else art(j['spec']['art'], j['spec']['ev']), 'mark': mk}} for j in todo], 'icons': []}
 if '--icons' in sys.argv or not (OUT / 'icon-512.png').exists():
     full = mark(r=0); safe = mark(pad=8, r=0)
     work['icons'] = [{'out': str(OUT / n), 'size': z, 'svg': s} for n, z, s in [('favicon-16x16.png', 16, mk), ('favicon-32x32.png', 32, mk), ('favicon-48x48.png', 48, mk), ('icon-192.png', 192, mk), ('icon-512.png', 512, mk), ('icon-maskable-512.png', 512, safe), ('apple-touch-icon.png', 180, full)]]

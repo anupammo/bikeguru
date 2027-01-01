@@ -8,9 +8,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "sports-bike"
 },
-"hash": "e5d4b5e9ab"
+"hash": "b5a7e0bc5d"
 },
 {
 "name": "en-ather-450x",
@@ -21,9 +22,10 @@
 "art": "scooter",
 "ev": true,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ather-450x"
 },
-"hash": "88ee128f76"
+"hash": "4127e43347"
 },
 {
 "name": "en-ather-rizta",
@@ -34,9 +36,10 @@
 "art": "scooter",
 "ev": true,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ather-rizta"
 },
-"hash": "eab6cf0d46"
+"hash": "0f5bb2b67c"
 },
 {
 "name": "en-bajaj-dominar-400",
@@ -47,9 +50,10 @@
 "art": "cruiser",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "bajaj-dominar-400"
 },
-"hash": "1d0041e262"
+"hash": "082dd2bec3"
 },
 {
 "name": "en-bajaj-ns-400z",
@@ -86,9 +90,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "harley-davidson-x440"
 },
-"hash": "cd8bde2622"
+"hash": "f285b28204"
 },
 {
 "name": "en-hero-mevaric-440",
@@ -112,9 +117,10 @@
 "art": "commuter",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "hero-splendor-plus"
 },
-"hash": "c2f0c77d96"
+"hash": "cd0fb466ca"
 },
 {
 "name": "en-hero-xtreme-125r",
@@ -125,9 +131,10 @@
 "art": "commuter",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "hero-xtreme-125r"
 },
-"hash": "e626cb105a"
+"hash": "f127505933"
 },
 {
 "name": "en-honda-sp-125",
@@ -138,9 +145,10 @@
 "art": "commuter",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "honda-sp-125"
 },
-"hash": "9359c7c87b"
+"hash": "151995d3ff"
 },
 {
 "name": "en-jawa-perak",
@@ -151,9 +159,10 @@
 "art": "cruiser",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "jawa-perak"
 },
-"hash": "61adb431f2"
+"hash": "ace9984452"
 },
 {
 "name": "en-ktm-duke-200",
@@ -164,9 +173,10 @@
 "art": "naked",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ktm-duke-200"
 },
-"hash": "66c99691f2"
+"hash": "0cf8f41bba"
 },
 {
 "name": "en-ktm-duke-390",
@@ -177,9 +187,10 @@
 "art": "naked",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ktm-duke-390"
 },
-"hash": "ad073ca555"
+"hash": "d0a1a8742e"
 },
 {
 "name": "en-ola-s1-pro",
@@ -190,9 +201,10 @@
 "art": "scooter",
 "ev": true,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ola-s1-pro"
 },
-"hash": "d9cb82861a"
+"hash": "859a015c96"
 },
 {
 "name": "en-royal-enfield-classic-350",
@@ -203,9 +215,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "royal-enfield-classic-350"
 },
-"hash": "38cbb2f42c"
+"hash": "7d742f69b7"
 },
 {
 "name": "en-royal-enfield-hunter-350",
@@ -216,9 +229,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "royal-enfield-hunter-350"
 },
-"hash": "a02be1a0ef"
+"hash": "3ae84c11a0"
 },
 {
 "name": "en-suzuki-gixxer-sf-150",
@@ -229,9 +243,10 @@
 "art": "sports",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "suzuki-gixxer-sf-150"
 },
-"hash": "c19166ea49"
+"hash": "a08d211c6f"
 },
 {
 "name": "en-triumph-speed-400",
@@ -242,9 +257,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "triumph-speed-400"
 },
-"hash": "c3ec2feb6f"
+"hash": "222ee3284e"
 },
 {
 "name": "en-tvs-raider-125",
@@ -255,9 +271,10 @@
 "art": "commuter",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "tvs-raider-125"
 },
-"hash": "cf390a1fff"
+"hash": "8015aeffe6"
 },
 {
 "name": "en-tvs-rtr",
@@ -268,9 +285,10 @@
 "art": "naked",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "tvs-rtr"
 },
-"hash": "c4e21d2fa0"
+"hash": "124e16b12f"
 },
 {
 "name": "en-yamaha-mt-15",
@@ -281,9 +299,10 @@
 "art": "naked",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "yamaha-mt-15"
 },
-"hash": "4a8718884a"
+"hash": "4d41c50fa0"
 },
 {
 "name": "en-yamaha-r-15",
@@ -294,9 +313,10 @@
 "art": "sports",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "yamaha-r-15"
 },
-"hash": "06a3b155b0"
+"hash": "b596672fcf"
 },
 {
 "name": "en-yamaha-bikes",
@@ -307,9 +327,10 @@
 "art": "naked",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "yamaha-mt-15"
 },
-"hash": "37fc8b2305"
+"hash": "e42abef111"
 },
 {
 "name": "en-royal-enfield",
@@ -320,9 +341,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "royal-enfield-classic-350"
 },
-"hash": "c618085081"
+"hash": "6d6dfef5a0"
 },
 {
 "name": "en-tvs-bikes",
@@ -333,9 +355,10 @@
 "art": "commuter",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "tvs-raider-125"
 },
-"hash": "0b4b6d65f8"
+"hash": "ea1176a42c"
 },
 {
 "name": "en-bajaj-auto",
@@ -346,9 +369,10 @@
 "art": "cruiser",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "bajaj-dominar-400"
 },
-"hash": "a85e4ca419"
+"hash": "14d2241185"
 },
 {
 "name": "en-hero-bikes",
@@ -359,9 +383,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "harley-davidson-x440"
 },
-"hash": "c1edae9bc2"
+"hash": "2800779f72"
 },
 {
 "name": "en-honda-bikes",
@@ -372,9 +397,10 @@
 "art": "commuter",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "honda-sp-125"
 },
-"hash": "6813a772b9"
+"hash": "44640850b6"
 },
 {
 "name": "en-suzuki-bikes",
@@ -385,9 +411,10 @@
 "art": "sports",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "suzuki-gixxer-sf-150"
 },
-"hash": "addf76b62c"
+"hash": "08050b01fb"
 },
 {
 "name": "en-ktm-bikes",
@@ -398,9 +425,10 @@
 "art": "naked",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ktm-duke-200"
 },
-"hash": "4fd81f291f"
+"hash": "ae5703388d"
 },
 {
 "name": "en-jawa-bikes",
@@ -411,9 +439,10 @@
 "art": "cruiser",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "jawa-perak"
 },
-"hash": "a9ae59747e"
+"hash": "656df788de"
 },
 {
 "name": "en-yezdi-bikes",
@@ -424,9 +453,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "yezdi-bikes"
 },
-"hash": "96ed1b5bc3"
+"hash": "9199bd6635"
 },
 {
 "name": "en-bmw-bikes",
@@ -450,9 +480,10 @@
 "art": "scooter",
 "ev": true,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ather-450x"
 },
-"hash": "2f018109b9"
+"hash": "e71796d093"
 },
 {
 "name": "en-ola-scooter",
@@ -463,9 +494,10 @@
 "art": "scooter",
 "ev": true,
 "lang": "en",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ola-s1-pro"
 },
-"hash": "0a7be6337c"
+"hash": "e82db054ac"
 },
 {
 "name": "en-bikes-under-1-lakh",
@@ -645,9 +677,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "sports-bike"
 },
-"hash": "77425cf04e"
+"hash": "fb9b7ffb97"
 },
 {
 "name": "hi-ather-450x",
@@ -658,9 +691,10 @@
 "art": "scooter",
 "ev": true,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ather-450x"
 },
-"hash": "345f2e833e"
+"hash": "35845cfdd6"
 },
 {
 "name": "hi-ather-rizta",
@@ -671,9 +705,10 @@
 "art": "scooter",
 "ev": true,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ather-rizta"
 },
-"hash": "a0082aa2cd"
+"hash": "4fe74a58b9"
 },
 {
 "name": "hi-bajaj-dominar-400",
@@ -684,9 +719,10 @@
 "art": "cruiser",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "bajaj-dominar-400"
 },
-"hash": "b84bfb995d"
+"hash": "8edb29a3b2"
 },
 {
 "name": "hi-bajaj-ns-400z",
@@ -723,9 +759,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "harley-davidson-x440"
 },
-"hash": "f1f8467e99"
+"hash": "eac1054053"
 },
 {
 "name": "hi-hero-mevaric-440",
@@ -749,9 +786,10 @@
 "art": "commuter",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "hero-splendor-plus"
 },
-"hash": "18e566f32f"
+"hash": "62ed88d0b8"
 },
 {
 "name": "hi-hero-xtreme-125r",
@@ -762,9 +800,10 @@
 "art": "commuter",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "hero-xtreme-125r"
 },
-"hash": "2fd129d482"
+"hash": "7d5d32593e"
 },
 {
 "name": "hi-honda-sp-125",
@@ -775,9 +814,10 @@
 "art": "commuter",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "honda-sp-125"
 },
-"hash": "f1a90a27c5"
+"hash": "b032d03256"
 },
 {
 "name": "hi-jawa-perak",
@@ -788,9 +828,10 @@
 "art": "cruiser",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "jawa-perak"
 },
-"hash": "e891fa036c"
+"hash": "1393a65204"
 },
 {
 "name": "hi-ktm-duke-200",
@@ -801,9 +842,10 @@
 "art": "naked",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ktm-duke-200"
 },
-"hash": "a085dfc83e"
+"hash": "344e98d16c"
 },
 {
 "name": "hi-ktm-duke-390",
@@ -814,9 +856,10 @@
 "art": "naked",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ktm-duke-390"
 },
-"hash": "2830648434"
+"hash": "f7c35aeea7"
 },
 {
 "name": "hi-ola-s1-pro",
@@ -827,9 +870,10 @@
 "art": "scooter",
 "ev": true,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ola-s1-pro"
 },
-"hash": "115ec7a32b"
+"hash": "add1482fec"
 },
 {
 "name": "hi-royal-enfield-classic-350",
@@ -840,9 +884,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "royal-enfield-classic-350"
 },
-"hash": "830c7241fc"
+"hash": "e3bd3a25ff"
 },
 {
 "name": "hi-royal-enfield-hunter-350",
@@ -853,9 +898,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "royal-enfield-hunter-350"
 },
-"hash": "bfc2c837a7"
+"hash": "05e7bbf40b"
 },
 {
 "name": "hi-suzuki-gixxer-sf-150",
@@ -866,9 +912,10 @@
 "art": "sports",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "suzuki-gixxer-sf-150"
 },
-"hash": "36094ee014"
+"hash": "88be7a2e18"
 },
 {
 "name": "hi-triumph-speed-400",
@@ -879,9 +926,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "triumph-speed-400"
 },
-"hash": "f1d33be8ad"
+"hash": "6b79ce7dce"
 },
 {
 "name": "hi-tvs-raider-125",
@@ -892,9 +940,10 @@
 "art": "commuter",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "tvs-raider-125"
 },
-"hash": "4278a4fd63"
+"hash": "78c1c315f2"
 },
 {
 "name": "hi-tvs-rtr",
@@ -905,9 +954,10 @@
 "art": "naked",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "tvs-rtr"
 },
-"hash": "189107ddc2"
+"hash": "34d23de327"
 },
 {
 "name": "hi-yamaha-mt-15",
@@ -918,9 +968,10 @@
 "art": "naked",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "yamaha-mt-15"
 },
-"hash": "22aaa37b42"
+"hash": "85e698eec9"
 },
 {
 "name": "hi-yamaha-r-15",
@@ -931,9 +982,10 @@
 "art": "sports",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "yamaha-r-15"
 },
-"hash": "41ed48e43d"
+"hash": "0e070ea4bb"
 },
 {
 "name": "hi-yamaha-bikes",
@@ -944,9 +996,10 @@
 "art": "naked",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "yamaha-mt-15"
 },
-"hash": "2c9aa610bb"
+"hash": "306d74af7f"
 },
 {
 "name": "hi-royal-enfield",
@@ -957,9 +1010,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "royal-enfield-classic-350"
 },
-"hash": "748c758a02"
+"hash": "b7a0af2611"
 },
 {
 "name": "hi-tvs-bikes",
@@ -970,9 +1024,10 @@
 "art": "commuter",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "tvs-raider-125"
 },
-"hash": "ad341495a9"
+"hash": "9a7617ca0f"
 },
 {
 "name": "hi-bajaj-auto",
@@ -983,9 +1038,10 @@
 "art": "cruiser",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "bajaj-dominar-400"
 },
-"hash": "e1dd70247c"
+"hash": "60ab8f8ae5"
 },
 {
 "name": "hi-hero-bikes",
@@ -996,9 +1052,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "harley-davidson-x440"
 },
-"hash": "0ea1efb024"
+"hash": "1f2b8c3264"
 },
 {
 "name": "hi-honda-bikes",
@@ -1009,9 +1066,10 @@
 "art": "commuter",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "honda-sp-125"
 },
-"hash": "5b53fe7354"
+"hash": "af8512f1fd"
 },
 {
 "name": "hi-suzuki-bikes",
@@ -1022,9 +1080,10 @@
 "art": "sports",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "suzuki-gixxer-sf-150"
 },
-"hash": "40fe932474"
+"hash": "7158c51ba7"
 },
 {
 "name": "hi-ktm-bikes",
@@ -1035,9 +1094,10 @@
 "art": "naked",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ktm-duke-200"
 },
-"hash": "ef31e2c619"
+"hash": "48373ca047"
 },
 {
 "name": "hi-jawa-bikes",
@@ -1048,9 +1108,10 @@
 "art": "cruiser",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "jawa-perak"
 },
-"hash": "ea9817a94f"
+"hash": "9df98fa2a0"
 },
 {
 "name": "hi-yezdi-bikes",
@@ -1061,9 +1122,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "yezdi-bikes"
 },
-"hash": "88c846079f"
+"hash": "9babe89a9a"
 },
 {
 "name": "hi-bmw-bikes",
@@ -1087,9 +1149,10 @@
 "art": "scooter",
 "ev": true,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ather-450x"
 },
-"hash": "1cf6c37d05"
+"hash": "637688ebdb"
 },
 {
 "name": "hi-ola-scooter",
@@ -1100,9 +1163,10 @@
 "art": "scooter",
 "ev": true,
 "lang": "hi",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ola-s1-pro"
 },
-"hash": "efcef39e36"
+"hash": "94d34ce17f"
 },
 {
 "name": "hi-bikes-under-1-lakh",
@@ -1282,9 +1346,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "sports-bike"
 },
-"hash": "9005863a22"
+"hash": "b8151be745"
 },
 {
 "name": "bn-ather-450x",
@@ -1295,9 +1360,10 @@
 "art": "scooter",
 "ev": true,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ather-450x"
 },
-"hash": "b16f2f023e"
+"hash": "ae607ec7c4"
 },
 {
 "name": "bn-ather-rizta",
@@ -1308,9 +1374,10 @@
 "art": "scooter",
 "ev": true,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ather-rizta"
 },
-"hash": "47e5de6dc1"
+"hash": "0987a1ef82"
 },
 {
 "name": "bn-bajaj-dominar-400",
@@ -1321,9 +1388,10 @@
 "art": "cruiser",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "bajaj-dominar-400"
 },
-"hash": "fe37911d7d"
+"hash": "bad2ad3446"
 },
 {
 "name": "bn-bajaj-ns-400z",
@@ -1360,9 +1428,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "harley-davidson-x440"
 },
-"hash": "800ed74821"
+"hash": "d33e8f41e6"
 },
 {
 "name": "bn-hero-mevaric-440",
@@ -1386,9 +1455,10 @@
 "art": "commuter",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "hero-splendor-plus"
 },
-"hash": "fd7690f469"
+"hash": "0fff42c6fa"
 },
 {
 "name": "bn-hero-xtreme-125r",
@@ -1399,9 +1469,10 @@
 "art": "commuter",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "hero-xtreme-125r"
 },
-"hash": "f8d0a999ad"
+"hash": "1e3e01f5d0"
 },
 {
 "name": "bn-honda-sp-125",
@@ -1412,9 +1483,10 @@
 "art": "commuter",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "honda-sp-125"
 },
-"hash": "56e14c6c27"
+"hash": "8a79b30664"
 },
 {
 "name": "bn-jawa-perak",
@@ -1425,9 +1497,10 @@
 "art": "cruiser",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "jawa-perak"
 },
-"hash": "9d8c777e44"
+"hash": "f475bac237"
 },
 {
 "name": "bn-ktm-duke-200",
@@ -1438,9 +1511,10 @@
 "art": "naked",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ktm-duke-200"
 },
-"hash": "9925d0b73e"
+"hash": "8de7654807"
 },
 {
 "name": "bn-ktm-duke-390",
@@ -1451,9 +1525,10 @@
 "art": "naked",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ktm-duke-390"
 },
-"hash": "6da9a34ca6"
+"hash": "afd232eedd"
 },
 {
 "name": "bn-ola-s1-pro",
@@ -1464,9 +1539,10 @@
 "art": "scooter",
 "ev": true,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ola-s1-pro"
 },
-"hash": "4dd5e6203d"
+"hash": "e4cf2643f0"
 },
 {
 "name": "bn-royal-enfield-classic-350",
@@ -1477,9 +1553,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "royal-enfield-classic-350"
 },
-"hash": "b9bff7a696"
+"hash": "d96fb7e760"
 },
 {
 "name": "bn-royal-enfield-hunter-350",
@@ -1490,9 +1567,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "royal-enfield-hunter-350"
 },
-"hash": "84a8145dfb"
+"hash": "262759d4d1"
 },
 {
 "name": "bn-suzuki-gixxer-sf-150",
@@ -1503,9 +1581,10 @@
 "art": "sports",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "suzuki-gixxer-sf-150"
 },
-"hash": "1e34679520"
+"hash": "1513574c9e"
 },
 {
 "name": "bn-triumph-speed-400",
@@ -1516,9 +1595,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "triumph-speed-400"
 },
-"hash": "22146e8b17"
+"hash": "9120a9d5e9"
 },
 {
 "name": "bn-tvs-raider-125",
@@ -1529,9 +1609,10 @@
 "art": "commuter",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "tvs-raider-125"
 },
-"hash": "7056ecbc26"
+"hash": "eaa62800cb"
 },
 {
 "name": "bn-tvs-rtr",
@@ -1542,9 +1623,10 @@
 "art": "naked",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "tvs-rtr"
 },
-"hash": "36c2055a80"
+"hash": "cfe69c446e"
 },
 {
 "name": "bn-yamaha-mt-15",
@@ -1555,9 +1637,10 @@
 "art": "naked",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "yamaha-mt-15"
 },
-"hash": "71f9f8b088"
+"hash": "e056652277"
 },
 {
 "name": "bn-yamaha-r-15",
@@ -1568,9 +1651,10 @@
 "art": "sports",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "yamaha-r-15"
 },
-"hash": "6bc1fd3ab3"
+"hash": "29fa7cbb3e"
 },
 {
 "name": "bn-yamaha-bikes",
@@ -1581,9 +1665,10 @@
 "art": "naked",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "yamaha-mt-15"
 },
-"hash": "1924785cc5"
+"hash": "57834bf99b"
 },
 {
 "name": "bn-royal-enfield",
@@ -1594,9 +1679,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "royal-enfield-classic-350"
 },
-"hash": "e5d22dd452"
+"hash": "641addeae0"
 },
 {
 "name": "bn-tvs-bikes",
@@ -1607,9 +1693,10 @@
 "art": "commuter",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "tvs-raider-125"
 },
-"hash": "533267c893"
+"hash": "fbb5838d75"
 },
 {
 "name": "bn-bajaj-auto",
@@ -1620,9 +1707,10 @@
 "art": "cruiser",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "bajaj-dominar-400"
 },
-"hash": "1f00147102"
+"hash": "c14f55b9dd"
 },
 {
 "name": "bn-hero-bikes",
@@ -1633,9 +1721,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "harley-davidson-x440"
 },
-"hash": "921ef6c1ff"
+"hash": "1e848ea408"
 },
 {
 "name": "bn-honda-bikes",
@@ -1646,9 +1735,10 @@
 "art": "commuter",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "honda-sp-125"
 },
-"hash": "fe11f5911c"
+"hash": "65ac788084"
 },
 {
 "name": "bn-suzuki-bikes",
@@ -1659,9 +1749,10 @@
 "art": "sports",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "suzuki-gixxer-sf-150"
 },
-"hash": "9b7d4f8f97"
+"hash": "c4cbdc0b37"
 },
 {
 "name": "bn-ktm-bikes",
@@ -1672,9 +1763,10 @@
 "art": "naked",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ktm-duke-200"
 },
-"hash": "0291e00c90"
+"hash": "059a5dcbc3"
 },
 {
 "name": "bn-jawa-bikes",
@@ -1685,9 +1777,10 @@
 "art": "cruiser",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "jawa-perak"
 },
-"hash": "52eee1aac7"
+"hash": "afb18cdf21"
 },
 {
 "name": "bn-yezdi-bikes",
@@ -1698,9 +1791,10 @@
 "art": "roadster",
 "ev": false,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "yezdi-bikes"
 },
-"hash": "2b100903c6"
+"hash": "891a297fd3"
 },
 {
 "name": "bn-bmw-bikes",
@@ -1724,9 +1818,10 @@
 "art": "scooter",
 "ev": true,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ather-450x"
 },
-"hash": "24acbf4493"
+"hash": "f830564e3c"
 },
 {
 "name": "bn-ola-scooter",
@@ -1737,9 +1832,10 @@
 "art": "scooter",
 "ev": true,
 "lang": "bn",
-"url": "wheelguru.anupammondal.in"
+"url": "wheelguru.anupammondal.in",
+"photo": "ola-s1-pro"
 },
-"hash": "2151b0d8e3"
+"hash": "85b80cfb3b"
 },
 {
 "name": "bn-bikes-under-1-lakh",
