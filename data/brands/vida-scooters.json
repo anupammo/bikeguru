@@ -75,7 +75,7 @@
       "price_from": 115990,
       "city": "Delhi",
       "source": "s1",
-      "model": null,
+      "model": "vida-vx2",
       "also": {
         "price": 74490,
         "source": "s3"
@@ -104,9 +104,9 @@
         "bn": "VX2 Go আর VX2 Plus-এর মধ্যে তফাত কী?"
       },
       "a": {
-        "en": "The Go has drum brakes, an LCD display and two riding modes. The Plus adds a front disc brake, a TFT display and a Sport mode, and it has a higher top speed.",
-        "hi": "Go में ड्रम ब्रेक, LCD डिस्प्ले और दो राइडिंग मोड हैं। Plus में आगे डिस्क ब्रेक, TFT डिस्प्ले और Sport मोड भी मिलता है, और उसकी टॉप स्पीड ज़्यादा है।",
-        "bn": "Go-তে আছে ড্রাম ব্রেক, LCD ডিসপ্লে আর দুটো রাইডিং মোড। Plus-এ সামনে ডিস্ক ব্রেক, TFT ডিসপ্লে আর Sport মোডও পাওয়া যায়, আর এর টপ স্পিড বেশি।"
+        "en": "The Go has drum brakes, an LCD display and two riding modes. Autocar India says the Plus 3.4 and 4.4 kWh add a front disc brake, a TFT display and a Sport mode, and they have a higher top speed. ZigWheels lists a front drum for the Plus 4.4 kWh, and a front drum and an LCD for the KKR Limited Edition, so check with the dealer.",
+        "hi": "Go में ड्रम ब्रेक, LCD डिस्प्ले और दो राइडिंग मोड हैं। Autocar India के मुताबिक Plus 3.4 और 4.4 kWh में आगे डिस्क ब्रेक, TFT डिस्प्ले और Sport मोड भी मिलता है, और उनकी टॉप स्पीड ज़्यादा है। ZigWheels पर Plus 4.4 kWh में आगे ड्रम ब्रेक बताया गया है, और KKR Limited Edition में आगे ड्रम ब्रेक और LCD, इसलिए डीलर से पूछ लें।",
+        "bn": "Go-তে আছে ড্রাম ব্রেক, LCD ডিসপ্লে আর দুটো রাইডিং মোড। Autocar India জানিয়েছে, Plus 3.4 আর 4.4 kWh-এ সামনে ডিস্ক ব্রেক, TFT ডিসপ্লে আর Sport মোডও পাওয়া যায়, আর এগুলোর টপ স্পিড বেশি। ZigWheels-এ Plus 4.4 kWh-এর জন্য সামনে ড্রাম ব্রেক লেখা আছে, আর KKR Limited Edition-এর জন্য সামনে ড্রাম ব্রেক ও LCD, তাই ডিলারের কাছে জেনে নিন।"
       }
     },
     {

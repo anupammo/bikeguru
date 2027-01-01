@@ -1,0 +1,467 @@
+{
+  "slug": "tvs-iqube",
+  "brand": "tvs-bikes",
+  "name": "TVS iQube",
+  "short": "iQube",
+  "status": "on-sale",
+  "fuel": "electric",
+  "segment": "scooter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "TVS: iQube price in Delhi",
+      "url": "https://www.tvsmotor.com/electric-scooters/tvs-iqube-price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "TVS: iQube range and variant comparison",
+      "url": "https://www.tvsmotor.com/electric-scooters/tvs-iqube",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "TVS: iQube 2.3 kWh specifications",
+      "url": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/tvs-iqube-2-3-kwh-variant-details",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "TVS: iQube ST 5.3 kWh specifications",
+      "url": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/tvs-iqube-st-5-3-kwh-variant-details",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s5",
+      "title": "TVS: iQube questions and answers",
+      "url": "https://www.tvsmotor.com/electric-scooters/tvs-iqube/faq",
+      "official": true,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "iQube 2.3 kWh",
+      "price": 121874,
+      "source": "s1",
+      "note": {
+        "en": "114 km IDC range, 68 km/h top speed",
+        "hi": "114 km की IDC रेंज, 68 km/h की टॉप स्पीड",
+        "bn": "IDC রেঞ্জ 114 km, টপ স্পিড 68 km/h"
+      }
+    },
+    {
+      "name": "iQube 3.1 kWh",
+      "price": 139962,
+      "source": "s1",
+      "note": {
+        "en": "123 km IDC range, 82 km/h top speed",
+        "hi": "123 km की IDC रेंज, 82 km/h की टॉप स्पीड",
+        "bn": "IDC রেঞ্জ 123 km, টপ স্পিড 82 km/h"
+      }
+    },
+    {
+      "name": "iQube 3.5 kWh",
+      "price": 148700,
+      "source": "s1",
+      "note": {
+        "en": "145 km IDC range, 82 km/h top speed",
+        "hi": "145 km की IDC रेंज, 82 km/h की टॉप स्पीड",
+        "bn": "IDC রেঞ্জ 145 km, টপ স্পিড 82 km/h"
+      }
+    },
+    {
+      "name": "iQube MillionR Edition",
+      "price": 152251,
+      "source": "s1",
+      "note": {
+        "en": "3.5 kWh battery, 145 km IDC range, Aurora Green only",
+        "hi": "3.5 kWh बैटरी, 145 km की IDC रेंज, सिर्फ़ Aurora Green रंग में",
+        "bn": "3.5 kWh ব্যাটারি, IDC রেঞ্জ 145 km, শুধু Aurora Green রঙে"
+      }
+    },
+    {
+      "name": "iQube S 4.7 kWh",
+      "price": 167840,
+      "source": "s1",
+      "note": {
+        "en": "175 km IDC range, 82 km/h top speed",
+        "hi": "175 km की IDC रेंज, 82 km/h की टॉप स्पीड",
+        "bn": "IDC রেঞ্জ 175 km, টপ স্পিড 82 km/h"
+      }
+    },
+    {
+      "name": "iQube ST 5.3 kWh",
+      "price": 180377,
+      "source": "s1",
+      "note": {
+        "en": "212 km IDC range, 7 inch touchscreen",
+        "hi": "212 km की IDC रेंज, 7 इंच की टचस्क्रीन",
+        "bn": "IDC রেঞ্জ 212 km, 7 ইঞ্চির টাচস্ক্রিন"
+      }
+    },
+    {
+      "name": "iQube ST (Android Auto)",
+      "price": 189544,
+      "source": "s1",
+      "note": {
+        "en": "212 km IDC range, 8 inch touchscreen",
+        "hi": "212 km की IDC रेंज, 8 इंच की टचस्क्रीन",
+        "bn": "IDC রেঞ্জ 212 km, 8 ইঞ্চির টাচস্ক্রিন"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "These are TVS's Delhi ex-showroom prices with the charger and GST, before any subsidy. TVS's Delhi page then takes off a Delhi state subsidy on every version, and the PM E-Drive incentive on all versions except the iQube S and ST, so the effective price it shows is lower. The state subsidy differs from state to state, so ask the dealer what you will actually pay.",
+    "hi": "ये दिल्ली के लिए TVS की एक्स-शोरूम कीमतें हैं, जिनमें चार्जर और GST शामिल हैं और कोई सब्सिडी नहीं घटाई गई है। इसके बाद TVS का दिल्ली वाला पेज हर वेरिएंट पर दिल्ली राज्य की सब्सिडी घटाता है, और iQube S और ST को छोड़कर बाकी सब पर PM E-Drive इंसेंटिव भी। इसलिए वहाँ दिखने वाली इफ़ेक्टिव कीमत इससे कम है। राज्य की सब्सिडी हर राज्य में अलग होती है, इसलिए डीलर से पूछ लें कि आपको असल में कितना देना होगा।",
+    "bn": "এগুলো দিল্লিতে TVS-এর এক্স-শোরুম দাম, চার্জার আর GST ধরা আছে, কোনও ভর্তুকি বাদ দেওয়া নেই। এরপর TVS-এর দিল্লির পেজে সব ভ্যারিয়েন্টে দিল্লি রাজ্যের ভর্তুকি বাদ যায়, আর iQube S ও ST ছাড়া বাকিগুলোয় PM E-Drive ইনসেনটিভও বাদ যায়। তাই সেখানে দেখানো এফেক্টিভ দাম এর চেয়ে কম। রাজ্যের ভর্তুকি এক এক রাজ্যে এক এক রকম, তাই আসলে কত দিতে হবে তা ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": null,
+    "power_ps": 5,
+    "torque_nm": 33,
+    "kerb_kg": 109,
+    "seat_mm": 770,
+    "tank_l": null,
+    "mileage_kmpl": null,
+    "battery_kwh": 2.3,
+    "range_km": 114
+  },
+  "headline_source": "s3",
+  "mileage": {
+    "text": {
+      "en": "114 km (2.3 kWh), 123 km (3.1 kWh), 145 km (3.5 kWh and MillionR), 175 km (iQube S) or 212 km (iQube ST), IDC figures",
+      "hi": "114 km (2.3 kWh), 123 km (3.1 kWh), 145 km (3.5 kWh और MillionR), 175 km (iQube S) या 212 km (iQube ST), ये IDC के आँकड़े हैं",
+      "bn": "114 km (2.3 kWh), 123 km (3.1 kWh), 145 km (3.5 kWh ও MillionR), 175 km (iQube S) বা 212 km (iQube ST), IDC রেঞ্জ"
+    },
+    "kind": "claimed",
+    "source": "s2"
+  },
+  "specs": [
+    {
+      "key": "battery",
+      "value": {
+        "en": "2.3, 3.1 or 3.5 kWh (iQube); 4.7 kWh (iQube S); 5.3 kWh (iQube ST)",
+        "hi": "2.3, 3.1 या 3.5 kWh (iQube); 4.7 kWh (iQube S); 5.3 kWh (iQube ST)",
+        "bn": "2.3, 3.1 বা 3.5 kWh (iQube); 4.7 kWh (iQube S); 5.3 kWh (iQube ST)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "motor",
+      "value": {
+        "en": "BLDC motor in the rear wheel hub, IP67 rated; 3 kW rated power",
+        "hi": "पिछले पहिये के हब में BLDC मोटर, IP67 रेटिंग; रेटेड पावर 3 kW",
+        "bn": "পিছনের চাকার হাবে BLDC মোটর, IP67 রেটিং; রেটেড পাওয়ার 3 kW"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "4.4 kW peak (about 6 PS); the iQube 2.3 kWh makes 3.68 kW (about 5 PS)",
+        "hi": "4.4 kW पीक (करीब 6 PS); iQube 2.3 kWh में 3.68 kW (करीब 5 PS)",
+        "bn": "পিক পাওয়ার 4.4 kW (প্রায় 6 PS); iQube 2.3 kWh-এ 3.68 kW (প্রায় 5 PS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "33 Nm rated; TVS also lists a 140 Nm peak",
+        "hi": "33 Nm रेटेड; TVS 140 Nm का पीक टॉर्क भी बताती है",
+        "bn": "রেটেড টর্ক 33 Nm; TVS পিক টর্ক 140 Nm বলেও উল্লেখ করে"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "range_claimed",
+      "value": {
+        "en": "IDC: 114 km (2.3 kWh), 123 km (3.1 kWh), 145 km (3.5 kWh and MillionR), 175 km (S), 212 km (ST)",
+        "hi": "IDC: 114 km (2.3 kWh), 123 km (3.1 kWh), 145 km (3.5 kWh और MillionR), 175 km (S), 212 km (ST)",
+        "bn": "IDC: 114 km (2.3 kWh), 123 km (3.1 kWh), 145 km (3.5 kWh ও MillionR), 175 km (S), 212 km (ST)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "charging",
+      "value": {
+        "en": "10 to 80%: 2 hr 25 min (2.3 kWh), 3 hr 30 min (3.1 kWh), 3 hr 45 min (3.5 kWh), 3 hr 15 min (4.7 kWh), 4 hr (5.3 kWh); portable charger",
+        "hi": "10 से 80%: 2 घंटे 25 मिनट (2.3 kWh), 3 घंटे 30 मिनट (3.1 kWh), 3 घंटे 45 मिनट (3.5 kWh), 3 घंटे 15 मिनट (4.7 kWh), 4 घंटे (5.3 kWh); पोर्टेबल चार्जर",
+        "bn": "10 থেকে 80%: 2 ঘণ্টা 25 মিনিট (2.3 kWh), 3 ঘণ্টা 30 মিনিট (3.1 kWh), 3 ঘণ্টা 45 মিনিট (3.5 kWh), 3 ঘণ্টা 15 মিনিট (4.7 kWh), 4 ঘণ্টা (5.3 kWh); পোর্টেবল চার্জার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "82 km/h; 68 km/h on the iQube 2.3 kWh",
+        "hi": "82 km/h; iQube 2.3 kWh में 68 km/h",
+        "bn": "82 km/h; iQube 2.3 kWh-এ 68 km/h"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "109 kg (iQube 2.3 kWh) to 132 kg (iQube ST)",
+        "hi": "109 kg (iQube 2.3 kWh) से 132 kg (iQube ST) तक",
+        "bn": "109 kg (iQube 2.3 kWh) থেকে 132 kg (iQube ST)"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "770 mm",
+        "hi": "770 mm",
+        "bn": "770 mm"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "157 mm",
+        "hi": "157 mm",
+        "bn": "157 mm"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,301 mm",
+        "hi": "1,301 mm",
+        "bn": "1,301 mm"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,805 x 645 x 1,140 mm",
+        "hi": "1,805 x 645 x 1,140 mm",
+        "bn": "1,805 x 645 x 1,140 mm"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "220 mm disc; 130 mm drum on the iQube 2.3 kWh",
+        "hi": "220 mm डिस्क; iQube 2.3 kWh में 130 mm ड्रम",
+        "bn": "220 mm ডিস্ক; iQube 2.3 kWh-এ 130 mm ড্রাম"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS listed; regenerative braking",
+        "hi": "ABS का ज़िक्र नहीं है; रीजनरेटिव ब्रेकिंग",
+        "bn": "তালিকায় ABS নেই; রিজেনারেটিভ ব্রেকিং"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic forks",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Hydraulic twin-tube shock absorber, adjustable on the iQube S and ST",
+        "hi": "हाइड्रोलिक ट्विन-ट्यूब शॉक एब्ज़ॉर्बर, जिसे iQube S और ST में एडजस्ट कर सकते हैं",
+        "bn": "হাইড্রলিক টুইন-টিউব শক অ্যাবজর্বার, iQube S ও ST-তে অ্যাডজাস্ট করা যায়"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12, tubeless",
+        "hi": "90/90-12, ट्यूबलेस",
+        "bn": "90/90-12, টিউবলেস"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "90/90-12, tubeless",
+        "hi": "90/90-12, ट्यूबलेस",
+        "bn": "90/90-12, টিউবলেস"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "5 inch display (LCD on the 2.3 kWh, TFT on the 3.1 and 3.5 kWh), 7 inch TFT on the S, 7 inch touchscreen on the ST, 8 inch touchscreen on the ST (Android Auto); turn-by-turn navigation, forward and reverse parking assist",
+        "hi": "5 इंच का डिस्प्ले (2.3 kWh में LCD, 3.1 और 3.5 kWh में TFT), S में 7 इंच का TFT, ST में 7 इंच की टचस्क्रीन, ST (Android Auto) में 8 इंच की टचस्क्रीन; टर्न-बाय-टर्न नेविगेशन, आगे और पीछे के लिए पार्किंग असिस्ट",
+        "bn": "5 ইঞ্চির ডিসপ্লে (2.3 kWh-এ LCD, 3.1 ও 3.5 kWh-এ TFT), S-এ 7 ইঞ্চির TFT, ST-তে 7 ইঞ্চির টাচস্ক্রিন, ST (Android Auto)-তে 8 ইঞ্চির টাচস্ক্রিন; টার্ন-বাই-টার্ন নেভিগেশন, সামনে-পিছনে পার্কিং অ্যাসিস্ট"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 50,000 km, covering the battery, motor, controller and charger; TVS's answers page says 30,000 km for the iQube 2.3 kWh, while that model's own page shows 50,000 km",
+        "hi": "3 साल या 50,000 km, जिसमें बैटरी, मोटर, कंट्रोलर और चार्जर शामिल हैं; TVS के सवाल-जवाब वाले पेज पर iQube 2.3 kWh के लिए 30,000 km लिखा है, जबकि उस मॉडल के अपने पेज पर 50,000 km है",
+        "bn": "3 বছর বা 50,000 km, এতে ব্যাটারি, মোটর, কন্ট্রোলার আর চার্জার ধরা আছে; TVS-এর প্রশ্নোত্তর পেজে iQube 2.3 kWh-এর জন্য 30,000 km লেখা, অথচ ওই মডেলের নিজের পেজে 50,000 km"
+      },
+      "source": "s5"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Pearl White",
+      "Walnut Brown",
+      "Titanium Grey",
+      "Copper Bronze Beige",
+      "Starlight Blue Beige",
+      "Aurora Green",
+      "Harlequin Blue Beige",
+      "Titanium Grey Matte"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The iQube is TVS's family electric scooter, sold with five battery sizes from 2.3 to 5.3 kWh. The iQube S adds a bigger display, and the iQube ST adds a touchscreen and the largest battery. It suits people who want a simple scooter for daily city use and can charge it where they park.",
+    "hi": "iQube, TVS का फ़ैमिली इलेक्ट्रिक स्कूटर है, जो 2.3 से 5.3 kWh तक पाँच बैटरी साइज़ में आता है। iQube S में बड़ा डिस्प्ले मिलता है, और iQube ST में टचस्क्रीन और सबसे बड़ी बैटरी। यह उनके लिए ठीक है जिन्हें शहर में रोज़ चलाने के लिए सीधा-सादा स्कूटर चाहिए और जो उसे पार्किंग की जगह पर ही चार्ज कर सकते हैं।",
+    "bn": "iQube হল TVS-এর ফ্যামিলি ইলেকট্রিক স্কুটার, 2.3 থেকে 5.3 kWh পর্যন্ত পাঁচ রকম ব্যাটারিতে পাওয়া যায়। iQube S-এ ডিসপ্লে বড়, আর iQube ST-তে আছে টাচস্ক্রিন আর সবচেয়ে বড় ব্যাটারি। যাঁরা শহরে রোজ চালানোর জন্য সাদামাটা স্কুটার চান আর যেখানে স্কুটার রাখেন সেখানেই চার্জ দিতে পারেন, এটা তাঁদের জন্য।"
+  },
+  "suits": {
+    "en": [
+      "Families who want one easy scooter for everyone",
+      "Daily city riders with a charging point where they park",
+      "Riders who want to pick the battery size to match their daily distance"
+    ],
+    "hi": [
+      "ऐसे परिवार जिन्हें सबके लिए एक आसान स्कूटर चाहिए",
+      "शहर में रोज़ चलाने वाले, जिनकी पार्किंग में चार्जिंग पॉइंट है",
+      "जो अपनी रोज़ की दूरी के हिसाब से बैटरी साइज़ चुनना चाहते हैं"
+    ],
+    "bn": [
+      "যেসব পরিবার সবার চালানোর মতো একটা সহজ স্কুটার চায়",
+      "যাঁরা শহরে রোজ চালান আর যাঁদের পার্কিংয়ের জায়গায় চার্জিং পয়েন্ট আছে",
+      "যাঁরা রোজের দূরত্ব বুঝে ব্যাটারির সাইজ বেছে নিতে চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Five battery sizes, with claimed range from 114 km to 212 km",
+      "770 mm seat height on every version",
+      "Parking assist moves it forward or backward",
+      "The basic 2.3 kWh version also has turn-by-turn navigation"
+    ],
+    "hi": [
+      "पाँच बैटरी साइज़, कंपनी के दावे के हिसाब से रेंज 114 km से 212 km तक",
+      "हर वेरिएंट में सीट की ऊँचाई 770 mm",
+      "पार्किंग असिस्ट इसे आगे या पीछे चलाने में मदद करता है",
+      "सबसे सस्ते 2.3 kWh वेरिएंट में भी टर्न-बाय-टर्न नेविगेशन है"
+    ],
+    "bn": [
+      "পাঁচ রকম ব্যাটারি, কোম্পানির দাবি অনুযায়ী রেঞ্জ 114 km থেকে 212 km",
+      "সব ভ্যারিয়েন্টেই সিটের উচ্চতা 770 mm",
+      "পার্কিং অ্যাসিস্ট স্কুটারকে সামনে বা পিছনে সরাতে সাহায্য করে",
+      "সবচেয়ে কম দামের 2.3 kWh ভ্যারিয়েন্টেও টার্ন-বাই-টার্ন নেভিগেশন আছে"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The battery cannot be taken out to charge indoors",
+      "The iQube 2.3 kWh has a front drum brake and a 68 km/h top speed",
+      "The touchscreen comes only on the iQube ST"
+    ],
+    "hi": [
+      "बैटरी निकालकर घर के अंदर चार्ज नहीं कर सकते",
+      "iQube 2.3 kWh में आगे ड्रम ब्रेक है और टॉप स्पीड 68 km/h है",
+      "टचस्क्रीन सिर्फ़ iQube ST में मिलती है"
+    ],
+    "bn": [
+      "ব্যাটারি খুলে ঘরে নিয়ে চার্জ দেওয়া যায় না",
+      "iQube 2.3 kWh-এ সামনে ড্রাম ব্রেক, আর টপ স্পিড 68 km/h",
+      "টাচস্ক্রিন শুধু iQube ST-তেই পাওয়া যায়"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the iQube, iQube S and iQube ST?",
+        "hi": "iQube, iQube S और iQube ST में क्या फ़र्क है?",
+        "bn": "iQube, iQube S আর iQube ST-র মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The iQube comes with a 2.3, 3.1 or 3.5 kWh battery and a 5 inch display. The iQube S has a 4.7 kWh battery and a 7 inch display. The iQube ST has a 5.3 kWh battery and a touchscreen. The S and ST also have an adjustable rear shock absorber.",
+        "hi": "iQube में 2.3, 3.1 या 3.5 kWh की बैटरी और 5 इंच का डिस्प्ले मिलता है। iQube S में 4.7 kWh की बैटरी और 7 इंच का डिस्प्ले है। iQube ST में 5.3 kWh की बैटरी और टचस्क्रीन है। S और ST में पीछे का शॉक एब्ज़ॉर्बर एडजस्ट भी किया जा सकता है।",
+        "bn": "iQube-এ 2.3, 3.1 বা 3.5 kWh ব্যাটারি আর 5 ইঞ্চির ডিসপ্লে থাকে। iQube S-এ আছে 4.7 kWh ব্যাটারি আর 7 ইঞ্চির ডিসপ্লে। iQube ST-তে 5.3 kWh ব্যাটারি আর টাচস্ক্রিন। S আর ST-তে পিছনের শক অ্যাবজর্বার অ্যাডজাস্টও করা যায়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can I take out the iQube battery and charge it at home?",
+        "hi": "क्या iQube की बैटरी निकालकर घर में चार्ज कर सकते हैं?",
+        "bn": "iQube-এর ব্যাটারি খুলে ঘরে চার্জ দেওয়া যায়?"
+      },
+      "a": {
+        "en": "No. TVS says the batteries are not made to be removed. You need a socket where you park; TVS says its portable charger works from a 15 A socket.",
+        "hi": "नहीं। TVS के मुताबिक बैटरी ऐसी नहीं बनी है कि उसे निकाला जा सके। आपको पार्किंग की जगह पर सॉकेट चाहिए होगा; TVS का कहना है कि उसका पोर्टेबल चार्जर 15 A के सॉकेट से चलता है।",
+        "bn": "না। TVS জানিয়েছে, ব্যাটারি খোলার মতো করে তৈরি নয়। তাই যেখানে স্কুটার রাখবেন সেখানে সকেট লাগবে। TVS বলছে, তাদের পোর্টেবল চার্জার 15 A সকেটে চলে।"
+      }
+    },
+    {
+      "q": {
+        "en": "How long does the iQube take to charge?",
+        "hi": "iQube को चार्ज होने में कितना समय लगता है?",
+        "bn": "iQube চার্জ হতে কতক্ষণ লাগে?"
+      },
+      "a": {
+        "en": "From 10 to 80%, TVS lists 2 hours 25 minutes for the 2.3 kWh battery, 3 hours 30 minutes for 3.1 kWh, 3 hours 45 minutes for 3.5 kWh, 3 hours 15 minutes for the iQube S and 4 hours for the iQube ST.",
+        "hi": "TVS के मुताबिक 10 से 80% तक चार्ज होने में 2.3 kWh बैटरी को 2 घंटे 25 मिनट, 3.1 kWh को 3 घंटे 30 मिनट, 3.5 kWh को 3 घंटे 45 मिनट, iQube S को 3 घंटे 15 मिनट और iQube ST को 4 घंटे लगते हैं।",
+        "bn": "TVS-এর হিসেবে 10 থেকে 80% চার্জ হতে 2.3 kWh ব্যাটারিতে 2 ঘণ্টা 25 মিনিট, 3.1 kWh-এ 3 ঘণ্টা 30 মিনিট, 3.5 kWh-এ 3 ঘণ্টা 45 মিনিট, iQube S-এ 3 ঘণ্টা 15 মিনিট আর iQube ST-তে 4 ঘণ্টা লাগে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which iQube has a front disc brake?",
+        "hi": "किस iQube में आगे डिस्क ब्रेक है?",
+        "bn": "কোন iQube-এ সামনে ডিস্ক ব্রেক আছে?"
+      },
+      "a": {
+        "en": "Every version except the iQube 2.3 kWh has a 220 mm front disc. The 2.3 kWh version has a 130 mm front drum. All of them have a rear drum.",
+        "hi": "iQube 2.3 kWh को छोड़कर हर वेरिएंट में आगे 220 mm की डिस्क है। 2.3 kWh वाले में आगे 130 mm का ड्रम है। पीछे सभी में ड्रम ब्रेक है।",
+        "bn": "iQube 2.3 kWh ছাড়া সব ভ্যারিয়েন্টে সামনে 220 mm ডিস্ক আছে। 2.3 kWh-এ সামনে 130 mm ড্রাম। পিছনে সবগুলোতেই ড্রাম ব্রেক।"
+      }
+    }
+  ],
+  "rivals": [
+    "bajaj-chetak",
+    "ather-rizta",
+    "vida-vx2",
+    "ola-s1-pro"
+  ],
+  "owner_note": "New page. TVS's own Delhi page (tvs-iqube-price-in-delhi) could be opened, so prices are official; the brand file says no Delhi price could be read and uses ZigWheels. Lowest price agrees with the brand row (1,21,874) and the S agrees (1,67,840), but TVS has 1,80,377 for the ST against 1,78,884 in the brand row, and 1,39,962 for the 3.1 kWh against 1,38,465 on ZigWheels and Autocar India. Gaps are about 1 percent, so no second figure is shown. TVS's effective Delhi prices after subsidy start at 96,874. TVS's main iQube page defaults to Karnataka (2.3 kWh at 1,18,060) and has separate 'starting from' figures, lowest 94,434, with no city; not used. Warranty for the 2.3 kWh differs between two TVS pages (30,000 or 50,000 km). The ST (Android Auto) battery is 5.3 kWh on the Delhi page and 5.4 kWh on its own page. Peak torque of 140 Nm is probably at the wheel (ZigWheels says so), so 33 Nm is the headline. Weights are from each version's TVS page: 109, 116.8, 119.1, 128.8 and 132 kg. Headline figures belong to the 2.3 kWh, the lowest-priced version. PS converted from kW; inches from cm. One iQube S colour is cut off on TVS's pages ('Magnificence P') and is left out. Hill hold is left out: TVS's Delhi page lists it for the 3.1 kWh, MillionR and S, but an Autocar India report of 2 December 2026 says only the 3.1 kWh and MillionR have it.",
+  "headline_for": "iQube 2.3 kWh"
+}

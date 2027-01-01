@@ -1,0 +1,446 @@
+{
+  "slug": "vida-vx2",
+  "brand": "vida-scooters",
+  "name": "Vida VX2",
+  "short": "VX2",
+  "status": "on-sale",
+  "fuel": "electric",
+  "segment": "scooter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "z1",
+      "title": "ZigWheels: Vida VX2",
+      "url": "https://www.zigwheels.com/vida-bikes/vx2/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Vida VX2 specifications",
+      "url": "https://www.zigwheels.com/vida-bikes/vx2/specifications/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z3",
+      "title": "ZigWheels: Vida VX2 Plus KKR Limited Edition",
+      "url": "https://www.zigwheels.com/vida-bikes/vx2/plus-kkr-limited-edition",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Vida VX2 price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/vida/vx2/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Vida VX2 variants explained",
+      "url": "https://www.autocarindia.com/auto-features/vida-vx2-price-and-variants-explained-440796",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "VX2 Plus KKR Limited Edition",
+      "price": 115990,
+      "source": "z1",
+      "note": {
+        "en": "3.4 kWh battery, 142 km IDC range, 80 km/h top speed; listed with a front drum brake",
+        "hi": "3.4 kWh बैटरी, 142 km की IDC रेंज, 80 km/h की टॉप स्पीड; आगे ड्रम ब्रेक बताया गया है",
+        "bn": "3.4 kWh ব্যাটারি, IDC রেঞ্জ 142 km, টপ স্পিড 80 km/h; সামনে ড্রাম ব্রেক বলা আছে"
+      }
+    },
+    {
+      "name": "VX2 Go 2.2 kWh",
+      "price": 119990,
+      "source": "z1",
+      "also": {
+        "price": 74490,
+        "source": "a1"
+      },
+      "note": {
+        "en": "93 km IDC range, 70 km/h top speed",
+        "hi": "93 km की IDC रेंज, 70 km/h की टॉप स्पीड",
+        "bn": "IDC রেঞ্জ 93 km, টপ স্পিড 70 km/h"
+      }
+    },
+    {
+      "name": "VX2 Go 2.2 kWh RQ",
+      "price": 124990,
+      "source": "z1",
+      "also": {
+        "price": 79490,
+        "source": "a1"
+      },
+      "note": {
+        "en": "Same as the Go 2.2 kWh, with a faster 1,000 W charger",
+        "hi": "Go 2.2 kWh जैसा ही, साथ में 1,000 W का तेज़ चार्जर",
+        "bn": "Go 2.2 kWh-এর মতোই, সঙ্গে 1,000 W-এর দ্রুত চার্জার"
+      }
+    },
+    {
+      "name": "VX2 Go FB 3.1 kWh",
+      "price": 130990,
+      "source": "z1",
+      "also": {
+        "price": 113000,
+        "source": "a1"
+      },
+      "note": {
+        "en": "128 km IDC range, 70 km/h top speed",
+        "hi": "128 km की IDC रेंज, 70 km/h की टॉप स्पीड",
+        "bn": "IDC রেঞ্জ 128 km, টপ স্পিড 70 km/h"
+      }
+    },
+    {
+      "name": "VX2 Go 3.4 kWh",
+      "price": 140990,
+      "source": "z1",
+      "also": {
+        "price": 81990,
+        "source": "a1"
+      },
+      "note": {
+        "en": "146 km IDC range, 70 km/h top speed",
+        "hi": "146 km की IDC रेंज, 70 km/h की टॉप स्पीड",
+        "bn": "IDC রেঞ্জ 146 km, টপ স্পিড 70 km/h"
+      }
+    },
+    {
+      "name": "VX2 Plus 3.4 kWh",
+      "price": 150999,
+      "source": "z1",
+      "also": {
+        "price": 92990,
+        "source": "a1"
+      },
+      "note": {
+        "en": "146 km IDC range, 80 km/h top speed",
+        "hi": "146 km की IDC रेंज, 80 km/h की टॉप स्पीड",
+        "bn": "IDC রেঞ্জ 146 km, টপ স্পিড 80 km/h"
+      }
+    },
+    {
+      "name": "VX2 Plus 4.4 kWh",
+      "price": 165990,
+      "source": "z1",
+      "also": {
+        "price": 113990,
+        "source": "a1"
+      },
+      "note": {
+        "en": "187 km IDC range, 90 km/h top speed",
+        "hi": "187 km की IDC रेंज, 90 km/h की टॉप स्पीड",
+        "bn": "IDC রেঞ্জ 187 km, টপ স্পিড 90 km/h"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "These are not Vida's own figures, because Vida's website could not be opened. The main price is from ZigWheels, marked January 2027. The second is from Autocar India, updated on 28 December 2026, and it is much lower. Both are ex-showroom prices for Delhi, and neither page says whether a subsidy is included. An Autocar India article from July 2026 gave prices before subsidies, and those fell between the two. Autocar India does not list the KKR Limited Edition, and it calls the Go FB 3.1 kWh simply the Go 3.1 kWh. Ask a Vida dealer for a written quote.",
+    "hi": "ये Vida की अपनी दी हुई कीमतें नहीं हैं, क्योंकि Vida की वेबसाइट नहीं खुल पाई। मुख्य कीमत ZigWheels से है, जिस पर जनवरी 2027 लिखा है। दूसरी कीमत Autocar India से है, जो 28 दिसंबर 2026 को अपडेट हुई, और काफ़ी कम है। दोनों दिल्ली की एक्स-शोरूम कीमतें हैं, और किसी भी पेज पर यह नहीं लिखा कि सब्सिडी शामिल है या नहीं। जुलाई 2026 के Autocar India के एक लेख में सब्सिडी से पहले की कीमतें दी गई थीं, जो इन दोनों के बीच की थीं। Autocar India की लिस्ट में KKR Limited Edition नहीं है, और वहाँ Go FB 3.1 kWh का नाम सिर्फ़ Go 3.1 kWh है। Vida डीलर से लिखित कोटेशन लें।",
+    "bn": "এগুলো Vida-র নিজের দেওয়া দাম নয়, কারণ Vida-র ওয়েবসাইট খোলা যায়নি। মূল দামটা ZigWheels থেকে নেওয়া, সেখানে জানুয়ারি 2027 লেখা। দ্বিতীয় দামটা Autocar India-র, 28 ডিসেম্বর 2026-এ আপডেট করা, আর সেটা অনেকটাই কম। দুটোই দিল্লির এক্স-শোরুম দাম, আর ভর্তুকি ধরা আছে কি না কোনও পেজেই লেখা নেই। Autocar India-র জুলাই 2026-এর একটা লেখায় ভর্তুকির আগের দাম দেওয়া ছিল, সেগুলো এই দুটোর মাঝামাঝি। Autocar India-র তালিকায় KKR Limited Edition নেই, আর সেখানে Go FB 3.1 kWh-এর নাম শুধু Go 3.1 kWh। Vida ডিলারের কাছ থেকে লিখিত কোটেশন নিন।"
+  },
+  "headline": {
+    "cc": null,
+    "power_ps": 8.2,
+    "torque_nm": 25,
+    "kerb_kg": 115,
+    "seat_mm": 777,
+    "tank_l": null,
+    "mileage_kmpl": null,
+    "battery_kwh": 3.4,
+    "range_km": 142
+  },
+  "headline_source": "z1",
+  "mileage": {
+    "text": {
+      "en": "93 km (Go 2.2 kWh), 128 km (Go FB 3.1 kWh), 146 km (Go and Plus 3.4 kWh) or 187 km (Plus 4.4 kWh), IDC figures. The KKR Limited Edition is listed at 142 km.",
+      "hi": "93 km (Go 2.2 kWh), 128 km (Go FB 3.1 kWh), 146 km (Go और Plus 3.4 kWh) या 187 km (Plus 4.4 kWh), ये IDC के आँकड़े हैं। KKR Limited Edition के लिए 142 km बताया गया है।",
+      "bn": "93 km (Go 2.2 kWh), 128 km (Go FB 3.1 kWh), 146 km (Go ও Plus 3.4 kWh) বা 187 km (Plus 4.4 kWh), IDC রেঞ্জ। KKR Limited Edition-এর জন্য 142 km দেওয়া আছে।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "battery",
+      "value": {
+        "en": "2.2, 3.1 or 3.4 kWh (Go); 3.4 or 4.4 kWh (Plus)",
+        "hi": "2.2, 3.1 या 3.4 kWh (Go); 3.4 या 4.4 kWh (Plus)",
+        "bn": "2.2, 3.1 বা 3.4 kWh (Go); 3.4 বা 4.4 kWh (Plus)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "motor",
+      "value": {
+        "en": "PMSM motor, belt drive",
+        "hi": "PMSM मोटर, बेल्ट ड्राइव",
+        "bn": "PMSM মোটর, বেল্ট ড্রাইভ"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "6 kW (about 8.2 PS)",
+        "hi": "6 kW (करीब 8.2 PS)",
+        "bn": "6 kW (প্রায় 8.2 PS)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "25 Nm; 26 Nm on the Plus 4.4 kWh",
+        "hi": "25 Nm; Plus 4.4 kWh में 26 Nm",
+        "bn": "25 Nm; Plus 4.4 kWh-এ 26 Nm"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "range_claimed",
+      "value": {
+        "en": "IDC: 93 km (2.2 kWh), 128 km (3.1 kWh), 146 km (3.4 kWh), 187 km (4.4 kWh); 142 km on the KKR Limited Edition",
+        "hi": "IDC: 93 km (2.2 kWh), 128 km (3.1 kWh), 146 km (3.4 kWh), 187 km (4.4 kWh); KKR Limited Edition में 142 km",
+        "bn": "IDC: 93 km (2.2 kWh), 128 km (3.1 kWh), 146 km (3.4 kWh), 187 km (4.4 kWh); KKR Limited Edition-এ 142 km"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "charging",
+      "value": {
+        "en": "0 to 80%: 3 hr 7 min (Go 2.2 kWh), 1 hr 41 min (Go 2.2 kWh RQ), 4 hr 44 min (Go and Plus 3.4 kWh), 3 hr 17 min (Plus 4.4 kWh); ZigWheels lists 4 hr 13 min for the KKR Limited Edition",
+        "hi": "0 से 80%: 3 घंटे 7 मिनट (Go 2.2 kWh), 1 घंटा 41 मिनट (Go 2.2 kWh RQ), 4 घंटे 44 मिनट (Go और Plus 3.4 kWh), 3 घंटे 17 मिनट (Plus 4.4 kWh); ZigWheels पर KKR Limited Edition के लिए 4 घंटे 13 मिनट",
+        "bn": "0 থেকে 80%: 3 ঘণ্টা 7 মিনিট (Go 2.2 kWh), 1 ঘণ্টা 41 মিনিট (Go 2.2 kWh RQ), 4 ঘণ্টা 44 মিনিট (Go ও Plus 3.4 kWh), 3 ঘণ্টা 17 মিনিট (Plus 4.4 kWh); ZigWheels-এ KKR Limited Edition-এর জন্য 4 ঘণ্টা 13 মিনিট"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "70 km/h (Go); 80 km/h (Plus 3.4 kWh and KKR Limited Edition); 90 km/h (Plus 4.4 kWh)",
+        "hi": "70 km/h (Go); 80 km/h (Plus 3.4 kWh और KKR Limited Edition); 90 km/h (Plus 4.4 kWh)",
+        "bn": "70 km/h (Go); 80 km/h (Plus 3.4 kWh ও KKR Limited Edition); 90 km/h (Plus 4.4 kWh)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "106 kg (2.2 and 3.1 kWh), 115 kg (3.4 kWh), 120 kg (4.4 kWh)",
+        "hi": "106 kg (2.2 और 3.1 kWh), 115 kg (3.4 kWh), 120 kg (4.4 kWh)",
+        "bn": "106 kg (2.2 ও 3.1 kWh), 115 kg (3.4 kWh), 120 kg (4.4 kWh)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "777 mm",
+        "hi": "777 mm",
+        "bn": "777 mm"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "Drum (Go); disc (Plus 3.4 kWh and 4.4 kWh). ZigWheels lists a drum for the Plus 4.4 kWh and the KKR Limited Edition",
+        "hi": "ड्रम (Go); डिस्क (Plus 3.4 kWh और 4.4 kWh)। ZigWheels पर Plus 4.4 kWh और KKR Limited Edition में ड्रम बताया गया है",
+        "bn": "ড্রাম (Go); ডিস্ক (Plus 3.4 kWh ও 4.4 kWh)। ZigWheels-এর মতে Plus 4.4 kWh আর KKR Limited Edition-এ ড্রাম"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "Drum",
+        "hi": "ड्रम",
+        "bn": "ড্রাম"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS; combined braking",
+        "hi": "ABS नहीं है; कंबाइंड ब्रेकिंग",
+        "bn": "ABS নেই; কম্বাইন্ড ব্রেকিং"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "Tubeless, 12 inch wheel",
+        "hi": "ट्यूबलेस, 12 इंच का पहिया",
+        "bn": "টিউবলেস, 12 ইঞ্চির চাকা"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "Tubeless, 12 inch wheel",
+        "hi": "ट्यूबलेस, 12 इंच का पहिया",
+        "bn": "টিউবলেস, 12 ইঞ্চির চাকা"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "4.3 inch display, LCD on the Go and TFT on the Plus (ZigWheels lists an LCD for the KKR Limited Edition); Eco and Ride modes, plus Sport on the Plus; 33.2 litre boot on the Go 2.2 kWh, 27.2 litres with the bigger batteries",
+        "hi": "4.3 इंच का डिस्प्ले, Go में LCD और Plus में TFT (ZigWheels पर KKR Limited Edition में LCD बताया गया है); Eco और Ride मोड, Plus में Sport भी; Go 2.2 kWh में 33.2 लीटर का बूट स्पेस, बड़ी बैटरी वालों में 27.2 लीटर",
+        "bn": "4.3 ইঞ্চির ডিসপ্লে, Go-তে LCD আর Plus-এ TFT (ZigWheels-এর মতে KKR Limited Edition-এ LCD); Eco ও Ride মোড, Plus-এ Sport-ও; Go 2.2 kWh-এ 33.2 লিটারের বুট, বড় ব্যাটারিগুলোয় 27.2 লিটার"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "Battery: 5 years or 50,000 km",
+        "hi": "बैटरी: 5 साल या 50,000 km",
+        "bn": "ব্যাটারি: 5 বছর বা 50,000 km"
+      },
+      "source": "z3"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Nexus Blue",
+      "Matte White",
+      "Pearl Black",
+      "Pearl Red",
+      "Autumn Orange",
+      "Matte Lime",
+      "Metallic Grey",
+      "Matte Grey",
+      "KKR Limited Edition"
+    ],
+    "source": "z1"
+  },
+  "summary": {
+    "en": "The VX2 is an electric scooter from Vida, the electric brand of Hero MotoCorp. The Go is the simpler version, and the Plus adds a higher top speed and a Sport mode. Most versions have a battery you can take out and charge indoors.",
+    "hi": "VX2, Hero MotoCorp के इलेक्ट्रिक ब्रांड Vida का स्कूटर है। Go इसका सिंपल वेरिएंट है, और Plus में ज़्यादा टॉप स्पीड और Sport मोड मिलता है। ज़्यादातर वेरिएंट की बैटरी निकालकर घर के अंदर चार्ज कर सकते हैं।",
+    "bn": "VX2 হল Hero MotoCorp-এর ইলেকট্রিক ব্র্যান্ড Vida-র স্কুটার। Go এর সাদামাটা ভ্যারিয়েন্ট, আর Plus-এ পাওয়া যায় বেশি টপ স্পিড আর Sport মোড। বেশির ভাগ ভ্যারিয়েন্টেই ব্যাটারি খুলে ঘরে নিয়ে চার্জ দেওয়া যায়।"
+  },
+  "suits": {
+    "en": [
+      "People in flats who have no charging point in the parking area",
+      "City riders with short daily trips, who can look at the Go",
+      "Riders who want more speed, who can look at the Plus"
+    ],
+    "hi": [
+      "फ़्लैट में रहने वाले, जिनकी पार्किंग में चार्जिंग पॉइंट नहीं है",
+      "शहर में रोज़ कम दूरी चलने वाले, जो Go देख सकते हैं",
+      "जिन्हें ज़्यादा स्पीड चाहिए, वे Plus देख सकते हैं"
+    ],
+    "bn": [
+      "যাঁরা ফ্ল্যাটে থাকেন আর যাঁদের পার্কিংয়ে চার্জিং পয়েন্ট নেই",
+      "যাঁরা শহরে রোজ অল্প পথ চালান, তাঁরা Go দেখতে পারেন",
+      "যাঁরা বেশি স্পিড চান, তাঁরা Plus দেখতে পারেন"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Removable battery on most versions",
+      "Four battery sizes, with claimed range from 93 km to 187 km",
+      "The Go 2.2 kWh weighs 106 kg",
+      "33.2 litre boot on the Go 2.2 kWh"
+    ],
+    "hi": [
+      "ज़्यादातर वेरिएंट की बैटरी निकाली जा सकती है",
+      "चार बैटरी साइज़, कंपनी के दावे के हिसाब से रेंज 93 km से 187 km तक",
+      "Go 2.2 kWh का वज़न 106 kg है",
+      "Go 2.2 kWh में 33.2 लीटर का बूट स्पेस"
+    ],
+    "bn": [
+      "বেশির ভাগ ভ্যারিয়েন্টে ব্যাটারি খোলা যায়",
+      "চার রকম ব্যাটারি, কোম্পানির দাবি অনুযায়ী রেঞ্জ 93 km থেকে 187 km",
+      "Go 2.2 kWh-এর ওজন 106 kg",
+      "Go 2.2 kWh-এ 33.2 লিটারের বুট"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The Go has drum brakes at both ends and a 70 km/h top speed",
+      "The Go and Plus 3.4 kWh take 4 hr 44 min to reach 80%",
+      "The bigger batteries cut the boot to 27.2 litres"
+    ],
+    "hi": [
+      "Go में आगे-पीछे दोनों तरफ़ ड्रम ब्रेक हैं और टॉप स्पीड 70 km/h है",
+      "Go और Plus 3.4 kWh को 80% तक चार्ज होने में 4 घंटे 44 मिनट लगते हैं",
+      "बड़ी बैटरी वाले वेरिएंट में बूट स्पेस घटकर 27.2 लीटर रह जाता है"
+    ],
+    "bn": [
+      "Go-তে সামনে-পিছনে দুটোতেই ড্রাম ব্রেক, আর টপ স্পিড 70 km/h",
+      "Go ও Plus 3.4 kWh 80% চার্জ হতে 4 ঘণ্টা 44 মিনিট লাগে",
+      "বড় ব্যাটারি নিলে বুট কমে 27.2 লিটার হয়ে যায়"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the VX2 Go and the VX2 Plus?",
+        "hi": "VX2 Go और VX2 Plus में क्या फ़र्क है?",
+        "bn": "VX2 Go আর VX2 Plus-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Both use the same 6 kW motor. The Go has drum brakes, an LCD display and a 70 km/h top speed. Autocar India says the Plus 3.4 and 4.4 kWh add a front disc brake, a TFT display and a Sport mode. They reach 80 and 90 km/h. ZigWheels lists the lower-priced KKR Limited Edition of the Plus with a front drum brake and an LCD, so check these with the dealer.",
+        "hi": "दोनों में एक जैसी 6 kW की मोटर है। Go में ड्रम ब्रेक, LCD डिस्प्ले और 70 km/h की टॉप स्पीड है। Autocar India के मुताबिक Plus 3.4 और 4.4 kWh में आगे डिस्क ब्रेक, TFT डिस्प्ले और Sport मोड भी मिलता है। इनकी टॉप स्पीड 80 और 90 km/h है। ZigWheels पर Plus के सस्ते KKR Limited Edition में आगे ड्रम ब्रेक और LCD बताया गया है, इसलिए डीलर से यह पूछ लें।",
+        "bn": "দুটোতেই একই 6 kW মোটর। Go-তে ড্রাম ব্রেক, LCD ডিসপ্লে আর 70 km/h টপ স্পিড। Autocar India জানিয়েছে, Plus 3.4 ও 4.4 kWh-এ সামনে ডিস্ক ব্রেক, TFT ডিসপ্লে আর Sport মোডও আছে। এগুলোর টপ স্পিড 80 আর 90 km/h। ZigWheels-এর মতে Plus-এর কম দামের KKR Limited Edition-এ সামনে ড্রাম ব্রেক আর LCD আছে, তাই ডিলারের কাছে এটা জেনে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can the VX2 battery be taken out for charging?",
+        "hi": "क्या VX2 की बैटरी चार्ज करने के लिए निकाल सकते हैं?",
+        "bn": "চার্জ দেওয়ার জন্য VX2-র ব্যাটারি কি খোলা যায়?"
+      },
+      "a": {
+        "en": "Yes, on the Go 2.2, Go 2.2 RQ, Go 3.4, Plus 3.4 and Plus 4.4 kWh, according to Autocar India. ZigWheels also lists a removable battery for the KKR Limited Edition. Autocar India's guide does not cover the Go FB 3.1 kWh, so check that one with the dealer.",
+        "hi": "हाँ, Autocar India के मुताबिक Go 2.2, Go 2.2 RQ, Go 3.4, Plus 3.4 और Plus 4.4 kWh में निकाल सकते हैं। ZigWheels पर KKR Limited Edition की बैटरी भी निकाली जा सकने वाली बताई गई है। Autocar India की गाइड में Go FB 3.1 kWh शामिल नहीं है, इसलिए उसके बारे में डीलर से पूछ लें।",
+        "bn": "হ্যাঁ, Autocar India-র মতে Go 2.2, Go 2.2 RQ, Go 3.4, Plus 3.4 আর Plus 4.4 kWh-এ খোলা যায়। ZigWheels-এর মতে KKR Limited Edition-এর ব্যাটারিও খোলা যায়। Autocar India-র গাইডে Go FB 3.1 kWh-এর কথা নেই, তাই সেটার ব্যাপারে ডিলারের কাছে জেনে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is different about the VX2 Go 2.2 kWh RQ?",
+        "hi": "VX2 Go 2.2 kWh RQ में क्या अलग है?",
+        "bn": "VX2 Go 2.2 kWh RQ-তে আলাদা কী আছে?"
+      },
+      "a": {
+        "en": "It is the same scooter as the Go 2.2 kWh but comes with a 1,000 W charger instead of a 580 W one. The 0 to 80% charge drops from 3 hours 7 minutes to 1 hour 41 minutes.",
+        "hi": "यह Go 2.2 kWh वाला ही स्कूटर है, बस इसके साथ 580 W की जगह 1,000 W का चार्जर आता है। इससे 0 से 80% चार्ज का समय 3 घंटे 7 मिनट से घटकर 1 घंटा 41 मिनट हो जाता है।",
+        "bn": "এটা আসলে Go 2.2 kWh স্কুটারই, শুধু 580 W-এর বদলে 1,000 W-এর চার্জার দেওয়া হয়। তাতে 0 থেকে 80% চার্জের সময় 3 ঘণ্টা 7 মিনিট থেকে কমে 1 ঘণ্টা 41 মিনিট হয়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can I buy the VX2 without paying for the battery upfront?",
+        "hi": "क्या बैटरी के पैसे पहले दिए बिना VX2 खरीद सकते हैं?",
+        "bn": "ব্যাটারির দাম আগে না দিয়ে কি VX2 কেনা যায়?"
+      },
+      "a": {
+        "en": "Yes. Vida offers a battery subscription called Battery as a Service, which lowers the first payment. ZigWheels notes it may cost more than buying outright after a few years, depending on the plan. Add up the plan charges before you choose.",
+        "hi": "हाँ। Vida, Battery as a Service नाम का बैटरी सब्सक्रिप्शन देती है, जिससे शुरुआती खर्च कम हो जाता है। ZigWheels के मुताबिक कुछ साल बाद यह पूरा स्कूटर सीधे खरीदने से महँगा पड़ सकता है, जो प्लान पर निर्भर है। चुनने से पहले प्लान का कुल खर्च जोड़ लें।",
+        "bn": "হ্যাঁ। Vida-র Battery as a Service নামে একটা ব্যাটারি সাবস্ক্রিপশন আছে, তাতে শুরুর খরচ কমে। তবে ZigWheels জানিয়েছে, প্ল্যান অনুযায়ী কয়েক বছর পরে এতে সরাসরি কেনার চেয়ে বেশি খরচ পড়তে পারে। বাছার আগে প্ল্যানের মোট খরচ হিসেব করে নিন।"
+      }
+    }
+  ],
+  "rivals": [
+    "bajaj-chetak",
+    "tvs-iqube",
+    "ola-s1-pro"
+  ],
+  "owner_note": "New page. Vida's own site (vidaworld.com) was refused by the network and no VX2 page was found on heromotocorp.com, so nothing here is official. Lowest price and lowest Autocar India figure match the brand row, but they belong to different versions: 1,15,990 is the Plus KKR Limited Edition on ZigWheels, 74,490 is the Go 2.2 kWh on Autocar India (1,19,990 on ZigWheels). BIG PRICE CONFLICT, confirm with Vida: Autocar India is 14 to 42 percent lower. Its July 2026 article, before subsidies, gave 99,490 for the Go 2.2, and rounded 1.04, 1.21, 1.31 and 1.51 lakh for the Go RQ, Go 3.4, Plus 3.4 and Plus 4.4. Autocar India calls the 3.1 kWh version 'Go 3.1 kWh' (127 km, 115 kg); it is treated as the same scooter as ZigWheels' 'Go FB 3.1 kWh' (128 km, 106 kg). FB is not explained by either site; ZigWheels ticks 'removable battery' for it, but it may mean fixed battery, so the page says to check. ZigWheels' 1 hr 5 min charge for it looks like fast charging and is left out. Front brake of the Plus 4.4: disc on Autocar India, drum on ZigWheels. ZigWheels also lists a front drum and an LCD for the KKR edition, unlike the normal Plus. Headline figures are the KKR edition's because it is the lowest-priced version. PS converted from kW.",
+  "headline_for": "VX2 Plus KKR Limited Edition"
+}

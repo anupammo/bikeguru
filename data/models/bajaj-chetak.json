@@ -1,0 +1,461 @@
+{
+  "slug": "bajaj-chetak",
+  "brand": "bajaj-auto",
+  "name": "Bajaj Chetak",
+  "short": "Chetak",
+  "status": "on-sale",
+  "fuel": "electric",
+  "segment": "scooter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "z1",
+      "title": "ZigWheels: Bajaj Chetak",
+      "url": "https://www.zigwheels.com/bajaj-bikes/chetak/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Bajaj Chetak C2501",
+      "url": "https://www.zigwheels.com/bajaj-bikes/chetak-c2501/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Bajaj Chetak price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/bajaj/chetak/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Bajaj Chetak",
+      "url": "https://www.autocarindia.com/bikes/bajaj/chetak",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a3",
+      "title": "Autocar India: Bajaj Chetak specifications",
+      "url": "https://www.autocarindia.com/bikes/bajaj/chetak/specifications",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Chetak C2501",
+      "price": 104802,
+      "source": "z2",
+      "also": {
+        "price": 96399,
+        "source": "a1"
+      },
+      "note": {
+        "en": "2.5 kWh battery, 113 km IDC range, front disc brake",
+        "hi": "2.5 kWh बैटरी, 113 km की IDC रेंज, आगे डिस्क ब्रेक",
+        "bn": "2.5 kWh ব্যাটারি, IDC রেঞ্জ 113 km, সামনে ডিস্ক ব্রেক"
+      }
+    },
+    {
+      "name": "Chetak C3001",
+      "price": 121483,
+      "source": "z1",
+      "also": {
+        "price": 99500,
+        "source": "a1"
+      },
+      "note": {
+        "en": "3 kWh battery, 131 km IDC range, front drum brake",
+        "hi": "3 kWh बैटरी, 131 km की IDC रेंज, आगे ड्रम ब्रेक",
+        "bn": "3 kWh ব্যাটারি, IDC রেঞ্জ 131 km, সামনে ড্রাম ব্রেক"
+      }
+    },
+    {
+      "name": "Chetak C3503",
+      "price": 131697,
+      "source": "z1",
+      "also": {
+        "price": 109500,
+        "source": "a1"
+      },
+      "note": {
+        "en": "3.5 kWh battery, 151 km IDC range, front drum brake",
+        "hi": "3.5 kWh बैटरी, 151 km की IDC रेंज, आगे ड्रम ब्रेक",
+        "bn": "3.5 kWh ব্যাটারি, IDC রেঞ্জ 151 km, সামনে ড্রাম ব্রেক"
+      }
+    },
+    {
+      "name": "Chetak C3502",
+      "price": 147588,
+      "source": "z1",
+      "also": {
+        "price": 122500,
+        "source": "a1"
+      },
+      "note": {
+        "en": "3.5 kWh battery, 153 km IDC range, front disc brake",
+        "hi": "3.5 kWh बैटरी, 153 km की IDC रेंज, आगे डिस्क ब्रेक",
+        "bn": "3.5 kWh ব্যাটারি, IDC রেঞ্জ 153 km, সামনে ডিস্ক ব্রেক"
+      }
+    },
+    {
+      "name": "Chetak C3501",
+      "price": 158850,
+      "source": "z1",
+      "also": {
+        "price": 134500,
+        "source": "a1"
+      },
+      "note": {
+        "en": "3.5 kWh battery, 153 km IDC range, front disc brake",
+        "hi": "3.5 kWh बैटरी, 153 km की IDC रेंज, आगे डिस्क ब्रेक",
+        "bn": "3.5 kWh ব্যাটারি, IDC রেঞ্জ 153 km, সামনে ডিস্ক ব্রেক"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "These are not Bajaj's own figures, because the Chetak website could not be opened. The main price is from ZigWheels, marked January 2027. The second is from Autocar India, updated on 28 December 2026, and it is lower for every version. Both are ex-showroom prices for Delhi. Neither site says whether a subsidy is included or explains the gap, so ask a Chetak dealer for a written quote.",
+    "hi": "ये Bajaj की अपनी दी हुई कीमतें नहीं हैं, क्योंकि Chetak की वेबसाइट नहीं खुल पाई। मुख्य कीमत ZigWheels से है, जिस पर जनवरी 2027 लिखा है। दूसरी कीमत Autocar India से है, जो 28 दिसंबर 2026 को अपडेट हुई, और हर वेरिएंट के लिए कम है। दोनों दिल्ली की एक्स-शोरूम कीमतें हैं। किसी भी साइट ने यह नहीं बताया कि सब्सिडी शामिल है या नहीं, न ही फ़र्क की वजह बताई है, इसलिए Chetak डीलर से लिखित कोटेशन लें।",
+    "bn": "এগুলো Bajaj-এর নিজের দেওয়া দাম নয়, কারণ Chetak-এর ওয়েবসাইট খোলা যায়নি। মূল দামটা ZigWheels থেকে নেওয়া, সেখানে জানুয়ারি 2027 লেখা। দ্বিতীয় দামটা Autocar India-র, 28 ডিসেম্বর 2026-এ আপডেট করা, আর সব ভ্যারিয়েন্টেই সেটা কম। দুটোই দিল্লির এক্স-শোরুম দাম। ভর্তুকি ধরা আছে কি না, বা দামে এত তফাত কেন, কোনও সাইটই তা জানায়নি। তাই Chetak ডিলারের কাছ থেকে লিখিত কোটেশন নিন।"
+  },
+  "headline": {
+    "cc": null,
+    "power_ps": 3,
+    "torque_nm": null,
+    "kerb_kg": 108,
+    "seat_mm": 763,
+    "tank_l": null,
+    "mileage_kmpl": null,
+    "battery_kwh": 2.5,
+    "range_km": 113
+  },
+  "headline_source": "a2",
+  "mileage": {
+    "text": {
+      "en": "113 km (C2501) to 153 km (C3501 and C3502), IDC figures, depending on the version",
+      "hi": "वेरिएंट के हिसाब से 113 km (C2501) से 153 km (C3501 और C3502) तक, ये IDC के आँकड़े हैं",
+      "bn": "ভ্যারিয়েন্ট অনুযায়ী 113 km (C2501) থেকে 153 km (C3501 ও C3502), IDC রেঞ্জ"
+    },
+    "kind": "claimed",
+    "source": "a2"
+  },
+  "specs": [
+    {
+      "key": "battery",
+      "value": {
+        "en": "2.5 kWh (C2501), 3 kWh (C3001) or 3.5 kWh (C3501, C3502 and C3503)",
+        "hi": "2.5 kWh (C2501), 3 kWh (C3001) या 3.5 kWh (C3501, C3502 और C3503)",
+        "bn": "2.5 kWh (C2501), 3 kWh (C3001) বা 3.5 kWh (C3501, C3502 ও C3503)"
+      },
+      "source": "a3"
+    },
+    {
+      "key": "motor",
+      "value": {
+        "en": "BLDC motor",
+        "hi": "BLDC मोटर",
+        "bn": "BLDC মোটর"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "2.2 kW (about 3 PS) on the C2501; 3.1 kW (about 4.2 PS) on the others",
+        "hi": "C2501 में 2.2 kW (करीब 3 PS); बाकी में 3.1 kW (करीब 4.2 PS)",
+        "bn": "C2501-এ 2.2 kW (প্রায় 3 PS); বাকিগুলোতে 3.1 kW (প্রায় 4.2 PS)"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "20 Nm on the C3501, C3502 and C3503",
+        "hi": "C3501, C3502 और C3503 में 20 Nm",
+        "bn": "C3501, C3502 ও C3503-তে 20 Nm"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "range_claimed",
+      "value": {
+        "en": "IDC: 113 km (C2501), 153 km (C3501 and C3502). C3001: 127 km on Autocar India, 131 km on ZigWheels. C3503: 151 km on ZigWheels; Autocar India gives both 151 km and 155 km",
+        "hi": "IDC: 113 km (C2501), 153 km (C3501 और C3502)। C3001: Autocar India पर 127 km, ZigWheels पर 131 km। C3503: ZigWheels पर 151 km; Autocar India पर 151 km और 155 km दोनों लिखे हैं",
+        "bn": "IDC: 113 km (C2501), 153 km (C3501 ও C3502)। C3001: Autocar India-তে 127 km, ZigWheels-এ 131 km। C3503: ZigWheels-এ 151 km; Autocar India-তে 151 km আর 155 km দুটোই লেখা আছে"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "charging",
+      "value": {
+        "en": "0 to 80%: 2 hr 55 min (C3001), 3 hr (C3501), 3 hr 25 min (C3502 and C3503); ZigWheels lists 2 hr 25 min for the C2501",
+        "hi": "0 से 80%: 2 घंटे 55 मिनट (C3001), 3 घंटे (C3501), 3 घंटे 25 मिनट (C3502 और C3503); ZigWheels पर C2501 के लिए 2 घंटे 25 मिनट",
+        "bn": "0 থেকে 80%: 2 ঘণ্টা 55 মিনিট (C3001), 3 ঘণ্টা (C3501), 3 ঘণ্টা 25 মিনিট (C3502 ও C3503); ZigWheels-এ C2501-এর জন্য 2 ঘণ্টা 25 মিনিট"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "Autocar India: 55 km/h (C2501), 62 km/h (C3001), 63 km/h (C3503), 73 km/h (C3501 and C3502). ZigWheels lists 60, 70, 70 and 80 km/h",
+        "hi": "Autocar India: 55 km/h (C2501), 62 km/h (C3001), 63 km/h (C3503), 73 km/h (C3501 और C3502)। ZigWheels पर यही आँकड़े 60, 70, 70 और 80 km/h हैं",
+        "bn": "Autocar India: 55 km/h (C2501), 62 km/h (C3001), 63 km/h (C3503), 73 km/h (C3501 ও C3502)। ZigWheels-এ এগুলো 60, 70, 70 আর 80 km/h"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "123 kg (C3001), 125 kg (C3501 and C3503), 134 kg (C3502); Autocar India lists 108 kg for the C2501",
+        "hi": "123 kg (C3001), 125 kg (C3501 और C3503), 134 kg (C3502); Autocar India पर C2501 का वज़न 108 kg है",
+        "bn": "123 kg (C3001), 125 kg (C3501 ও C3503), 134 kg (C3502); Autocar India-তে C2501-এর ওজন 108 kg"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "763 mm (C2501); 775 mm (C35 models)",
+        "hi": "763 mm (C2501); 775 mm (C35 मॉडल)",
+        "bn": "763 mm (C2501); 775 mm (C35 মডেল)"
+      },
+      "source": "a3"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "168 mm; 170 mm on the C2501",
+        "hi": "168 mm; C2501 में 170 mm",
+        "bn": "168 mm; C2501-এ 170 mm"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,355 mm; 1,225 mm on the C2501",
+        "hi": "1,355 mm; C2501 में 1,225 mm",
+        "bn": "1,355 mm; C2501-এ 1,225 mm"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,914 x 725 x 1,142 mm (C30 and C35 models)",
+        "hi": "1,914 x 725 x 1,142 mm (C30 और C35 मॉडल)",
+        "bn": "1,914 x 725 x 1,142 mm (C30 ও C35 মডেল)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "Disc on the C2501, C3501 and C3502; drum on the C3001 and C3503",
+        "hi": "C2501, C3501 और C3502 में डिस्क; C3001 और C3503 में ड्रम",
+        "bn": "C2501, C3501 ও C3502-তে ডিস্ক; C3001 ও C3503-তে ড্রাম"
+      },
+      "source": "a3"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "Drum",
+        "hi": "ड्रम",
+        "bn": "ড্রাম"
+      },
+      "source": "a3"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS; combined braking on the C30 and C35 models",
+        "hi": "ABS नहीं है; C30 और C35 मॉडल में कंबाइंड ब्रेकिंग",
+        "bn": "ABS নেই; C30 ও C35 মডেলে কম্বাইন্ড ব্রেকিং"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Single-sided leading link; telescopic forks on the C2501",
+        "hi": "सिंगल-साइडेड लीडिंग लिंक; C2501 में टेलिस्कोपिक फ़ोर्क",
+        "bn": "সিঙ্গল-সাইডেড লিডিং লিঙ্ক; C2501-এ টেলিস্কোপিক ফর্ক"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Monoshock; twin shock absorbers on the C2501",
+        "hi": "मोनोशॉक; C2501 में दो शॉक एब्ज़ॉर्बर",
+        "bn": "মনোশক; C2501-এ দুটো শক অ্যাবজর্বার"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12, tubeless (C30 and C35 models)",
+        "hi": "90/90-12, ट्यूबलेस (C30 और C35 मॉडल)",
+        "bn": "90/90-12, টিউবলেস (C30 ও C35 মডেল)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "5 inch TFT touchscreen on the C3501, 5 inch TFT on the C3502, LCD on the others; Bluetooth, navigation and music controls depend on the version and the optional TecPac",
+        "hi": "C3501 में 5 इंच की TFT टचस्क्रीन, C3502 में 5 इंच का TFT, बाकी में LCD; Bluetooth, नेविगेशन और म्यूज़िक कंट्रोल वेरिएंट और ऑप्शनल TecPac पर निर्भर हैं",
+        "bn": "C3501-এ 5 ইঞ্চির TFT টাচস্ক্রিন, C3502-তে 5 ইঞ্চির TFT, বাকিগুলোতে LCD; Bluetooth, নেভিগেশন আর মিউজিক কন্ট্রোল ভ্যারিয়েন্ট ও অপশনাল TecPac-এর উপর নির্ভর করে"
+      },
+      "source": "a3"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 50,000 km",
+        "hi": "3 साल या 50,000 km",
+        "bn": "3 বছর বা 50,000 km"
+      },
+      "source": "z2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Matte Coarse Grey",
+      "Moon White",
+      "Brooklyn Black",
+      "Indigo Metallic",
+      "Hazel Nut",
+      "Pista Green",
+      "Racing Red",
+      "Lime Yellow",
+      "Cyber White",
+      "Azure Blue",
+      "Indigo Blue",
+      "Matt Grey"
+    ],
+    "source": "z1"
+  },
+  "summary": {
+    "en": "The Chetak is Bajaj's metal-bodied electric scooter with a retro look. The C2501 is the smaller, lighter version with a 2.5 kWh battery. The C3001 has 3 kWh, and the C3503, C3502 and C3501 have 3.5 kWh, with more features as you go up.",
+    "hi": "Chetak, Bajaj का मेटल बॉडी वाला रेट्रो लुक का इलेक्ट्रिक स्कूटर है। C2501 छोटा और हल्का वेरिएंट है, जिसमें 2.5 kWh की बैटरी है। C3001 में 3 kWh की बैटरी है, और C3503, C3502 और C3501 में 3.5 kWh की। ऊपर के वेरिएंट में फ़ीचर बढ़ते जाते हैं।",
+    "bn": "Chetak হল Bajaj-এর মেটাল বডির, রেট্রো চেহারার ইলেকট্রিক স্কুটার। C2501 ছোট আর হালকা ভ্যারিয়েন্ট, ব্যাটারি 2.5 kWh। C3001-এ 3 kWh, আর C3503, C3502 ও C3501-এ 3.5 kWh ব্যাটারি। উপরের ভ্যারিয়েন্টগুলোতে ফিচার বাড়তে থাকে।"
+  },
+  "suits": {
+    "en": [
+      "City riders who want a metal-bodied scooter",
+      "New or shorter riders, who can look at the low-seat C2501",
+      "Families who need a 35 litre boot, on the C30 and C35 models"
+    ],
+    "hi": [
+      "शहर में चलाने वाले, जिन्हें मेटल बॉडी वाला स्कूटर चाहिए",
+      "नए या कम लंबाई वाले राइडर, जो नीची सीट वाला C2501 देख सकते हैं",
+      "ऐसे परिवार जिन्हें 35 लीटर का बूट स्पेस चाहिए, जो C30 और C35 मॉडल में है"
+    ],
+    "bn": [
+      "যাঁরা শহরে চালানোর জন্য মেটাল বডির স্কুটার চান",
+      "নতুন বা কম উচ্চতার রাইডার, যাঁরা নিচু সিটের C2501 দেখতে পারেন",
+      "যেসব পরিবারের 35 লিটারের বুট দরকার, যা C30 ও C35 মডেলে আছে"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Metal body panels",
+      "The C2501 weighs 108 kg and has a 763 mm seat",
+      "35 litre boot on the C30 and C35 models",
+      "Claimed range of 153 km on the C3501 and C3502"
+    ],
+    "hi": [
+      "मेटल के बॉडी पैनल",
+      "C2501 का वज़न 108 kg और सीट की ऊँचाई 763 mm है",
+      "C30 और C35 मॉडल में 35 लीटर का बूट स्पेस",
+      "C3501 और C3502 में 153 km रेंज का दावा"
+    ],
+    "bn": [
+      "মেটালের বডি প্যানেল",
+      "C2501-এর ওজন 108 kg আর সিটের উচ্চতা 763 mm",
+      "C30 ও C35 মডেলে 35 লিটারের বুট",
+      "C3501 ও C3502-তে দাবি করা রেঞ্জ 153 km"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The C2501 is listed at 55 to 60 km/h, so it is not for fast roads",
+      "The C3001 and C3503 have a front drum brake, while the lower-priced C2501 has a disc",
+      "Several features need the optional TecPac, which costs extra"
+    ],
+    "hi": [
+      "C2501 की टॉप स्पीड 55 से 60 km/h बताई गई है, इसलिए यह तेज़ रफ़्तार वाली सड़कों के लिए ठीक नहीं है",
+      "C3001 और C3503 में आगे ड्रम ब्रेक है, जबकि इनसे सस्ते C2501 में डिस्क है",
+      "कई फ़ीचर के लिए ऑप्शनल TecPac लेना पड़ता है, जिसके पैसे अलग से लगते हैं"
+    ],
+    "bn": [
+      "C2501-এর টপ স্পিড 55 থেকে 60 km/h বলা হয়েছে, তাই দ্রুতগতির রাস্তার জন্য এটা ঠিক নয়",
+      "C3001 ও C3503-তে সামনে ড্রাম ব্রেক, অথচ কম দামের C2501-এ ডিস্ক আছে",
+      "বেশ কিছু ফিচারের জন্য অপশনাল TecPac নিতে হয়, যার দাম আলাদা"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Chetak models?",
+        "hi": "Chetak के अलग-अलग मॉडल नंबर में क्या फ़र्क है?",
+        "bn": "Chetak-এর আলাদা আলাদা মডেল নম্বরের মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The C2501 is the small one, with a 2.5 kWh battery. The C3001 has 3 kWh. The other three have 3.5 kWh: the C3503 has a front drum brake and an LCD, the C3502 has a front disc and a 5 inch TFT display, and the C3501 has a front disc and a 5 inch touchscreen.",
+        "hi": "C2501 छोटा वेरिएंट है, जिसमें 2.5 kWh की बैटरी है। C3001 में 3 kWh की बैटरी है। बाकी तीनों में 3.5 kWh की बैटरी है: C3503 में आगे ड्रम ब्रेक और LCD है, C3502 में आगे डिस्क और 5 इंच का TFT डिस्प्ले, और C3501 में आगे डिस्क और 5 इंच की टचस्क्रीन।",
+        "bn": "C2501 হল ছোট ভ্যারিয়েন্ট, ব্যাটারি 2.5 kWh। C3001-এ 3 kWh। বাকি তিনটেতে 3.5 kWh: C3503-তে সামনে ড্রাম ব্রেক আর LCD, C3502-তে সামনে ডিস্ক আর 5 ইঞ্চির TFT ডিসপ্লে, আর C3501-এ সামনে ডিস্ক আর 5 ইঞ্চির টাচস্ক্রিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Do I need the TecPac on the Chetak C2501?",
+        "hi": "क्या Chetak C2501 में TecPac लेना ज़रूरी है?",
+        "bn": "Chetak C2501-এ কি TecPac নেওয়া দরকার?"
+      },
+      "a": {
+        "en": "It makes a big difference. Autocar India says the C2501 stays in Eco mode and is limited to 45 km/h without it. The pack also adds reverse mode, hill hold and Bluetooth, and it costs extra, so ask if your quote includes it.",
+        "hi": "इससे काफ़ी फ़र्क पड़ता है। Autocar India के मुताबिक इसके बिना C2501 सिर्फ़ Eco मोड में चलता है और स्पीड 45 km/h तक सीमित रहती है। इस पैक से रिवर्स मोड, हिल होल्ड और Bluetooth भी मिलते हैं। इसके पैसे अलग से लगते हैं, इसलिए पूछ लें कि आपके कोटेशन में यह शामिल है या नहीं।",
+        "bn": "এতে বেশ তফাত হয়। Autocar India জানিয়েছে, এটা ছাড়া C2501 শুধু Eco মোডে চলে আর স্পিড 45 km/h-এ আটকে থাকে। এই প্যাকে রিভার্স মোড, হিল হোল্ড আর Bluetooth-ও পাওয়া যায়। এর দাম আলাদা, তাই কোটেশনে এটা ধরা আছে কি না জেনে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "How much can I carry under the Chetak's seat?",
+        "hi": "Chetak की सीट के नीचे कितना सामान आता है?",
+        "bn": "Chetak-এর সিটের নিচে কতটা জিনিস ধরে?"
+      },
+      "a": {
+        "en": "The C30 and C35 models have a 35 litre boot. The C2501 has 25 litres, which Autocar India says still fits a full-face helmet.",
+        "hi": "C30 और C35 मॉडल में 35 लीटर का बूट स्पेस है। C2501 में 25 लीटर है, और Autocar India के मुताबिक इसमें भी फ़ुल-फ़ेस हेलमेट आ जाता है।",
+        "bn": "C30 ও C35 মডেলে 35 লিটারের বুট। C2501-এ 25 লিটার, তবে Autocar India জানিয়েছে তাতেও একটা ফুল-ফেস হেলমেট ধরে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which colours does the Chetak C2501 come in?",
+        "hi": "Chetak C2501 किन रंगों में आता है?",
+        "bn": "Chetak C2501 কী কী রঙে পাওয়া যায়?"
+      },
+      "a": {
+        "en": "ZigWheels lists six: Racing Red, Glossy Active Black, Misty Yellow, Ocean Teal, Opalescent Silver and Classic White. The colour list on this page is for the C30 and C35 models, and each version gets only some of them.",
+        "hi": "ZigWheels पर छह रंग हैं: Racing Red, Glossy Active Black, Misty Yellow, Ocean Teal, Opalescent Silver और Classic White। इस पेज पर दी गई रंगों की लिस्ट C30 और C35 मॉडल की है, और हर वेरिएंट में उनमें से कुछ ही रंग मिलते हैं।",
+        "bn": "ZigWheels-এর তালিকায় ছ'টা রঙ আছে: Racing Red, Glossy Active Black, Misty Yellow, Ocean Teal, Opalescent Silver আর Classic White। এই পেজের রঙের তালিকাটা C30 ও C35 মডেলের, আর প্রতিটা ভ্যারিয়েন্টে তার মধ্যে কয়েকটা রঙই পাওয়া যায়।"
+      }
+    }
+  ],
+  "rivals": [
+    "tvs-iqube",
+    "vida-vx2",
+    "ather-rizta"
+  ],
+  "owner_note": "New page. Chetak's own site (chetak.com) was refused by the network, and bajajauto.com/chetak returned 404, so nothing here is official. All ten prices match the brand file's rows and second figures. CONFLICTS to confirm with Bajaj: prices (Autocar India 8 to 18 percent lower), top speed (Autocar India 7 to 8 km/h lower, or 5 on the C2501), range of the C3001, range of the C3503 (Autocar India gives 155 km in its variant table but 151 km in its text), and 0 to 80% charging of the C3001 (ZigWheels 2 hr 55 min, Autocar India 3.5 hr). C2501 weight is 107 kg on ZigWheels and 108 kg on Autocar India; the latter is used. Rear tyre left out: 90/100-12 on ZigWheels, 90/90-12 on Autocar India. Headline figures are the C2501's, the lowest-priced version. PS converted from kW. C2501 ground clearance and wheelbase are from ZigWheels' separate C2501 page (z2). ZigWheels lists Racing Red twice among its 13 colours.",
+  "headline_for": "Chetak C2501"
+}

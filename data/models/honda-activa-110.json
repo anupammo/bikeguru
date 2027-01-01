@@ -1,0 +1,418 @@
+{
+  "slug": "honda-activa-110",
+  "brand": "honda-bikes",
+  "name": "Honda Activa 110",
+  "short": "Activa 110",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "scooter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Honda Motorcycle and Scooter India: Activa 110",
+      "url": "https://www.honda2wheelersindia.com/scooter/activa110",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Honda Motorcycle and Scooter India: Activa 110 Anniversary Edition",
+      "url": "https://www.honda2wheelersindia.com/scooter/activa110-anniversary-edition",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: Honda Activa",
+      "url": "https://www.zigwheels.com/honda-bikes/activa-6g/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "STD",
+      "price": 76940,
+      "source": "s1",
+      "note": {
+        "en": "Halogen headlamp, analogue meter",
+        "hi": "हैलोजन हेडलैंप, एनालॉग मीटर",
+        "bn": "হ্যালোজেন হেডল্যাম্প, অ্যানালগ মিটার"
+      }
+    },
+    {
+      "name": "Anniversary Edition",
+      "price": 85339,
+      "source": "s2",
+      "note": {
+        "en": "LED headlamp, TFT meter, USB-C port, brown alloy wheels and special graphics",
+        "hi": "LED हेडलैंप, TFT मीटर, USB-C पोर्ट, भूरे अलॉय व्हील और खास ग्राफ़िक्स",
+        "bn": "LED হেডল্যাম্প, TFT মিটার, USB-C পোর্ট, বাদামি অ্যালয় হুইল আর বিশেষ গ্রাফিক্স"
+      }
+    },
+    {
+      "name": "DLX",
+      "price": 87620,
+      "source": "s1",
+      "note": {
+        "en": "LED headlamp, TFT meter, USB-C port",
+        "hi": "LED हेडलैंप, TFT मीटर, USB-C पोर्ट",
+        "bn": "LED হেডল্যাম্প, TFT মিটার, USB-C পোর্ট"
+      }
+    },
+    {
+      "name": "Smart",
+      "price": 91490,
+      "source": "s1",
+      "note": {
+        "en": "Adds a remote smart key, Bluetooth and navigation",
+        "hi": "इसमें रिमोट स्मार्ट चाबी, Bluetooth और नेविगेशन भी मिलता है",
+        "bn": "রিমোট স্মার্ট চাবি, Bluetooth আর নেভিগেশন যোগ হয়"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are the Delhi ex-showroom figures on Honda's own pages on 1 January 2027. ZigWheels lists the same price for the Anniversary Edition and slightly lower figures for the other three variants. The Anniversary Edition has its own page on Honda's site, so ask the dealer if it is in stock.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 1 जनवरी 2027 को Honda के अपने पेजों पर दी गई थीं। ZigWheels पर Anniversary Edition की कीमत यही है और बाकी तीनों वेरिएंट की थोड़ी कम। Honda की साइट पर Anniversary Edition का पेज अलग है, इसलिए डीलर से पूछ लें कि वह स्टॉक में है या नहीं।",
+    "bn": "দামগুলো 1 জানুয়ারি 2027-এ Honda-র নিজের পেজে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels-এ Anniversary Edition-এর দাম একই, বাকি তিনটে ভ্যারিয়েন্টের দাম একটু কম দেখাচ্ছে। Honda-র সাইটে Anniversary Edition-এর পেজ আলাদা, তাই সেটা স্টকে আছে কি না ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 109.51,
+    "power_ps": 8.0,
+    "torque_nm": 9.05,
+    "kerb_kg": 106,
+    "seat_mm": 764,
+    "tank_l": 5.3,
+    "mileage_kmpl": 59.5,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "59.5 km/l, ARAI figure as listed by ZigWheels. Honda's page gives no mileage figure.",
+      "hi": "59.5 km/l, ZigWheels पर दिया गया ARAI का आँकड़ा। Honda के पेज पर माइलेज का कोई आँकड़ा नहीं दिया गया है।",
+      "bn": "59.5 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ। Honda-র পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "s3"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "4-stroke petrol engine with PGM-FI fuel injection",
+        "hi": "PGM-FI फ़्यूल इंजेक्शन वाला 4-स्ट्रोक पेट्रोल इंजन",
+        "bn": "4-স্ট্রোক পেট্রোল ইঞ্জিন, সঙ্গে PGM-FI ফুয়েল ইনজেকশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "109.51 cc",
+        "hi": "109.51 cc",
+        "bn": "109.51 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "5.88 kW (about 8 PS) at 8,000 rpm",
+        "hi": "5.88 kW (करीब 8 PS), 8,000 rpm पर",
+        "bn": "8,000 rpm-এ 5.88 kW (প্রায় 8 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "9.05 Nm at 5,500 rpm",
+        "hi": "9.05 Nm, 5,500 rpm पर",
+        "bn": "5,500 rpm-এ 9.05 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "Automatic (V-Matic)",
+        "hi": "ऑटोमैटिक (V-Matic)",
+        "bn": "অটোমেটিক (V-Matic)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "5.3 litres, with an external filler",
+        "hi": "5.3 लीटर, पेट्रोल भरने का ढक्कन बाहर की तरफ़",
+        "bn": "5.3 লিটার, তেল ভরার মুখ বাইরের দিকে"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "85 km/h (claimed, as listed by ZigWheels)",
+        "hi": "85 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "85 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "106 kg (STD, DLX, Anniversary Edition), 105 kg (Smart)",
+        "hi": "106 kg (STD, DLX, Anniversary Edition), 105 kg (Smart)",
+        "bn": "106 kg (STD, DLX, Anniversary Edition), 105 kg (Smart)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "764 mm",
+        "hi": "764 mm",
+        "bn": "764 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "162 mm",
+        "hi": "162 mm",
+        "bn": "162 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,260 mm",
+        "hi": "1,260 mm",
+        "bn": "1,260 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,833 x 677 x 1,165 mm",
+        "hi": "1,833 x 677 x 1,165 mm",
+        "bn": "1,833 x 677 x 1,165 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Unit swing, 3-step adjustable",
+        "hi": "यूनिट स्विंग, 3-स्टेप एडजस्टेबल",
+        "bn": "ইউনিট সুইং, 3 ধাপে অ্যাডজাস্ট করা যায়"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12, tubeless",
+        "hi": "90/90-12, ट्यूबलेस",
+        "bn": "90/90-12, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "90/100-10, tubeless",
+        "hi": "90/100-10, ट्यूबलेस",
+        "bn": "90/100-10, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Idling stop system, side stand engine cut-off; LED headlamp, TFT meter and USB-C port on all except the STD; smart key, Bluetooth and navigation on the Smart",
+        "hi": "आइडलिंग स्टॉप सिस्टम, साइड स्टैंड इंजन कट-ऑफ़; STD को छोड़कर सभी में LED हेडलैंप, TFT मीटर और USB-C पोर्ट; Smart में स्मार्ट चाबी, Bluetooth और नेविगेशन",
+        "bn": "আইডলিং স্টপ সিস্টেম, সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ; STD ছাড়া সবগুলোতে LED হেডল্যাম্প, TFT মিটার ও USB-C পোর্ট; Smart-এ স্মার্ট চাবি, Bluetooth আর নেভিগেশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 36,000 km, with up to 7 more years at extra cost",
+        "hi": "3 साल या 36,000 km, अलग से पैसे देकर 7 साल तक और बढ़ा सकते हैं",
+        "bn": "3 বছর বা 36,000 km, বাড়তি খরচে আরও 7 বছর পর্যন্ত"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Decent Blue Metallic",
+      "Mat Axis Gray Metallic",
+      "Pearl Igneous Black",
+      "Pearl Precious White",
+      "Pearl Siren Blue",
+      "Rebel Red Metallic"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Honda Activa 110 is a 109.51 cc petrol scooter with an automatic gearbox and a kerb weight of 105 to 106 kg. It is made for everyday trips in town. The simple STD has an analogue meter, while the other versions get an LED headlamp and a TFT meter.",
+    "hi": "Honda Activa 110, 109.51 cc का पेट्रोल स्कूटर है, जिसमें ऑटोमैटिक गियरबॉक्स है और जिसका कर्ब वज़न 105 से 106 kg है। यह शहर में रोज़ के आने-जाने के लिए बना है। सादे STD में एनालॉग मीटर है, जबकि बाकी वेरिएंट में LED हेडलैंप और TFT मीटर मिलता है।",
+    "bn": "Honda Activa 110 একটা 109.51 cc পেট্রোল স্কুটার, এতে আছে অটোমেটিক গিয়ারবক্স, আর কার্ব ওয়েট 105 থেকে 106 kg। শহরে রোজকার যাতায়াতের জন্য তৈরি। সাদামাটা STD-তে অ্যানালগ মিটার, বাকি ভ্যারিয়েন্টগুলোতে LED হেডল্যাম্প আর TFT মিটার পাওয়া যায়।"
+  },
+  "suits": {
+    "en": [
+      "Families who share one scooter for daily errands",
+      "City riders who do not want to change gears",
+      "Shorter riders who want a 764 mm seat"
+    ],
+    "hi": [
+      "ऐसे परिवार जहाँ रोज़ के कामों के लिए सब एक ही स्कूटर चलाते हैं",
+      "शहर में चलाने वाले, जो गियर बदलने का झंझट नहीं चाहते",
+      "कम कद वाले राइडर, जिन्हें 764 mm की सीट चाहिए"
+    ],
+    "bn": [
+      "যেসব পরিবারে রোজকার কাজে একটাই স্কুটার সবাই চালান",
+      "যাঁরা শহরে চালান আর গিয়ার বদলানোর ঝামেলা চান না",
+      "কম উচ্চতার রাইডার, যাঁরা 764 mm উচ্চতার সিট চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Weighs only 105 to 106 kg, so it is easy to move and park",
+      "The fuel filler is outside, so the seat stays shut at the pump",
+      "Idling stop system switches the engine off when you halt",
+      "3-year standard warranty that can be extended to 10 years"
+    ],
+    "hi": [
+      "वज़न सिर्फ़ 105 से 106 kg, इसलिए इसे हटाना और पार्क करना आसान है",
+      "पेट्रोल भरने का ढक्कन बाहर है, इसलिए पंप पर सीट नहीं खोलनी पड़ती",
+      "रुकने पर आइडलिंग स्टॉप सिस्टम इंजन बंद कर देता है",
+      "3 साल की स्टैंडर्ड वारंटी, जिसे 10 साल तक बढ़ाया जा सकता है"
+    ],
+    "bn": [
+      "ওজন মাত্র 105 থেকে 106 kg, তাই সরানো আর পার্ক করা সহজ",
+      "তেল ভরার মুখ বাইরে, তাই পাম্পে সিট খুলতে হয় না",
+      "থামলে আইডলিং স্টপ সিস্টেম ইঞ্জিন বন্ধ করে দেয়",
+      "3 বছরের স্ট্যান্ডার্ড ওয়ারেন্টি, যা 10 বছর পর্যন্ত বাড়ানো যায়"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Drum brakes at both ends on every variant, with no disc option",
+      "Bluetooth and navigation come only on the Smart",
+      "The STD has a halogen headlamp, and its USB charging socket is optional"
+    ],
+    "hi": [
+      "हर वेरिएंट में आगे और पीछे दोनों तरफ़ ड्रम ब्रेक हैं, डिस्क का विकल्प नहीं है",
+      "Bluetooth और नेविगेशन सिर्फ़ Smart में मिलते हैं",
+      "STD में हैलोजन हेडलैंप है, और USB चार्जिंग सॉकेट अलग से लेना पड़ता है"
+    ],
+    "bn": [
+      "সব ভ্যারিয়েন্টেই সামনে-পিছনে ড্রাম ব্রেক, ডিস্কের অপশন নেই",
+      "Bluetooth আর নেভিগেশন শুধু Smart-এ পাওয়া যায়",
+      "STD-তে হ্যালোজেন হেডল্যাম্প, আর USB চার্জিং সকেট আলাদা করে নিতে হয়"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Activa 110 STD, DLX and Smart?",
+        "hi": "Activa 110 के STD, DLX और Smart में क्या फ़र्क है?",
+        "bn": "Activa 110 STD, DLX আর Smart-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine is the same. The STD has a halogen headlamp and an analogue meter. The DLX adds an LED headlamp, a TFT meter and a USB-C port. The Smart also adds a remote smart key, Bluetooth and navigation.",
+        "hi": "इंजन तीनों में एक जैसा है। STD में हैलोजन हेडलैंप और एनालॉग मीटर है। DLX में LED हेडलैंप, TFT मीटर और USB-C पोर्ट मिलता है। Smart में इनके साथ रिमोट स्मार्ट चाबी, Bluetooth और नेविगेशन भी है।",
+        "bn": "ইঞ্জিন তিনটেতেই এক। STD-তে হ্যালোজেন হেডল্যাম্প আর অ্যানালগ মিটার। DLX-এ পাওয়া যায় LED হেডল্যাম্প, TFT মিটার আর USB-C পোর্ট। Smart-এ এর সঙ্গে রিমোট স্মার্ট চাবি, Bluetooth আর নেভিগেশনও আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Activa 110 have a disc brake?",
+        "hi": "क्या Activa 110 में डिस्क ब्रेक आता है?",
+        "bn": "Activa 110-এ কি ডিস্ক ব্রেক আছে?"
+      },
+      "a": {
+        "en": "No. Honda lists 130 mm drum brakes at the front and rear on all four versions.",
+        "hi": "नहीं। Honda ने चारों वेरिएंट में आगे और पीछे 130 mm के ड्रम ब्रेक बताए हैं।",
+        "bn": "না। Honda-র তালিকায় চারটে ভ্যারিয়েন্টেই সামনে-পিছনে 130 mm ড্রাম ব্রেক।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Activa 110 have a kick start?",
+        "hi": "क्या Activa 110 में किक स्टार्ट है?",
+        "bn": "Activa 110-এ কি কিক স্টার্ট আছে?"
+      },
+      "a": {
+        "en": "The STD, DLX and Anniversary Edition have both self and kick start. Honda lists only self start for the Smart.",
+        "hi": "STD, DLX और Anniversary Edition में सेल्फ़ और किक दोनों स्टार्ट हैं। Smart के लिए Honda ने सिर्फ़ सेल्फ़ स्टार्ट बताया है।",
+        "bn": "STD, DLX আর Anniversary Edition-এ সেলফ আর কিক দুটোই আছে। Smart-এর জন্য Honda শুধু সেলফ স্টার্টের কথা জানিয়েছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "How much under-seat storage does the Activa 110 have?",
+        "hi": "Activa 110 में सीट के नीचे कितनी जगह है?",
+        "bn": "Activa 110-এর সিটের নিচে কতটা জায়গা?"
+      },
+      "a": {
+        "en": "ZigWheels lists 18 litres under the seat. There is also an open glove box at the front.",
+        "hi": "ZigWheels के मुताबिक सीट के नीचे 18 लीटर की जगह है। आगे एक खुला ग्लव बॉक्स भी है।",
+        "bn": "ZigWheels-এর তথ্য অনুযায়ী সিটের নিচে 18 লিটার জায়গা আছে। সামনে একটা খোলা গ্লাভ বক্সও আছে।"
+      }
+    }
+  ],
+  "rivals": [
+    "tvs-jupiter",
+    "suzuki-access-125"
+  ],
+  "owner_note": "New page. STD 76,940, DLX 87,620 and Smart 91,490 read by choosing each variant in Honda's price box (Delhi); Anniversary Edition 85,339 on its own Honda page. ZigWheels: 76,358 / 85,339 / 87,011 / 91,482. Autocar India Delhi page: 75,958 / 85,339 / 86,360 / 90,832. All under 5 percent apart, so no second figure. Honda's page gives power in kW; 8 PS is our conversion (ZigWheels says 7.99 PS). Mileage: ZigWheels gives 59.5 km/l as the ARAI figure, but an answer in its own Q&A says 55.9; Autocar India gives only its own test and owner figures, which were not used. The Anniversary Edition page has its own spec table: same engine, drum brakes, LED headlamp, kick and self start, 106 kg. ZigWheels lists 765 mm seat height for the Smart; Honda says 764 mm for all three main versions. Colours are for the main model; the Anniversary Edition comes in Pearl Siren Blue and Mat Steel Black Metallic."
+}

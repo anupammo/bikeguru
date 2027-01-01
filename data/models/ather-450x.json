@@ -381,7 +381,8 @@
   ],
   "rivals": [
     "ather-rizta",
-    "ola-s1-pro"
+    "ola-s1-pro",
+    "vida-vx2"
   ],
   "owner_note": "Rebuilt from Ather's live pages. Removed Yamaha text, the unfilled placeholder, FAME II prices and the 3.7 kWh battery, which Ather now lists as 3.5 kWh. City is Bengaluru because that is what Ather shows by default. Ather's question-and-answer text still carries older Bengaluru prices; the live configurator for Bengaluru was used for both battery sizes, before any colour charge. Headline numbers are for the 2.9 kWh version, which is the starting price. PS is converted from kW."
 }

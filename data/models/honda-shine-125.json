@@ -1,0 +1,406 @@
+{
+  "slug": "honda-shine-125",
+  "brand": "honda-bikes",
+  "name": "Honda Shine 125",
+  "short": "Shine 125",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "commuter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Honda Motorcycle and Scooter India: Shine 125",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/shine-125",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Honda Motorcycle and Scooter India: Shine 125 Limited Edition",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/shine-125-limited-edition",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "ZigWheels: Honda Shine",
+      "url": "https://www.zigwheels.com/honda-bikes/cb-shine/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Drum",
+      "price": 83880,
+      "source": "s1",
+      "note": {
+        "en": "Front drum brake, optional charging socket",
+        "hi": "आगे ड्रम ब्रेक, चार्जिंग सॉकेट अलग से",
+        "bn": "সামনে ড্রাম ব্রেক, চার্জিং সকেট আলাদা করে নিতে হয়"
+      }
+    },
+    {
+      "name": "Limited Edition",
+      "price": 88081,
+      "source": "s2",
+      "note": {
+        "en": "Front disc brake, USB-C port, new graphics and brown alloy wheels",
+        "hi": "आगे डिस्क ब्रेक, USB-C पोर्ट, नए ग्राफ़िक्स और भूरे अलॉय व्हील",
+        "bn": "সামনে ডিস্ক ব্রেক, USB-C পোর্ট, নতুন গ্রাফিক্স আর বাদামি অ্যালয় হুইল"
+      }
+    },
+    {
+      "name": "Disc",
+      "price": 88240,
+      "source": "s1",
+      "note": {
+        "en": "Front disc brake, USB-C port",
+        "hi": "आगे डिस्क ब्रेक, USB-C पोर्ट",
+        "bn": "সামনে ডিস্ক ব্রেক, USB-C পোর্ট"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are the Delhi ex-showroom figures on Honda's own pages on 1 January 2027. ZigWheels lists the same price for the Limited Edition and slightly lower figures for the Drum and Disc. The Limited Edition has its own page on Honda's site, so ask the dealer if it is in stock.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 1 जनवरी 2027 को Honda के अपने पेजों पर दी गई थीं। ZigWheels पर Limited Edition की कीमत यही है और Drum और Disc की थोड़ी कम। Honda की साइट पर Limited Edition का पेज अलग है, इसलिए डीलर से पूछ लें कि वह स्टॉक में है या नहीं।",
+    "bn": "দামগুলো 1 জানুয়ারি 2027-এ Honda-র নিজের পেজে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels-এ Limited Edition-এর দাম একই, Drum আর Disc-এর দাম একটু কম দেখাচ্ছে। Honda-র সাইটে Limited Edition-এর পেজ আলাদা, তাই সেটা স্টকে আছে কি না ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 124,
+    "power_ps": 10.8,
+    "torque_nm": 11,
+    "kerb_kg": 113,
+    "seat_mm": 791,
+    "tank_l": 10.5,
+    "mileage_kmpl": 55,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "55 km/l, ARAI figure as listed by ZigWheels. Honda's page gives no mileage figure.",
+      "hi": "55 km/l, ZigWheels पर दिया गया ARAI का आँकड़ा। Honda के पेज पर माइलेज का कोई आँकड़ा नहीं दिया गया है।",
+      "bn": "55 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ। Honda-র পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "s3"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "4-stroke petrol engine with PGM-FI fuel injection",
+        "hi": "PGM-FI फ़्यूल इंजेक्शन वाला 4-स्ट्रोक पेट्रोल इंजन",
+        "bn": "4-স্ট্রোক পেট্রোল ইঞ্জিন, সঙ্গে PGM-FI ফুয়েল ইনজেকশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "123.94 cc",
+        "hi": "123.94 cc",
+        "bn": "123.94 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "7.93 kW (about 10.8 PS) at 7,500 rpm",
+        "hi": "7.93 kW (करीब 10.8 PS), 7,500 rpm पर",
+        "bn": "7,500 rpm-এ 7.93 kW (প্রায় 10.8 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "11 Nm at 6,000 rpm",
+        "hi": "11 Nm, 6,000 rpm पर",
+        "bn": "6,000 rpm-এ 11 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed",
+        "hi": "5-स्पीड",
+        "bn": "5-স্পিড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "10.5 litres",
+        "hi": "10.5 लीटर",
+        "bn": "10.5 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "90 km/h (claimed, as listed by ZigWheels)",
+        "hi": "90 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "90 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "113 kg",
+        "hi": "113 kg",
+        "bn": "113 kg"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "791 mm",
+        "hi": "791 mm",
+        "bn": "791 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "162 mm",
+        "hi": "162 mm",
+        "bn": "162 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,285 mm",
+        "hi": "1,285 mm",
+        "bn": "1,285 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,046 x 728 x 1,116 mm (Drum), 2,046 x 741 x 1,116 mm (Disc)",
+        "hi": "2,046 x 728 x 1,116 mm (Drum), 2,046 x 741 x 1,116 mm (Disc)",
+        "bn": "2,046 x 728 x 1,116 mm (Drum), 2,046 x 741 x 1,116 mm (Disc)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "130 mm drum (Drum), 240 mm disc (Disc and Limited Edition)",
+        "hi": "130 mm ड्रम (Drum), 240 mm डिस्क (Disc और Limited Edition)",
+        "bn": "130 mm ড্রাম (Drum), 240 mm ডিস্ক (Disc ও Limited Edition)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum, with combined braking (CBS)",
+        "hi": "130 mm ड्रम, कंबाइंड ब्रेकिंग (CBS) के साथ",
+        "bn": "130 mm ড্রাম, সঙ্গে কম্বাইন্ড ব্রেকিং (CBS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Hydraulic",
+        "hi": "हाइड्रोलिक",
+        "bn": "হাইড্রলিক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "80/100-18, tubeless",
+        "hi": "80/100-18, ट्यूबलेस",
+        "bn": "80/100-18, টিউবলেস"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "90/90-18, tubeless",
+        "hi": "90/90-18, ट्यूबलेस",
+        "bn": "90/90-18, টিউবলেস"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Digital meter, halogen headlamp, idling stop system, side stand engine cut-off; USB-C port on the Disc and Limited Edition",
+        "hi": "डिजिटल मीटर, हैलोजन हेडलैंप, आइडलिंग स्टॉप सिस्टम, साइड स्टैंड इंजन कट-ऑफ़; Disc और Limited Edition में USB-C पोर्ट",
+        "bn": "ডিজিটাল মিটার, হ্যালোজেন হেডল্যাম্প, আইডলিং স্টপ সিস্টেম, সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ; Disc ও Limited Edition-এ USB-C পোর্ট"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 42,000 km, with up to 7 more years at extra cost",
+        "hi": "3 साल या 42,000 km, अलग से पैसे देकर 7 साल तक और बढ़ा सकते हैं",
+        "bn": "3 বছর বা 42,000 km, বাড়তি খরচে আরও 7 বছর পর্যন্ত"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Decent Blue Metallic",
+      "Geny Gray Metallic",
+      "Matte Axis Gray Metallic",
+      "Pearl Igneous Black",
+      "Pearl Siren Blue",
+      "Rebel Red Metallic"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Honda Shine 125 is a 123.94 cc commuter bike with a 5-speed gearbox, a digital meter and a kerb weight of 113 kg. You can choose a front drum or a front disc brake. It suits daily office runs and small-town use.",
+    "hi": "Honda Shine 125, 123.94 cc की कम्यूटर बाइक है, जिसमें 5-स्पीड गियरबॉक्स और डिजिटल मीटर है और जिसका कर्ब वज़न 113 kg है। आप आगे ड्रम या डिस्क ब्रेक में से चुन सकते हैं। यह रोज़ ऑफ़िस आने-जाने और छोटे शहरों में चलाने के लिए ठीक है।",
+    "bn": "Honda Shine 125 একটা 123.94 cc কমিউটার বাইক, এতে আছে 5-স্পিড গিয়ারবক্স আর ডিজিটাল মিটার, কার্ব ওয়েট 113 kg। সামনে ড্রাম বা ডিস্ক ব্রেক বেছে নেওয়া যায়। রোজ অফিস যাতায়াত আর ছোট শহরে চালানোর জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Daily commuters who want a plain 125 cc bike",
+      "Riders moving up from a 100 cc bike who want a fifth gear"
+    ],
+    "hi": [
+      "रोज़ आने-जाने वाले, जिन्हें सीधी-सादी 125 cc बाइक चाहिए",
+      "100 cc बाइक से आगे बढ़ने वाले, जिन्हें पाँचवाँ गियर चाहिए"
+    ],
+    "bn": [
+      "রোজ যাতায়াতের জন্য যাঁরা সাদামাটা 125 cc বাইক চান",
+      "যাঁরা 100 cc বাইক থেকে উঠে এসে পাঁচ নম্বর গিয়ার চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Weighs 113 kg, which is 3 to 4 kg less than the SP125",
+      "Digital meter on both the Drum and the Disc",
+      "Idling stop system cuts the engine at short halts",
+      "3-year standard warranty that can be extended to 10 years"
+    ],
+    "hi": [
+      "वज़न 113 kg, यानी SP125 से 3 से 4 kg कम",
+      "Drum और Disc दोनों में डिजिटल मीटर",
+      "थोड़ी देर रुकने पर आइडलिंग स्टॉप सिस्टम इंजन बंद कर देता है",
+      "3 साल की स्टैंडर्ड वारंटी, जिसे 10 साल तक बढ़ाया जा सकता है"
+    ],
+    "bn": [
+      "ওজন 113 kg, SP125-এর চেয়ে 3 থেকে 4 kg কম",
+      "Drum আর Disc দুটোতেই ডিজিটাল মিটার",
+      "অল্পক্ষণ থামলে আইডলিং স্টপ সিস্টেম ইঞ্জিন বন্ধ করে দেয়",
+      "3 বছরের স্ট্যান্ডার্ড ওয়ারেন্টি, যা 10 বছর পর্যন্ত বাড়ানো যায়"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The headlamp is halogen, while the SP125 has an LED one",
+      "The Drum has drum brakes at both ends",
+      "The charging socket is optional on the Drum"
+    ],
+    "hi": [
+      "हेडलैंप हैलोजन है, जबकि SP125 में LED है",
+      "Drum में आगे और पीछे दोनों तरफ़ ड्रम ब्रेक हैं",
+      "Drum में चार्जिंग सॉकेट अलग से लेना पड़ता है"
+    ],
+    "bn": [
+      "হেডল্যাম্প হ্যালোজেন, অথচ SP125-এ LED আছে",
+      "Drum ভ্যারিয়েন্টে সামনে-পিছনে দুদিকেই ড্রাম ব্রেক",
+      "Drum ভ্যারিয়েন্টে চার্জিং সকেট আলাদা করে নিতে হয়"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Shine 125 Drum and Disc?",
+        "hi": "Shine 125 के Drum और Disc में क्या फ़र्क है?",
+        "bn": "Shine 125 Drum আর Disc-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The Drum has a 130 mm front drum brake. The Disc has a 240 mm front disc and a USB-C port. Engine, weight and seat height are the same.",
+        "hi": "Drum में आगे 130 mm का ड्रम ब्रेक है। Disc में आगे 240 mm की डिस्क और USB-C पोर्ट है। इंजन, वज़न और सीट की ऊँचाई एक जैसी है।",
+        "bn": "Drum-এ সামনে 130 mm ড্রাম ব্রেক। Disc-এ সামনে 240 mm ডিস্ক আর USB-C পোর্ট। ইঞ্জিন, ওজন আর সিটের উচ্চতা একই।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is different on the Shine 125 Limited Edition?",
+        "hi": "Shine 125 Limited Edition में क्या अलग है?",
+        "bn": "Shine 125 Limited Edition-এ আলাদা কী?"
+      },
+      "a": {
+        "en": "It gets its own graphics and brown alloy wheels. The engine is the same 123.94 cc unit. Like the Disc, it has a 240 mm front disc and a USB-C port.",
+        "hi": "इसमें अलग ग्राफ़िक्स और भूरे अलॉय व्हील मिलते हैं। इंजन वही 123.94 cc का है। Disc की तरह इसमें भी आगे 240 mm की डिस्क और USB-C पोर्ट है।",
+        "bn": "এতে আলাদা গ্রাফিক্স আর বাদামি অ্যালয় হুইল পাওয়া যায়। ইঞ্জিন সেই 123.94 cc-ই। Disc-এর মতোই এতে সামনে 240 mm ডিস্ক আর USB-C পোর্ট আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Shine 125 have 4 or 5 gears?",
+        "hi": "Shine 125 में 4 गियर हैं या 5?",
+        "bn": "Shine 125-এ 4টে গিয়ার নাকি 5টা?"
+      },
+      "a": {
+        "en": "It has 5 gears, according to Honda.",
+        "hi": "Honda के मुताबिक इसमें 5 गियर हैं।",
+        "bn": "Honda-র তথ্য অনুযায়ী, এতে 5টা গিয়ার আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Should I buy the Shine 125 or the SP125?",
+        "hi": "Shine 125 लें या SP125?",
+        "bn": "Shine 125 কিনব, না SP125?"
+      },
+      "a": {
+        "en": "Both are 123.94 cc Honda commuters with 5 gears. The SP125 adds an LED headlamp, and a TFT meter on its DLX. Choose the Shine 125 if you can do without these.",
+        "hi": "दोनों Honda की 123.94 cc कम्यूटर बाइक हैं, जिनमें 5 गियर हैं। SP125 में LED हेडलैंप और उसके DLX में TFT मीटर मिलता है। इनके बिना काम चल जाए तो Shine 125 लें।",
+        "bn": "দুটোই Honda-র 123.94 cc কমিউটার বাইক, দুটোতেই 5টা গিয়ার। SP125-এ LED হেডল্যাম্প আছে, আর তার DLX-এ TFT মিটার। এগুলো না হলেও চললে Shine 125 নিন।"
+      }
+    }
+  ],
+  "rivals": [
+    "honda-sp-125",
+    "bajaj-pulsar-125",
+    "tvs-raider-125"
+  ],
+  "owner_note": "New page. Drum 83,880 and Disc 88,240 read by choosing each variant in Honda's price box (Delhi); Limited Edition 88,081 on its own Honda page. ZigWheels: 83,422 / 87,782 / 88,081. Autocar India shows about 82,250 / 86,610 / 87,610. All under 5 percent apart, so no second figure. Honda gives power in kW; 10.8 PS is our conversion (ZigWheels says 10.78 PS). Mileage is ZigWheels' ARAI figure; Autocar India gives 54.96 km/l as the ARAI figure, which rounds to the same. Honda's size list does not say tubeless, so the tyres use ZigWheels. The six colours are for the Drum and Disc; Honda's Limited Edition page shows one colour, Pearl Siren Blue, and lists the 240 mm front disc and USB-C port. SP125 weights (116 kg STD, 117 kg DLX) are from Honda's SP125 page."
+}

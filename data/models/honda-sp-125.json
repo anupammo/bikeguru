@@ -331,9 +331,9 @@
         "bn": "SP125 আর Honda Shine 125 কি একই বাইক?"
       },
       "a": {
-        "en": "No. Honda sells them as two separate models.",
-        "hi": "नहीं। Honda इन्हें दो अलग-अलग मॉडल के तौर पर बेचती है।",
-        "bn": "না। Honda দুটোকে আলাদা মডেল হিসেবে বিক্রি করে।"
+        "en": "No. Both have a 123.94 cc engine and 5 gears, but they are separate models. The SP125 has an LED headlamp, and a TFT meter on the DLX. The Shine 125 has a halogen headlamp and weighs 113 kg, which is 3 to 4 kg less.",
+        "hi": "नहीं। दोनों में 123.94 cc का इंजन और 5 गियर हैं, पर ये अलग-अलग मॉडल हैं। SP125 में LED हेडलैंप है, और DLX में TFT मीटर भी। Shine 125 में हैलोजन हेडलैंप है और उसका वज़न 113 kg है, यानी 3 से 4 kg कम।",
+        "bn": "না। দুটোতেই 123.94 cc ইঞ্জিন আর 5টা গিয়ার, তবে মডেল আলাদা। SP125-এ LED হেডল্যাম্প আছে, DLX-এ TFT মিটারও। Shine 125-এ হ্যালোজেন হেডল্যাম্প, আর ওজন 113 kg, মানে 3 থেকে 4 kg কম।"
       }
     },
     {
@@ -363,8 +363,9 @@
   ],
   "rivals": [
     "tvs-raider-125",
-    "hero-xtreme-125r",
-    "hero-splendor-plus"
+    "honda-shine-125",
+    "bajaj-pulsar-125",
+    "hero-xtreme-125r"
   ],
   "owner_note": "Rebuilt as an SP125-only page. Removed Shine SP text, the Shine image, the 2006 launch claim, the TVS engine oil, 17 inch wheels, old weights and seven-colour claim. Price is from the live price table on Honda's page (Delhi, STD and DLX). Honda gives power in kW; 10.9 PS is our conversion. ABS or combined braking is not stated on Honda's spec table, so it is left out."
 }

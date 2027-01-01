@@ -1,0 +1,436 @@
+{
+  "slug": "suzuki-access-125",
+  "brand": "suzuki-bikes",
+  "name": "Suzuki Access 125",
+  "short": "Access 125",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "scooter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Suzuki Motorcycle India: Access 125",
+      "url": "https://www.suzukimotorcycle.co.in/product-details/all-new-access-125-bluetooth-enabled",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Suzuki Access 125",
+      "url": "https://www.zigwheels.com/suzuki-bikes/access-125/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Suzuki Access 125 specifications",
+      "url": "https://www.zigwheels.com/suzuki-bikes/access-125/specifications/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Suzuki Access 125",
+      "url": "https://www.autocarindia.com/bikes/suzuki/access-125",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Standard Edition",
+      "price": 83086,
+      "source": "s1",
+      "note": {
+        "en": "Drum brakes front and rear",
+        "hi": "आगे और पीछे ड्रम ब्रेक",
+        "bn": "সামনে-পিছনে ড্রাম ব্রেক"
+      }
+    },
+    {
+      "name": "Special Edition",
+      "price": 89929,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, USB charging port",
+        "hi": "आगे डिस्क, USB चार्जिंग पोर्ट",
+        "bn": "সামনে ডিস্ক, USB চার্জিং পোর্ট"
+      }
+    },
+    {
+      "name": "Ride Connect Edition",
+      "price": 92127,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, digital meter with Bluetooth",
+        "hi": "आगे डिस्क, Bluetooth वाला डिजिटल मीटर",
+        "bn": "সামনে ডিস্ক, Bluetooth সহ ডিজিটাল মিটার"
+      }
+    },
+    {
+      "name": "Ride Connect ABS Edition",
+      "price": 98432,
+      "source": "s1",
+      "note": {
+        "en": "Front disc with single-channel ABS, Bluetooth",
+        "hi": "आगे डिस्क, सिंगल-चैनल ABS, Bluetooth",
+        "bn": "সামনে ডিস্ক, সঙ্গে সিঙ্গল-চ্যানেল ABS, Bluetooth"
+      }
+    },
+    {
+      "name": "Ride Connect TFT ABS Edition",
+      "price": 103780,
+      "source": "s1",
+      "note": {
+        "en": "Front disc with single-channel ABS, 4.2 inch colour TFT",
+        "hi": "आगे डिस्क, सिंगल-चैनल ABS, 4.2 इंच का कलर TFT",
+        "bn": "সামনে ডিস্ক, সঙ্গে সিঙ্গল-চ্যানেল ABS, 4.2 ইঞ্চির কালার TFT"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are the Delhi ex-showroom figures that the price table on Suzuki's Access page showed on 1 January 2027. ZigWheels shows the same ones. The question-and-answer text lower down on Suzuki's page still has a slightly lower price range, so the table is used here.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 1 जनवरी 2027 को Suzuki के Access पेज की प्राइस टेबल में दी गई थीं। ZigWheels पर भी यही कीमतें हैं। Suzuki के उसी पेज पर नीचे सवाल-जवाब वाले हिस्से में कीमतें थोड़ी कम लिखी हैं, इसलिए यहाँ टेबल वाली कीमतें ली गई हैं।",
+    "bn": "দামগুলো 1 জানুয়ারি 2027-এ Suzuki-র Access পেজের দামের টেবিলে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels-এও একই দাম দেখাচ্ছে। Suzuki-র ওই পেজেই নিচের প্রশ্নোত্তর অংশে দাম একটু কম লেখা আছে, তাই এখানে টেবিলের দামই নেওয়া হয়েছে।"
+  },
+  "headline": {
+    "cc": 124,
+    "power_ps": 8.4,
+    "torque_nm": 10.2,
+    "kerb_kg": 107,
+    "seat_mm": 773,
+    "tank_l": 5.3,
+    "mileage_kmpl": 45,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "45 km/l, ARAI figure as listed by ZigWheels. Autocar India lists 46.95 km/l. Suzuki's page gives no mileage figure.",
+      "hi": "45 km/l, ZigWheels पर दिया गया ARAI का आँकड़ा। Autocar India पर 46.95 km/l दिया है। Suzuki के पेज पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "45 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ। Autocar India-তে লেখা আছে 46.95 km/l। Suzuki-র পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "124 cc, single cylinder, air-cooled, 4-stroke, 2 valves, fuel injection",
+        "hi": "124 cc, सिंगल सिलेंडर, एयर कूल्ड, 4-स्ट्रोक, 2 वाल्व, फ़्यूल इंजेक्शन",
+        "bn": "124 cc, সিঙ্গল সিলিন্ডার, এয়ার কুলড, 4-স্ট্রোক, 2 ভালভ, ফুয়েল ইনজেকশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "124 cc",
+        "hi": "124 cc",
+        "bn": "124 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "6.2 kW (about 8.4 PS) at 6,500 rpm",
+        "hi": "6.2 kW (करीब 8.4 PS), 6,500 rpm पर",
+        "bn": "6,500 rpm-এ 6.2 kW (প্রায় 8.4 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "10.2 Nm at 5,000 rpm",
+        "hi": "10.2 Nm, 5,000 rpm पर",
+        "bn": "5,000 rpm-এ 10.2 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "CVT automatic",
+        "hi": "CVT ऑटोमैटिक",
+        "bn": "CVT অটোমেটিক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "5.3 litres",
+        "hi": "5.3 लीटर",
+        "bn": "5.3 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "107 kg (Standard Edition); 106 kg (other editions)",
+        "hi": "107 kg (Standard Edition); 106 kg (बाकी एडिशन)",
+        "bn": "107 kg (Standard Edition); 106 kg (বাকি এডিশনগুলো)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "773 mm",
+        "hi": "773 mm",
+        "bn": "773 mm"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "160 mm",
+        "hi": "160 mm",
+        "bn": "160 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,260 mm",
+        "hi": "1,260 mm",
+        "bn": "1,260 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,835 mm long, 690 mm wide (680 mm on the Standard Edition), 1,155 mm high",
+        "hi": "1,835 mm लंबा, 690 mm चौड़ा (Standard Edition 680 mm), 1,155 mm ऊँचा",
+        "bn": "লম্বায় 1,835 mm, চওড়ায় 690 mm (Standard Edition 680 mm), উচ্চতায় 1,155 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "Disc; drum on the Standard Edition",
+        "hi": "डिस्क; Standard Edition में ड्रम",
+        "bn": "ডিস্ক; Standard Edition-এ ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "Drum",
+        "hi": "ड्रम",
+        "bn": "ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Single-channel ABS on Ride Connect ABS and Ride Connect TFT ABS; combined braking on the others",
+        "hi": "Ride Connect ABS और Ride Connect TFT ABS में सिंगल-चैनल ABS; बाकी में कंबाइंड ब्रेकिंग",
+        "bn": "Ride Connect ABS ও Ride Connect TFT ABS-এ সিঙ্গল-চ্যানেল ABS; বাকিগুলোতে কম্বাইন্ড ব্রেকিং"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic",
+        "hi": "टेलिस्कोपिक",
+        "bn": "টেলিস্কোপিক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Swingarm",
+        "hi": "स्विंगआर्म",
+        "bn": "সুইংআর্ম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12, tubeless",
+        "hi": "90/90-12, ट्यूबलेस",
+        "bn": "90/90-12, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "90/100-10, tubeless",
+        "hi": "90/100-10, ट्यूबलेस",
+        "bn": "90/100-10, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "24.4 litre under-seat storage, LED headlamp and tail lamp, external fuel lid, kick and electric start; Bluetooth navigation and call alerts on Ride Connect editions",
+        "hi": "सीट के नीचे 24.4 लीटर जगह, LED हेडलैंप और टेललैंप, बाहर से खुलने वाला फ़्यूल लिड, किक और इलेक्ट्रिक स्टार्ट; Ride Connect एडिशन में Bluetooth नेविगेशन और कॉल अलर्ट",
+        "bn": "সিটের নিচে 24.4 লিটার জায়গা, LED হেডল্যাম্প ও টেলল্যাম্প, বাইরে থেকে তেল ভরার ঢাকনা, কিক ও ইলেকট্রিক স্টার্ট; Ride Connect এডিশনগুলোতে Bluetooth নেভিগেশন আর কল অ্যালার্ট"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "2 years or 24,000 km",
+        "hi": "2 साल या 24,000 km",
+        "bn": "2 বছর বা 24,000 km"
+      },
+      "source": "z2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Pearl Mat Aqua Silver",
+      "Metallic Royal Bronze",
+      "Metallic Mat Stellar Blue",
+      "Metallic Mat Black No. 2",
+      "Pearl Grace White",
+      "Solid Ice Green",
+      "Metallic Mat Bordeaux Red"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Suzuki Access 125 is a 124 cc automatic scooter that weighs 106 to 107 kg. It comes in five editions, from a simple version with drum brakes to one with single-channel ABS and a colour TFT meter. It suits daily town trips for one or two people.",
+    "hi": "Suzuki Access 125, 124 cc का ऑटोमैटिक स्कूटर है, जिसका वज़न 106 से 107 kg है। यह पाँच एडिशन में आता है। सबसे सस्ते एडिशन में ड्रम ब्रेक हैं, जबकि सबसे महँगे में सिंगल-चैनल ABS और कलर TFT मीटर मिलता है। यह शहर में एक या दो लोगों के रोज़ आने-जाने के लिए ठीक है।",
+    "bn": "Suzuki Access 125 একটা 124 cc অটোমেটিক স্কুটার, ওজন 106 থেকে 107 kg। পাঁচটা এডিশনে পাওয়া যায়: সবচেয়ে কম দামেরটায় ড্রাম ব্রেক, আর সবচেয়ে দামিটায় সিঙ্গল-চ্যানেল ABS ও কালার TFT মিটার। শহরে একজন বা দুজনের রোজকার যাতায়াতের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Daily riders who want a 125 class scooter that is not heavy",
+      "Buyers who want ABS on a petrol scooter",
+      "Riders who want turn-by-turn navigation on the meter"
+    ],
+    "hi": [
+      "रोज़ चलाने वाले, जिन्हें 125 क्लास का ऐसा स्कूटर चाहिए जो भारी न हो",
+      "जिन्हें पेट्रोल स्कूटर में ABS चाहिए",
+      "जिन्हें मीटर पर ही टर्न-बाय-टर्न नेविगेशन चाहिए"
+    ],
+    "bn": [
+      "যাঁরা রোজ চালানোর জন্য 125 ক্লাসের স্কুটার চান, কিন্তু ভারী নয়",
+      "যাঁরা পেট্রোল স্কুটারে ABS চান",
+      "যাঁরা মিটারেই টার্ন-বাই-টার্ন নেভিগেশন চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Single-channel ABS is offered on two editions",
+      "Weighs 106 to 107 kg, close to the smaller-engined TVS Jupiter",
+      "Has a kick starter as well as electric start",
+      "Front fender and leg shield are steel"
+    ],
+    "hi": [
+      "दो एडिशन में सिंगल-चैनल ABS मिलता है",
+      "वज़न 106 से 107 kg, यानी छोटे इंजन वाले TVS Jupiter के लगभग बराबर",
+      "इलेक्ट्रिक स्टार्ट के साथ किक स्टार्ट भी है",
+      "आगे का मडगार्ड और लेग शील्ड स्टील के हैं"
+    ],
+    "bn": [
+      "দুটো এডিশনে সিঙ্গল-চ্যানেল ABS পাওয়া যায়",
+      "ওজন 106 থেকে 107 kg, ছোট ইঞ্জিনের TVS Jupiter-এর প্রায় সমান",
+      "ইলেকট্রিক স্টার্টের সঙ্গে কিক স্টার্টও আছে",
+      "সামনের মাডগার্ড আর লেগ শিল্ড স্টিলের"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The rear wheel is 10 inches, smaller than the 12 inch front",
+      "The Standard Edition has a front drum brake and no USB port",
+      "24.4 litres under the seat is less than the 33 litres of the TVS Jupiter"
+    ],
+    "hi": [
+      "पीछे का पहिया 10 इंच का है, जो आगे के 12 इंच के पहिए से छोटा है",
+      "Standard Edition में आगे ड्रम ब्रेक है और USB पोर्ट नहीं है",
+      "सीट के नीचे 24.4 लीटर जगह है, जबकि TVS Jupiter में 33 लीटर मिलती है"
+    ],
+    "bn": [
+      "পিছনের চাকা 10 ইঞ্চির, সামনের 12 ইঞ্চির চাকার চেয়ে ছোট",
+      "Standard Edition-এ সামনে ড্রাম ব্রেক, USB পোর্টও নেই",
+      "সিটের নিচে 24.4 লিটার জায়গা, TVS Jupiter-এ সেটা 33 লিটার"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Which Access 125 editions have ABS?",
+        "hi": "Access 125 के किन एडिशन में ABS है?",
+        "bn": "Access 125-এর কোন কোন এডিশনে ABS আছে?"
+      },
+      "a": {
+        "en": "The Ride Connect ABS Edition and the Ride Connect TFT ABS Edition have single-channel ABS. The others use combined braking.",
+        "hi": "Ride Connect ABS Edition और Ride Connect TFT ABS Edition में सिंगल-चैनल ABS है। बाकी एडिशन में कंबाइंड ब्रेकिंग है।",
+        "bn": "Ride Connect ABS Edition আর Ride Connect TFT ABS Edition-এ সিঙ্গল-চ্যানেল ABS আছে। বাকিগুলোতে কম্বাইন্ড ব্রেকিং।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the difference between the Standard and Special Edition?",
+        "hi": "Standard Edition और Special Edition में क्या फ़र्क है?",
+        "bn": "Standard Edition আর Special Edition-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine is the same. The Special Edition has a front disc brake and a USB charging port. The Standard Edition has a front drum and no USB port.",
+        "hi": "इंजन एक ही है। Special Edition में आगे डिस्क ब्रेक और USB चार्जिंग पोर्ट है। Standard Edition में आगे ड्रम ब्रेक है और USB पोर्ट नहीं है।",
+        "bn": "ইঞ্জিন একই। Special Edition-এ সামনে ডিস্ক ব্রেক আর USB চার্জিং পোর্ট আছে। Standard Edition-এ সামনে ড্রাম ব্রেক, USB পোর্ট নেই।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does a full-face helmet fit under the Access 125 seat?",
+        "hi": "क्या Access 125 की सीट के नीचे फ़ुल-फ़ेस हेलमेट आता है?",
+        "bn": "Access 125-এর সিটের নিচে কি ফুল-ফেস হেলমেট ধরে?"
+      },
+      "a": {
+        "en": "Suzuki says yes. The space under the seat is 24.4 litres, and two hooks there can hold helmets when you park.",
+        "hi": "Suzuki के मुताबिक हाँ। सीट के नीचे 24.4 लीटर जगह है, और पार्क करते समय हेलमेट टाँगने के लिए वहाँ दो हुक भी हैं।",
+        "bn": "Suzuki-র কথায়, হ্যাঁ। সিটের নিচে 24.4 লিটার জায়গা, আর পার্ক করার সময় হেলমেট ঝোলানোর জন্য সেখানে দুটো হুকও আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Access 125 the same as the e-Access?",
+        "hi": "क्या Access 125 और e-Access एक ही स्कूटर हैं?",
+        "bn": "Access 125 আর e-Access কি একই স্কুটার?"
+      },
+      "a": {
+        "en": "No. The Access 125 runs on petrol. The e-Access is Suzuki's electric scooter and is sold separately.",
+        "hi": "नहीं। Access 125 पेट्रोल से चलता है। e-Access, Suzuki का इलेक्ट्रिक स्कूटर है, जो अलग से बिकता है।",
+        "bn": "না। Access 125 পেট্রোলে চলে। e-Access হল Suzuki-র ইলেকট্রিক স্কুটার, সেটা আলাদা মডেল।"
+      }
+    }
+  ],
+  "rivals": [
+    "honda-activa-110",
+    "tvs-jupiter"
+  ],
+  "owner_note": "New page. All five prices read from the Delhi price table on Suzuki's own page (state Delhi, first district in the list, Central); ZigWheels (January 2027) is identical and Autocar India (1 January 2027) has the same rounded start and end. Suzuki's FAQ text on the same page says 82,486 to 1,03,179, and is not used. Suzuki gives seat length 856 mm but no seat height: 773 mm is from Autocar India. ZigWheels prints 856 mm as the seat height, which is the seat length, so it is not used. Kerb weight is Suzuki's (107 kg Standard, 106 kg others); ZigWheels and Autocar India say 106 and 105. Colours are the seven in Suzuki's colour picker across all editions; the FAQ on the page also names Pearl Shiny Beige, which the picker no longer shows. Autocar India also lists a Ride Connect TFT Edition without ABS, which Suzuki's price table does not. Warranty is from ZigWheels only. Headline weight is for the Standard Edition. PS converted from kW."
+}

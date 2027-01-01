@@ -63,12 +63,16 @@ def check(d, kind, langs, slugs):
             if p is not None: src(v.get('source'), f"variant {v.get('name')}")
             if p is not None and not off.get(v.get('source')): w.append(f"variant {v.get('name')}: price from a non-official source")
             if v.get('note'): text(v['note'], f"variant {v.get('name')}.note", prose=False)
+            if v.get('also'):
+                src(v['also'].get('source'), f"variant {v.get('name')}: second price")
+                if not isinstance(v['also'].get('price'), int): e.append(f"variant {v.get('name')}: second price must be an integer")
         if all(v.get('price') is None for v in d.get('variants', [])): w.append('no confirmed price')
         if any(v.get('price') is None for v in d.get('variants', [])) and not d.get('price_note'): e.append('null price without price_note')
         if d.get('price_note'): text(d['price_note'], 'price_note', prose=False)
         if set(d.get('headline', {})) != HEAD: e.append('headline keys must be exactly: ' + ' '.join(sorted(HEAD)))
         for k, v in d.get('headline', {}).items():
             if v is not None and not isinstance(v, (int, float)): e.append(f'headline.{k} must be a number or null')
+        if d.get('headline_for') and d['headline_for'] not in [v.get('name') for v in d.get('variants', [])]: e.append('headline_for must be the name of a variant')
         if any(v is not None for v in d.get('headline', {}).values()): src(d.get('headline_source'), 'headline_source')
         if d.get('fuel') and not d.get('mileage') and (d.get('headline', {}).get('range_km') or d.get('headline', {}).get('mileage_kmpl') or any(x.get('key') == 'range_claimed' for x in d.get('specs', []))): e.append('mileage is empty but a range or mileage figure exists')
         if d.get('mileage'): text(d['mileage'].get('text'), 'mileage.text', prose=False); src(d['mileage'].get('source'), 'mileage')

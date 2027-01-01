@@ -252,7 +252,7 @@
       "price_from": 83880,
       "city": "Delhi",
       "source": "s3",
-      "model": null
+      "model": "honda-shine-125"
     },
     {
       "name": "SP125",
@@ -352,7 +352,7 @@
       "price_from": 76940,
       "city": "Delhi",
       "source": "n2",
-      "model": null
+      "model": "honda-activa-110"
     },
     {
       "name": "Dio 125",
@@ -513,9 +513,9 @@
         "bn": "SP125 আর Shine 125-এর মধ্যে তফাত কী?"
       },
       "a": {
-        "en": "Both are 124 cc commuters with a choice of drum or disc front brake, sold as separate models. The SP125 also offers a TFT meter on its DLX variant.",
-        "hi": "दोनों 124 cc की कम्यूटर बाइक हैं, जो अलग-अलग मॉडल के तौर पर बिकती हैं। दोनों में आगे ड्रम या डिस्क ब्रेक में से चुन सकते हैं। SP125 के DLX वेरिएंट में TFT मीटर भी मिलता है।",
-        "bn": "দুটোই 124 cc কমিউটার, আলাদা মডেল হিসেবে বিক্রি হয়। দুটোতেই সামনে ড্রাম বা ডিস্ক ব্রেক বেছে নেওয়া যায়। SP125-এর DLX ভ্যারিয়েন্টে TFT মিটারও আছে।"
+        "en": "Both are 124 cc commuters with a choice of drum or disc front brake, sold as separate models. The SP125 has an LED headlamp, and a TFT meter on its DLX variant. The Shine 125 has a halogen headlamp and is 3 to 4 kg lighter.",
+        "hi": "दोनों 124 cc की कम्यूटर बाइक हैं, जो अलग-अलग मॉडल के तौर पर बिकती हैं। दोनों में आगे ड्रम या डिस्क ब्रेक में से चुन सकते हैं। SP125 में LED हेडलैंप है, और उसके DLX वेरिएंट में TFT मीटर भी मिलता है। Shine 125 में हैलोजन हेडलैंप है और वह 3 से 4 kg हल्की है।",
+        "bn": "দুটোই 124 cc কমিউটার, আলাদা মডেল হিসেবে বিক্রি হয়। দুটোতেই সামনে ড্রাম বা ডিস্ক ব্রেক বেছে নেওয়া যায়। SP125-এ LED হেডল্যাম্প আছে, আর এর DLX ভ্যারিয়েন্টে TFT মিটারও আছে। Shine 125-এ হ্যালোজেন হেডল্যাম্প, ওজন 3 থেকে 4 kg কম।"
       }
     },
     {

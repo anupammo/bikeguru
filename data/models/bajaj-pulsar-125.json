@@ -1,0 +1,412 @@
+{
+  "slug": "bajaj-pulsar-125",
+  "brand": "bajaj-auto",
+  "name": "Bajaj Pulsar 125",
+  "short": "Pulsar 125",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "commuter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Bajaj Auto: Pulsar 125",
+      "url": "https://www.bajajauto.com/bikes/pulsar/pulsar-125",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Bajaj Pulsar 125",
+      "url": "https://www.zigwheels.com/bajaj-bikes/pulsar-125/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Bajaj Pulsar 125 specifications",
+      "url": "https://www.zigwheels.com/bajaj-bikes/pulsar-125/specifications/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Bajaj Pulsar 125",
+      "url": "https://www.autocarindia.com/bikes/bajaj/pulsar-125",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Single seat (LCD)",
+      "price": 91716,
+      "source": "s1",
+      "note": {
+        "en": "240 mm front disc, LCD meter with Bluetooth",
+        "hi": "आगे 240 mm डिस्क, Bluetooth वाला LCD मीटर",
+        "bn": "সামনে 240 mm ডিস্ক, Bluetooth সহ LCD মিটার"
+      }
+    },
+    {
+      "name": "Single seat (TFT)",
+      "price": 99214,
+      "source": "s1",
+      "note": {
+        "en": "260 mm front disc, TFT meter with Bluetooth",
+        "hi": "आगे 260 mm डिस्क, Bluetooth वाला TFT मीटर",
+        "bn": "সামনে 260 mm ডিস্ক, Bluetooth সহ TFT মিটার"
+      }
+    },
+    {
+      "name": "Split seat (TFT)",
+      "price": 102625,
+      "source": "s1",
+      "note": {
+        "en": "260 mm front disc, TFT meter with Google Maps mirroring, split seat",
+        "hi": "आगे 260 mm डिस्क, Google Maps मिररिंग वाला TFT मीटर, स्प्लिट सीट",
+        "bn": "সামনে 260 mm ডিস্ক, Google Maps মিররিং সহ TFT মিটার, স্প্লিট সিট"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are the Delhi ex-showroom figures on Bajaj's own page on 1 January 2027. ZigWheels shows the same ones, and Autocar India's are slightly higher.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 1 जनवरी 2027 को Bajaj के अपने पेज पर दी गई थीं। ZigWheels पर भी यही कीमतें हैं, और Autocar India पर थोड़ी ज़्यादा हैं।",
+    "bn": "দামগুলো 1 জানুয়ারি 2027-এ Bajaj-এর নিজের পেজে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels-এও একই দাম, Autocar India-তে একটু বেশি।"
+  },
+  "headline": {
+    "cc": 124.4,
+    "power_ps": 12.1,
+    "torque_nm": 11.4,
+    "kerb_kg": null,
+    "seat_mm": 790,
+    "tank_l": 11,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "51.46 km/l, ARAI figure as listed by ZigWheels. Autocar India lists 57.5 km/l as the ARAI figure. Bajaj's page gives no mileage figure.",
+      "hi": "51.46 km/l, ZigWheels पर दिया गया ARAI का आँकड़ा। Autocar India पर ARAI का आँकड़ा 57.5 km/l दिया है। Bajaj के पेज पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "51.46 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ। Autocar India-তে ARAI মাইলেজ লেখা আছে 57.5 km/l। Bajaj-এর পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "124.4 cc, 4-stroke, 2 valves, fuel injection",
+        "hi": "124.4 cc, 4-स्ट्रोक, 2 वाल्व, फ़्यूल इंजेक्शन",
+        "bn": "124.4 cc, 4-স্ট্রোক, 2 ভালভ, ফুয়েল ইনজেকশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "124.4 cc",
+        "hi": "124.4 cc",
+        "bn": "124.4 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "12.1 PS at 8,500 rpm",
+        "hi": "12.1 PS, 8,500 rpm पर",
+        "bn": "8,500 rpm-এ 12.1 PS"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "11.4 Nm at 6,500 rpm",
+        "hi": "11.4 Nm, 6,500 rpm पर",
+        "bn": "6,500 rpm-এ 11.4 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed",
+        "hi": "5-स्पीड",
+        "bn": "5-স্পিড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "11 litres",
+        "hi": "11 लीटर",
+        "bn": "11 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "148 kg in Bajaj's specification table; ZigWheels and Autocar India say 131 kg",
+        "hi": "Bajaj की स्पेसिफ़िकेशन टेबल में 148 kg; ZigWheels और Autocar India के मुताबिक 131 kg",
+        "bn": "Bajaj-এর স্পেসিফিকেশন টেবিলে 148 kg; ZigWheels ও Autocar India বলছে 131 kg"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "790 mm",
+        "hi": "790 mm",
+        "bn": "790 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "165 mm in Bajaj's specification table; ZigWheels says 184 mm",
+        "hi": "Bajaj की स्पेसिफ़िकेशन टेबल में 165 mm; ZigWheels के मुताबिक 184 mm",
+        "bn": "Bajaj-এর স্পেসিফিকেশন টেবিলে 165 mm; ZigWheels বলছে 184 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,320 mm",
+        "hi": "1,320 mm",
+        "bn": "1,320 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,055 mm long, 755 mm wide, 1,060 mm high",
+        "hi": "2,055 mm लंबी, 755 mm चौड़ी, 1,060 mm ऊँची",
+        "bn": "লম্বায় 2,055 mm, চওড়ায় 755 mm, উচ্চতায় 1,060 mm"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "240 mm disc (LCD), 260 mm disc (TFT variants)",
+        "hi": "240 mm डिस्क (LCD), 260 mm डिस्क (TFT वेरिएंट)",
+        "bn": "240 mm ডিস্ক (LCD), 260 mm ডিস্ক (TFT ভ্যারিয়েন্ট)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS; combined braking system (CBS)",
+        "hi": "ABS नहीं; कंबाइंड ब्रेकिंग सिस्टम (CBS)",
+        "bn": "ABS নেই; কম্বাইন্ড ব্রেকিং সিস্টেম (CBS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork, 31 mm, 125 mm travel",
+        "hi": "टेलिस्कोपिक फ़ोर्क, 31 mm, 125 mm ट्रैवल",
+        "bn": "টেলিস্কোপিক ফর্ক, 31 mm, 125 mm ট্র্যাভেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Monoshock, 110 mm travel",
+        "hi": "मोनोशॉक, 110 mm ट्रैवल",
+        "bn": "মনোশক, 110 mm ট্র্যাভেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "80/100-17, tubeless",
+        "hi": "80/100-17, ट्यूबलेस",
+        "bn": "80/100-17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "100/90-17, tubeless",
+        "hi": "100/90-17, ट्यूबलेस",
+        "bn": "100/90-17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "LED headlamp; colour TFT meter and USB-C charging on the higher variants (USB-C is optional on the LCD variant). Autocar India lists three riding modes on the higher variants, while Bajaj's table marks riding modes only on the Single seat (TFT)",
+        "hi": "LED हेडलैंप; ऊपर के वेरिएंट में कलर TFT मीटर और USB-C चार्जिंग (LCD वेरिएंट में USB-C ऑप्शनल है)। Autocar India के मुताबिक ऊपर के वेरिएंट में तीन राइडिंग मोड हैं, जबकि Bajaj की टेबल में राइडिंग मोड सिर्फ़ Single seat (TFT) में दिखाए गए हैं",
+        "bn": "LED হেডল্যাম্প; উপরের ভ্যারিয়েন্টগুলোতে কালার TFT মিটার আর USB-C চার্জিং (LCD ভ্যারিয়েন্টে USB-C অপশনাল)। Autocar India বলছে উপরের ভ্যারিয়েন্টগুলোতে তিনটে রাইডিং মোড আছে, কিন্তু Bajaj-এর টেবিলে রাইডিং মোড শুধু Single seat (TFT)-এ দেখানো আছে"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "5 years or 75,000 km",
+        "hi": "5 साल या 75,000 km",
+        "bn": "5 বছর বা 75,000 km"
+      },
+      "source": "z2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Dark Silver and Aqua Blue",
+      "Ebony Black and Cyan Blue",
+      "Ebony Black and Magenta Red",
+      "Fury Red and Light Orange",
+      "Saffire Blue and Blue Silver"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Pulsar 125 is a 124.4 cc commuter from Bajaj's classic Pulsar line, with 12.1 PS and a 5-speed gearbox. The current bike has a rear monoshock and an LED headlamp. You can choose an LCD or a TFT meter, and a single or split seat.",
+    "hi": "Pulsar 125, Bajaj की क्लासिक Pulsar सीरीज़ की 124.4 cc कम्यूटर बाइक है, जिसमें 12.1 PS की पावर और 5-स्पीड गियरबॉक्स है। मौजूदा मॉडल में पीछे मोनोशॉक और आगे LED हेडलैंप है। आप LCD या TFT मीटर, और सिंगल या स्प्लिट सीट में से चुन सकते हैं।",
+    "bn": "Pulsar 125 হল Bajaj-এর ক্লাসিক Pulsar সিরিজের 124.4 cc কমিউটার বাইক, পাওয়ার 12.1 PS, সঙ্গে 5-স্পিড গিয়ারবক্স। এখনকার মডেলে পিছনে মনোশক আর সামনে LED হেডল্যাম্প আছে। LCD বা TFT মিটার, আর সিঙ্গল বা স্প্লিট সিটের মধ্যে বেছে নেওয়া যায়।"
+  },
+  "suits": {
+    "en": [
+      "Daily riders who want the classic Pulsar look with a 125 cc engine",
+      "College and office riders who want a TFT meter with phone alerts"
+    ],
+    "hi": [
+      "रोज़ चलाने वाले, जिन्हें 125 cc इंजन के साथ क्लासिक Pulsar वाला लुक चाहिए",
+      "कॉलेज और ऑफ़िस जाने वाले, जिन्हें फ़ोन अलर्ट वाला TFT मीटर चाहिए"
+    ],
+    "bn": [
+      "যাঁরা রোজ চালানোর জন্য 125 cc ইঞ্জিনে ক্লাসিক Pulsar-এর চেহারা চান",
+      "যাঁরা কলেজ বা অফিসে যান আর ফোন অ্যালার্ট সহ TFT মিটার চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Front disc brake on all three variants",
+      "Rear monoshock with 110 mm of travel",
+      "LED headlamp and tail lamp",
+      "5-year or 75,000 km warranty, as listed by ZigWheels"
+    ],
+    "hi": [
+      "तीनों वेरिएंट में आगे डिस्क ब्रेक",
+      "पीछे 110 mm ट्रैवल वाला मोनोशॉक",
+      "LED हेडलैंप और टेललैंप",
+      "ZigWheels के मुताबिक 5 साल या 75,000 km की वारंटी"
+    ],
+    "bn": [
+      "তিনটে ভ্যারিয়েন্টেই সামনে ডিস্ক ব্রেক",
+      "পিছনে 110 mm ট্র্যাভেলের মনোশক",
+      "LED হেডল্যাম্প ও টেলল্যাম্প",
+      "ZigWheels-এর তথ্য অনুযায়ী 5 বছর বা 75,000 km ওয়ারেন্টি"
+    ]
+  },
+  "cons": {
+    "en": [
+      "No variant has ABS",
+      "The rear brake is a drum on every variant",
+      "Heavier than the Honda SP125 and TVS Raider 125, even at the lower of the two listed weights"
+    ],
+    "hi": [
+      "किसी भी वेरिएंट में ABS नहीं है",
+      "हर वेरिएंट में पीछे ड्रम ब्रेक है",
+      "दो अलग-अलग बताए गए वज़न में से कम वाला भी लें, तो भी Honda SP125 और TVS Raider 125 से भारी है"
+    ],
+    "bn": [
+      "কোনও ভ্যারিয়েন্টেই ABS নেই",
+      "সব ভ্যারিয়েন্টেই পিছনে ড্রাম ব্রেক",
+      "দুটো আলাদা ওজনের মধ্যে কমটা ধরলেও Honda SP125 আর TVS Raider 125-এর চেয়ে ভারী"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the LCD and TFT variants of the Pulsar 125?",
+        "hi": "Pulsar 125 के LCD और TFT वेरिएंट में क्या फ़र्क है?",
+        "bn": "Pulsar 125-এর LCD আর TFT ভ্যারিয়েন্টের মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine is the same. The LCD variant has a 240 mm front disc and a colour LCD meter. The TFT variants have a 260 mm front disc and a TFT meter.",
+        "hi": "इंजन एक ही है। LCD वेरिएंट में आगे 240 mm की डिस्क और कलर LCD मीटर है। TFT वेरिएंट में आगे 260 mm की डिस्क और TFT मीटर है।",
+        "bn": "ইঞ্জিন একই। LCD ভ্যারিয়েন্টে সামনে 240 mm ডিস্ক আর কালার LCD মিটার। TFT ভ্যারিয়েন্টগুলোতে সামনে 260 mm ডিস্ক আর TFT মিটার।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Pulsar 125 have ABS?",
+        "hi": "क्या Pulsar 125 में ABS है?",
+        "bn": "Pulsar 125-এ কি ABS আছে?"
+      },
+      "a": {
+        "en": "No. Bajaj lists a combined braking system (CBS) for all three variants.",
+        "hi": "नहीं। Bajaj ने तीनों वेरिएंट में कंबाइंड ब्रेकिंग सिस्टम (CBS) बताया है।",
+        "bn": "না। Bajaj-এর তালিকায় তিনটে ভ্যারিয়েন্টেই কম্বাইন্ড ব্রেকিং সিস্টেম (CBS) আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Pulsar 125 the same as the Pulsar NS125?",
+        "hi": "क्या Pulsar 125 और Pulsar NS125 एक ही बाइक हैं?",
+        "bn": "Pulsar 125 আর Pulsar NS125 কি একই বাইক?"
+      },
+      "a": {
+        "en": "No. Bajaj sells them as separate models. The Pulsar 125 belongs to the classic Pulsar line, while the NS125 is a naked-style bike with its own variants.",
+        "hi": "नहीं। Bajaj इन्हें अलग-अलग मॉडल के तौर पर बेचती है। Pulsar 125 क्लासिक Pulsar सीरीज़ की बाइक है, जबकि NS125 नेकेड स्टाइल की बाइक है और उसके वेरिएंट अलग हैं।",
+        "bn": "না। Bajaj দুটোকে আলাদা মডেল হিসেবে বিক্রি করে। Pulsar 125 ক্লাসিক Pulsar সিরিজের বাইক, আর NS125 নেকেড স্টাইলের বাইক, তার ভ্যারিয়েন্টও আলাদা।"
+      }
+    },
+    {
+      "q": {
+        "en": "How much does the Pulsar 125 weigh?",
+        "hi": "Pulsar 125 का वज़न कितना है?",
+        "bn": "Pulsar 125-এর ওজন কত?"
+      },
+      "a": {
+        "en": "The sources do not agree. Bajaj's specification table says 148 kg, while ZigWheels and Autocar India say 131 kg. Ask the dealer for the figure in the owner's manual.",
+        "hi": "अलग-अलग जगह अलग आँकड़े हैं। Bajaj की स्पेसिफ़िकेशन टेबल में 148 kg है, जबकि ZigWheels और Autocar India 131 kg बताते हैं। डीलर से ओनर मैनुअल वाला आँकड़ा पूछ लें।",
+        "bn": "সব জায়গায় এক হিসেব নেই। Bajaj-এর স্পেসিফিকেশন টেবিলে 148 kg, আর ZigWheels ও Autocar India বলছে 131 kg। ওনার্স ম্যানুয়ালে কত লেখা আছে, ডিলারের কাছে জেনে নিন।"
+      }
+    }
+  ],
+  "rivals": [
+    "honda-shine-125",
+    "honda-sp-125",
+    "tvs-raider-125"
+  ],
+  "owner_note": "New page. All three prices read on the rendered Bajaj page (Delhi); ZigWheels (January 2027) is identical. Autocar India says 92,990, 99,291 and 1,04,318, under 5 percent higher, so no second figure. This is the 2026 bike with a monoshock and 12.1 PS; the FAQ text on Bajaj's page still describes an older one (14 PS, 13.25 Nm, 15 litre tank) and is not used. CONFLICT: Bajaj's comparison table (press SEE MORE to open it) says 148 kg and 165 mm ground clearance, while ZigWheels says 131 kg and 184 mm and Autocar India says 131 kg. Bajaj's own Pulsar 150 is listed at 141 to 142 kg, and the Pulsar N160 at 148 kg and 165 mm, so the 125 figures may have been copied over. The headline weight is left empty and both are shown. Seat: Bajaj 790 mm, the two trade sites 795 mm. Engine: Bajaj 124.4 cc, trade sites 124.58 cc. ARAI mileage conflict: ZigWheels 51.46, Autocar India 57.5; the lower is put first and the headline mileage is left empty. Autocar India's model page says the base variant has a front drum, but its own variants article of 30 August 2026 and Bajaj's table both say 240 mm disc. Bajaj's table marks ride modes only on the Single seat (TFT); ZigWheels and Autocar India also give them to the split seat: check with Bajaj. Warranty is from ZigWheels only, and so are length, width and height. The weight comparison with the SP125 (116 to 117 kg) and Raider (123 to 127 kg) uses our own model files."
+}

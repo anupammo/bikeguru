@@ -31,6 +31,7 @@ English, Hindi and Bengali are generated from them. Run `python3 tools/gen/valid
   "headline": {"cc": 155, "power_ps": 18.4, "torque_nm": 14.2, "kerb_kg": 141, "seat_mm": 815, "tank_l": 11,
                "mileage_kmpl": null, "battery_kwh": null, "range_km": null},   // numbers or null, used by compare
   "headline_source": "s2",
+  "headline_for": "Chetak C2501",   // optional: the variant the headline figures belong to, when the others differ
   "mileage": {"text": {"en": "45 km/l"}, "kind": "claimed", "source": "s2"},   // or null
   "specs": [{"key": "engine", "value": {"en": "155 cc, single cylinder, liquid-cooled"}, "source": "s2"}],
   "colours": {"names": ["Racing Blue"], "source": "s1"},                       // or null
@@ -58,7 +59,7 @@ front_suspension rear_suspension front_tyre rear_tyre features warranty
   "owner_note": "..."
 }
 ```
-A range row may carry a second figure when two price sites are far apart (5 percent or more). The table then shows both:
+A range row, or a variant in a model file, may carry a second figure when two price sites are far apart (5 percent or more). The table then shows both:
 `"also": {"price": 74490, "source": "a1"}`. The part of the source title before the colon is printed as its name.
 
 `range` lists models on sale now whose starting price was read from a source; `model` is the slug when we have a page.

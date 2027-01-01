@@ -1,0 +1,436 @@
+{
+  "slug": "hero-hf-deluxe",
+  "brand": "hero-bikes",
+  "name": "Hero HF Deluxe",
+  "short": "HF Deluxe",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "commuter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Hero MotoCorp: HF Deluxe price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/hf-deluxe-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "Hero MotoCorp: HF Deluxe product page",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/hf-deluxe.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "Hero MotoCorp: HF Deluxe mileage",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/hf-deluxe-mileage.html",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "ZigWheels: Hero HF Deluxe",
+      "url": "https://www.zigwheels.com/hero-bikes/hf-deluxe/",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "All Black OBD2B",
+      "price": 59477,
+      "source": "s1",
+      "note": {
+        "en": "Kick start only.",
+        "hi": "सिर्फ़ किक स्टार्ट।",
+        "bn": "শুধু কিক স্টার্ট।"
+      }
+    },
+    {
+      "name": "Kick Cast OBD2B",
+      "price": 63877,
+      "source": "s1",
+      "note": {
+        "en": "Kick start only, with body graphics.",
+        "hi": "सिर्फ़ किक स्टार्ट, बॉडी पर ग्राफ़िक्स के साथ।",
+        "bn": "শুধু কিক স্টার্ট, সঙ্গে বডি গ্রাফিক্স।"
+      }
+    },
+    {
+      "name": "Self Cast OBD2B",
+      "price": 68792,
+      "source": "s1",
+      "note": {
+        "en": "Adds self start.",
+        "hi": "इसमें सेल्फ़ स्टार्ट भी मिलता है।",
+        "bn": "সেলফ স্টার্ট যোগ হয়।"
+      }
+    },
+    {
+      "name": "i3S Cast OBD2B",
+      "price": 70442,
+      "source": "s1",
+      "note": {
+        "en": "Self start and the i3S idle stop-start system.",
+        "hi": "सेल्फ़ स्टार्ट और i3S आइडल स्टॉप-स्टार्ट सिस्टम।",
+        "bn": "সেলফ স্টার্ট আর i3S আইডল স্টপ-স্টার্ট সিস্টেম।"
+      }
+    },
+    {
+      "name": "Pro",
+      "price": 72620,
+      "source": "s1",
+      "note": {
+        "en": "LED headlamp, digital meter and new graphics.",
+        "hi": "LED हेडलैंप, डिजिटल मीटर और नए ग्राफ़िक्स।",
+        "bn": "LED হেডল্যাম্প, ডিজিটাল মিটার আর নতুন গ্রাফিক্স।"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are from Hero's Delhi price page, which carries no effective date. ZigWheels shows the same five prices. The HF 100 and the HF Deluxe Flex Fuel are separate models and are not listed here.",
+    "hi": "ये कीमतें Hero के दिल्ली वाले प्राइस पेज से ली गई हैं, जिस पर यह नहीं लिखा कि कीमतें किस तारीख से लागू हैं। ZigWheels पर भी यही पाँचों कीमतें दी हैं। HF 100 और HF Deluxe Flex Fuel अलग मॉडल हैं और यहाँ शामिल नहीं हैं।",
+    "bn": "দামগুলো Hero-র দিল্লির দামের পেজ থেকে নেওয়া, সেখানে কবে থেকে এই দাম চালু তা লেখা নেই। ZigWheels-ও এই পাঁচটা দামই দেখাচ্ছে। HF 100 আর HF Deluxe Flex Fuel আলাদা মডেল, এখানে ধরা হয়নি।"
+  },
+  "headline": {
+    "cc": 97.2,
+    "power_ps": 8.0,
+    "torque_nm": 8.05,
+    "kerb_kg": 110,
+    "seat_mm": 805,
+    "tank_l": 9.6,
+    "mileage_kmpl": 68,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s2",
+  "mileage": {
+    "text": {
+      "en": "68 km/l, ARAI figure on Hero's mileage page. Hero's product page shows 72 km/l.",
+      "hi": "68 km/l, Hero के माइलेज पेज पर दिया गया ARAI का आँकड़ा। Hero के प्रोडक्ट पेज पर 72 km/l लिखा है।",
+      "bn": "68 km/l, Hero-র মাইলেজ পেজে দেওয়া ARAI মাইলেজ। Hero-র প্রোডাক্ট পেজে 72 km/l লেখা আছে।"
+    },
+    "kind": "claimed",
+    "source": "s3"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "97.2 cc, single cylinder, air-cooled, 4-stroke, fuel injection",
+        "hi": "97.2 cc, सिंगल सिलेंडर, एयर कूल्ड, 4-स्ट्रोक, फ़्यूल इंजेक्शन",
+        "bn": "97.2 cc, সিঙ্গল সিলিন্ডার, এয়ার কুলড, 4-স্ট্রোক, ফুয়েল ইনজেকশন"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "97.2 cc",
+        "hi": "97.2 cc",
+        "bn": "97.2 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "5.9 kW (about 8 PS) at 8,000 rpm",
+        "hi": "5.9 kW (करीब 8 PS), 8,000 rpm पर",
+        "bn": "8,000 rpm-এ 5.9 kW (প্রায় 8 PS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "8.05 Nm at 6,000 rpm",
+        "hi": "8.05 Nm, 6,000 rpm पर",
+        "bn": "6,000 rpm-এ 8.05 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "4-speed",
+        "hi": "4-स्पीड",
+        "bn": "4-স্পিড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "9.6 litres",
+        "hi": "9.6 लीटर",
+        "bn": "9.6 লিটার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "85 km/h (claimed, as listed by ZigWheels)",
+        "hi": "85 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "85 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "112 kg; 110 kg for the two kick-start versions",
+        "hi": "112 kg; सिर्फ़ किक स्टार्ट वाले दोनों मॉडल 110 kg",
+        "bn": "112 kg; শুধু কিক স্টার্টের দুটো ভার্সন 110 kg"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "805 mm",
+        "hi": "805 mm",
+        "bn": "805 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "165 mm",
+        "hi": "165 mm",
+        "bn": "165 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,235 mm",
+        "hi": "1,235 mm",
+        "bn": "1,235 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,965 mm long, 720 mm wide, 1,045 mm high",
+        "hi": "1,965 mm लंबी, 720 mm चौड़ी, 1,045 mm ऊँची",
+        "bn": "লম্বায় 1,965 mm, চওড়ায় 720 mm, উচ্চতায় 1,045 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum with integrated braking system",
+        "hi": "130 mm ड्रम, इंटीग्रेटेड ब्रेकिंग सिस्टम के साथ",
+        "bn": "130 mm ড্রাম, সঙ্গে ইন্টিগ্রেটেড ব্রেকিং সিস্টেম"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic hydraulic fork",
+        "hi": "टेलिस्कोपिक हाइड्रोलिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক হাইড্রলিক ফর্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Hydraulic shock absorbers, 2-step adjustable",
+        "hi": "हाइड्रोलिक शॉक एब्ज़ॉर्बर, 2-स्टेप एडजस्टेबल",
+        "bn": "হাইড্রলিক শক অ্যাবজর্বার, 2-স্টেপ অ্যাডজাস্টেবল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "80/100-18, tubeless",
+        "hi": "80/100-18, ट्यूबलेस",
+        "bn": "80/100-18, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "80/100-18, tubeless",
+        "hi": "80/100-18, ट्यूबलेस",
+        "bn": "80/100-18, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Side stand engine cut-off, engine cut-off at fall; i3S stop-start on some versions; LED headlamp and digital meter on the Pro; USB charger as an accessory",
+        "hi": "साइड स्टैंड इंजन कट-ऑफ़, बाइक गिरने पर इंजन बंद; कुछ मॉडल में i3S स्टॉप-स्टार्ट; Pro में LED हेडलैंप और डिजिटल मीटर; USB चार्जर एक्सेसरी के तौर पर",
+        "bn": "সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ, বাইক পড়ে গেলে ইঞ্জিন বন্ধ; কিছু ভার্সনে i3S স্টপ-স্টার্ট; Pro-তে LED হেডল্যাম্প আর ডিজিটাল মিটার; USB চার্জার অ্যাকসেসরি হিসেবে"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "5 years or 70,000 km, whichever comes first",
+        "hi": "5 साल या 70,000 km, जो भी पहले हो",
+        "bn": "5 বছর বা 70,000 km, যেটা আগে হয়"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Black",
+      "Black Grey Stripe",
+      "Black Nexus Blue",
+      "Black Red Stripe",
+      "Blk Funk Lime Yellow",
+      "Candy Blazing Red",
+      "Sports Red Black"
+    ],
+    "source": "s2"
+  },
+  "summary": {
+    "en": "The Hero HF Deluxe is a 97.2 cc commuter motorcycle with a 4-speed gearbox and a 9.6 litre tank. The lower versions have only a kick start, while the others add self start. The Pro adds an LED headlamp and a digital meter.",
+    "hi": "Hero HF Deluxe 97.2 cc की कम्यूटर बाइक है, जिसमें 4-स्पीड गियरबॉक्स और 9.6 लीटर का टैंक है। शुरुआती मॉडल में सिर्फ़ किक स्टार्ट है, जबकि बाकी में सेल्फ़ स्टार्ट भी मिलता है। Pro में LED हेडलैंप और डिजिटल मीटर है।",
+    "bn": "Hero HF Deluxe একটা 97.2 cc কমিউটার মোটরসাইকেল, এতে আছে 4-স্পিড গিয়ারবক্স আর 9.6 লিটারের ট্যাঙ্ক। নিচের দিকের ভার্সনে শুধু কিক স্টার্ট, বাকিগুলোতে সেলফ স্টার্টও আছে। Pro-তে পাওয়া যায় LED হেডল্যাম্প আর ডিজিটাল মিটার।"
+  },
+  "suits": {
+    "en": [
+      "Buyers who want a basic bike for daily town or village use",
+      "Riders who put fuel use ahead of power",
+      "People who are fine with a kick start to pay less"
+    ],
+    "hi": [
+      "जिन्हें शहर या गाँव में रोज़ चलाने के लिए सादी बाइक चाहिए",
+      "जिनके लिए पावर से पहले फ़्यूल की बचत आती है",
+      "जो कम दाम के लिए किक स्टार्ट से काम चला सकते हैं"
+    ],
+    "bn": [
+      "যাঁরা শহরে বা গ্রামে রোজ চালানোর জন্য সাধারণ একটা বাইক চান",
+      "যাঁদের কাছে পাওয়ারের চেয়ে তেলের খরচ বেশি গুরুত্বপূর্ণ",
+      "কম দামের জন্য যাঁদের কিক স্টার্টে আপত্তি নেই"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Hero gives an ARAI mileage of 68 km/l",
+      "Light at 110 to 112 kg, so it is easy to push and park",
+      "Tubeless tyres at both ends",
+      "Standard warranty of 5 years or 70,000 km"
+    ],
+    "hi": [
+      "Hero के मुताबिक ARAI माइलेज 68 km/l है",
+      "110 से 112 kg की हल्की बाइक, इसलिए धकेलना और पार्क करना आसान है",
+      "आगे और पीछे दोनों टायर ट्यूबलेस हैं",
+      "5 साल या 70,000 km की स्टैंडर्ड वारंटी"
+    ],
+    "bn": [
+      "Hero-র দেওয়া ARAI মাইলেজ 68 km/l",
+      "হালকা বাইক, ওজন 110 থেকে 112 kg, তাই ঠেলা ও পার্ক করা সহজ",
+      "সামনে-পিছনে দুটোই টিউবলেস টায়ার",
+      "স্ট্যান্ডার্ড ওয়ারেন্টি 5 বছর বা 70,000 km"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The All Black and Kick Cast have no self start",
+      "Drum brakes at both ends on every version",
+      "About 8 PS and 4 gears leave little in reserve for fast highway riding"
+    ],
+    "hi": [
+      "All Black और Kick Cast में सेल्फ़ स्टार्ट नहीं है",
+      "हर मॉडल में आगे और पीछे दोनों तरफ़ ड्रम ब्रेक हैं",
+      "करीब 8 PS की पावर और 4 गियर में हाईवे पर तेज़ चलाने के लिए ज़्यादा गुंजाइश नहीं बचती"
+    ],
+    "bn": [
+      "All Black আর Kick Cast-এ সেলফ স্টার্ট নেই",
+      "সব ভার্সনেই সামনে-পিছনে ড্রাম ব্রেক",
+      "পাওয়ার প্রায় 8 PS আর গিয়ার 4টে, তাই হাইওয়েতে জোরে চালানোর জন্য বাড়তি দম কমই থাকে"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Which HF Deluxe versions have self start?",
+        "hi": "HF Deluxe के किन मॉडल में सेल्फ़ स्टार्ट है?",
+        "bn": "HF Deluxe-এর কোন কোন ভার্সনে সেলফ স্টার্ট আছে?"
+      },
+      "a": {
+        "en": "The Self Cast, i3S Cast and Pro have self start. ZigWheels lists the All Black and Kick Cast as kick start only.",
+        "hi": "Self Cast, i3S Cast और Pro में सेल्फ़ स्टार्ट है। ZigWheels के मुताबिक All Black और Kick Cast में सिर्फ़ किक स्टार्ट है।",
+        "bn": "Self Cast, i3S Cast আর Pro-তে সেলফ স্টার্ট আছে। ZigWheels-এর তথ্য অনুযায়ী All Black আর Kick Cast-এ শুধু কিক স্টার্ট।"
+      }
+    },
+    {
+      "q": {
+        "en": "What does the HF Deluxe Pro add?",
+        "hi": "HF Deluxe Pro में क्या ज़्यादा मिलता है?",
+        "bn": "HF Deluxe Pro-তে বাড়তি কী পাওয়া যায়?"
+      },
+      "a": {
+        "en": "It adds an LED headlamp, a digital meter and new graphics. Engine power and torque are the same.",
+        "hi": "इसमें LED हेडलैंप, डिजिटल मीटर और नए ग्राफ़िक्स मिलते हैं। इंजन की पावर और टॉर्क वही है।",
+        "bn": "এতে LED হেডল্যাম্প, ডিজিটাল মিটার আর নতুন গ্রাফিক্স যোগ হয়। ইঞ্জিনের পাওয়ার আর টর্ক একই।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the difference between the HF Deluxe and the HF 100?",
+        "hi": "HF Deluxe और HF 100 में क्या फ़र्क है?",
+        "bn": "HF Deluxe আর HF 100-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Hero's comparison gives the HF Deluxe a 9.6 litre tank and tubeless tyres. The HF 100 has a 9.1 litre tank and no tubeless tyres. i3S is offered only on some HF Deluxe versions.",
+        "hi": "Hero की तुलना के मुताबिक HF Deluxe में 9.6 लीटर का टैंक और ट्यूबलेस टायर हैं। HF 100 में 9.1 लीटर का टैंक है और टायर ट्यूबलेस नहीं हैं। i3S सिर्फ़ HF Deluxe के कुछ मॉडल में मिलता है।",
+        "bn": "Hero-র দেওয়া তুলনা অনুযায়ী HF Deluxe-এ 9.6 লিটারের ট্যাঙ্ক আর টিউবলেস টায়ার। HF 100-এ 9.1 লিটারের ট্যাঙ্ক, টায়ার টিউবলেস নয়। i3S শুধু HF Deluxe-এর কিছু ভার্সনে পাওয়া যায়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the HF Deluxe have a disc brake?",
+        "hi": "क्या HF Deluxe में डिस्क ब्रेक आता है?",
+        "bn": "HF Deluxe-এ কি ডিস্ক ব্রেক পাওয়া যায়?"
+      },
+      "a": {
+        "en": "No. It has 130 mm drum brakes at both ends, with Hero's integrated braking system.",
+        "hi": "नहीं। इसमें आगे और पीछे दोनों तरफ़ 130 mm के ड्रम ब्रेक हैं, Hero के इंटीग्रेटेड ब्रेकिंग सिस्टम के साथ।",
+        "bn": "না। এতে সামনে-পিছনে দুদিকেই 130 mm ড্রাম ব্রেক, সঙ্গে Hero-র ইন্টিগ্রেটেড ব্রেকিং সিস্টেম।"
+      }
+    }
+  ],
+  "rivals": [
+    "hero-splendor-plus",
+    "honda-shine-125"
+  ],
+  "owner_note": "New page. All five prices are from Hero's Delhi price page; ZigWheels has the same figures (the Pro on its own ZigWheels page). Autocar India is about 1 to 2 percent lower (58,977 / 62,777 / 67,984 / 69,367 / 71,470), so no second figure. Mileage conflict to confirm: Hero's mileage page says 68 km/l ARAI, Hero's product page shows 72, ZigWheels lists 70 and Autocar India 68; the page uses 68 because Hero names the ARAI test there. Hero's product page prints one spec table, which includes the Pro's LED headlamp; engine, size and brake figures match ZigWheels for the normal versions. Hero gives 112 kg; ZigWheels gives 110 kg for the two kick-start versions. Self start on the Pro is from Hero's spec table. ZigWheels lists a low fuel warning lamp on every version, so it is not given as a Pro extra. Hero's brochure says the Pro also has i3S. Colour names are from the data in Hero's product page, with a repeat removed; ZigWheels has the same names. HF Deluxe Flex Fuel left out: it is a separate row in the brand file."
+}

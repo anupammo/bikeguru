@@ -1,263 +1,299 @@
 {
- "_note": "Hindi and Bengali spellings of model and brand names. \"seo\" is the name people search for; the official name stays in the page text. \"search\" holds other spellings for the site search.",
- "models": {
-  "ather-450x": {
-   "hi": "एथर 450X",
-   "bn": "এথার 450X"
+  "_note": "Hindi and Bengali spellings of model and brand names. \"seo\" is the name people search for; the official name stays in the page text. \"search\" holds other spellings for the site search.",
+  "models": {
+    "ather-450x": {
+      "hi": "एथर 450X",
+      "bn": "এথার 450X"
+    },
+    "ather-rizta": {
+      "hi": "एथर रिज्टा",
+      "bn": "এথার রিজটা"
+    },
+    "bajaj-dominar-400": {
+      "hi": "बजाज डोमिनार 400",
+      "bn": "বাজাজ ডমিনার 400"
+    },
+    "bajaj-ns-400z": {
+      "hi": "बजाज पल्सर NS400Z",
+      "bn": "বাজাজ পালসার NS400Z"
+    },
+    "bmw-g310": {
+      "hi": "बीएमडब्ल्यू G 310 RR",
+      "bn": "বিএমডব্লিউ G 310 RR"
+    },
+    "harley-davidson-x440": {
+      "hi": "हार्ले-डेविडसन X440",
+      "bn": "হার্লে-ডেভিডসন X440"
+    },
+    "hero-mevaric-440": {
+      "hi": "हीरो मैवरिक 440",
+      "bn": "হিরো ম্যাভরিক 440"
+    },
+    "hero-splendor-plus": {
+      "hi": "हीरो स्प्लेंडर प्लस",
+      "bn": "হিরো স্প্লেন্ডার প্লাস"
+    },
+    "hero-xtreme-125r": {
+      "hi": "हीरो एक्सट्रीम 125R",
+      "bn": "হিরো এক্সট্রিম 125R"
+    },
+    "honda-sp-125": {
+      "hi": "होंडा एसपी 125",
+      "bn": "হোন্ডা এসপি 125"
+    },
+    "jawa-perak": {
+      "hi": "जावा पेराक",
+      "bn": "জাওয়া পেরাক"
+    },
+    "ktm-duke-200": {
+      "hi": "केटीएम 200 ड्यूक",
+      "bn": "কেটিএম 200 ডিউক"
+    },
+    "ktm-duke-390": {
+      "hi": "केटीएम 390 ड्यूक",
+      "bn": "কেটিএম 390 ডিউক"
+    },
+    "ola-s1-pro": {
+      "hi": "ओला एस1 प्रो",
+      "bn": "ওলা এস1 প্রো"
+    },
+    "royal-enfield-classic-350": {
+      "hi": "रॉयल एनफील्ड क्लासिक 350",
+      "bn": "রয়্যাল এনফিল্ড ক্লাসিক 350"
+    },
+    "royal-enfield-hunter-350": {
+      "hi": "रॉयल एनफील्ड हंटर 350",
+      "bn": "রয়্যাল এনফিল্ড হান্টার 350"
+    },
+    "suzuki-gixxer-sf-150": {
+      "hi": "सुजुकी जिक्सर SF",
+      "bn": "সুজুকি জিক্সার SF"
+    },
+    "triumph-speed-400": {
+      "hi": "ट्रायम्फ स्पीड 400",
+      "bn": "ট্রায়াম্ফ স্পিড 400"
+    },
+    "tvs-raider-125": {
+      "hi": "टीवीएस रेडर 125",
+      "bn": "টিভিএস রেইডার 125"
+    },
+    "tvs-rtr": {
+      "hi": "टीवीएस अपाचे आरटीआर",
+      "bn": "টিভিএস অ্যাপাচি আরটিআর"
+    },
+    "yamaha-mt-15": {
+      "hi": "यामाहा एमटी-15",
+      "bn": "ইয়ামাহা এমটি-15"
+    },
+    "yamaha-r-15": {
+      "hi": "यामाहा आर15",
+      "bn": "ইয়ামাহা আর15"
+    },
+    "honda-activa-110": {
+      "hi": "होंडा एक्टिवा 110",
+      "bn": "হোন্ডা অ্যাক্টিভা 110"
+    },
+    "tvs-jupiter": {
+      "hi": "टीवीएस जुपिटर",
+      "bn": "টিভিএস জুপিটার"
+    },
+    "suzuki-access-125": {
+      "hi": "सुजुकी एक्सेस 125",
+      "bn": "সুজুকি অ্যাকসেস 125"
+    },
+    "tvs-iqube": {
+      "hi": "टीवीएस आईक्यूब",
+      "bn": "টিভিএস আইকিউব"
+    },
+    "bajaj-chetak": {
+      "hi": "बजाज चेतक",
+      "bn": "বাজাজ চেতক"
+    },
+    "vida-vx2": {
+      "hi": "विडा VX2",
+      "bn": "ভিডা VX2"
+    },
+    "honda-shine-125": {
+      "hi": "होंडा शाइन 125",
+      "bn": "হোন্ডা শাইন 125"
+    },
+    "bajaj-pulsar-125": {
+      "hi": "बजाज पल्सर 125",
+      "bn": "বাজাজ পালসার 125"
+    },
+    "hero-hf-deluxe": {
+      "hi": "हीरो एचएफ डीलक्स",
+      "bn": "হিরো এইচএফ ডিলাক্স"
+    }
   },
-  "ather-rizta": {
-   "hi": "एथर रिज्टा",
-   "bn": "এথার রিজটা"
+  "brands": {
+    "ather-scooter": {
+      "hi": "एथर",
+      "bn": "এথার"
+    },
+    "bajaj-auto": {
+      "hi": "बजाज",
+      "bn": "বাজাজ"
+    },
+    "bmw-bikes": {
+      "hi": "बीएमडब्ल्यू",
+      "bn": "বিএমডব্লিউ"
+    },
+    "hero-bikes": {
+      "hi": "हीरो",
+      "bn": "হিরো"
+    },
+    "honda-bikes": {
+      "hi": "होंडा",
+      "bn": "হোন্ডা"
+    },
+    "jawa-bikes": {
+      "hi": "जावा",
+      "bn": "জাওয়া"
+    },
+    "ktm-bikes": {
+      "hi": "केटीएम",
+      "bn": "কেটিএম"
+    },
+    "ola-scooter": {
+      "hi": "ओला",
+      "bn": "ওলা"
+    },
+    "royal-enfield": {
+      "hi": "रॉयल एनफील्ड",
+      "bn": "রয়্যাল এনফিল্ড"
+    },
+    "suzuki-bikes": {
+      "hi": "सुजुकी",
+      "bn": "সুজুকি"
+    },
+    "tvs-bikes": {
+      "hi": "टीवीएस",
+      "bn": "টিভিএস"
+    },
+    "yamaha-bikes": {
+      "hi": "यामाहा",
+      "bn": "ইয়ামাহা"
+    },
+    "yezdi-bikes": {
+      "hi": "येज्दी",
+      "bn": "ইয়েজদি"
+    },
+    "vida-scooters": {
+      "hi": "विडा",
+      "bn": "ভিডা"
+    },
+    "ampere-scooters": {
+      "hi": "एम्पीयर",
+      "bn": "অ্যাম্পিয়ার"
+    },
+    "river-scooters": {
+      "hi": "रिवर",
+      "bn": "রিভার"
+    },
+    "simple-energy": {
+      "hi": "सिंपल एनर्जी",
+      "bn": "সিম্পল এনার্জি"
+    },
+    "bgauss-scooters": {
+      "hi": "बीगॉस",
+      "bn": "বিগাউস"
+    },
+    "revolt-bikes": {
+      "hi": "रिवोल्ट",
+      "bn": "রিভোল্ট"
+    },
+    "ultraviolette-bikes": {
+      "hi": "अल्ट्रावायलेट",
+      "bn": "আলট্রাভায়োলেট"
+    },
+    "oben-bikes": {
+      "hi": "ओबेन",
+      "bn": "ওবেন"
+    },
+    "matter-bikes": {
+      "hi": "मैटर",
+      "bn": "ম্যাটার"
+    },
+    "kinetic-green": {
+      "hi": "काइनेटिक ग्रीन",
+      "bn": "কাইনেটিক গ্রিন"
+    },
+    "kinetic-scooters": {
+      "hi": "काइनेटिक",
+      "bn": "কাইনেটিক"
+    },
+    "triumph-bikes": {
+      "hi": "ट्रायम्फ",
+      "bn": "ট্রায়াম্ফ"
+    },
+    "harley-davidson-bikes": {
+      "hi": "हार्ले-डेविडसन",
+      "bn": "হার্লে-ডেভিডসন"
+    },
+    "kawasaki-bikes": {
+      "hi": "कावासाकी",
+      "bn": "কাওয়াসাকি"
+    },
+    "bsa-bikes": {
+      "hi": "बीएसए",
+      "bn": "বিএসএ"
+    },
+    "husqvarna-bikes": {
+      "hi": "हस्कवर्ना",
+      "bn": "হাস্কভার্না"
+    },
+    "aprilia-bikes": {
+      "hi": "अप्रिलिया",
+      "bn": "এপ্রিলিয়া"
+    },
+    "vespa-scooters": {
+      "hi": "वेस्पा",
+      "bn": "ভেসপা"
+    },
+    "ducati-bikes": {
+      "hi": "डुकाटी",
+      "bn": "ডুকাটি"
+    },
+    "benelli-bikes": {
+      "hi": "बेनेली",
+      "bn": "বেনেলি"
+    },
+    "keeway-bikes": {
+      "hi": "कीवे",
+      "bn": "কিওয়ে"
+    }
   },
-  "bajaj-dominar-400": {
-   "hi": "बजाज डोमिनार 400",
-   "bn": "বাজাজ ডমিনার 400"
+  "seo": {
+    "hero-splendor-plus": "Hero Splendor Plus",
+    "yamaha-mt-15": "Yamaha MT-15 V2",
+    "ktm-duke-200": "KTM Duke 200",
+    "ktm-duke-390": "KTM Duke 390",
+    "tvs-rtr": "TVS Apache RTR"
   },
-  "bajaj-ns-400z": {
-   "hi": "बजाज पल्सर NS400Z",
-   "bn": "বাজাজ পালসার NS400Z"
-  },
-  "bmw-g310": {
-   "hi": "बीएमडब्ल्यू G 310 RR",
-   "bn": "বিএমডব্লিউ G 310 RR"
-  },
-  "harley-davidson-x440": {
-   "hi": "हार्ले-डेविडसन X440",
-   "bn": "হার্লে-ডেভিডসন X440"
-  },
-  "hero-mevaric-440": {
-   "hi": "हीरो मैवरिक 440",
-   "bn": "হিরো ম্যাভরিক 440"
-  },
-  "hero-splendor-plus": {
-   "hi": "हीरो स्प्लेंडर प्लस",
-   "bn": "হিরো স্প্লেন্ডার প্লাস"
-  },
-  "hero-xtreme-125r": {
-   "hi": "हीरो एक्सट्रीम 125R",
-   "bn": "হিরো এক্সট্রিম 125R"
-  },
-  "honda-sp-125": {
-   "hi": "होंडा एसपी 125",
-   "bn": "হোন্ডা এসপি 125"
-  },
-  "jawa-perak": {
-   "hi": "जावा पेराक",
-   "bn": "জাওয়া পেরাক"
-  },
-  "ktm-duke-200": {
-   "hi": "केटीएम 200 ड्यूक",
-   "bn": "কেটিএম 200 ডিউক"
-  },
-  "ktm-duke-390": {
-   "hi": "केटीएम 390 ड्यूक",
-   "bn": "কেটিএম 390 ডিউক"
-  },
-  "ola-s1-pro": {
-   "hi": "ओला एस1 प्रो",
-   "bn": "ওলা এস1 প্রো"
-  },
-  "royal-enfield-classic-350": {
-   "hi": "रॉयल एनफील्ड क्लासिक 350",
-   "bn": "রয়্যাল এনফিল্ড ক্লাসিক 350"
-  },
-  "royal-enfield-hunter-350": {
-   "hi": "रॉयल एनफील्ड हंटर 350",
-   "bn": "রয়্যাল এনফিল্ড হান্টার 350"
-  },
-  "suzuki-gixxer-sf-150": {
-   "hi": "सुजुकी जिक्सर SF",
-   "bn": "সুজুকি জিক্সার SF"
-  },
-  "triumph-speed-400": {
-   "hi": "ट्रायम्फ स्पीड 400",
-   "bn": "ট্রায়াম্ফ স্পিড 400"
-  },
-  "tvs-raider-125": {
-   "hi": "टीवीएस रेडर 125",
-   "bn": "টিভিএস রেইডার 125"
-  },
-  "tvs-rtr": {
-   "hi": "टीवीएस अपाचे आरटीआर",
-   "bn": "টিভিএস অ্যাপাচি আরটিআর"
-  },
-  "yamaha-mt-15": {
-   "hi": "यामाहा एमटी-15",
-   "bn": "ইয়ামাহা এমটি-15"
-  },
-  "yamaha-r-15": {
-   "hi": "यामाहा आर15",
-   "bn": "ইয়ামাহা আর15"
+  "search": {
+    "tvs-raider-125": [
+      "राइडर 125",
+      "রাইডার 125"
+    ],
+    "suzuki-bikes": [
+      "सुज़ुकी"
+    ],
+    "yezdi-bikes": [
+      "येज़्दी"
+    ],
+    "ather-rizta": [
+      "रिज़्टा",
+      "রিজতা"
+    ],
+    "triumph-speed-400": [
+      "ट्रॉयम्फ"
+    ],
+    "hero-mevaric-440": [
+      "मावरिक"
+    ],
+    "jawa-bikes": [
+      "জাভা"
+    ]
   }
- },
- "brands": {
-  "ather-scooter": {
-   "hi": "एथर",
-   "bn": "এথার"
-  },
-  "bajaj-auto": {
-   "hi": "बजाज",
-   "bn": "বাজাজ"
-  },
-  "bmw-bikes": {
-   "hi": "बीएमडब्ल्यू",
-   "bn": "বিএমডব্লিউ"
-  },
-  "hero-bikes": {
-   "hi": "हीरो",
-   "bn": "হিরো"
-  },
-  "honda-bikes": {
-   "hi": "होंडा",
-   "bn": "হোন্ডা"
-  },
-  "jawa-bikes": {
-   "hi": "जावा",
-   "bn": "জাওয়া"
-  },
-  "ktm-bikes": {
-   "hi": "केटीएम",
-   "bn": "কেটিএম"
-  },
-  "ola-scooter": {
-   "hi": "ओला",
-   "bn": "ওলা"
-  },
-  "royal-enfield": {
-   "hi": "रॉयल एनफील्ड",
-   "bn": "রয়্যাল এনফিল্ড"
-  },
-  "suzuki-bikes": {
-   "hi": "सुजुकी",
-   "bn": "সুজুকি"
-  },
-  "tvs-bikes": {
-   "hi": "टीवीएस",
-   "bn": "টিভিএস"
-  },
-  "yamaha-bikes": {
-   "hi": "यामाहा",
-   "bn": "ইয়ামাহা"
-  },
-  "yezdi-bikes": {
-   "hi": "येज्दी",
-   "bn": "ইয়েজদি"
-  },
-  "vida-scooters": {
-   "hi": "विडा",
-   "bn": "ভিডা"
-  },
-  "ampere-scooters": {
-   "hi": "एम्पीयर",
-   "bn": "অ্যাম্পিয়ার"
-  },
-  "river-scooters": {
-   "hi": "रिवर",
-   "bn": "রিভার"
-  },
-  "simple-energy": {
-   "hi": "सिंपल एनर्जी",
-   "bn": "সিম্পল এনার্জি"
-  },
-  "bgauss-scooters": {
-   "hi": "बीगॉस",
-   "bn": "বিগাউস"
-  },
-  "revolt-bikes": {
-   "hi": "रिवोल्ट",
-   "bn": "রিভোল্ট"
-  },
-  "ultraviolette-bikes": {
-   "hi": "अल्ट्रावायलेट",
-   "bn": "আলট্রাভায়োলেট"
-  },
-  "oben-bikes": {
-   "hi": "ओबेन",
-   "bn": "ওবেন"
-  },
-  "matter-bikes": {
-   "hi": "मैटर",
-   "bn": "ম্যাটার"
-  },
-  "kinetic-green": {
-   "hi": "काइनेटिक ग्रीन",
-   "bn": "কাইনেটিক গ্রিন"
-  },
-  "kinetic-scooters": {
-   "hi": "काइनेटिक",
-   "bn": "কাইনেটিক"
-  },
-  "triumph-bikes": {
-   "hi": "ट्रायम्फ",
-   "bn": "ট্রায়াম্ফ"
-  },
-  "harley-davidson-bikes": {
-   "hi": "हार्ले-डेविडसन",
-   "bn": "হার্লে-ডেভিডসন"
-  },
-  "kawasaki-bikes": {
-   "hi": "कावासाकी",
-   "bn": "কাওয়াসাকি"
-  },
-  "bsa-bikes": {
-   "hi": "बीएसए",
-   "bn": "বিএসএ"
-  },
-  "husqvarna-bikes": {
-   "hi": "हस्कवर्ना",
-   "bn": "হাস্কভার্না"
-  },
-  "aprilia-bikes": {
-   "hi": "अप्रिलिया",
-   "bn": "এপ্রিলিয়া"
-  },
-  "vespa-scooters": {
-   "hi": "वेस्पा",
-   "bn": "ভেসপা"
-  },
-  "ducati-bikes": {
-   "hi": "डुकाटी",
-   "bn": "ডুকাটি"
-  },
-  "benelli-bikes": {
-   "hi": "बेनेली",
-   "bn": "বেনেলি"
-  },
-  "keeway-bikes": {
-   "hi": "कीवे",
-   "bn": "কিওয়ে"
-  }
- },
- "seo": {
-  "hero-splendor-plus": "Hero Splendor Plus",
-  "yamaha-mt-15": "Yamaha MT-15 V2",
-  "ktm-duke-200": "KTM Duke 200",
-  "ktm-duke-390": "KTM Duke 390",
-  "tvs-rtr": "TVS Apache RTR"
- },
- "search": {
-  "tvs-raider-125": [
-   "राइडर 125",
-   "রাইডার 125"
-  ],
-  "suzuki-bikes": [
-   "सुज़ुकी"
-  ],
-  "yezdi-bikes": [
-   "येज़्दी"
-  ],
-  "ather-rizta": [
-   "रिज़्टा",
-   "রিজতা"
-  ],
-  "triumph-speed-400": [
-   "ट्रॉयम्फ"
-  ],
-  "hero-mevaric-440": [
-   "मावरिक"
-  ],
-  "jawa-bikes": [
-   "জাভা"
-  ]
- }
 }

@@ -1,0 +1,443 @@
+{
+  "slug": "tvs-jupiter",
+  "brand": "tvs-bikes",
+  "name": "TVS Jupiter",
+  "short": "Jupiter",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "scooter",
+  "checked": "2027-01-01",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "TVS: Jupiter price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-jupiter/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s2",
+      "title": "TVS: Jupiter SmartXonnect Disc",
+      "url": "https://www.tvsmotor.com/tvs-jupiter/jupiter-disc-smartxonnect",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s3",
+      "title": "TVS: Jupiter Drum",
+      "url": "https://www.tvsmotor.com/tvs-jupiter/jupiter-drum",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "s4",
+      "title": "TVS: Jupiter Dual Tone",
+      "url": "https://www.tvsmotor.com/tvs-jupiter/jupiter-dual-tone",
+      "official": true,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: TVS Jupiter",
+      "url": "https://www.zigwheels.com/tvs-bikes/jupiter/",
+      "official": false,
+      "seen": "2027-01-01"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: TVS Jupiter",
+      "url": "https://www.autocarindia.com/bikes/tvs/jupiter",
+      "official": false,
+      "seen": "2027-01-01"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Drum",
+      "price": 75250,
+      "source": "s1",
+      "note": {
+        "en": "Drum brakes, sheet metal wheels, analogue meter",
+        "hi": "ड्रम ब्रेक, शीट मेटल के पहिए, एनालॉग मीटर",
+        "bn": "ড্রাম ব্রেক, শিট মেটালের চাকা, অ্যানালগ মিটার"
+      }
+    },
+    {
+      "name": "Drum Alloy",
+      "price": 77925,
+      "source": "s1",
+      "note": {
+        "en": "Drum brakes, alloy wheels, analogue meter",
+        "hi": "ड्रम ब्रेक, अलॉय व्हील, एनालॉग मीटर",
+        "bn": "ড্রাম ব্রেক, অ্যালয় হুইল, অ্যানালগ মিটার"
+      }
+    },
+    {
+      "name": "SmartXonnect Drum",
+      "price": 84925,
+      "source": "s1",
+      "note": {
+        "en": "Drum brakes, digital meter with Bluetooth, iGO Assist",
+        "hi": "ड्रम ब्रेक, Bluetooth वाला डिजिटल मीटर, iGO Assist",
+        "bn": "ড্রাম ব্রেক, Bluetooth সহ ডিজিটাল মিটার, iGO Assist"
+      }
+    },
+    {
+      "name": "SmartXonnect Disc",
+      "price": 87525,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, digital meter with Bluetooth, iGO Assist",
+        "hi": "आगे डिस्क, Bluetooth वाला डिजिटल मीटर, iGO Assist",
+        "bn": "সামনে ডিস্ক, Bluetooth সহ ডিজিটাল মিটার, iGO Assist"
+      }
+    },
+    {
+      "name": "Dual Tone",
+      "price": 90525,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, iGO Assist, two-tone colours",
+        "hi": "आगे डिस्क, iGO Assist, दो रंगों वाली बॉडी",
+        "bn": "সামনে ডিস্ক, iGO Assist, দু'রঙা বডি"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are the Delhi ex-showroom figures on TVS's own price page on 1 January 2027, and ZigWheels shows the same ones. TVS's Delhi table also has a line called only \"Base\". It is not among the five variants on the product page, so it is left out here. Autocar India's page gives slightly lower prices.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 1 जनवरी 2027 को TVS के अपने प्राइस पेज पर दी गई थीं। ZigWheels पर भी यही कीमतें हैं। TVS की दिल्ली वाली सूची में सिर्फ़ \"Base\" नाम की एक लाइन भी है। प्रोडक्ट पेज के पाँच वेरिएंट में यह नहीं है, इसलिए इसे यहाँ नहीं रखा गया है। Autocar India के पेज पर कीमतें थोड़ी कम दी हैं।",
+    "bn": "দামগুলো 1 জানুয়ারি 2027-এ TVS-এর নিজের দামের পেজে দেওয়া দিল্লির এক্স-শোরুম দাম, ZigWheels-এও একই দাম দেখাচ্ছে। TVS-এর দিল্লির তালিকায় শুধু \"Base\" নামে আরও একটা লাইন আছে। প্রোডাক্ট পেজের পাঁচটা ভ্যারিয়েন্টের মধ্যে সেটা নেই, তাই এখানে রাখা হয়নি। Autocar India-র পেজে দাম একটু কম দেখাচ্ছে।"
+  },
+  "headline": {
+    "cc": 113.3,
+    "power_ps": 8.0,
+    "torque_nm": 9.2,
+    "kerb_kg": 106,
+    "seat_mm": null,
+    "tank_l": 5.1,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s3",
+  "mileage": {
+    "text": {
+      "en": "53.84 km/l, ARAI figure as listed by Autocar India. ZigWheels lists 61.2 km/l as the ARAI figure. TVS's page gives no km/l figure.",
+      "hi": "53.84 km/l, Autocar India पर दिया गया ARAI का आँकड़ा। ZigWheels पर ARAI का आँकड़ा 61.2 km/l दिया है। TVS के पेज पर km/l में कोई आँकड़ा नहीं है।",
+      "bn": "53.84 km/l, Autocar India-তে দেওয়া ARAI মাইলেজ। ZigWheels-এ ARAI মাইলেজ লেখা আছে 61.2 km/l। TVS-এর পেজে km/l-এ কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "a1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "113.3 cc, single cylinder, 4-stroke, 2 valves",
+        "hi": "113.3 cc, सिंगल सिलेंडर, 4-स्ट्रोक, 2 वाल्व",
+        "bn": "113.3 cc, সিঙ্গল সিলিন্ডার, 4-স্ট্রোক, 2 ভালভ"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "113.3 cc",
+        "hi": "113.3 cc",
+        "bn": "113.3 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "5.9 kW (about 8 PS) at 6,500 rpm",
+        "hi": "5.9 kW (करीब 8 PS), 6,500 rpm पर",
+        "bn": "6,500 rpm-এ 5.9 kW (প্রায় 8 PS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "9.2 Nm at 5,000 rpm; 9.8 Nm with iGO Assist (not on Drum and Drum Alloy)",
+        "hi": "9.2 Nm, 5,000 rpm पर; iGO Assist के साथ 9.8 Nm (Drum और Drum Alloy में नहीं)",
+        "bn": "5,000 rpm-এ 9.2 Nm; iGO Assist সহ 9.8 Nm (Drum ও Drum Alloy-তে নেই)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "CVT automatic",
+        "hi": "CVT ऑटोमैटिक",
+        "bn": "CVT অটোমেটিক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "5.1 litres",
+        "hi": "5.1 लीटर",
+        "bn": "5.1 লিটার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "106 kg (Drum); 105 kg on the specification pages of the other variants",
+        "hi": "106 kg (Drum); बाकी वेरिएंट के स्पेसिफ़िकेशन पेज पर 105 kg",
+        "bn": "106 kg (Drum); বাকি ভ্যারিয়েন্টগুলোর স্পেসিফিকেশন পেজে 105 kg"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "790 mm on ZigWheels; TVS gives only a 770 mm ground reach",
+        "hi": "ZigWheels पर 790 mm; TVS सिर्फ़ 770 mm की ग्राउंड रीच बताती है",
+        "bn": "ZigWheels-এ 790 mm; TVS শুধু 770 mm গ্রাউন্ড রিচ জানায়"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "163 mm",
+        "hi": "163 mm",
+        "bn": "163 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,275 mm",
+        "hi": "1,275 mm",
+        "bn": "1,275 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,848 mm long, 665 mm wide, 1,158 mm high",
+        "hi": "1,848 mm लंबा, 665 mm चौड़ा, 1,158 mm ऊँचा",
+        "bn": "লম্বায় 1,848 mm, চওড়ায় 665 mm, উচ্চতায় 1,158 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "220 mm disc on SmartXonnect Disc and Dual Tone; 130 mm drum on the others",
+        "hi": "SmartXonnect Disc और Dual Tone में 220 mm डिस्क; बाकी में 130 mm ड्रम",
+        "bn": "SmartXonnect Disc ও Dual Tone-এ 220 mm ডিস্ক; বাকিগুলোতে 130 mm ড্রাম"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS; synchronised braking system",
+        "hi": "ABS नहीं; सिंक्रोनाइज़्ड ब्रेकिंग सिस्टम",
+        "bn": "ABS নেই; সিঙ্ক্রোনাইজড ব্রেকিং সিস্টেম"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic hydraulic",
+        "hi": "टेलिस्कोपिक हाइड्रोलिक",
+        "bn": "টেলিস্কোপিক হাইড্রলিক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Twin-tube shock absorber, 3-step adjustable",
+        "hi": "ट्विन-ट्यूब शॉक एब्ज़ॉर्बर, 3-स्टेप एडजस्टेबल",
+        "bn": "টুইন-টিউব শক অ্যাবজর্বার, 3-স্টেপ অ্যাডজাস্টেবল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12, tubeless",
+        "hi": "90/90-12, ट्यूबलेस",
+        "bn": "90/90-12, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "90/90-12, tubeless",
+        "hi": "90/90-12, ट्यूबलेस",
+        "bn": "90/90-12, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "33 litre under-seat storage, 2 litre front glove box, external front fuel filler, LED headlamp; voice-assisted navigation, call and SMS alerts on the SmartXonnect and Dual Tone variants",
+        "hi": "सीट के नीचे 33 लीटर जगह, आगे 2 लीटर का ग्लव बॉक्स, आगे बाहर से पेट्रोल भरने की सुविधा, LED हेडलैंप; SmartXonnect और Dual Tone वेरिएंट में वॉइस नेविगेशन, कॉल और SMS अलर्ट",
+        "bn": "সিটের নিচে 33 লিটার জায়গা, সামনে 2 লিটারের গ্লাভ বক্স, সামনে বাইরে থেকেই তেল ভরার ব্যবস্থা, LED হেডল্যাম্প; SmartXonnect ও Dual Tone ভ্যারিয়েন্টে ভয়েস নেভিগেশন, কল ও SMS অ্যালার্ট"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Spectral Blue",
+      "Spectral Copper",
+      "Dawn Blue Matte",
+      "Galactic Copper Matte",
+      "Starlight Blue Gloss",
+      "Titanium Grey Matte",
+      "Lunar White Gloss",
+      "Stardust Black Matte",
+      "Meteor Red Gloss"
+    ],
+    "source": "s4"
+  },
+  "summary": {
+    "en": "The TVS Jupiter is a 113.3 cc family scooter with a CVT automatic gearbox and 33 litres of space under the seat. The two cheaper variants keep to drum brakes and an analogue meter. The costlier ones add iGO Assist, and a front disc is offered on two of them.",
+    "hi": "TVS Jupiter 113.3 cc का फ़ैमिली स्कूटर है, जिसमें CVT ऑटोमैटिक गियरबॉक्स है और सीट के नीचे 33 लीटर जगह मिलती है। दो सस्ते वेरिएंट में ड्रम ब्रेक और एनालॉग मीटर है। महँगे वेरिएंट में iGO Assist भी मिलता है, और इनमें से दो में आगे डिस्क ब्रेक है।",
+    "bn": "TVS Jupiter একটা 113.3 cc ফ্যামিলি স্কুটার, এতে আছে CVT অটোমেটিক গিয়ারবক্স আর সিটের নিচে 33 লিটার জায়গা। কম দামের দুটো ভ্যারিয়েন্টে ড্রাম ব্রেক আর অ্যানালগ মিটার। বেশি দামের ভ্যারিয়েন্টগুলোতে iGO Assist যোগ হয়, তার মধ্যে দুটোতে সামনে ডিস্ক ব্রেক আছে।"
+  },
+  "suits": {
+    "en": [
+      "Families who carry shopping, bags or helmets every day",
+      "City riders who want an automatic without gear changes",
+      "Buyers who want navigation and call alerts on a 110 class scooter"
+    ],
+    "hi": [
+      "ऐसे परिवार जो रोज़ सामान, बैग या हेलमेट साथ रखते हैं",
+      "शहर में चलाने वाले, जिन्हें गियर बदलने के झंझट के बिना स्कूटर चाहिए",
+      "जिन्हें 110 क्लास के स्कूटर में नेविगेशन और कॉल अलर्ट चाहिए"
+    ],
+    "bn": [
+      "যেসব পরিবারের রোজ কেনাকাটার জিনিস, ব্যাগ বা হেলমেট রাখতে হয়",
+      "শহরে যাঁরা গিয়ার বদলানোর ঝামেলা ছাড়া চালাতে চান",
+      "যাঁরা 110 ক্লাসের স্কুটারে নেভিগেশন আর কল অ্যালার্ট চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "33 litres of storage under the seat",
+      "Fuel goes in at the front, so the seat stays shut at the pump",
+      "12 inch wheels at both ends",
+      "Weighs 105 to 106 kg"
+    ],
+    "hi": [
+      "सीट के नीचे 33 लीटर जगह",
+      "पेट्रोल आगे से भरता है, इसलिए पंप पर सीट नहीं खोलनी पड़ती",
+      "आगे और पीछे दोनों तरफ़ 12 इंच के पहिए",
+      "वज़न 105 से 106 kg"
+    ],
+    "bn": [
+      "সিটের নিচে 33 লিটার জায়গা",
+      "তেল ভরার জায়গা সামনে, তাই পাম্পে সিট খুলতে হয় না",
+      "সামনে-পিছনে দুদিকেই 12 ইঞ্চির চাকা",
+      "ওজন 105 থেকে 106 kg"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The three cheaper variants have a drum brake at the front",
+      "No variant has ABS",
+      "iGO Assist and the connected meter are missing on the Drum and Drum Alloy"
+    ],
+    "hi": [
+      "तीन सस्ते वेरिएंट में आगे ड्रम ब्रेक है",
+      "किसी भी वेरिएंट में ABS नहीं है",
+      "Drum और Drum Alloy में iGO Assist और कनेक्टेड मीटर नहीं मिलते"
+    ],
+    "bn": [
+      "কম দামের তিনটে ভ্যারিয়েন্টে সামনে ড্রাম ব্রেক",
+      "কোনও ভ্যারিয়েন্টেই ABS নেই",
+      "Drum ও Drum Alloy-তে iGO Assist আর কানেক্টেড মিটার নেই"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Jupiter and the Jupiter 125?",
+        "hi": "Jupiter और Jupiter 125 में क्या फ़र्क है?",
+        "bn": "Jupiter আর Jupiter 125-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "They are two separate scooters. This page is about the Jupiter with the 113.3 cc engine, often called the Jupiter 110. The Jupiter 125 has a bigger engine and its own price list.",
+        "hi": "ये दो अलग-अलग स्कूटर हैं। यह पेज 113.3 cc इंजन वाले Jupiter के बारे में है, जिसे अक्सर Jupiter 110 कहा जाता है। Jupiter 125 का इंजन बड़ा है और उसकी कीमतें अलग हैं।",
+        "bn": "দুটো আলাদা স্কুটার। এই পেজটা 113.3 cc ইঞ্জিনের Jupiter নিয়ে, যাকে অনেকে Jupiter 110 বলেন। Jupiter 125-এর ইঞ্জিন আরও বড়, দামের তালিকাও আলাদা।"
+      }
+    },
+    {
+      "q": {
+        "en": "What does iGO Assist do on the Jupiter?",
+        "hi": "Jupiter में iGO Assist क्या करता है?",
+        "bn": "Jupiter-এ iGO Assist-এর কাজ কী?"
+      },
+      "a": {
+        "en": "A motor that runs on battery power helps the engine when you need extra pull. TVS lists 9.2 Nm of torque without it and 9.8 Nm with it. The Drum and Drum Alloy do not have it.",
+        "hi": "ज़्यादा पिकअप की ज़रूरत पड़ने पर बैटरी से चलने वाली मोटर इंजन की मदद करती है। TVS के मुताबिक टॉर्क इसके बिना 9.2 Nm और इसके साथ 9.8 Nm है। Drum और Drum Alloy में यह नहीं मिलता।",
+        "bn": "বাড়তি পিকআপ দরকার হলে ব্যাটারিতে চলা একটা মোটর ইঞ্জিনকে সাহায্য করে। TVS-এর হিসেবে টর্ক এটা ছাড়া 9.2 Nm, আর এটা সহ 9.8 Nm। Drum ও Drum Alloy-তে এটা নেই।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Jupiter variants have a disc brake?",
+        "hi": "Jupiter के किन वेरिएंट में डिस्क ब्रेक है?",
+        "bn": "Jupiter-এর কোন কোন ভ্যারিয়েন্টে ডিস্ক ব্রেক আছে?"
+      },
+      "a": {
+        "en": "The SmartXonnect Disc and the Dual Tone have a 220 mm front disc. The other three have a 130 mm front drum. The rear brake is a 130 mm drum on all five.",
+        "hi": "SmartXonnect Disc और Dual Tone में आगे 220 mm की डिस्क है। बाकी तीन में आगे 130 mm का ड्रम है। पाँचों वेरिएंट में पीछे 130 mm का ड्रम ब्रेक है।",
+        "bn": "SmartXonnect Disc আর Dual Tone-এ সামনে 220 mm ডিস্ক। বাকি তিনটেতে সামনে 130 mm ড্রাম। পাঁচটাতেই পিছনে 130 mm ড্রাম ব্রেক।"
+      }
+    },
+    {
+      "q": {
+        "en": "How much storage does the Jupiter have?",
+        "hi": "Jupiter में सामान रखने की कितनी जगह है?",
+        "bn": "Jupiter-এ জিনিস রাখার জায়গা কতটা?"
+      },
+      "a": {
+        "en": "There are 33 litres under the seat, and TVS says two helmets fit there. An open 2 litre box at the front holds small items.",
+        "hi": "सीट के नीचे 33 लीटर जगह है, और TVS का कहना है कि इसमें दो हेलमेट आ जाते हैं। छोटी चीज़ों के लिए आगे 2 लीटर का खुला बॉक्स है।",
+        "bn": "সিটের নিচে 33 লিটার জায়গা, TVS বলছে সেখানে দুটো হেলমেট ধরে। ছোটখাটো জিনিসের জন্য সামনে 2 লিটারের একটা খোলা বক্স আছে।"
+      }
+    }
+  ],
+  "rivals": [
+    "honda-activa-110",
+    "suzuki-access-125"
+  ],
+  "owner_note": "New page. All five prices read on TVS's Delhi price page; ZigWheels (January 2027) is identical. TVS's table has a sixth line, 'Base' at 78,238, with no matching variant on the product page: left out. Autocar India (30 December 2026) says 73.40 to 86.90 thousand, under 5 percent lower, so no second figure. ARAI mileage conflict: Autocar India 53.84, ZigWheels 61.2; the lower figure is put first and the headline mileage is left empty. Kerb weight: TVS's spec blocks give 106 kg for the Drum and 105 kg for the rest, but the FAQ on the same pages says 106 kg for the Disc and 105 kg for the others. Headline weight and torque are for the Drum (9.8 Nm needs iGO Assist). TVS gives ground reach 770 mm, not a seat height; 790 mm is from ZigWheels and Autocar India's overview (Autocar India's specification page says 770). TVS's FAQ calls one colour Spectral Bronze, its colour picker and ZigWheels say Spectral Copper. TVS's brochure link gives a 404. PS converted from kW. No warranty figure found on the opened pages."
+}

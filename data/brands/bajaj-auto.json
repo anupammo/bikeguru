@@ -210,7 +210,7 @@
       "price_from": 91716,
       "city": "Delhi",
       "source": "s7",
-      "model": null
+      "model": "bajaj-pulsar-125"
     },
     {
       "name": "Pulsar NS125",
@@ -360,7 +360,7 @@
       "price_from": 104802,
       "city": "Delhi",
       "source": "n2",
-      "model": null,
+      "model": "bajaj-chetak",
       "also": {
         "price": 96399,
         "source": "a1"
@@ -374,7 +374,7 @@
       "price_from": 121483,
       "city": "Delhi",
       "source": "n3",
-      "model": null,
+      "model": "bajaj-chetak",
       "also": {
         "price": 99500,
         "source": "a1"
@@ -388,7 +388,7 @@
       "price_from": 131697,
       "city": "Delhi",
       "source": "n3",
-      "model": null,
+      "model": "bajaj-chetak",
       "also": {
         "price": 109500,
         "source": "a1"
@@ -402,7 +402,7 @@
       "price_from": 147588,
       "city": "Delhi",
       "source": "n3",
-      "model": null,
+      "model": "bajaj-chetak",
       "also": {
         "price": 122500,
         "source": "a1"
@@ -416,7 +416,7 @@
       "price_from": 158850,
       "city": "Delhi",
       "source": "n3",
-      "model": null,
+      "model": "bajaj-chetak",
       "also": {
         "price": 134500,
         "source": "a1"
