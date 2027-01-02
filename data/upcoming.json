@@ -698,7 +698,7 @@
     {
       "name": "TVS XL EV",
       "brand": "TVS",
-      "segment": "commuter",
+      "segment": "moped",
       "fuel": "electric",
       "cc": null,
       "when": {

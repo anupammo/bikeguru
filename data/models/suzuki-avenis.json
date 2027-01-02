@@ -1,0 +1,447 @@
+{
+  "slug": "suzuki-avenis",
+  "brand": "suzuki-bikes",
+  "name": "Suzuki Avenis",
+  "short": "Avenis",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "scooter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Suzuki India: Avenis",
+      "url": "https://www.suzukimotorcycle.co.in/product-details/avenis",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Suzuki India: Avenis brochure, October 2026 (PDF)",
+      "url": "https://www.suzukimotorcycle.co.in/brochure/Avenis-Brochure-14-10-2026.pdf",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Suzuki Avenis",
+      "url": "https://www.zigwheels.com/suzuki-bikes/avenis/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Suzuki Avenis specifications",
+      "url": "https://www.zigwheels.com/suzuki-bikes/avenis/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Suzuki Avenis price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/suzuki/avenis/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Suzuki Avenis",
+      "url": "https://www.autocarindia.com/bikes/suzuki/avenis",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a3",
+      "title": "Autocar India: Avenis Special Edition gets a new colour",
+      "url": "https://www.autocarindia.com/bike-news/suzuki-avenis-special-edition-gets-new-dual-tone-colour-scheme-439526",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Standard Edition",
+      "price": 91894,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, digital meter, no Bluetooth",
+        "hi": "आगे डिस्क, डिजिटल मीटर, Bluetooth नहीं",
+        "bn": "সামনে ডিস্ক, ডিজিটাল মিটার, Bluetooth নেই"
+      }
+    },
+    {
+      "name": "Ride Connect Edition",
+      "price": 92942,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, digital meter with Bluetooth and navigation",
+        "hi": "आगे डिस्क, Bluetooth और नेविगेशन वाला डिजिटल मीटर",
+        "bn": "সামনে ডিস্ক, Bluetooth ও নেভিগেশন-সহ ডিজিটাল মিটার"
+      }
+    },
+    {
+      "name": "Special Edition",
+      "price": 93277,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, its own dual-tone colours; ask the dealer about Bluetooth",
+        "hi": "आगे डिस्क, अलग डुअल-टोन रंग; Bluetooth के बारे में डीलर से पूछ लें",
+        "bn": "সামনে ডিস্ক, আলাদা ডুয়াল-টোন রং; Bluetooth আছে কি না ডিলারের কাছে জেনে নিন"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "These are the Delhi ex-showroom figures in the price table on Suzuki's Avenis page on 2 January 2027, and ZigWheels shows the same ones. Suzuki's table calls the Ride Connect Edition simply Avenis. Autocar India's price table is 7 to 8 percent lower. Its Special Edition price is the one it reported in April 2026, so the table looks out of date and we do not use it. Ask the dealer to confirm the price for your city.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 2 जनवरी 2027 को Suzuki के Avenis पेज की प्राइस टेबल में दी गई थीं। ZigWheels पर भी यही कीमतें हैं। Suzuki की टेबल में Ride Connect Edition का नाम सिर्फ़ Avenis लिखा है। Autocar India की प्राइस टेबल में कीमतें 7 से 8 प्रतिशत कम हैं। उसमें Special Edition की कीमत वही है जो उसने अप्रैल 2026 में बताई थी, इसलिए वह टेबल पुरानी लगती है और हमने उसे नहीं लिया। अपने शहर की कीमत डीलर से पक्की कर लें।",
+    "bn": "এগুলো দিল্লির এক্স-শোরুম দাম, 2 জানুয়ারি 2027-এ Suzuki-র Avenis পেজের দামের টেবিলে এই দামই ছিল। ZigWheels-এও একই দাম। Suzuki-র টেবিলে Ride Connect Edition-এর নাম শুধু Avenis লেখা। Autocar India-র দামের টেবিলে দাম 7 থেকে 8 শতাংশ কম। সেখানে Special Edition-এর দাম ওই সাইটেরই এপ্রিল 2026-এর খবরে দেওয়া দামের সমান, তাই টেবিলটা পুরনো মনে হচ্ছে, ওই দাম আমরা নিইনি। নিজের শহরের দাম ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 124.3,
+    "power_ps": 8.7,
+    "torque_nm": 10,
+    "kerb_kg": 106,
+    "seat_mm": 780,
+    "tank_l": 5.2,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s2",
+  "mileage": {
+    "text": {
+      "en": "49.6 km/l, ARAI figure as listed by Autocar India. ZigWheels lists 55 km/l as the ARAI figure. Suzuki's page gives no mileage figure.",
+      "hi": "49.6 km/l, Autocar India पर दिया गया ARAI का आँकड़ा। ZigWheels पर ARAI का आँकड़ा 55 km/l दिया है। Suzuki के पेज पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "49.6 km/l, Autocar India-তে দেওয়া ARAI মাইলেজ। ZigWheels-এ ARAI মাইলেজ লেখা আছে 55 km/l। Suzuki-র পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "a2"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "124.3 cc, single cylinder, air-cooled, 4-stroke, SOHC, 2 valves, fuel injection",
+        "hi": "124.3 cc, सिंगल सिलेंडर, एयर कूल्ड, 4-स्ट्रोक, SOHC, 2 वाल्व, फ़्यूल इंजेक्शन",
+        "bn": "124.3 cc, সিঙ্গল সিলিন্ডার, এয়ার কুলড, 4-স্ট্রোক, SOHC, 2 ভালভ, ফুয়েল ইনজেকশন"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "124.3 cc (Suzuki's web page rounds it to 124 cc)",
+        "hi": "124.3 cc (Suzuki के वेब पेज पर 124 cc लिखा है)",
+        "bn": "124.3 cc (Suzuki-র ওয়েব পেজে 124 cc লেখা)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "8.7 PS at 6,750 rpm",
+        "hi": "8.7 PS, 6,750 rpm पर",
+        "bn": "6,750 rpm-এ 8.7 PS"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "10 Nm at 5,500 rpm",
+        "hi": "10 Nm, 5,500 rpm पर",
+        "bn": "5,500 rpm-এ 10 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "CVT automatic",
+        "hi": "CVT ऑटोमैटिक",
+        "bn": "CVT অটোমেটিক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "5.2 litres",
+        "hi": "5.2 लीटर",
+        "bn": "5.2 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "90 km/h (claimed, as listed by ZigWheels)",
+        "hi": "90 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "90 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "106 kg (Standard Edition, Ride Connect Edition, Special Edition)",
+        "hi": "106 kg (Standard Edition, Ride Connect Edition, Special Edition)",
+        "bn": "106 kg (Standard Edition, Ride Connect Edition, Special Edition)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "780 mm",
+        "hi": "780 mm",
+        "bn": "780 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "160 mm",
+        "hi": "160 mm",
+        "bn": "160 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,265 mm",
+        "hi": "1,265 mm",
+        "bn": "1,265 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,895 mm long, 710 mm wide, 1,175 mm high",
+        "hi": "1,895 mm लंबा, 710 mm चौड़ा, 1,175 mm ऊँचा",
+        "bn": "লম্বায় 1,895 mm, চওড়ায় 710 mm, উচ্চতায় 1,175 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "Disc on the Standard, Ride Connect and Special Edition",
+        "hi": "Standard, Ride Connect और Special Edition तीनों में डिस्क",
+        "bn": "Standard, Ride Connect ও Special Edition তিনটেতেই ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "Drum on the Standard, Ride Connect and Special Edition",
+        "hi": "Standard, Ride Connect और Special Edition तीनों में ड्रम",
+        "bn": "Standard, Ride Connect ও Special Edition তিনটেতেই ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS on the Standard, Ride Connect or Special Edition; combined braking",
+        "hi": "Standard, Ride Connect और Special Edition तीनों में ABS नहीं; कंबाइंड ब्रेकिंग",
+        "bn": "Standard, Ride Connect ও Special Edition কোনওটাতেই ABS নেই; কম্বাইন্ড ব্রেকিং"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic",
+        "hi": "टेलिस्कोपिक",
+        "bn": "টেলিস্কোপিক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Swingarm",
+        "hi": "स्विंगआर्म",
+        "bn": "সুইংআর্ম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12, tubeless",
+        "hi": "90/90-12, ट्यूबलेस",
+        "bn": "90/90-12, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "90/100-10, tubeless",
+        "hi": "90/100-10, ट्यूबलेस",
+        "bn": "90/100-10, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "On the Standard, Ride Connect and Special Edition: LED headlamp and tail lamp, digital meter, external fuel cap, 21.8 litre under-seat storage, front box with USB socket, side stand interlock, alloy wheels, kick and electric start. Ride Connect Edition: Bluetooth, turn-by-turn navigation, and call, SMS and WhatsApp alerts. Suzuki's brochure gives the Bluetooth meter only to the Ride Connect Edition; Autocar India says the Special Edition has it too",
+        "hi": "Standard, Ride Connect और Special Edition तीनों में: LED हेडलैंप और टेललैंप, डिजिटल मीटर, बाहर से खुलने वाला पेट्रोल का ढक्कन, सीट के नीचे 21.8 लीटर जगह, आगे USB सॉकेट वाला बॉक्स, साइड स्टैंड इंटरलॉक, अलॉय व्हील, किक और सेल्फ़ स्टार्ट। Ride Connect Edition में: Bluetooth, टर्न-बाय-टर्न नेविगेशन, और कॉल, SMS व WhatsApp अलर्ट। Suzuki के ब्रोशर के मुताबिक Bluetooth वाला मीटर सिर्फ़ Ride Connect Edition में है; Autocar India के मुताबिक Special Edition में भी है",
+        "bn": "Standard, Ride Connect ও Special Edition তিনটেতেই: LED হেডল্যাম্প ও টেলল্যাম্প, ডিজিটাল মিটার, বাইরে থেকে তেল ভরার ঢাকনা, সিটের নিচে 21.8 লিটার জায়গা, সামনে USB সকেট-সহ বক্স, সাইড স্ট্যান্ড ইন্টারলক, অ্যালয় হুইল, কিক ও সেলফ স্টার্ট। Ride Connect Edition-এ: Bluetooth, টার্ন-বাই-টার্ন নেভিগেশন, আর কল, SMS ও WhatsApp অ্যালার্ট। Suzuki-র ব্রোশিওর অনুযায়ী Bluetooth মিটার শুধু Ride Connect Edition-এ; Autocar India-র মতে Special Edition-এও আছে"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "2 years or 24,000 km, as listed by ZigWheels; 3 more years can be bought",
+        "hi": "2 साल या 24,000 km, ZigWheels के मुताबिक; अलग से पैसे देकर 3 साल और बढ़ा सकते हैं",
+        "bn": "2 বছর বা 24,000 km, ZigWheels-এর তথ্য অনুযায়ী; বাড়তি খরচে আরও 3 বছর নেওয়া যায়"
+      },
+      "source": "z2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Glossy Sparkle Black",
+      "Glossy Sparkle Black / Pearl Glacier White",
+      "Glossy Sparkle Black / Pearl Mira Red",
+      "Metallic Mat Platinum Silver No. 2 / Glass Sparkle Black",
+      "Pearl Glacier White / Metallic Oort Gray (Special Edition)",
+      "Metallic Mat Black No. 2 / Metallic Mat Titanium Silver (Special Edition)"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Suzuki Avenis is a 124.3 cc automatic scooter that weighs 106 kg and has sportier styling than Suzuki's Access 125. It comes in three editions with the same engine, and all of them have a front disc brake. It suits younger riders who want a light scooter for the city.",
+    "hi": "Suzuki Avenis, 124.3 cc का ऑटोमैटिक स्कूटर है, जिसका वज़न 106 kg है और स्टाइलिंग Suzuki Access 125 से ज़्यादा स्पोर्टी है। यह एक ही इंजन के साथ तीन एडिशन में आता है, और तीनों में आगे डिस्क ब्रेक है। यह उन युवा राइडरों के लिए ठीक है जिन्हें शहर के लिए हल्का स्कूटर चाहिए।",
+    "bn": "Suzuki Avenis একটা 124.3 cc অটোমেটিক স্কুটার, ওজন 106 kg, চেহারা Suzuki Access 125-এর চেয়ে বেশি স্পোর্টি। একই ইঞ্জিনে তিনটে এডিশন পাওয়া যায়, তিনটেতেই সামনে ডিস্ক ব্রেক। যেসব কমবয়সি রাইডার শহরের জন্য হালকা স্কুটার চান, তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Younger riders who find the Access 125 too plain",
+      "City riders who want a scooter that is easy to push and park",
+      "Buyers who want call alerts and directions on the meter; the Ride Connect Edition has both"
+    ],
+    "hi": [
+      "युवा राइडर, जिन्हें Access 125 का लुक सादा लगता है",
+      "शहर में चलाने वाले, जिन्हें धकेलने और पार्क करने में आसान स्कूटर चाहिए",
+      "जिन्हें मीटर पर कॉल अलर्ट और रास्ता देखना है, वे Ride Connect Edition देख सकते हैं"
+    ],
+    "bn": [
+      "কমবয়সি রাইডার, যাঁদের Access 125-এর চেহারা সাদামাটা লাগে",
+      "শহরের রাইডার, যাঁরা ঠেলতে আর পার্ক করতে সহজ এমন স্কুটার চান",
+      "যাঁরা মিটারে কল অ্যালার্ট আর রাস্তার নির্দেশ চান, তাঁরা Ride Connect Edition দেখতে পারেন"
+    ]
+  },
+  "pros": {
+    "en": [
+      "A front disc comes on every edition; the cheapest Access 125 and RayZR 125 have drum brakes",
+      "Weighs 106 kg, against 109 to 111 kg for the TVS Ntorq 125",
+      "8.7 PS, a little more than the Honda Dio 125 at 8.3 PS and the RayZR 125 at 8.2 PS",
+      "Kick starter, external fuel cap and a USB socket on all three editions"
+    ],
+    "hi": [
+      "हर एडिशन में आगे डिस्क ब्रेक है; सबसे सस्ते Access 125 और RayZR 125 में ड्रम ब्रेक हैं",
+      "वज़न 106 kg, जबकि TVS Ntorq 125 का 109 से 111 kg है",
+      "पावर 8.7 PS, यानी Honda Dio 125 (8.3 PS) और RayZR 125 (8.2 PS) से थोड़ी ज़्यादा",
+      "तीनों एडिशन में किक स्टार्ट, बाहर से पेट्रोल भरने की सुविधा और USB सॉकेट"
+    ],
+    "bn": [
+      "সব এডিশনেই সামনে ডিস্ক ব্রেক; সবচেয়ে কম দামের Access 125 আর RayZR 125-এ ড্রাম ব্রেক",
+      "ওজন 106 kg, TVS Ntorq 125-এর ওজন 109 থেকে 111 kg",
+      "পাওয়ার 8.7 PS; Honda Dio 125-এ 8.3 PS আর RayZR 125-এ 8.2 PS, অর্থাৎ একটু কম",
+      "তিনটে এডিশনেই কিক স্টার্ট, বাইরে থেকে তেল ভরার ব্যবস্থা আর USB সকেট"
+    ]
+  },
+  "cons": {
+    "en": [
+      "No edition has ABS, which two editions of the Access 125 have",
+      "The rear wheel is 10 inches, while the Ntorq 125 has 12-inch wheels at both ends",
+      "The Standard Edition has no Bluetooth, which every Ntorq 125 has"
+    ],
+    "hi": [
+      "किसी भी एडिशन में ABS नहीं है, जबकि Access 125 के दो एडिशन में मिलता है",
+      "पीछे का पहिया 10 इंच का है, जबकि Ntorq 125 में दोनों पहिए 12 इंच के हैं",
+      "Standard Edition में Bluetooth नहीं है, जबकि Ntorq 125 के हर वेरिएंट में है"
+    ],
+    "bn": [
+      "কোনও এডিশনেই ABS নেই, Access 125-এর দুটো এডিশনে সেটা আছে",
+      "পিছনের চাকা 10 ইঞ্চির, Ntorq 125-এ দুটো চাকাই 12 ইঞ্চির",
+      "Standard Edition-এ Bluetooth নেই, Ntorq 125-এর সব ভ্যারিয়েন্টেই সেটা আছে"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Which Suzuki Avenis has Bluetooth?",
+        "hi": "किस Suzuki Avenis में Bluetooth है?",
+        "bn": "কোন Suzuki Avenis-এ Bluetooth আছে?"
+      },
+      "a": {
+        "en": "The Ride Connect Edition. It links to the Suzuki Ride Connect app for navigation and call alerts. The Standard Edition does not have it. For the Special Edition the sources differ: Suzuki's brochure of October 2026 leaves it out, while Autocar India says it has a Bluetooth meter, so check at the showroom.",
+        "hi": "Ride Connect Edition में। यह Suzuki Ride Connect ऐप से जुड़कर नेविगेशन और कॉल अलर्ट दिखाता है। Standard Edition में यह नहीं है। Special Edition के बारे में स्रोत अलग-अलग बात कहते हैं: Suzuki के अक्टूबर 2026 के ब्रोशर के मुताबिक इसमें नहीं है, जबकि Autocar India के मुताबिक Bluetooth वाला मीटर है, इसलिए शोरूम में पक्का कर लें।",
+        "bn": "Ride Connect Edition-এ। এটা Suzuki Ride Connect অ্যাপের সঙ্গে জুড়ে নেভিগেশন আর কল অ্যালার্ট দেখায়। Standard Edition-এ নেই। Special Edition নিয়ে সূত্রগুলো একমত নয়: Suzuki-র অক্টোবর 2026-এর ব্রোশিওর অনুযায়ী নেই, Autocar India-র মতে Bluetooth মিটার আছে, তাই শোরুমে নিশ্চিত হয়ে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is different about the Avenis Special Edition?",
+        "hi": "Avenis Special Edition में क्या अलग है?",
+        "bn": "Avenis Special Edition-এ আলাদা কী আছে?"
+      },
+      "a": {
+        "en": "Mainly the look. It comes in two dual-tone colours of its own, one white and grey and one black and silver, and Suzuki's brochure shows it with a red seat. The engine, brakes and 106 kg weight are the same as on the other two. The sources do not agree on whether it has Bluetooth, so ask before you buy.",
+        "hi": "फ़र्क ज़्यादातर लुक का है। यह अपने दो अलग डुअल-टोन रंगों में आता है, एक सफ़ेद-ग्रे और एक काला-सिल्वर, और Suzuki के ब्रोशर में इसकी सीट लाल दिखाई गई है। इंजन, ब्रेक और 106 kg का वज़न बाकी दोनों जैसा ही है। इसमें Bluetooth है या नहीं, इस पर स्रोत एकमत नहीं हैं, इसलिए खरीदने से पहले पूछ लें।",
+        "bn": "তফাত মূলত চেহারায়। এটা নিজের দুটো আলাদা ডুয়াল-টোন রঙে পাওয়া যায়, একটা সাদা-ধূসর আর একটা কালো-রুপোলি, আর Suzuki-র ব্রোশিওরে এর সিট লাল দেখানো হয়েছে। ইঞ্জিন, ব্রেক আর 106 kg ওজন বাকি দুটোর মতোই। এতে Bluetooth আছে কি না তা নিয়ে সূত্রগুলো একমত নয়, তাই কেনার আগে জেনে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Should I buy the Avenis or the Access 125?",
+        "hi": "Avenis लें या Access 125?",
+        "bn": "Avenis কিনব, না Access 125?"
+      },
+      "a": {
+        "en": "Both are light Suzuki scooters with an engine of about 124 cc. The Avenis has sharper styling and a front disc on every edition. The Access 125 has a little more room under the seat, 24.4 against 21.8 litres, and offers ABS on two editions.",
+        "hi": "दोनों Suzuki के हल्के स्कूटर हैं, जिनमें करीब 124 cc का इंजन है। Avenis का लुक ज़्यादा स्पोर्टी है और उसके हर एडिशन में आगे डिस्क ब्रेक है। Access 125 में सीट के नीचे थोड़ी ज़्यादा जगह है, 21.8 के मुकाबले 24.4 लीटर, और उसके दो एडिशन में ABS मिलता है।",
+        "bn": "দুটোই Suzuki-র হালকা স্কুটার, ইঞ্জিন প্রায় 124 cc। Avenis-এর চেহারা বেশি স্পোর্টি আর সব এডিশনেই সামনে ডিস্ক ব্রেক। Access 125-এ সিটের নিচে জায়গা একটু বেশি, 21.8-এর তুলনায় 24.4 লিটার, আর দুটো এডিশনে ABS পাওয়া যায়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does a full-face helmet fit under the Avenis seat?",
+        "hi": "क्या Avenis की सीट के नीचे फ़ुल-फ़ेस हेलमेट आता है?",
+        "bn": "Avenis-এর সিটের নিচে কি ফুল-ফেস হেলমেট ধরে?"
+      },
+      "a": {
+        "en": "Suzuki says yes. The space is 21.8 litres. Helmets differ in size, so try yours at the showroom.",
+        "hi": "Suzuki के मुताबिक हाँ। वहाँ 21.8 लीटर जगह है। हेलमेट के साइज़ अलग-अलग होते हैं, इसलिए शोरूम में अपना हेलमेट रखकर देख लें।",
+        "bn": "Suzuki-র কথা অনুযায়ী, হ্যাঁ। জায়গা 21.8 লিটার। সব হেলমেটের মাপ এক নয়, তাই শোরুমে নিজেরটা রেখে দেখে নিন।"
+      }
+    }
+  ],
+  "rivals": [
+    "tvs-ntorq-125",
+    "honda-dio-125",
+    "suzuki-access-125",
+    "yamaha-rayzr-125"
+  ],
+  "owner_note": "New page. Prices are the figures Suzuki's own page loads for Delhi, Central district, on 2 January 2027: Avenis Standard Edition 91,894, Avenis 92,942, Avenis Special Edition 93,277; the lowest agrees with the brand row, and Suzuki's FAQ text has the same range. The entry named only Avenis is the one the page's tabs call Ride Connect Edition; ZigWheels calls it Base. ZigWheels (January 2027) has the same three prices. Autocar India (26 December 2026): 84,293 / 85,942 / 86,677, 7.1 to 8.3 percent lower; its news story of 22 April 2026 already had 86,677, so the table looks old and the second figures were removed on 2 January 2027, here and in the brand row. Bluetooth: Suzuki's brochure of 14 October 2026 says only the Ride Connect Edition has the Bluetooth meter; Suzuki's web page says the Ride Connect and Race Edition (the Race Edition is no longer listed). Autocar India's April 2026 story and ZigWheels give Bluetooth or navigation to the Special Edition; ZigWheels and Autocar India's tables even give navigation to the Standard Edition and not to the middle one, which contradicts Suzuki, so they were not followed. Mileage conflict: Autocar India 49.6, ZigWheels 55, both called ARAI; lower first, headline empty. ZigWheels' own test figures not used. Engine size 124.3 cc from Suzuki's brochure, 124 on its page and in the brand row. Colours are the six in Suzuki's colour picker and brochure; Champion Yellow No. 2 is only in the FAQ text and was left out. Warranty: 2 years or 24,000 km is from ZigWheels; the brochure advertises 5 years including 3 optional years. Checker, 2 January 2027: every source re-opened; the Delhi price table gives the same three figures for the Central and Delhi districts. The Special Edition FAQ now mentions the Bluetooth conflict. Autocar India also has a page for an upcoming New Avenis; expected prices there were not used."
+}

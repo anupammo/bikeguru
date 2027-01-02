@@ -1,0 +1,476 @@
+{
+  "slug": "yezdi-adventure",
+  "brand": "yezdi-bikes",
+  "name": "Yezdi Adventure",
+  "short": "Yezdi Adventure",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "adventure",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "z1",
+      "title": "ZigWheels: Yezdi Adventure",
+      "url": "https://www.zigwheels.com/yezdi-bikes/adventure/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Yezdi Adventure specifications",
+      "url": "https://www.zigwheels.com/yezdi-bikes/adventure/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Yezdi Adventure price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/yezdi/adventure/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Yezdi Adventure specifications",
+      "url": "https://www.autocarindia.com/bikes/yezdi/adventure/specifications",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a3",
+      "title": "Autocar India: updated Yezdi Adventure launched",
+      "url": "https://www.autocarindia.com/bike-news/updated-yezdi-adventure-launched-at-rs-215-lakh-gets-refreshed-styling-435590",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a4",
+      "title": "Autocar India: reasons to buy or skip the Yezdi Adventure",
+      "url": "https://www.autocarindia.com/auto-features/top-3-reasons-to-buy-the-yezdi-adventure-and-2-to-skip-it-438370",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a5",
+      "title": "Autocar India: Yezdi Adventure",
+      "url": "https://www.autocarindia.com/bikes/yezdi/adventure",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Desert Khaki",
+      "price": 200877,
+      "source": "z1",
+      "note": {
+        "en": "Desert Khaki; spoke wheels with tube-type tyres",
+        "hi": "रंग Desert Khaki; स्पोक व्हील, ट्यूब वाले टायर",
+        "bn": "রং Desert Khaki; স্পোক হুইল, টিউব টাইপ টায়ার"
+      }
+    },
+    {
+      "name": "Nebula Blue White",
+      "price": 205969,
+      "source": "z1",
+      "note": {
+        "en": "Nebula Blue White; spoke wheels with tube-type tyres",
+        "hi": "रंग Nebula Blue White; स्पोक व्हील, ट्यूब वाले टायर",
+        "bn": "রং Nebula Blue White; স্পোক হুইল, টিউব টাইপ টায়ার"
+      }
+    },
+    {
+      "name": "Glacier White",
+      "price": 209969,
+      "source": "z1",
+      "note": {
+        "en": "Glacier White; spoke wheels with tube-type tyres",
+        "hi": "रंग Glacier White; स्पोक व्हील, ट्यूब वाले टायर",
+        "bn": "রং Glacier White; স্পোক হুইল, টিউব টাইপ টায়ার"
+      }
+    },
+    {
+      "name": "Tornado Black",
+      "price": 209969,
+      "source": "z1",
+      "note": {
+        "en": "Tornado Black; spoke wheels with tube-type tyres",
+        "hi": "रंग Tornado Black; स्पोक व्हील, ट्यूब वाले टायर",
+        "bn": "রং Tornado Black; স্পোক হুইল, টিউব টাইপ টায়ার"
+      }
+    },
+    {
+      "name": "Glacier White Tubeless",
+      "price": 229969,
+      "source": "z1",
+      "note": {
+        "en": "Glacier White; spoke wheels that take tubeless tyres",
+        "hi": "रंग Glacier White; ट्यूबलेस टायर वाले स्पोक व्हील",
+        "bn": "রং Glacier White; টিউবলেস টায়ারের স্পোক হুইল"
+      }
+    },
+    {
+      "name": "Tornado Black Tubeless",
+      "price": 229969,
+      "source": "z1",
+      "note": {
+        "en": "Tornado Black; spoke wheels that take tubeless tyres",
+        "hi": "रंग Tornado Black; ट्यूबलेस टायर वाले स्पोक व्हील",
+        "bn": "রং Tornado Black; টিউবলেস টায়ারের স্পোক হুইল"
+      }
+    },
+    {
+      "name": "Yellow Falcon Tubeless",
+      "price": 232969,
+      "source": "z1",
+      "note": {
+        "en": "Yellow Falcon; spoke wheels that take tubeless tyres",
+        "hi": "रंग Yellow Falcon; ट्यूबलेस टायर वाले स्पोक व्हील",
+        "bn": "রং Yellow Falcon; টিউবলেস টায়ারের স্পোক হুইল"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Yezdi's own site could not be opened, so these are the Delhi ex-showroom prices listed by ZigWheels on 2 January 2027. Autocar India lists only two versions: a Standard, about 2 percent above the Desert Khaki price here, and a Tubeless at the same price as the black and white tubeless versions. It does not show Desert Khaki, so ask the dealer if that colour is in stock.",
+    "hi": "Yezdi की अपनी साइट नहीं खुल सकी, इसलिए ये दिल्ली की एक्स-शोरूम कीमतें 2 जनवरी 2027 को ZigWheels से ली गई हैं। Autocar India सिर्फ़ दो वेरिएंट दिखाता है: Standard, जिसकी कीमत यहाँ दी गई Desert Khaki की कीमत से करीब 2 प्रतिशत ज़्यादा है, और Tubeless, जिसकी कीमत काले और सफ़ेद ट्यूबलेस वेरिएंट जितनी ही है। वहाँ Desert Khaki नहीं है, इसलिए डीलर से पूछ लें कि यह रंग स्टॉक में है या नहीं।",
+    "bn": "Yezdi-র নিজের সাইট খোলা যায়নি, তাই এগুলো 2 জানুয়ারি 2027-এ ZigWheels-এ দেওয়া দিল্লির এক্স-শোরুম দাম। Autocar India শুধু দুটো ভ্যারিয়েন্ট দেখায়: Standard, যার দাম এখানকার Desert Khaki-র দামের চেয়ে প্রায় 2 শতাংশ বেশি, আর Tubeless, যার দাম কালো আর সাদা টিউবলেস ভ্যারিয়েন্টের সমান। সেখানে Desert Khaki নেই, তাই রংটা স্টকে আছে কি না ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 334,
+    "power_ps": 29.6,
+    "torque_nm": 29.8,
+    "kerb_kg": null,
+    "seat_mm": 815,
+    "tank_l": 15.5,
+    "mileage_kmpl": 35,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "z2",
+  "mileage": {
+    "text": {
+      "en": "35 km/l, ARAI figure listed by ZigWheels. Autocar India gives no ARAI figure, and Yezdi's own site could not be opened.",
+      "hi": "35 km/l, ZigWheels पर दिया गया ARAI का आँकड़ा। Autocar India ने ARAI का आँकड़ा नहीं दिया है, और Yezdi की अपनी साइट नहीं खुल सकी।",
+      "bn": "35 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ। Autocar India কোনও ARAI মাইলেজ দেয়নি, আর Yezdi-র নিজের সাইট খোলা যায়নি।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4-stroke, DOHC, 4 valves, fuel injection",
+        "hi": "सिंगल सिलेंडर, 4-स्ट्रोक, DOHC, 4 वाल्व, फ़्यूल इंजेक्शन",
+        "bn": "সিঙ্গল সিলিন্ডার, 4-স্ট্রোক, DOHC, 4 ভালভ, ফুয়েল ইনজেকশন"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "334 cc",
+        "hi": "334 cc",
+        "bn": "334 cc"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "29.6 PS at 8,000 rpm",
+        "hi": "29.6 PS, 8,000 rpm पर",
+        "bn": "8,000 rpm-এ 29.6 PS"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "29.8 Nm at 5,800 rpm",
+        "hi": "29.8 Nm, 5,800 rpm पर",
+        "bn": "5,800 rpm-এ 29.8 Nm"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed, assist and slipper clutch",
+        "hi": "6-स्पीड, असिस्ट और स्लिपर क्लच",
+        "bn": "6-স্পিড, অ্যাসিস্ট ও স্লিপার ক্লাচ"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Liquid cooled",
+        "hi": "लिक्विड कूल्ड",
+        "bn": "লিকুইড কুলড"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "15.5 litres, including 3.1 litres of reserve",
+        "hi": "15.5 लीटर, जिसमें 3.1 लीटर रिज़र्व है",
+        "bn": "15.5 লিটার, তার মধ্যে 3.1 লিটার রিজার্ভ"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "140 km/h claimed",
+        "hi": "140 km/h (कंपनी का दावा)",
+        "bn": "140 km/h (কোম্পানির দাবি)"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "Listed as 187 kg. Autocar India says this leaves out fuel and the metal cage around the tank, and that the bike is close to 200 kg when full",
+        "hi": "187 kg लिखा मिलता है। Autocar India के मुताबिक इसमें पेट्रोल और टैंक के चारों ओर लगे मेटल केज का वज़न शामिल नहीं है, और टैंक भरा होने पर बाइक करीब 200 kg की होती है",
+        "bn": "লেখা থাকে 187 kg। Autocar India-র মতে এতে পেট্রোল আর ট্যাঙ্কের চারপাশের মেটাল কেজের ওজন ধরা নেই, ট্যাঙ্ক ভর্তি থাকলে বাইকের ওজন প্রায় 200 kg"
+      },
+      "source": "a4"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "815 mm",
+        "hi": "815 mm",
+        "bn": "815 mm"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "220 mm",
+        "hi": "220 mm",
+        "bn": "220 mm"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,465 mm",
+        "hi": "1,465 mm",
+        "bn": "1,465 mm"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,180 x 860 x 1,380 mm",
+        "hi": "2,180 x 860 x 1,380 mm",
+        "bn": "2,180 x 860 x 1,380 mm"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "320 mm disc",
+        "hi": "320 mm डिस्क",
+        "bn": "320 mm ডিস্ক"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "240 mm disc",
+        "hi": "240 mm डिस्क",
+        "bn": "240 mm ডিস্ক"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel, with Road, Rain and Off-Road modes; Off-Road switches off the rear ABS",
+        "hi": "डुअल-चैनल, Road, Rain और Off-Road मोड के साथ; Off-Road में पिछला ABS बंद हो जाता है",
+        "bn": "ডুয়াল-চ্যানেল, সঙ্গে Road, Rain আর Off-Road মোড; Off-Road মোডে পিছনের ABS বন্ধ থাকে"
+      },
+      "source": "a5"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "41 mm telescopic forks",
+        "hi": "41 mm टेलिस्कोपिक फ़ोर्क",
+        "bn": "41 mm টেলিস্কোপিক ফর্ক"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Linkage-type monoshock, 7-step adjustable preload",
+        "hi": "लिंकेज टाइप मोनोशॉक, 7-स्टेप एडजस्टेबल प्रीलोड",
+        "bn": "লিঙ্কেজ টাইপ মনোশক, প্রিলোড 7 ধাপে অ্যাডজাস্ট করা যায়"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-21 on a spoke wheel; tubeless on the three Tubeless versions, tube type on the other four. ZigWheels' text calls only the Yellow Falcon tubeless, so check the wheels at the dealer",
+        "hi": "90/90-21, स्पोक व्हील पर; तीनों Tubeless वेरिएंट में ट्यूबलेस, बाकी चार में ट्यूब वाला। ZigWheels के लेख में सिर्फ़ Yellow Falcon को ट्यूबलेस कहा गया है, इसलिए डीलर के पास पहिए देख लें",
+        "bn": "90/90-21, স্পোক হুইলে; তিনটে Tubeless ভ্যারিয়েন্টে টিউবলেস, বাকি চারটেয় টিউব টাইপ। ZigWheels-এর লেখায় শুধু Yellow Falcon-কে টিউবলেস বলা হয়েছে, তাই ডিলারের কাছে চাকা দেখে নিন"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "130/80-17 on a spoke wheel; tubeless or tube type as at the front",
+        "hi": "130/80-17, स्पोक व्हील पर; आगे की तरह ट्यूबलेस या ट्यूब वाला",
+        "bn": "130/80-17, স্পোক হুইলে; সামনের মতোই টিউবলেস বা টিউব টাইপ"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Switchable traction control, LED headlamps with daytime running lights, Bluetooth meter with call alerts and navigation, USB charging, adjustable windscreen and hazard lights. ZigWheels and Autocar India list the meter as a TFT, though ZigWheels says elsewhere on its page that a TFT is missing",
+        "hi": "बंद किया जा सकने वाला ट्रैक्शन कंट्रोल, DRL वाले LED हेडलैंप, कॉल अलर्ट और नेविगेशन वाला Bluetooth मीटर, USB चार्जिंग, एडजस्टेबल विंडस्क्रीन और हैज़र्ड लाइट। ZigWheels और Autocar India मीटर को TFT बताते हैं, हालाँकि ZigWheels के उसी पेज पर एक जगह लिखा है कि TFT नहीं है",
+        "bn": "বন্ধ করা যায় এমন ট্র্যাকশন কন্ট্রোল, DRL সহ LED হেডল্যাম্প, কল অ্যালার্ট ও নেভিগেশন সহ Bluetooth মিটার, USB চার্জিং, অ্যাডজাস্ট করা যায় এমন উইন্ডস্ক্রিন আর হ্যাজার্ড লাইট। ZigWheels আর Autocar India মিটারটাকে TFT বলছে, তবে ZigWheels-এর পেজেই আরেক জায়গায় লেখা যে TFT নেই"
+      },
+      "source": "z2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Desert Khaki",
+      "Nebula Blue White",
+      "Glacier White",
+      "Tornado Black",
+      "Yellow Falcon"
+    ],
+    "source": "z1"
+  },
+  "summary": {
+    "en": "The Yezdi Adventure is an adventure bike with a 334 cc liquid-cooled engine, a 21-inch front wheel, three ABS modes and switchable traction control. The seven versions differ only in colour and in whether the spoke wheels take tubeless tyres. Its price and power sit between the Hero Xpulse 210 and the Royal Enfield Himalayan 450.",
+    "hi": "Yezdi Adventure एडवेंचर बाइक है, जिसमें 334 cc का लिक्विड कूल्ड इंजन, 21 इंच का अगला पहिया, तीन ABS मोड और बंद किया जा सकने वाला ट्रैक्शन कंट्रोल है। इसके सात वेरिएंट में फ़र्क सिर्फ़ रंग का है और इस बात का कि स्पोक व्हील में ट्यूबलेस टायर हैं या नहीं। कीमत और पावर, दोनों में यह Hero Xpulse 210 और Royal Enfield Himalayan 450 के बीच आती है।",
+    "bn": "Yezdi Adventure একটা অ্যাডভেঞ্চার বাইক, এতে আছে 334 cc লিকুইড কুলড ইঞ্জিন, সামনে 21 ইঞ্চির চাকা, তিনটে ABS মোড আর বন্ধ করা যায় এমন ট্র্যাকশন কন্ট্রোল। সাতটা ভ্যারিয়েন্টের তফাত শুধু রঙে আর স্পোক হুইলে টিউবলেস টায়ার আছে কি না তাতে। দাম আর পাওয়ার, দুটোতেই এটা Hero Xpulse 210 আর Royal Enfield Himalayan 450-এর মাঝামাঝি।"
+  },
+  "suits": {
+    "en": [
+      "Tourers who want a 15.5-litre tank and an adjustable windscreen",
+      "Riders who want to switch off the rear ABS and traction control on loose surfaces",
+      "Buyers who want more power than the Xpulse 210 but find the Himalayan 450 too costly"
+    ],
+    "hi": [
+      "टूर करने वाले, जिन्हें 15.5 लीटर का टैंक और एडजस्टेबल विंडस्क्रीन चाहिए",
+      "जो कच्ची सतह पर पिछला ABS और ट्रैक्शन कंट्रोल बंद करना चाहते हैं",
+      "जिन्हें Xpulse 210 से ज़्यादा पावर चाहिए, पर Himalayan 450 महँगी लगती है"
+    ],
+    "bn": [
+      "যাঁরা ট্যুর করেন আর 15.5 লিটারের ট্যাঙ্ক ও অ্যাডজাস্ট করা যায় এমন উইন্ডস্ক্রিন চান",
+      "যাঁরা আলগা মাটি বা নুড়িতে পিছনের ABS আর ট্র্যাকশন কন্ট্রোল বন্ধ রাখতে চান",
+      "যাঁরা Xpulse 210-এর চেয়ে বেশি পাওয়ার চান, কিন্তু Himalayan 450-এর দাম যাঁদের বেশি মনে হয়"
+    ]
+  },
+  "pros": {
+    "en": [
+      "15.5-litre tank, against 13 litres on the Xpulse 210 and 12 litres on the V-Strom SX",
+      "29.6 PS, against 26.5 PS for the V-Strom SX and 24.6 PS for the Xpulse 210",
+      "Dual-channel ABS with three modes and traction control on every version",
+      "815 mm seat, against 825 mm on the Himalayan 450, 830 mm on the Xpulse 210 and 835 mm on the V-Strom SX, all with their standard seats"
+    ],
+    "hi": [
+      "15.5 लीटर का टैंक, जबकि Xpulse 210 में 13 लीटर और V-Strom SX में 12 लीटर का है",
+      "पावर 29.6 PS, जबकि V-Strom SX में 26.5 PS और Xpulse 210 में 24.6 PS है",
+      "हर वेरिएंट में तीन मोड वाला डुअल-चैनल ABS और ट्रैक्शन कंट्रोल",
+      "815 mm की सीट, जबकि स्टैंडर्ड सीट के साथ Himalayan 450 में 825 mm, Xpulse 210 में 830 mm और V-Strom SX में 835 mm है"
+    ],
+    "bn": [
+      "15.5 লিটারের ট্যাঙ্ক, Xpulse 210-এ 13 লিটার আর V-Strom SX-এ 12 লিটার",
+      "পাওয়ার 29.6 PS, V-Strom SX-এ 26.5 PS আর Xpulse 210-এ 24.6 PS",
+      "সব ভ্যারিয়েন্টেই তিন মোডের ডুয়াল-চ্যানেল ABS আর ট্র্যাকশন কন্ট্রোল",
+      "সিট 815 mm, স্ট্যান্ডার্ড সিটে Himalayan 450-এ 825 mm, Xpulse 210-এ 830 mm আর V-Strom SX-এ 835 mm"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Close to 200 kg with a full tank, according to Autocar India, while the V-Strom SX weighs 167 kg and the Xpulse 210 up to 170 kg",
+      "The four lower-priced versions have tube-type tyres, while every V-Strom SX is tubeless",
+      "29.6 PS, against 40.02 PS for the Himalayan 450"
+    ],
+    "hi": [
+      "Autocar India के मुताबिक भरे टैंक के साथ वज़न करीब 200 kg, जबकि V-Strom SX 167 kg और Xpulse 210 ज़्यादा से ज़्यादा 170 kg की है",
+      "कम कीमत वाले चार वेरिएंट में ट्यूब वाले टायर हैं, जबकि हर V-Strom SX में ट्यूबलेस टायर मिलते हैं",
+      "पावर 29.6 PS है, जबकि Himalayan 450 में 40.02 PS मिलती है"
+    ],
+    "bn": [
+      "Autocar India-র মতে ভর্তি ট্যাঙ্কে ওজন প্রায় 200 kg, অথচ V-Strom SX 167 kg আর Xpulse 210 সবচেয়ে বেশি 170 kg",
+      "কম দামের চারটে ভ্যারিয়েন্টে টিউব টায়ার, অথচ সব V-Strom SX-এই টিউবলেস টায়ার",
+      "পাওয়ার 29.6 PS, Himalayan 450-এ সেটা 40.02 PS"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Yezdi Adventure variants?",
+        "hi": "Yezdi Adventure के वेरिएंट में क्या फ़र्क है?",
+        "bn": "Yezdi Adventure-এর ভ্যারিয়েন্টগুলোর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Only the colour and the wheels. Desert Khaki, Nebula Blue White, Glacier White and Tornado Black come with tube-type tyres. Glacier White and Tornado Black can also be had with tubeless spoke wheels at a higher price, and Yellow Falcon is sold only as a tubeless version. The engine, brakes and electronics are the same.",
+        "hi": "फ़र्क सिर्फ़ रंग और पहियों का है। Desert Khaki, Nebula Blue White, Glacier White और Tornado Black में ट्यूब वाले टायर आते हैं। Glacier White और Tornado Black ज़्यादा कीमत पर ट्यूबलेस स्पोक व्हील के साथ भी मिलती हैं, और Yellow Falcon सिर्फ़ ट्यूबलेस में आती है। इंजन, ब्रेक और इलेक्ट्रॉनिक्स एक जैसे हैं।",
+        "bn": "তফাত শুধু রঙে আর চাকায়। Desert Khaki, Nebula Blue White, Glacier White আর Tornado Black-এ টিউব টায়ার থাকে। Glacier White আর Tornado Black বেশি দামে টিউবলেস স্পোক হুইলেও পাওয়া যায়, আর Yellow Falcon শুধু টিউবলেসেই আসে। ইঞ্জিন, ব্রেক আর ইলেকট্রনিক্স একই।"
+      }
+    },
+    {
+      "q": {
+        "en": "Yezdi Adventure or Royal Enfield Himalayan 450?",
+        "hi": "Yezdi Adventure लें या Royal Enfield Himalayan 450?",
+        "bn": "Yezdi Adventure নাকি Royal Enfield Himalayan 450?"
+      },
+      "a": {
+        "en": "The Himalayan 450 makes 40.02 PS against 29.6 PS, holds 17 litres of fuel against 15.5 and has 230 mm of ground clearance against 220. The Yezdi costs much less and its seat is lower, at 815 mm against 825 mm. The rear ABS can be switched off on both. Long highway days with luggage favour the Himalayan; a tighter budget favours the Yezdi.",
+        "hi": "Himalayan 450 में 40.02 PS है, Yezdi में 29.6 PS; टैंक 17 लीटर का है, Yezdi में 15.5 लीटर; ग्राउंड क्लीयरेंस 230 mm है, Yezdi में 220 mm। Yezdi की कीमत काफ़ी कम है और सीट नीची है, 815 mm बनाम 825 mm। पिछला ABS दोनों में बंद हो सकता है। सामान लादकर लंबे हाईवे सफ़र करने हैं तो Himalayan, बजट कम है तो Yezdi।",
+        "bn": "Himalayan 450-এর পাওয়ার 40.02 PS, Yezdi-র 29.6 PS; ট্যাঙ্ক 17 লিটার, Yezdi-র 15.5 লিটার; গ্রাউন্ড ক্লিয়ারেন্স 230 mm, Yezdi-র 220 mm। Yezdi-র দাম অনেক কম আর সিট নিচু, 815 mm বনাম 825 mm। পিছনের ABS দুটোতেই বন্ধ করা যায়। মালপত্র নিয়ে লম্বা হাইওয়ে সফর হলে Himalayan, বাজেট কম হলে Yezdi।"
+      }
+    },
+    {
+      "q": {
+        "en": "Yezdi Adventure or Suzuki V-Strom SX?",
+        "hi": "Yezdi Adventure लें या Suzuki V-Strom SX?",
+        "bn": "Yezdi Adventure নাকি Suzuki V-Strom SX?"
+      },
+      "a": {
+        "en": "Their starting prices are close. The V-Strom SX is lighter at 167 kg and has alloy wheels with tubeless tyres, which is handy for commuting and highways. The Yezdi has a 21-inch front wheel, more ground clearance, off-road ABS and a larger tank, so it is the better match for bad roads and long gaps between petrol pumps.",
+        "hi": "दोनों की शुरुआती कीमत आसपास है। V-Strom SX 167 kg की है, यानी हल्की, और उसमें अलॉय व्हील पर ट्यूबलेस टायर हैं, जो रोज़ के सफ़र और हाईवे पर काम आते हैं। Yezdi में 21 इंच का अगला पहिया, ज़्यादा ग्राउंड क्लीयरेंस, ऑफ़-रोड ABS और बड़ा टैंक है, इसलिए खराब सड़कों और दूर-दूर पेट्रोल पंप वाले रास्तों के लिए यह ज़्यादा ठीक है।",
+        "bn": "দুটোর শুরুর দাম কাছাকাছি। V-Strom SX হালকা, 167 kg, আর অ্যালয় হুইলে টিউবলেস টায়ার আছে, রোজের যাতায়াত আর হাইওয়েতে সেটা কাজে লাগে। Yezdi-তে সামনে 21 ইঞ্চির চাকা, বেশি গ্রাউন্ড ক্লিয়ারেন্স, অফ-রোড ABS আর বড় ট্যাঙ্ক, তাই খারাপ রাস্তা আর দূরে দূরে পেট্রোল পাম্প থাকা পথে এটা বেশি মানানসই।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can the rear ABS of the Yezdi Adventure be switched off?",
+        "hi": "क्या Yezdi Adventure का पिछला ABS बंद हो सकता है?",
+        "bn": "Yezdi Adventure-এর পিছনের ABS কি বন্ধ করা যায়?"
+      },
+      "a": {
+        "en": "Yes. There are three modes: Road, Rain and Off-Road. Autocar India says Off-Road turns off the ABS on the rear wheel, and that traction control can be switched off as well. Go back to Road or Rain mode before riding on tarmac.",
+        "hi": "हाँ। इसमें तीन मोड हैं: Road, Rain और Off-Road। Autocar India के मुताबिक Off-Road मोड में पिछले पहिए का ABS बंद हो जाता है, और ट्रैक्शन कंट्रोल भी बंद किया जा सकता है। पक्की सड़क पर आने से पहले Road या Rain मोड पर लौट आएँ।",
+        "bn": "হ্যাঁ। তিনটে মোড আছে: Road, Rain আর Off-Road। Autocar India-র মতে Off-Road মোডে পিছনের চাকার ABS বন্ধ থাকে, আর ট্র্যাকশন কন্ট্রোলও বন্ধ করা যায়। পাকা রাস্তায় ওঠার আগে Road বা Rain মোডে ফিরে আসুন।"
+      }
+    }
+  ],
+  "rivals": [
+    "royal-enfield-himalayan-450",
+    "hero-xpulse-210",
+    "suzuki-v-strom-sx"
+  ],
+  "owner_note": "New page. Yezdi's own site refuses automated visits, so nothing here is official; prices are ZigWheels' Delhi figures, and the lowest (Desert Khaki 2,00,877) matches the brand row. Autocar India has a Standard at 2,04,950 and a Tubeless at 2,29,969 and no Desert Khaki; gaps are under 5 percent, so no second figure. Tyres: ZigWheels' text says only the Yellow Falcon Tubeless has a tubeless tyre, but the variant names of the black and white ones say Tubeless and Autocar India lists a Tubeless version at the same price, so all three are shown as tubeless and the tyre row mentions the conflict. Weight: every site prints 187 kg, but Autocar India (November 2025) says this leaves out fuel and the tank cage and puts the full weight at about 200 kg, so the headline weight is empty to avoid an unfair comparison with bikes weighed with fuel. Mileage 35 is ZigWheels' ARAI figure; Autocar India only has an owner figure, not used. Warranty is left out: Autocar India's June 2025 launch story gives 4 years or 50,000 km but names only Jawa's ownership programme, and no opened page confirms it for the Yezdi. Please confirm. Torque was 29.9 Nm in that story, 29.8 Nm on today's pages. This is not the Yezdi Scrambler 350, which is a separate brand row."
+}

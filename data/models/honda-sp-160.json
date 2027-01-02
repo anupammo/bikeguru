@@ -1,0 +1,422 @@
+{
+  "slug": "honda-sp-160",
+  "brand": "honda-bikes",
+  "name": "Honda SP160",
+  "short": "SP160",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "commuter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Honda Motorcycle and Scooter India: SP160",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/sp-160",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Honda SP160",
+      "url": "https://www.zigwheels.com/honda-bikes/sp160/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Honda SP160 specifications",
+      "url": "https://www.zigwheels.com/honda-bikes/sp160/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Honda SP160",
+      "url": "https://www.autocarindia.com/bikes/honda-bikes/sp160",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Honda SP160 mileage",
+      "url": "https://www.autocarindia.com/bikes/honda-bikes/sp160/mileage",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "SP160 Single Disc",
+      "price": 118770,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, rear drum brake, TFT meter, Bluetooth",
+        "hi": "आगे डिस्क, पीछे ड्रम ब्रेक, TFT मीटर, Bluetooth",
+        "bn": "সামনে ডিস্ক, পিছনে ড্রাম ব্রেক, TFT মিটার, Bluetooth"
+      }
+    },
+    {
+      "name": "SP160 Double Disc",
+      "price": 124280,
+      "source": "s1",
+      "note": {
+        "en": "Disc brakes front and rear, TFT meter, Bluetooth",
+        "hi": "आगे-पीछे डिस्क ब्रेक, TFT मीटर, Bluetooth",
+        "bn": "সামনে-পিছনে ডিস্ক ব্রেক, TFT মিটার, Bluetooth"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are the Delhi ex-showroom figures on Honda's SP160 page on 2 January 2027, and ZigWheels shows the same ones. Autocar India is about 2 percent lower for both versions.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 2 जनवरी 2027 को Honda के SP160 पेज पर दी गई थीं, और ZigWheels पर भी यही हैं। Autocar India पर दोनों वेरिएंट की कीमत करीब 2 प्रतिशत कम है।",
+    "bn": "এগুলো 2 জানুয়ারি 2027-এ Honda-র SP160 পেজে দেওয়া দিল্লির এক্স-শোরুম দাম, ZigWheels-এও একই। Autocar India-তে দুটো ভ্যারিয়েন্টেরই দাম প্রায় 2 শতাংশ কম।"
+  },
+  "headline": {
+    "cc": 162.71,
+    "power_ps": 13.2,
+    "torque_nm": 14.8,
+    "kerb_kg": 138,
+    "seat_mm": 796,
+    "tank_l": 12,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "headline_for": "SP160 Single Disc",
+  "mileage": {
+    "text": {
+      "en": "45 km/l to 50 km/l, ARAI range on Autocar India's mileage page; its main page says about 50 km/l. ZigWheels gives 50 km/l as the ARAI figure in its mileage section, but 65 km/l in the introduction on the same page. Honda's page gives no mileage figure.",
+      "hi": "45 km/l से 50 km/l, Autocar India के माइलेज पेज पर ARAI के नाम से दिया गया दायरा; उसके मुख्य पेज पर करीब 50 km/l है। ZigWheels के माइलेज वाले हिस्से में ARAI का आँकड़ा 50 km/l है, पर उसी पेज की शुरुआत में 65 km/l लिखा है। Honda के पेज पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "45 km/l থেকে 50 km/l, Autocar India-র মাইলেজ পেজে ARAI হিসেবে দেওয়া; তাদের মূল পেজে প্রায় 50 km/l। ZigWheels-এর মাইলেজ অংশে ARAI মাইলেজ 50 km/l, কিন্তু ওই পেজেরই শুরুতে 65 km/l লেখা। Honda-র পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "a2"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "162.71 cc, 4-stroke petrol engine with PGM-FI fuel injection",
+        "hi": "162.71 cc, PGM-FI फ़्यूल इंजेक्शन वाला 4-स्ट्रोक पेट्रोल इंजन",
+        "bn": "162.71 cc, 4-স্ট্রোক পেট্রোল ইঞ্জিন, সঙ্গে PGM-FI ফুয়েল ইনজেকশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "162.71 cc",
+        "hi": "162.71 cc",
+        "bn": "162.71 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "9.7 kW (about 13.2 PS) at 7,500 rpm",
+        "hi": "9.7 kW (करीब 13.2 PS), 7,500 rpm पर",
+        "bn": "7,500 rpm-এ 9.7 kW (প্রায় 13.2 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "14.8 Nm at 5,250 rpm; Autocar India's table says 14.58 Nm at 5,500 rpm",
+        "hi": "14.8 Nm, 5,250 rpm पर; Autocar India की टेबल में 14.58 Nm, 5,500 rpm पर लिखा है",
+        "bn": "5,250 rpm-এ 14.8 Nm; Autocar India-র টেবিলে 5,500 rpm-এ 14.58 Nm লেখা"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed",
+        "hi": "5-स्पीड",
+        "bn": "5-স্পিড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "12 litres",
+        "hi": "12 लीटर",
+        "bn": "12 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "110 km/h (claimed, as listed by ZigWheels)",
+        "hi": "110 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "110 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "138 kg (Single Disc), 140 kg (Double Disc)",
+        "hi": "138 kg (Single Disc), 140 kg (Double Disc)",
+        "bn": "138 kg (Single Disc), 140 kg (Double Disc)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "796 mm",
+        "hi": "796 mm",
+        "bn": "796 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "177 mm",
+        "hi": "177 mm",
+        "bn": "177 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,347 mm",
+        "hi": "1,347 mm",
+        "bn": "1,347 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,061 mm long, 786 mm wide, 1,100 mm high",
+        "hi": "2,061 mm लंबी, 786 mm चौड़ी, 1,100 mm ऊँची",
+        "bn": "লম্বায় 2,061 mm, চওড়ায় 786 mm, উচ্চতায় 1,100 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "276 mm disc on both versions",
+        "hi": "दोनों वेरिएंट में 276 mm डिस्क",
+        "bn": "দুটো ভ্যারিয়েন্টেই 276 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum (Single Disc); 220 mm disc (Double Disc)",
+        "hi": "130 mm ड्रम (Single Disc); 220 mm डिस्क (Double Disc)",
+        "bn": "130 mm ড্রাম (Single Disc); 220 mm ডিস্ক (Double Disc)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Single-channel on the Single Disc and Double Disc",
+        "hi": "Single Disc और Double Disc दोनों में सिंगल-चैनल",
+        "bn": "Single Disc ও Double Disc দুটোতেই সিঙ্গল-চ্যানেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic",
+        "hi": "टेलिस्कोपिक",
+        "bn": "টেলিস্কোপিক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Monoshock",
+        "hi": "मोनोशॉक",
+        "bn": "মনোশক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "80/100-17, tubeless",
+        "hi": "80/100-17, ट्यूबलेस",
+        "bn": "80/100-17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "130/70-17, tubeless",
+        "hi": "130/70-17, ट्यूबलेस",
+        "bn": "130/70-17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "On both the Single Disc and Double Disc: TFT meter (4.2 inch according to ZigWheels and Autocar India), calls and music through Honda RoadSync, turn-by-turn navigation as listed by ZigWheels and Autocar India, 15 W USB-C port, LED headlamp and tail lamp, hazard light switch, engine stop switch, self start only. ZigWheels lists bulb indicators",
+        "hi": "Single Disc और Double Disc दोनों में: TFT मीटर (ZigWheels और Autocar India के मुताबिक 4.2 इंच का), Honda RoadSync के ज़रिए कॉल और म्यूज़िक, ZigWheels और Autocar India के मुताबिक टर्न-बाय-टर्न नेविगेशन, 15 W का USB-C पोर्ट, LED हेडलैंप और टेललैंप, हैज़र्ड लाइट स्विच, इंजन स्टॉप स्विच, सिर्फ़ सेल्फ़ स्टार्ट। ZigWheels के मुताबिक इंडिकेटर बल्ब वाले हैं",
+        "bn": "Single Disc ও Double Disc দুটোতেই: TFT মিটার (ZigWheels ও Autocar India-র তথ্য অনুযায়ী 4.2 ইঞ্চির), Honda RoadSync দিয়ে কল ও মিউজিক, ZigWheels ও Autocar India-র তথ্য অনুযায়ী টার্ন-বাই-টার্ন নেভিগেশন, 15 W USB-C পোর্ট, LED হেডল্যাম্প ও টেলল্যাম্প, হ্যাজার্ড লাইট সুইচ, ইঞ্জিন স্টপ সুইচ, শুধু সেলফ স্টার্ট। ZigWheels-এর তথ্য অনুযায়ী ইন্ডিকেটর বাল্বের"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 42,000 km, whichever comes first, with up to 7 more years at extra cost",
+        "hi": "3 साल या 42,000 km, जो भी पहले हो; अलग से पैसे देकर 7 साल तक और बढ़ा सकते हैं",
+        "bn": "3 বছর বা 42,000 km, যেটা আগে হয়; বাড়তি খরচে আরও 7 বছর পর্যন্ত"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Radiant Red Metallic",
+      "Pearl Igneous Black",
+      "Pearl Deep Ground Gray",
+      "Athletic Blue Metallic"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Honda SP160 is a 162.71 cc commuter bike with sporty tank panels, a TFT meter and a rear monoshock. It comes as the Single Disc and the Double Disc, and both have single-channel ABS. It suits daily riders who want a 160 class engine and phone features without going for a sports bike.",
+    "hi": "Honda SP160, 162.71 cc की कम्यूटर बाइक है, जिसमें स्पोर्टी टैंक पैनल, TFT मीटर और पीछे मोनोशॉक है। यह Single Disc और Double Disc वेरिएंट में आती है, और दोनों में सिंगल-चैनल ABS है। यह रोज़ चलाने वाले उन लोगों के लिए ठीक है जिन्हें 160 क्लास का इंजन और फ़ोन वाले फ़ीचर चाहिए, पर स्पोर्ट्स बाइक नहीं।",
+    "bn": "Honda SP160 একটা 162.71 cc কমিউটার বাইক, এতে স্পোর্টি ট্যাঙ্ক প্যানেল, TFT মিটার আর পিছনে মনোশক আছে। Single Disc আর Double Disc ভ্যারিয়েন্টে পাওয়া যায়, দুটোতেই সিঙ্গল-চ্যানেল ABS। রোজকার যেসব রাইডার 160 ক্লাসের ইঞ্জিন আর ফোনের ফিচার চান কিন্তু স্পোর্টস বাইক চান না, তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Daily commuters moving up from a 125 cc bike",
+      "Riders who like the Unicorn's engine but want sportier looks and a TFT meter",
+      "Office goers who want call alerts and a USB-C port on the lowest-priced version too"
+    ],
+    "hi": [
+      "रोज़ आने-जाने वाले, जो 125 cc से आगे बढ़ना चाहते हैं",
+      "जिन्हें Unicorn का इंजन पसंद है, पर स्पोर्टी लुक और TFT मीटर भी चाहिए",
+      "ऑफ़िस जाने वाले, जिन्हें सबसे कम कीमत वाले वेरिएंट में भी कॉल अलर्ट और USB-C पोर्ट चाहिए"
+    ],
+    "bn": [
+      "রোজকার যাত্রী, যাঁরা 125 cc থেকে বড় বাইকে আসছেন",
+      "যাঁদের Unicorn-এর ইঞ্জিন পছন্দ, কিন্তু স্পোর্টি চেহারা আর TFT মিটারও চাই",
+      "অফিসযাত্রী, যাঁরা সবচেয়ে কম দামের ভ্যারিয়েন্টেও কল অ্যালার্ট আর USB-C পোর্ট চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "TFT meter with Bluetooth on both versions, where the Honda Unicorn has an LCD",
+      "276 mm front disc, against 240 mm on the Unicorn and 260 mm on the Bajaj Pulsar 150",
+      "Weighs 138 to 140 kg, while the Pulsar N160 is 148 kg or more",
+      "Warranty can be extended to 10 years in all, at extra cost"
+    ],
+    "hi": [
+      "दोनों वेरिएंट में Bluetooth वाला TFT मीटर है, जबकि Honda Unicorn में LCD है",
+      "आगे 276 mm की डिस्क, जबकि Unicorn में 240 mm और Bajaj Pulsar 150 में 260 mm की है",
+      "वज़न 138 से 140 kg, जबकि Pulsar N160 का 148 kg या उससे ज़्यादा है",
+      "अलग से पैसे देकर वारंटी कुल 10 साल तक बढ़ाई जा सकती है"
+    ],
+    "bn": [
+      "দুটো ভ্যারিয়েন্টেই Bluetooth-সহ TFT মিটার, Honda Unicorn-এ সেখানে LCD",
+      "সামনে 276 mm ডিস্ক, Unicorn-এ সেটা 240 mm আর Bajaj Pulsar 150 মডেলে 260 mm",
+      "ওজন 138 থেকে 140 kg, Pulsar N160-র ওজন 148 kg বা তার বেশি",
+      "বাড়তি খরচে ওয়ারেন্টি সব মিলিয়ে 10 বছর পর্যন্ত বাড়ানো যায়"
+    ]
+  },
+  "cons": {
+    "en": [
+      "12 litre tank, against 13 litres on the Unicorn and FZ-S Fi and 15 litres on the Pulsar 150",
+      "Only single-channel ABS, even on the Double Disc; the Pulsar N160 also comes with dual-channel",
+      "No kick starter, which the Unicorn and Pulsar 150 both have"
+    ],
+    "hi": [
+      "टैंक 12 लीटर का है, जबकि Unicorn और FZ-S Fi में 13 लीटर और Pulsar 150 में 15 लीटर का है",
+      "Double Disc में भी ABS सिर्फ़ सिंगल-चैनल है; Pulsar N160 डुअल-चैनल में भी आती है",
+      "किक स्टार्ट नहीं है, जो Unicorn और Pulsar 150 दोनों में है"
+    ],
+    "bn": [
+      "ট্যাঙ্ক 12 লিটারের, Unicorn আর FZ-S Fi-তে সেটা 13 লিটার, Pulsar 150 মডেলে 15 লিটার",
+      "Double Disc-এও শুধু সিঙ্গল-চ্যানেল ABS; Pulsar N160 ডুয়াল-চ্যানেলেও পাওয়া যায়",
+      "কিক স্টার্ট নেই, যা Unicorn আর Pulsar 150 দুটোতেই আছে"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the SP160 Single Disc and Double Disc?",
+        "hi": "SP160 Single Disc और Double Disc में क्या फ़र्क है?",
+        "bn": "SP160 Single Disc আর Double Disc-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The rear brake. The Single Disc has a 130 mm drum at the back and the Double Disc has a 220 mm disc, which makes it 2 kg heavier. The engine, tyres, TFT meter and single-channel ABS are the same.",
+        "hi": "फ़र्क पीछे के ब्रेक का है। Single Disc में पीछे 130 mm का ड्रम है और Double Disc में 220 mm की डिस्क, जिससे उसका वज़न 2 kg ज़्यादा है। इंजन, टायर, TFT मीटर और सिंगल-चैनल ABS एक जैसे हैं।",
+        "bn": "তফাত পিছনের ব্রেকে। Single Disc-এ পিছনে 130 mm ড্রাম আর Double Disc-এ 220 mm ডিস্ক, তাই তার ওজন 2 kg বেশি। ইঞ্জিন, টায়ার, TFT মিটার আর সিঙ্গল-চ্যানেল ABS একই।"
+      }
+    },
+    {
+      "q": {
+        "en": "How is the SP160 different from the Honda Unicorn?",
+        "hi": "SP160 और Honda Unicorn में क्या फ़र्क है?",
+        "bn": "SP160 আর Honda Unicorn-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Both have a 162.71 cc engine with about 13.2 PS. The SP160 adds a TFT meter with Bluetooth, an LED tail lamp, a wider rear tyre and the choice of a rear disc. The Unicorn has a kick starter, a tank that holds 1 litre more and 10 mm more ground clearance.",
+        "hi": "दोनों में करीब 13.2 PS वाला 162.71 cc का इंजन है। SP160 में Bluetooth वाला TFT मीटर, LED टेललैंप, पीछे चौड़ा टायर और पीछे डिस्क ब्रेक का विकल्प मिलता है। Unicorn में किक स्टार्ट है, टैंक 1 लीटर बड़ा है और ग्राउंड क्लीयरेंस 10 mm ज़्यादा है।",
+        "bn": "দুটোতেই প্রায় 13.2 PS-এর 162.71 cc ইঞ্জিন। SP160-তে বাড়তি আছে Bluetooth-সহ TFT মিটার, LED টেলল্যাম্প, পিছনে চওড়া টায়ার আর পিছনে ডিস্ক ব্রেক নেওয়ার সুযোগ। Unicorn-এ কিক স্টার্ট আছে, ট্যাঙ্ক 1 লিটার বড় আর গ্রাউন্ড ক্লিয়ারেন্স 10 mm বেশি।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the SP160 have ABS on both wheels?",
+        "hi": "क्या SP160 के दोनों पहियों में ABS है?",
+        "bn": "SP160-র দুই চাকাতেই কি ABS আছে?"
+      },
+      "a": {
+        "en": "No. Both versions have single-channel ABS, which works on the front wheel. The Double Disc has a disc at the rear, but that wheel has no ABS.",
+        "hi": "नहीं। दोनों वेरिएंट में सिंगल-चैनल ABS है, जो आगे के पहिए पर काम करता है। Double Disc में पीछे डिस्क तो है, पर उस पहिए पर ABS नहीं है।",
+        "bn": "না। দুটো ভ্যারিয়েন্টেই সিঙ্গল-চ্যানেল ABS, যা সামনের চাকায় কাজ করে। Double Disc-এ পিছনে ডিস্ক আছে ঠিকই, কিন্তু সেই চাকায় ABS নেই।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the SP160 a bigger version of the SP125?",
+        "hi": "क्या SP160, SP125 का ही बड़ा रूप है?",
+        "bn": "SP160 কি SP125-এরই বড় সংস্করণ?"
+      },
+      "a": {
+        "en": "The names are close, but Honda sells them as separate bikes. The SP160 has a 162.71 cc engine, against 124 cc on the SP125, and it is over 20 kg heavier. Both versions of the SP160 come with ABS.",
+        "hi": "नाम मिलते-जुलते हैं, पर Honda इन्हें अलग-अलग बाइक के तौर पर बेचती है। SP160 में 162.71 cc का इंजन है, जबकि SP125 में 124 cc का, और SP160 उससे 20 kg से भी ज़्यादा भारी है। SP160 के दोनों वेरिएंट में ABS मिलता है।",
+        "bn": "নাম কাছাকাছি হলেও Honda দুটোকে আলাদা বাইক হিসেবে বিক্রি করে। SP160-র ইঞ্জিন 162.71 cc, SP125-এর 124 cc, আর SP160 তার চেয়ে 20 kg-রও বেশি ভারী। SP160-র দুটো ভ্যারিয়েন্টেই ABS আছে।"
+      }
+    }
+  ],
+  "rivals": [
+    "honda-unicorn",
+    "bajaj-pulsar-n160",
+    "bajaj-pulsar-150",
+    "yamaha-fz-s-fi"
+  ],
+  "owner_note": "New page. Both Delhi prices read in a browser on Honda's page on 2 January 2027, in the comparison table and again in the price box for each version: 1,18,770 and 1,24,280. The lowest agrees with the brand row; ZigWheels (January 2027) is identical; Autocar India has 1,16,734 and 1,22,244. Honda's price box calls them FR DISC & RR DRUM and FR DISC & RR DISC, its table Single Disc and Double Disc; the names here carry SP160 in front so that the compare tool, which prints headline_for, still names the bike. MILEAGE CONFLICT: ZigWheels has 50 as ARAI in its mileage section and 65 in its introduction; Autocar India says around 50 as per ARAI on the model page and 45 to 50 as per ARAI on the mileage page. The headline is empty. 45 comes first under the lower-first rule, though it appears only as the low end of one range; 50 is the figure both sites agree on. Owner figures are not used. Torque: Honda and ZigWheels 14.8 Nm at 5,250 rpm; Autocar India's text agrees but its table says 14.58 Nm, so the headline keeps Honda's figure. Headline weight is for the Single Disc. Autocar India's table gives 130 mm for the Double Disc's rear disc; Honda's 220 mm is followed. Honda's page names music and calls for RoadSync; navigation as a feature is from ZigWheels and Autocar India. Cooling and top speed are from ZigWheels; Autocar India also says 110 km/h. Indicators: bulbs, from ZigWheels only. PS converted from kW."
+}

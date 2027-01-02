@@ -47,9 +47,9 @@
     }
   ],
   "price_note": {
-    "en": "Prices are the Delhi ex-showroom figures on Honda's own page on 1 January 2027. ZigWheels lists slightly lower figures for the same two variants.",
-    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 1 जनवरी 2027 को Honda के अपने पेज पर दी गई थीं। ZigWheels पर इन्हीं दोनों वेरिएंट की थोड़ी कम कीमतें दी हैं।",
-    "bn": "দামগুলো 1 জানুয়ারি 2027-এ Honda-র নিজের পেজে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels-এ ওই দুটো ভ্যারিয়েন্টেরই একটু কম দাম দেখাচ্ছে।"
+    "en": "Prices are the Delhi ex-showroom figures on Honda's own page on 1 January 2027. ZigWheels shows the same prices for both variants.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 1 जनवरी 2027 को Honda के अपने पेज पर दी गई थीं। ZigWheels पर भी दोनों वेरिएंट की यही कीमतें हैं।",
+    "bn": "দামগুলো 1 জানুয়ারি 2027-এ Honda-র নিজের পেজে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels-এও দুটো ভ্যারিয়েন্টের একই দাম।"
   },
   "headline": {
     "cc": 124,
@@ -367,5 +367,5 @@
     "bajaj-pulsar-125",
     "hero-xtreme-125r"
   ],
-  "owner_note": "Rebuilt as an SP125-only page. Removed Shine SP text, the Shine image, the 2006 launch claim, the TVS engine oil, 17 inch wheels, old weights and seven-colour claim. Price is from the live price table on Honda's page (Delhi, STD and DLX). Honda gives power in kW; 10.9 PS is our conversion. ABS or combined braking is not stated on Honda's spec table, so it is left out."
+  "owner_note": "Rebuilt as an SP125-only page. Removed Shine SP text, the Shine image, the 2006 launch claim, the TVS engine oil, 17 inch wheels, old weights and seven-colour claim. Price is from the live price table on Honda's page (Delhi, STD and DLX). On 2 January 2027 ZigWheels showed the same two prices, 91,070 and 98,650. Honda gives power in kW; 10.9 PS is our conversion. ABS or combined braking is not stated on Honda's spec table, so it is left out."
 }

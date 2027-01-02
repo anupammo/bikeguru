@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SPEC = set('''engine displacement power torque gearbox cooling fuel_tank battery motor range_claimed charging
 top_speed kerb_weight seat_height ground_clearance wheelbase dimensions front_brake rear_brake abs
 front_suspension rear_suspension front_tyre rear_tyre features warranty'''.split())
-SEG = {'commuter', 'sports', 'naked', 'cruiser', 'roadster', 'scooter', 'adventure'}
+SEG = {'commuter', 'sports', 'naked', 'cruiser', 'roadster', 'scooter', 'adventure', 'moped'}
 HEAD = {'cc', 'power_ps', 'torque_nm', 'kerb_kg', 'seat_mm', 'tank_l', 'mileage_kmpl', 'battery_kwh', 'range_km'}
 MONEY = re.compile(r'₹|\bRs\.?\s?\d|\b\d[\d.,]*\s*(lakh|लाख|লাখ|লক্ষ)', re.I)
 HYPE = re.compile(r'\b(best-in-class|unmatched|ultimate|beast|undisputed|gold standard|our experts|we tested|our test|stunning)\b', re.I)

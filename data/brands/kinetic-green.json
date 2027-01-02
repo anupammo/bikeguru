@@ -34,7 +34,7 @@
   "range": [
     {
       "name": "E Luna",
-      "segment": "commuter",
+      "segment": "moped",
       "fuel": "electric",
       "cc": null,
       "price_from": 69990,
@@ -79,5 +79,5 @@
       }
     }
   ],
-  "owner_note": "New brand file. Both prices are ZigWheels Delhi ex-showroom figures marked January 2027, not official, because Kinetic Green's own site cannot be opened from here. Only one source: Autocar India has no Kinetic Green page that we found, so neither price could be cross-checked. The E Luna is a moped; it is filed under 'commuter' like the TVS XL100 because there is no moped segment. The Kinetic DX is from a different company and has its own file, kinetic-scooters.json. Site address is from general knowledge: this environment could not open it, so check the link before publishing."
+  "owner_note": "New brand file. Both prices are ZigWheels Delhi ex-showroom figures marked January 2027, not official, because Kinetic Green's own site cannot be opened from here. Only one source: Autocar India has no Kinetic Green page that we found, so neither price could be cross-checked. The E Luna is a moped; it is filed under 'moped' like the TVS XL100. The Kinetic DX is from a different company and has its own file, kinetic-scooters.json. Site address is from general knowledge: this environment could not open it, so check the link before publishing."
 }

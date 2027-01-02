@@ -1,0 +1,437 @@
+{
+  "slug": "honda-activa-e",
+  "brand": "honda-bikes",
+  "name": "Honda Activa e:",
+  "short": "Honda Activa e:",
+  "status": "on-sale",
+  "fuel": "electric",
+  "segment": "scooter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Honda Motorcycle and Scooter India: Activa e:",
+      "url": "https://www.honda2wheelersindia.com/e2w/products/activa-e",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Honda Motorcycle and Scooter India: Activa e: brochure (PDF)",
+      "url": "https://www.honda2wheelersindia.com/content/dam/e2w/apac/india/products/activa-e/Brochure_Activa_e.pdf.coredownload.pdf",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s3",
+      "title": "Honda Motorcycle and Scooter India: charging and swapping stations",
+      "url": "https://www.honda2wheelersindia.com/e2w/charging",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s4",
+      "title": "Honda press release, 27 November 2024: Activa e: and QC1",
+      "url": "https://www.honda2wheelersindia.com/news/honda-motorcycle-and-scooter-activa-e-and-qc1",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s5",
+      "title": "Honda press release, 24 June 2025: BaaS Lite plan",
+      "url": "https://www.honda2wheelersindia.com/news/honda-motorcycle-scooter-india-inaugurates-its-first-ever-ev-concept-store-in-bengaluru",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Honda Activa e:",
+      "url": "https://www.zigwheels.com/honda-bikes/activa-electric/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Honda Activa e: price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/honda-bikes/activa-e/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Activa e: Lite battery plan explained",
+      "url": "https://www.autocarindia.com/bike-news/honda-activa-e-gains-more-affordable-lite-baas-plan-435851",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a3",
+      "title": "Autocar India: Activa e: and QC1 production since August 2025",
+      "url": "https://www.autocarindia.com/bike-news/no-honda-activa-e-and-qc1-scooters-manufactured-since-august-438493",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a4",
+      "title": "Autocar India: Honda Activa e: review",
+      "url": "https://www.autocarindia.com/bike-reviews/honda-activa-e-review-promising-ev-just-not-today-434920",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "India",
+  "variants": [
+    {
+      "name": "Activa e:",
+      "price": 120133,
+      "source": "s1",
+      "note": {
+        "en": "5 inch TFT display; battery use is paid for separately",
+        "hi": "5 इंच का TFT डिस्प्ले; बैटरी के इस्तेमाल का पैसा अलग लगता है",
+        "bn": "5 ইঞ্চির TFT ডিসপ্লে; ব্যাটারি ব্যবহারের টাকা আলাদা"
+      }
+    },
+    {
+      "name": "Activa e: Honda RoadSync Duo",
+      "price": 154740,
+      "source": "z1",
+      "note": {
+        "en": "7 inch TFT display with navigation, calls and music; battery use is paid for separately",
+        "hi": "नेविगेशन, कॉल और म्यूज़िक वाला 7 इंच का TFT डिस्प्ले; बैटरी के इस्तेमाल का पैसा अलग लगता है",
+        "bn": "নেভিগেশন, কল ও মিউজিক সহ 7 ইঞ্চির TFT ডিসপ্লে; ব্যাটারি ব্যবহারের টাকা আলাদা"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "The Activa e: price is the 'From' figure on Honda's own page on 2 January 2027; Honda names no city. Honda gives no price for the RoadSync Duo, so that one is ZigWheels' Delhi price; Autocar India has it at ₹1,52,028, under 2 percent lower. The batteries are not part of the price: you need a swapping plan. Honda's June 2025 release gives the monthly price as ₹678 for Lite (20 kWh of energy a month), ₹1,999 for Basic (35 kWh) and ₹3,599 for Advance (87 kWh). We could not confirm today's plan prices, so ask the dealer.",
+    "hi": "Activa e: की कीमत वह 'From' कीमत है जो 2 जनवरी 2027 को Honda के अपने पेज पर थी; Honda ने कोई शहर नहीं बताया है। RoadSync Duo की कीमत Honda ने नहीं दी, इसलिए वह ZigWheels की दिल्ली की कीमत है; Autocar India पर यह ₹1,52,028 है, यानी 2 प्रतिशत से भी कम का फ़र्क। कीमत में बैटरी शामिल नहीं है: इसके लिए स्वैपिंग प्लान लेना पड़ता है। Honda की जून 2025 की प्रेस रिलीज़ में महीने की कीमत Lite प्लान (20 kWh बिजली) के लिए ₹678, Basic (35 kWh) के लिए ₹1,999 और Advance (87 kWh) के लिए ₹3,599 थी। आज की प्लान कीमतें हम पक्की नहीं कर सके, इसलिए डीलर से पूछ लें।",
+    "bn": "Activa e:-র দামটা 2 জানুয়ারি 2027-এ Honda-র নিজের পেজে দেওয়া 'From' দাম; Honda কোনও শহরের নাম দেয়নি। RoadSync Duo-র দাম Honda দেয়নি, তাই সেটা ZigWheels-এর দিল্লির দাম; Autocar India-তে ₹1,52,028, তফাত 2 শতাংশেরও কম। দামের মধ্যে ব্যাটারি নেই: তার জন্য সোয়াপিং প্ল্যান নিতে হয়। Honda-র জুন 2025-এর প্রেস রিলিজে প্ল্যানের মাসিক দাম ছিল: Lite (20 kWh বিদ্যুৎ) ₹678, Basic (35 kWh) ₹1,999 আর Advance (87 kWh) ₹3,599। এখনকার প্ল্যানের দাম আমরা নিশ্চিত করতে পারিনি, তাই ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": null,
+    "power_ps": 8.2,
+    "torque_nm": 22,
+    "kerb_kg": 118,
+    "seat_mm": null,
+    "tank_l": null,
+    "mileage_kmpl": null,
+    "battery_kwh": 3,
+    "range_km": 102
+  },
+  "headline_source": "s2",
+  "headline_for": "Activa e:",
+  "mileage": {
+    "text": {
+      "en": "102 km (IDC) on both versions",
+      "hi": "दोनों वेरिएंट में 102 km (IDC)",
+      "bn": "দুটো ভ্যারিয়েন্টেই 102 km (IDC)"
+    },
+    "kind": "claimed",
+    "source": "s1"
+  },
+  "specs": [
+    {
+      "key": "battery",
+      "value": {
+        "en": "Two swappable lithium-ion packs of 1.5 kWh each, 3 kWh in total",
+        "hi": "1.5 kWh के दो लिथियम-आयन पैक, कुल 3 kWh, जिन्हें बदला जा सकता है",
+        "bn": "1.5 kWh-এর দুটো লিথিয়াম-আয়ন প্যাক, মোট 3 kWh, বদলে নেওয়া যায়"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "motor",
+      "value": {
+        "en": "Permanent magnet synchronous motor",
+        "hi": "परमानेंट मैग्नेट सिंक्रोनस मोटर",
+        "bn": "পার্মানেন্ট ম্যাগনেট সিঙ্ক্রোনাস মোটর"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "6 kW peak (about 8.2 PS)",
+        "hi": "6 kW पीक (करीब 8.2 PS)",
+        "bn": "পিক পাওয়ার 6 kW (প্রায় 8.2 PS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "22 Nm",
+        "hi": "22 Nm",
+        "bn": "22 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "range_claimed",
+      "value": {
+        "en": "102 km (IDC)",
+        "hi": "102 km (IDC)",
+        "bn": "102 km (IDC)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "charging",
+      "value": {
+        "en": "No home charging: the packs are swapped at Honda e:SWAP stations, within a minute according to Honda",
+        "hi": "घर पर चार्ज नहीं होता: पैक Honda e:SWAP स्टेशन पर बदले जाते हैं, Honda के मुताबिक एक मिनट के अंदर",
+        "bn": "বাড়িতে চার্জ হয় না: প্যাক Honda e:SWAP স্টেশনে বদলানো হয়, Honda-র হিসেবে এক মিনিটের মধ্যে"
+      },
+      "source": "a4"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "80 km/h",
+        "hi": "80 km/h",
+        "bn": "80 km/h"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "118 kg (Activa e:); 119 kg (RoadSync Duo)",
+        "hi": "118 kg (Activa e:); 119 kg (RoadSync Duo)",
+        "bn": "118 kg (Activa e:); 119 kg (RoadSync Duo)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "171 mm",
+        "hi": "171 mm",
+        "bn": "171 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,310 mm",
+        "hi": "1,310 mm",
+        "bn": "1,310 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,854 mm long, 700 mm wide, 1,125 mm high",
+        "hi": "1,854 mm लंबा, 700 mm चौड़ा, 1,125 mm ऊँचा",
+        "bn": "লম্বায় 1,854 mm, চওড়ায় 700 mm, উচ্চতায় 1,125 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "160 mm disc",
+        "hi": "160 mm डिस्क",
+        "bn": "160 mm ডিস্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS listed; combined braking",
+        "hi": "ABS का ज़िक्र नहीं है; कंबाइंड ब्रेकिंग",
+        "bn": "তালিকায় ABS নেই; কম্বাইন্ড ব্রেকিং"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Shock absorber with 3-step adjustment",
+        "hi": "3 स्टेप में एडजस्ट होने वाला शॉक एब्ज़ॉर्बर",
+        "bn": "3 ধাপে অ্যাডজাস্ট করা যায় এমন শক অ্যাবজর্বার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12, tubeless",
+        "hi": "90/90-12, ट्यूबलेस",
+        "bn": "90/90-12, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "110/80-12, tubeless",
+        "hi": "110/80-12, ट्यूबलेस",
+        "bn": "110/80-12, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Both: smart key, USB-C port, Econ, Standard and Sport modes, reverse mode, side-stand cut-off. RoadSync Duo only: navigation, calls and music through the app, live tracking, software updates over the air",
+        "hi": "दोनों में: स्मार्ट चाबी, USB-C पोर्ट, Econ, Standard और Sport मोड, रिवर्स मोड, साइड स्टैंड कट-ऑफ़। सिर्फ़ RoadSync Duo में: ऐप से नेविगेशन, कॉल और म्यूज़िक, लाइव ट्रैकिंग, ऑनलाइन सॉफ़्टवेयर अपडेट",
+        "bn": "দুটোতেই: স্মার্ট চাবি, USB-C পোর্ট, Econ, Standard ও Sport মোড, রিভার্স মোড, সাইড স্ট্যান্ড কাট-অফ। শুধু RoadSync Duo-তে: অ্যাপ দিয়ে নেভিগেশন, কল ও মিউজিক, লাইভ ট্র্যাকিং, অনলাইনে সফটওয়্যার আপডেট"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 50,000 km",
+        "hi": "3 साल या 50,000 km",
+        "bn": "3 বছর বা 50,000 km"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Pearl Shallow Blue",
+      "Pearl Misty White",
+      "Pearl Serenity Blue",
+      "Matt Foggy Silver Metallic",
+      "Pearl Igneous Black"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Honda Activa e: is an electric scooter whose two batteries you swap at a station instead of charging at home. It has a 102 km claimed range and an 80 km/h top speed, and needs a battery subscription on top of the price. It suits people who live or work near a Honda swap station in one of the few cities that have them.",
+    "hi": "Honda Activa e: एक इलेक्ट्रिक स्कूटर है, जिसकी दोनों बैटरियाँ घर पर चार्ज नहीं होतीं, स्टेशन पर बदली जाती हैं। रेंज का दावा 102 km और टॉप स्पीड 80 km/h है, और कीमत के अलावा बैटरी का सब्सक्रिप्शन भी लेना पड़ता है। यह उनके लिए ठीक है जिनका घर या दफ़्तर Honda के स्वैप स्टेशन के पास है, और ये स्टेशन गिने-चुने शहरों में ही हैं।",
+    "bn": "Honda Activa e: একটা ইলেকট্রিক স্কুটার, যার দুটো ব্যাটারি বাড়িতে চার্জ না দিয়ে স্টেশনে বদলে নিতে হয়। দাবি করা রেঞ্জ 102 km, টপ স্পিড 80 km/h, আর দামের উপরে ব্যাটারির সাবস্ক্রিপশনও লাগে। হাতে গোনা কয়েকটা শহরে Honda-র সোয়াপ স্টেশন আছে; যাঁদের বাড়ি বা অফিস তার কাছে, এটা তাঁদের জন্য।"
+  },
+  "suits": {
+    "en": [
+      "Flat dwellers with no charging point where they park, if a swap station is close",
+      "Daily commuters in Delhi, Mumbai or Bengaluru who do not want to wait for charging"
+    ],
+    "hi": [
+      "फ़्लैट में रहने वाले, जिनकी पार्किंग में चार्जिंग की सुविधा नहीं है, बशर्ते स्वैप स्टेशन पास हो",
+      "दिल्ली, मुंबई या बेंगलुरु में रोज़ आने-जाने वाले, जो चार्जिंग के लिए रुकना नहीं चाहते"
+    ],
+    "bn": [
+      "ফ্ল্যাটে থাকেন, পার্কিংয়ে চার্জ দেওয়ার ব্যবস্থা নেই, কিন্তু কাছেই সোয়াপ স্টেশন আছে, এমন মানুষ",
+      "দিল্লি, মুম্বই বা বেঙ্গালুরুতে রোজ যাতায়াত করেন আর চার্জের জন্য অপেক্ষা করতে চান না, এমন মানুষ"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Honda says a battery swap is done within a minute; the iQube, Chetak and Rizta have to be charged",
+      "Honda looks after the batteries, so replacing an old pack is not your job",
+      "Front disc brake and smart key on both versions; the iQube 2.3 kWh has a front drum",
+      "80 km/h top speed, against 68 km/h for the iQube 2.3 kWh"
+    ],
+    "hi": [
+      "Honda के मुताबिक बैटरी एक मिनट के अंदर बदल जाती है; iQube, Chetak और Rizta को चार्ज करना पड़ता है",
+      "बैटरी की देखरेख Honda करती है, इसलिए पुराना पैक बदलवाने की चिंता आपकी नहीं है",
+      "दोनों वेरिएंट में आगे डिस्क ब्रेक और स्मार्ट चाबी है; iQube 2.3 kWh में आगे ड्रम है",
+      "टॉप स्पीड 80 km/h, जबकि iQube 2.3 kWh की 68 km/h है"
+    ],
+    "bn": [
+      "Honda-র হিসেবে এক মিনিটের মধ্যে ব্যাটারি বদলানো যায়; iQube, Chetak আর Rizta-তে চার্জ দিতে হয়",
+      "ব্যাটারির দেখাশোনা Honda করে, তাই পুরনো প্যাক বদলানোর চিন্তা আপনার নয়",
+      "দুটো ভ্যারিয়েন্টেই সামনে ডিস্ক ব্রেক আর স্মার্ট চাবি; iQube 2.3 kWh-এ সামনে ড্রাম",
+      "টপ স্পিড 80 km/h, iQube 2.3 kWh-এর 68 km/h"
+    ]
+  },
+  "cons": {
+    "en": [
+      "You cannot charge it at home, unlike the iQube, Chetak and Rizta, so you depend on swap stations",
+      "The monthly battery plan is an extra cost that comes on top of the scooter's price",
+      "The batteries sit under the seat, so there is no boot like the Rizta's 34 litres"
+    ],
+    "hi": [
+      "इसे घर पर चार्ज नहीं कर सकते, जबकि iQube, Chetak और Rizta को कर सकते हैं, इसलिए आप स्वैप स्टेशन पर निर्भर रहते हैं",
+      "स्कूटर की कीमत के ऊपर बैटरी प्लान का मासिक खर्च अलग से आता है",
+      "बैटरियाँ सीट के नीचे हैं, इसलिए Rizta के 34 लीटर जैसा बूट स्पेस नहीं मिलता"
+    ],
+    "bn": [
+      "iQube, Chetak আর Rizta-র মতো বাড়িতে চার্জ দেওয়া যায় না, তাই সোয়াপ স্টেশনের উপর নির্ভর করতে হয়",
+      "স্কুটারের দামের উপরে প্রতি মাসে ব্যাটারি প্ল্যানের বাড়তি খরচ আছে",
+      "ব্যাটারি সিটের নিচে থাকে, তাই Rizta-র 34 লিটারের মতো বুট নেই"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "How does battery swapping work on the Activa e:?",
+        "hi": "Activa e: में बैटरी स्वैपिंग कैसे काम करती है?",
+        "bn": "Activa e:-তে ব্যাটারি সোয়াপিং কীভাবে হয়?"
+      },
+      "a": {
+        "en": "The scooter runs on two packs under the seat. When they run low you go to a Honda e:SWAP station, take both out and put in charged ones. Honda says this is done within a minute, and its app shows the nearest station. Autocar India explains that the scooter is yours but the batteries stay with Honda.",
+        "hi": "स्कूटर सीट के नीचे रखे दो बैटरी पैक से चलता है। चार्ज कम होने पर Honda e:SWAP स्टेशन जाइए, दोनों पैक निकालिए और चार्ज किए हुए पैक लगा लीजिए। Honda के मुताबिक यह काम एक मिनट के अंदर हो जाता है, और उसका ऐप सबसे पास का स्टेशन दिखाता है। Autocar India के मुताबिक स्कूटर आपका होता है, लेकिन बैटरी Honda की ही रहती है।",
+        "bn": "সিটের নিচে রাখা দুটো ব্যাটারি প্যাকে স্কুটারটা চলে। চার্জ কমে এলে Honda e:SWAP স্টেশনে গিয়ে দুটো প্যাক খুলে চার্জ দেওয়া প্যাক লাগিয়ে নিন। Honda-র হিসেবে এক মিনিটের মধ্যেই হয়ে যায়, আর ওদের অ্যাপে কাছের স্টেশন দেখা যায়। Autocar India জানাচ্ছে, স্কুটারটা আপনার, কিন্তু ব্যাটারি Honda-রই থাকে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Do I have to pay a battery subscription?",
+        "hi": "क्या बैटरी का सब्सक्रिप्शन लेना ज़रूरी है?",
+        "bn": "ব্যাটারির সাবস্ক্রিপশন কি নিতেই হয়?"
+      },
+      "a": {
+        "en": "Yes. Honda says swapping needs a separate subscription. Three plans have been announced, Lite, Basic and Advance, and each includes a set amount of energy a month. Autocar India says the bill depends on the month's total, not on a daily limit. Add the plan to any monthly cost or EMI you work out, and ask the dealer for the current rates.",
+        "hi": "हाँ। Honda के मुताबिक स्वैपिंग के लिए अलग सब्सक्रिप्शन चाहिए। तीन प्लान बताए गए हैं, Lite, Basic और Advance, और हर एक में महीने की तय बिजली शामिल है। Autocar India के मुताबिक बिल पूरे महीने के इस्तेमाल पर बनता है, रोज़ की सीमा पर नहीं। महीने का खर्च या EMI निकालते समय प्लान का पैसा भी जोड़ें, और आज के रेट डीलर से पूछ लें।",
+        "bn": "হ্যাঁ। Honda জানিয়েছে, সোয়াপিংয়ের জন্য আলাদা সাবস্ক্রিপশন লাগে। Lite, Basic আর Advance, এই তিনটে প্ল্যানের কথা জানানো হয়েছে, প্রতিটায় মাসে নির্দিষ্ট পরিমাণ বিদ্যুৎ ধরা আছে। Autocar India-র মতে বিল হয় সারা মাসের মোট ব্যবহারে, রোজের সীমায় নয়। মাসের খরচ বা EMI হিসেব করার সময় প্ল্যানের টাকাও ধরুন, আর এখনকার রেট ডিলারের কাছে জেনে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "In which cities can I buy the Honda Activa e:?",
+        "hi": "Honda Activa e: किन शहरों में मिलता है?",
+        "bn": "Honda Activa e: কোন কোন শহরে পাওয়া যায়?"
+      },
+      "a": {
+        "en": "Honda announced it for Delhi, Mumbai and Bengaluru, at selected dealers, and Autocar India also named only these three, because that is where the swap stations are. In November 2025 Autocar India also reported that none had been built from August to October that year. Honda still lists the scooter, but check with a dealer that one is in stock and that there is a station near you.",
+        "hi": "Honda ने इसे दिल्ली, मुंबई और बेंगलुरु के चुने हुए डीलरों के लिए घोषित किया था, और Autocar India ने भी यही तीन शहर बताए हैं, क्योंकि स्वैप स्टेशन यहीं हैं। Autocar India ने नवंबर 2025 में यह भी लिखा था कि उस साल अगस्त से अक्टूबर तक इसका प्रोडक्शन नहीं हुआ। Honda की साइट पर स्कूटर अब भी है, लेकिन डीलर से पूछ लें कि वह स्टॉक में है या नहीं और आपके पास कोई स्टेशन है या नहीं।",
+        "bn": "Honda এটা দিল্লি, মুম্বই আর বেঙ্গালুরুর বাছাই করা ডিলারদের জন্য ঘোষণা করেছিল, Autocar India-ও এই তিনটে শহরের কথাই লিখেছে, কারণ সোয়াপ স্টেশন সেখানেই। নভেম্বর 2025-এ Autocar India এ-ও জানিয়েছিল যে সে বছর আগস্ট থেকে অক্টোবর পর্যন্ত এটা তৈরি হয়নি। Honda-র সাইটে স্কুটারটা এখনও আছে, তবে স্টকে আছে কি না আর আপনার কাছে স্টেশন আছে কি না, ডিলারের কাছে জেনে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Activa e: the same as the Honda QC1 or QC3?",
+        "hi": "क्या Activa e: और Honda QC1 या QC3 एक ही स्कूटर हैं?",
+        "bn": "Activa e: আর Honda QC1 বা QC3 কি একই স্কুটার?"
+      },
+      "a": {
+        "en": "No, they are separate electric scooters. The QC1 and QC3 have a fixed battery that you charge, while the Activa e: uses packs you swap. This page covers only the Activa e:. The petrol Activa 110 and Activa 125 are different scooters again.",
+        "hi": "नहीं, ये अलग-अलग इलेक्ट्रिक स्कूटर हैं। QC1 और QC3 में फ़िक्स बैटरी है जिसे चार्ज करना होता है, जबकि Activa e: के पैक बदले जाते हैं। यह पेज सिर्फ़ Activa e: के बारे में है। पेट्रोल वाले Activa 110 और Activa 125 भी अलग स्कूटर हैं।",
+        "bn": "না, এগুলো আলাদা ইলেকট্রিক স্কুটার। QC1 আর QC3-তে ব্যাটারি স্কুটারেই লাগানো, চার্জ দিতে হয়; Activa e:-তে প্যাক বদলে নিতে হয়। এই পেজটা শুধু Activa e: নিয়ে। পেট্রোলের Activa 110 আর Activa 125-ও আলাদা স্কুটার।"
+      }
+    }
+  ],
+  "rivals": [
+    "tvs-iqube",
+    "bajaj-chetak",
+    "ather-rizta"
+  ],
+  "owner_note": "Honda shows 'From 1,20,133' with no city, so the city stays India as in the brand row; ZigWheels has 1,20,140 and Autocar India 1,20,133 for Delhi. Honda gives no RoadSync Duo price; ZigWheels 1,54,740, Autocar India 1,52,028. Current subscription prices and the station list are on Honda's battery company's site, which did not open; only the June 2025 figures are known, all three from Honda's own release table: Lite 678 (20 kWh), Basic 1,999 (35 kWh), Advance 3,599 (87 kWh). Autocar India gives 3,999 for the top plan in its June 2025 story and about 3,500 in its review; Honda's figure is used. Cities: Honda's November 2024 release; swapping was then live in Bengaluru and Delhi with Mumbai to follow. Autocar India said on 21 November 2025 that none had been built from August to October 2025; whether that has changed is not known, though Honda's brochure is dated October 2026. Honda states no seat height. The USB-C rating is 15 W on the page and 40 W in the brochure, so it is left out. That it cannot be charged at home, and the lack of a boot, come from ZigWheels and Autocar India; Honda only describes swapping. The EMI example and the running-cost calculator on this page leave out the battery plan; the questions say so.",
+  "battery_plan": true
+}

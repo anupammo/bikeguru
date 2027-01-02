@@ -1,0 +1,411 @@
+{
+  "slug": "bajaj-platina-110",
+  "brand": "bajaj-auto",
+  "name": "Bajaj Platina 110",
+  "short": "Platina 110",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "commuter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Bajaj Auto: Platina 110",
+      "url": "https://www.bajajauto.com/bikes/platina/platina-110",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Bajaj Auto: Platina 100",
+      "url": "https://www.bajajauto.com/bikes/platina/platina-100",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Bajaj Platina 110",
+      "url": "https://www.zigwheels.com/bajaj-bikes/platina/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Bajaj Platina 110",
+      "url": "https://www.autocarindia.com/bikes/bajaj/platina-110-h-gear",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Bajaj Platina 110 price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/bajaj/platina-110-h-gear/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Drum",
+      "price": 76794,
+      "source": "s1",
+      "note": {
+        "en": "Drum brakes with combined braking (CBS), tubeless tyres",
+        "hi": "कंबाइंड ब्रेकिंग (CBS) वाले ड्रम ब्रेक, ट्यूबलेस टायर",
+        "bn": "কম্বাইন্ড ব্রেকিং (CBS)-সহ ড্রাম ব্রেক, টিউবলেস টায়ার"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "The price is the Delhi ex-showroom figure on Bajaj's own page on 2 January 2027, and ZigWheels shows the same. Autocar India's page, updated on 26 December 2026, still shows ₹69,284. We use Bajaj's own figure. Ask the dealer for the current price.",
+    "hi": "यह दिल्ली की एक्स-शोरूम कीमत है, जो 2 जनवरी 2027 को Bajaj के अपने पेज पर दी गई थी। ZigWheels पर भी यही कीमत है। Autocar India के पेज पर, जो 26 दिसंबर 2026 को अपडेट हुआ था, अब भी ₹69,284 लिखा है। हमने Bajaj की अपनी कीमत ली है। ताज़ा कीमत डीलर से पूछ लें।",
+    "bn": "এটা দিল্লির এক্স-শোরুম দাম, 2 জানুয়ারি 2027-এ Bajaj-এর নিজের পেজে দেওয়া ছিল। ZigWheels-এও একই দাম। Autocar India-র পেজে, যেটা 26 ডিসেম্বর 2026-এ আপডেট হয়েছে, এখনও ₹69,284 লেখা। আমরা Bajaj-এর নিজের দামটাই নিয়েছি। এখনকার দাম ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 115.06,
+    "power_ps": 9.5,
+    "torque_nm": 9.9,
+    "kerb_kg": 116,
+    "seat_mm": 807,
+    "tank_l": 11,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "70 km/l, ARAI figure as listed by ZigWheels. Autocar India gives 70 to 72 km/l, also as an ARAI figure. Bajaj's page gives no mileage figure.",
+      "hi": "70 km/l, ZigWheels पर दिया गया ARAI का आँकड़ा। Autocar India 70 से 72 km/l बताती है, वह भी ARAI के आँकड़े के तौर पर। Bajaj के पेज पर माइलेज का कोई आँकड़ा नहीं दिया गया है।",
+      "bn": "70 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ। Autocar India 70 থেকে 72 km/l লিখেছে, সেটাও ARAI মাইলেজ হিসেবে। Bajaj-এর পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4-stroke, electronic fuel injection",
+        "hi": "सिंगल सिलेंडर, 4-स्ट्रोक, इलेक्ट्रॉनिक फ़्यूल इंजेक्शन",
+        "bn": "সিঙ্গল সিলিন্ডার, 4-স্ট্রোক, ইলেকট্রনিক ফুয়েল ইনজেকশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "115.06 cc",
+        "hi": "115.06 cc",
+        "bn": "115.06 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "6.99 kW (9.5 PS) at 7,500 rpm",
+        "hi": "6.99 kW (9.5 PS), 7,500 rpm पर",
+        "bn": "7,500 rpm-এ 6.99 kW (9.5 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "9.9 Nm at 5,500 rpm",
+        "hi": "9.9 Nm, 5,500 rpm पर",
+        "bn": "5,500 rpm-এ 9.9 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "4-speed",
+        "hi": "4-स्पीड",
+        "bn": "4-স্পিড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "11 litres",
+        "hi": "11 लीटर",
+        "bn": "11 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "90 km/h (claimed)",
+        "hi": "90 km/h (कंपनी का दावा)",
+        "bn": "90 km/h (কোম্পানির দাবি)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "116 kg according to Bajaj; ZigWheels lists 119 kg",
+        "hi": "Bajaj के मुताबिक 116 kg; ZigWheels पर 119 kg",
+        "bn": "Bajaj-এর তথ্য অনুযায়ী 116 kg; ZigWheels-এ 119 kg"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "807 mm",
+        "hi": "807 mm",
+        "bn": "807 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "200 mm",
+        "hi": "200 mm",
+        "bn": "200 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,255 mm",
+        "hi": "1,255 mm",
+        "bn": "1,255 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,006 mm long, 729 mm wide, 1,100 mm high",
+        "hi": "2,006 mm लंबी, 729 mm चौड़ी, 1,100 mm ऊँची",
+        "bn": "লম্বায় 2,006 mm, চওড়ায় 729 mm, উচ্চতায় 1,100 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "110 mm drum",
+        "hi": "110 mm ड्रम",
+        "bn": "110 mm ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS; combined braking system (CBS)",
+        "hi": "ABS नहीं है; कंबाइंड ब्रेकिंग सिस्टम (CBS) है",
+        "bn": "ABS নেই; কম্বাইন্ড ব্রেকিং সিস্টেম (CBS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork, 135 mm travel",
+        "hi": "टेलिस्कोपिक फ़ोर्क, 135 mm ट्रैवल",
+        "bn": "টেলিস্কোপিক ফর্ক, 135 mm ট্রাভেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "SOS shock absorbers with Nitrox canister, 110 mm travel",
+        "hi": "Nitrox कैनिस्टर वाले SOS शॉक एब्ज़ॉर्बर, 110 mm ट्रैवल",
+        "bn": "Nitrox ক্যানিস্টার-সহ SOS শক অ্যাবজর্বার, 110 mm ট্রাভেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "80/100-17, tubeless",
+        "hi": "80/100-17, ट्यूबलेस",
+        "bn": "80/100-17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "80/100-17, tubeless",
+        "hi": "80/100-17, ट्यूबलेस",
+        "bn": "80/100-17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "LED DRL with an HS1 bulb headlamp, analogue meter, long quilted seat; hand guards, according to Autocar India; self and kick start and alloy wheels, according to ZigWheels",
+        "hi": "LED DRL के साथ HS1 बल्ब वाला हेडलैंप, एनालॉग मीटर, लंबी क्विल्टेड सीट; Autocar India के मुताबिक हैंड गार्ड; ZigWheels के मुताबिक सेल्फ़ और किक स्टार्ट और अलॉय व्हील",
+        "bn": "LED DRL-সহ HS1 বাল্বের হেডল্যাম্প, অ্যানালগ মিটার, লম্বা কুইল্টেড সিট; Autocar India অনুযায়ী হ্যান্ড গার্ড; ZigWheels অনুযায়ী সেলফ ও কিক স্টার্ট আর অ্যালয় হুইল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "5 years or 75,000 km, as listed by ZigWheels",
+        "hi": "5 साल या 75,000 km, ZigWheels के मुताबिक",
+        "bn": "5 বছর বা 75,000 km, ZigWheels অনুযায়ী"
+      },
+      "source": "z1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Black-Red",
+      "Black-White",
+      "Blue",
+      "Red"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Bajaj Platina 110 is a 115.06 cc commuter motorcycle with a 4-speed gearbox, an 11 litre tank and 200 mm of ground clearance. It is sold in one version with drum brakes and tubeless tyres. It is aimed at daily riders who deal with rough roads.",
+    "hi": "Bajaj Platina 110 एक 115.06 cc की कम्यूटर बाइक है, जिसमें 4-स्पीड गियरबॉक्स, 11 लीटर का टैंक और 200 mm का ग्राउंड क्लीयरेंस है। यह एक ही वेरिएंट में आती है, जिसमें ड्रम ब्रेक और ट्यूबलेस टायर हैं। यह उन लोगों के लिए है जो रोज़ खराब सड़कों पर चलाते हैं।",
+    "bn": "Bajaj Platina 110 একটা 115.06 cc কমিউটার মোটরসাইকেল, এতে আছে 4-স্পিড গিয়ারবক্স, 11 লিটারের ট্যাঙ্ক আর 200 mm গ্রাউন্ড ক্লিয়ারেন্স। একটাই ভ্যারিয়েন্ট, তাতে ড্রাম ব্রেক ও টিউবলেস টায়ার। বাইকটা তাঁদের জন্য, যাঁরা রোজ খারাপ রাস্তায় চালান।"
+  },
+  "suits": {
+    "en": [
+      "Daily riders whose route has rough roads and high speed breakers",
+      "Riders who often carry a pillion and want a long seat",
+      "Commuters who want fewer fuel stops"
+    ],
+    "hi": [
+      "रोज़ चलाने वाले, जिनके रास्ते में खराब सड़कें और ऊँचे स्पीड ब्रेकर हैं",
+      "जो अक्सर किसी को पीछे बैठाते हैं और लंबी सीट चाहते हैं",
+      "रोज़ आने-जाने वाले, जो कम बार पेट्रोल भरवाना चाहते हैं"
+    ],
+    "bn": [
+      "যাঁদের রোজকার পথে খারাপ রাস্তা আর উঁচু স্পিড ব্রেকার পড়ে",
+      "যাঁরা প্রায়ই পিছনে কাউকে বসান আর লম্বা সিট চান",
+      "যাঁরা রোজ যাতায়াত করেন, কিন্তু বারবার তেল ভরতে চান না"
+    ]
+  },
+  "pros": {
+    "en": [
+      "200 mm of ground clearance, against 165 to 175 mm on the rivals here",
+      "9.5 PS and 9.9 Nm, while the rivals here make about 7.4 to 8.2 PS",
+      "11 litre tank, against 9 to 10 litres on the rivals here",
+      "Tubeless tyres at both ends"
+    ],
+    "hi": [
+      "ग्राउंड क्लीयरेंस 200 mm है, जबकि यहाँ दी गई दूसरी बाइकों का 165 से 175 mm",
+      "9.5 PS और 9.9 Nm, जबकि यहाँ दी गई दूसरी बाइकों की पावर करीब 7.4 से 8.2 PS है",
+      "11 लीटर का टैंक, जबकि यहाँ दी गई दूसरी बाइकों में 9 से 10 लीटर का",
+      "आगे और पीछे दोनों टायर ट्यूबलेस हैं"
+    ],
+    "bn": [
+      "গ্রাউন্ড ক্লিয়ারেন্স 200 mm, এখানকার প্রতিদ্বন্দ্বীগুলোতে 165 থেকে 175 mm",
+      "9.5 PS ও 9.9 Nm, এখানকার প্রতিদ্বন্দ্বীগুলোর পাওয়ার প্রায় 7.4 থেকে 8.2 PS",
+      "11 লিটারের ট্যাঙ্ক, এখানকার প্রতিদ্বন্দ্বীগুলোতে 9 থেকে 10 লিটার",
+      "সামনে-পিছনে দুটোই টিউবলেস টায়ার"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Starts higher than the HF Deluxe, Shine 100 and TVS Sport",
+      "Seat is 807 mm high, while the Splendor+, Shine 100 and TVS Sport have 785 to 790 mm",
+      "At 116 kg, heavier than the rivals here, which weigh 99 to 112 kg"
+    ],
+    "hi": [
+      "शुरुआती कीमत HF Deluxe, Shine 100 और TVS Sport से ज़्यादा है",
+      "सीट 807 mm ऊँची है, जबकि Splendor+, Shine 100 और TVS Sport की 785 से 790 mm",
+      "वज़न 116 kg है, जो यहाँ दी गई दूसरी बाइकों से ज़्यादा है; उनका 99 से 112 kg है"
+    ],
+    "bn": [
+      "শুরুর দাম HF Deluxe, Shine 100 আর TVS Sport-এর চেয়ে বেশি",
+      "সিট 807 mm উঁচু, Splendor+, Shine 100 আর TVS Sport-এ 785 থেকে 790 mm",
+      "ওজন 116 kg, এখানকার প্রতিদ্বন্দ্বীগুলোর চেয়ে বেশি; সেগুলোর 99 থেকে 112 kg"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Platina 110 and the Platina 100?",
+        "hi": "Platina 110 और Platina 100 में क्या फ़र्क है?",
+        "bn": "Platina 110 আর Platina 100-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "They are separate bikes. The Platina 100 costs less and has a 99.59 cc engine with 8.2 PS and 8.3 Nm, and tube tyres. The Platina 110 has 9.5 PS, 9.9 Nm and tubeless tyres. Both have a 4-speed gearbox, an 11 litre tank and an 807 mm seat.",
+        "hi": "ये दो अलग बाइकें हैं। Platina 100 की कीमत कम है। उसमें 99.59 cc का इंजन है, जो 8.2 PS और 8.3 Nm देता है, और टायर ट्यूब वाले हैं। Platina 110 में 9.5 PS, 9.9 Nm और ट्यूबलेस टायर मिलते हैं। दोनों में 4-स्पीड गियरबॉक्स, 11 लीटर का टैंक और 807 mm ऊँची सीट है।",
+        "bn": "দুটো আলাদা বাইক। Platina 100-এর দাম কম। তাতে 99.59 cc ইঞ্জিন, পাওয়ার 8.2 PS ও টর্ক 8.3 Nm, আর টিউব টায়ার। Platina 110-এ 9.5 PS, 9.9 Nm আর টিউবলেস টায়ার। দুটোতেই 4-স্পিড গিয়ারবক্স, 11 লিটারের ট্যাঙ্ক আর 807 mm উঁচু সিট।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Bajaj Platina 110 have ABS?",
+        "hi": "क्या Bajaj Platina 110 में ABS है?",
+        "bn": "Bajaj Platina 110-এ কি ABS আছে?"
+      },
+      "a": {
+        "en": "No. The version on sale has drum brakes with a combined braking system (CBS). Autocar India says the earlier ABS version has been discontinued.",
+        "hi": "नहीं। अभी बिक रहे वेरिएंट में कंबाइंड ब्रेकिंग सिस्टम (CBS) वाले ड्रम ब्रेक हैं। Autocar India के मुताबिक पहले वाला ABS वेरिएंट बंद हो चुका है।",
+        "bn": "না। এখন যে ভ্যারিয়েন্ট বিক্রি হচ্ছে, তাতে কম্বাইন্ড ব্রেকিং সিস্টেম (CBS)-সহ ড্রাম ব্রেক। Autocar India-র তথ্য অনুযায়ী আগের ABS ভ্যারিয়েন্ট বন্ধ হয়ে গেছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Platina 110 have 4 or 5 gears?",
+        "hi": "Platina 110 में 4 गियर हैं या 5?",
+        "bn": "Platina 110-এ 4টে গিয়ার নাকি 5টা?"
+      },
+      "a": {
+        "en": "Bajaj lists a 4-speed gearbox for the current bike. The 5-speed gearbox was on the earlier Platina 110 H-Gear, according to Autocar India, though parts of its page still say 5-speed for the current bike too.",
+        "hi": "Bajaj के मुताबिक अभी की बाइक में 4-स्पीड गियरबॉक्स है। Autocar India के मुताबिक 5-स्पीड गियरबॉक्स पहले वाली Platina 110 H-Gear में था, हालाँकि उसके पेज पर कुछ जगह अभी की बाइक के लिए भी 5-स्पीड लिखा है।",
+        "bn": "Bajaj-এর তথ্য অনুযায়ী এখনকার বাইকে 4-স্পিড গিয়ারবক্স। Autocar India-র তথ্য অনুযায়ী 5-স্পিড গিয়ারবক্স ছিল আগের Platina 110 H-Gear-এ, যদিও তাদের পেজে কয়েক জায়গায় এখনকার বাইকের ক্ষেত্রেও 5-স্পিড লেখা।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which colours does the Platina 110 come in?",
+        "hi": "Platina 110 किन रंगों में मिलती है?",
+        "bn": "Platina 110 কোন কোন রঙে পাওয়া যায়?"
+      },
+      "a": {
+        "en": "Bajaj shows four: Black-Red, Black-White, Blue and Red. The price is the same for all of them.",
+        "hi": "Bajaj के पेज पर चार रंग हैं: Black-Red, Black-White, Blue और Red। सबकी कीमत एक ही है।",
+        "bn": "Bajaj-এর পেজে চারটে রং আছে: Black-Red, Black-White, Blue ও Red। সবকটার দাম একই।"
+      }
+    }
+  ],
+  "rivals": [
+    "hero-splendor-plus",
+    "honda-shine-100",
+    "tvs-sport",
+    "hero-hf-deluxe"
+  ],
+  "owner_note": "New page. Price read on Bajaj's rendered page (Delhi) on 2 January 2027: 76,794 for every colour, the same as the brand row and ZigWheels. CONFLICT: Autocar India (26 December 2026) has 69,284, about 10 percent lower; named in the price note only, because Bajaj's own page gives the price. Bajaj's variant box says Platina 110 and its FAQ says Platina 110 Drum; the variant is named Drum. Bajaj gives 115.06 cc, 9.5 PS, 9.9 Nm, 116 kg and 729 mm width; ZigWheels still has 115.45 cc, 8.6 PS, 9.81 Nm, 119 kg and 741 mm, which look like the older bike. Kerb weight, seat height, clearance, wheelbase, size, top speed, meter and headlamp are in the spec data of Bajaj's page, some of it behind the See more button. Autocar India's page is mixed: its text says 4-speed in one place and 5-speed in others, and its address still has h-gear in it; Bajaj's 4-speed is used. ZigWheels has 70 km/l ARAI and Autocar India 70 to 72, so there is no headline mileage. ZigWheels shows the H-Gear as discontinued since April 2022. The Platina 100 (71,238) is a separate page on Bajaj's site. Owner mileage figures are left out."
+}

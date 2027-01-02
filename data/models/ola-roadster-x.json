@@ -1,0 +1,418 @@
+{
+  "slug": "ola-roadster-x",
+  "brand": "ola-scooter",
+  "name": "Ola Roadster X",
+  "short": "Ola Roadster X",
+  "status": "on-sale",
+  "fuel": "electric",
+  "segment": "commuter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Ola Electric: home page with current starting prices",
+      "url": "https://www.olaelectric.com/",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Ola Electric: Roadster X and Roadster X+",
+      "url": "https://www.olaelectric.com/motorcycles/roadster-x",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Ola Roadster X",
+      "url": "https://www.zigwheels.com/ola-electric-bikes/roadster-x/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Ola Roadster X specifications",
+      "url": "https://www.zigwheels.com/ola-electric-bikes/roadster-x/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Ola Roadster X price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/ola-electric/roadster-x/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Ola Roadster X specifications",
+      "url": "https://www.autocarindia.com/bikes/ola-electric/roadster-x/specifications",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "India (Ola states no city)",
+  "variants": [
+    {
+      "name": "Roadster X 2.5 kWh",
+      "price": 105280,
+      "source": "s1",
+      "note": {
+        "en": "Starting price. 140 km IDC range, 105 km/h top speed",
+        "hi": "शुरुआती कीमत। 140 km की IDC रेंज, 105 km/h की टॉप स्पीड",
+        "bn": "শুরুর দাম। IDC রেঞ্জ 140 km, টপ স্পিড 105 km/h"
+      }
+    },
+    {
+      "name": "Roadster X 3.5 kWh",
+      "price": 126999,
+      "source": "s2",
+      "note": {
+        "en": "196 km IDC range, 118 km/h top speed",
+        "hi": "196 km की IDC रेंज, 118 km/h की टॉप स्पीड",
+        "bn": "IDC রেঞ্জ 196 km, টপ স্পিড 118 km/h"
+      }
+    },
+    {
+      "name": "Roadster X 4.5 kWh",
+      "price": 135999,
+      "source": "s2",
+      "note": {
+        "en": "252 km IDC range, 118 km/h top speed",
+        "hi": "252 km की IDC रेंज, 118 km/h की टॉप स्पीड",
+        "bn": "IDC রেঞ্জ 252 km, টপ স্পিড 118 km/h"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "The 2.5 kWh price is the starting price on Ola's home page and its Roadster X page. The 3.5 and 4.5 kWh prices are from the comparison table on the Roadster X page, where you choose a version, and ZigWheels shows all three figures for Delhi. That table first opens with an older price of ₹94,999 for the 4.5 kWh, which is below the starting price, so we have not used it. Autocar India's Delhi table is lower, at ₹1,14,999 for the 3.5 kWh and ₹1,29,999 for the 4.5 kWh; we do not use it, because Ola's own page gives the prices. Ola's home page says prices will reset soon, so ask for a written quote.",
+    "hi": "2.5 kWh की कीमत Ola के होम पेज और Roadster X पेज पर दी गई शुरुआती कीमत है। 3.5 और 4.5 kWh की कीमतें Roadster X पेज की तुलना वाली टेबल से हैं, जिसमें वेरिएंट चुनना होता है, और ZigWheels पर दिल्ली के लिए तीनों कीमतें यही हैं। वह टेबल खुलते ही 4.5 kWh की पुरानी कीमत ₹94,999 दिखाती है, जो शुरुआती कीमत से भी कम है, इसलिए हमने उसे नहीं लिया। Autocar India की दिल्ली की टेबल में कीमतें कम हैं, 3.5 kWh की ₹1,14,999 और 4.5 kWh की ₹1,29,999; हमने उन्हें नहीं लिया, क्योंकि Ola के अपने पेज पर कीमतें दी हुई हैं। Ola के होम पेज पर लिखा है कि कीमतें जल्द रीसेट होंगी, इसलिए लिखित कोटेशन माँगें।",
+    "bn": "2.5 kWh-এর দাম Ola-র হোম পেজ আর Roadster X পেজে দেওয়া শুরুর দাম। 3.5 আর 4.5 kWh-এর দাম Roadster X পেজের তুলনার টেবিল থেকে নেওয়া, যেখানে ভ্যারিয়েন্ট বেছে নিতে হয়; ZigWheels-এ দিল্লির জন্য তিনটে দামই এক। টেবিলটা খুললে প্রথমে 4.5 kWh-এর পুরনো দাম ₹94,999 দেখায়, যা শুরুর দামের চেয়েও কম, তাই সেটা আমরা নিইনি। Autocar India-র দিল্লির টেবিলে দাম কম, 3.5 kWh-এর ₹1,14,999 আর 4.5 kWh-এর ₹1,29,999; সেগুলো আমরা নিইনি, কারণ Ola-র নিজের পেজেই দাম দেওয়া আছে। Ola-র হোম পেজে লেখা আছে দাম শিগগিরই বদলাবে, তাই লিখিত কোটেশন চেয়ে নিন।"
+  },
+  "headline": {
+    "cc": null,
+    "power_ps": 9.5,
+    "torque_nm": 58,
+    "kerb_kg": 127,
+    "seat_mm": 777,
+    "tank_l": null,
+    "mileage_kmpl": null,
+    "battery_kwh": 2.5,
+    "range_km": 140
+  },
+  "headline_source": "s2",
+  "headline_for": "Roadster X 2.5 kWh",
+  "mileage": {
+    "text": {
+      "en": "140 km (2.5 kWh), 196 km (3.5 kWh) or 252 km (4.5 kWh), IDC figures",
+      "hi": "140 km (2.5 kWh), 196 km (3.5 kWh) या 252 km (4.5 kWh), ये IDC के आँकड़े हैं",
+      "bn": "140 km (2.5 kWh), 196 km (3.5 kWh) বা 252 km (4.5 kWh), IDC রেঞ্জ"
+    },
+    "kind": "claimed",
+    "source": "s2"
+  },
+  "specs": [
+    {
+      "key": "battery",
+      "value": {
+        "en": "2.5, 3.5 or 4.5 kWh",
+        "hi": "2.5, 3.5 या 4.5 kWh",
+        "bn": "2.5, 3.5 বা 4.5 kWh"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "motor",
+      "value": {
+        "en": "Mid-drive motor with chain drive",
+        "hi": "चेन ड्राइव के साथ मिड-ड्राइव मोटर",
+        "bn": "চেন ড্রাইভ সহ মিড-ড্রাইভ মোটর"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "7 kW peak (about 9.5 PS)",
+        "hi": "7 kW पीक (करीब 9.5 PS)",
+        "bn": "পিক পাওয়ার 7 kW (প্রায় 9.5 PS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "58 Nm",
+        "hi": "58 Nm",
+        "bn": "58 Nm"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "range_claimed",
+      "value": {
+        "en": "IDC: 140 km (2.5 kWh), 196 km (3.5 kWh), 252 km (4.5 kWh)",
+        "hi": "IDC: 140 km (2.5 kWh), 196 km (3.5 kWh), 252 km (4.5 kWh)",
+        "bn": "IDC: 140 km (2.5 kWh), 196 km (3.5 kWh), 252 km (4.5 kWh)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "charging",
+      "value": {
+        "en": "0 to 80%: 6.2 h (2.5 kWh), 4.6 h (3.5 kWh), 5.9 h (4.5 kWh). ZigWheels and Autocar India list 4.9 h for the 4.5 kWh",
+        "hi": "0 से 80%: 6.2 घंटे (2.5 kWh), 4.6 घंटे (3.5 kWh), 5.9 घंटे (4.5 kWh)। ZigWheels और Autocar India पर 4.5 kWh के लिए 4.9 घंटे हैं",
+        "bn": "0 থেকে 80%: 6.2 ঘণ্টা (2.5 kWh), 4.6 ঘণ্টা (3.5 kWh), 5.9 ঘণ্টা (4.5 kWh)। ZigWheels ও Autocar India-তে 4.5 kWh-এর জন্য 4.9 ঘণ্টা"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "105 km/h (2.5 kWh); 118 km/h (3.5 and 4.5 kWh)",
+        "hi": "105 km/h (2.5 kWh); 118 km/h (3.5 और 4.5 kWh)",
+        "bn": "105 km/h (2.5 kWh); 118 km/h (3.5 ও 4.5 kWh)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "127 kg, from Autocar India",
+        "hi": "127 kg, Autocar India के मुताबिक",
+        "bn": "127 kg, Autocar India-র হিসেবে"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "777 mm",
+        "hi": "777 mm",
+        "bn": "777 mm"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "180 mm",
+        "hi": "180 mm",
+        "bn": "180 mm"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,301.9 mm",
+        "hi": "1,301.9 mm",
+        "bn": "1,301.9 mm"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,015 mm long, 831 mm wide, 1,235 mm high",
+        "hi": "2,015 mm लंबी, 831 mm चौड़ी, 1,235 mm ऊँची",
+        "bn": "লম্বায় 2,015 mm, চওড়ায় 831 mm, উচ্চতায় 1,235 mm"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "Drum",
+        "hi": "ड्रम",
+        "bn": "ড্রাম"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "Drum",
+        "hi": "ड्रम",
+        "bn": "ড্রাম"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "ZigWheels lists single-channel ABS; Autocar India lists combined braking. Ola only mentions brake-by-wire with energy recovery",
+        "hi": "ZigWheels पर सिंगल-चैनल ABS है; Autocar India पर कंबाइंड ब्रेकिंग। Ola सिर्फ़ ब्रेक-बाय-वायर और रीजेनरेटिव ब्रेकिंग बताती है",
+        "bn": "ZigWheels-এ সিঙ্গল-চ্যানেল ABS, Autocar India-তে কম্বাইন্ড ব্রেকিং লেখা। Ola শুধু ব্রেক-বাই-ওয়্যার আর রিজেনারেটিভ ব্রেকিংয়ের কথা বলেছে"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork, 130 mm travel",
+        "hi": "टेलिस्कोपिक फ़ोर्क, 130 mm ट्रैवल",
+        "bn": "টেলিস্কোপিক ফর্ক, 130 mm ট্র্যাভেল"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Two adjustable shock absorbers",
+        "hi": "एडजस्ट होने वाले दो शॉक एब्ज़ॉर्बर",
+        "bn": "দুটো অ্যাডজাস্ট করা যায় এমন শক অ্যাবজর্বার"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "80/100-18, tubeless",
+        "hi": "80/100-18, ट्यूबलेस",
+        "bn": "80/100-18, টিউবলেস"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "100/90-17, tubeless; ZigWheels lists 110/80-17 for the 4.5 kWh",
+        "hi": "100/90-17, ट्यूबलेस; ZigWheels पर 4.5 kWh के लिए 110/80-17 है",
+        "bn": "100/90-17, টিউবলেস; ZigWheels-এ 4.5 kWh-এর জন্য 110/80-17"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Eco, Normal and Sport modes; cruise control; parking assist; software updates over the air; removable charger that plugs into a 5 A socket; 3.27 litre storage space when the charger is out. ZigWheels lists a 4.3 inch LCD",
+        "hi": "Eco, Normal और Sport मोड; क्रूज़ कंट्रोल; पार्किंग असिस्ट; ऑनलाइन सॉफ़्टवेयर अपडेट; 5 A सॉकेट से चलने वाला चार्जर, जिसे निकाला जा सकता है; चार्जर निकालने पर 3.27 लीटर की जगह। ZigWheels पर 4.3 इंच का LCD बताया गया है",
+        "bn": "Eco, Normal ও Sport মোড; ক্রুজ কন্ট্রোল; পার্কিং অ্যাসিস্ট; অনলাইনে সফটওয়্যার আপডেট; 5 A সকেটে চলা চার্জার, খুলে নেওয়া যায়; চার্জার খুললে 3.27 লিটার জায়গা। ZigWheels-এ 4.3 ইঞ্চির LCD লেখা আছে"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 50,000 km on the battery",
+        "hi": "बैटरी पर 3 साल या 50,000 km",
+        "bn": "ব্যাটারিতে 3 বছর বা 50,000 km"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Ceramic White",
+      "Industrial Silver",
+      "Metallic Black",
+      "Pine Green",
+      "Stellar Blue"
+    ],
+    "source": "z1"
+  },
+  "summary": {
+    "en": "The Ola Roadster X is an electric motorcycle, not a scooter, with a 7 kW mid-mounted motor and a choice of three batteries. It has 18 and 17 inch wheels, a chain drive and no clutch or gears. It suits commuters who like the way a motorcycle sits and can charge where they park.",
+    "hi": "Ola Roadster X स्कूटर नहीं, इलेक्ट्रिक मोटरसाइकिल है, जिसमें 7 kW की मिड-ड्राइव मोटर और तीन बैटरी विकल्प हैं। इसमें 18 और 17 इंच के पहिए और चेन ड्राइव है, पर क्लच या गियर नहीं। यह रोज़ आने-जाने वाले उन लोगों के लिए ठीक है जिन्हें मोटरसाइकिल की बैठक पसंद है और जो पार्किंग की जगह पर चार्ज कर सकते हैं।",
+    "bn": "Ola Roadster X স্কুটার নয়, ইলেকট্রিক মোটরসাইকেল, তাতে 7 kW মিড-ড্রাইভ মোটর আর তিন রকম ব্যাটারি। চাকা 18 আর 17 ইঞ্চির, চেন ড্রাইভ আছে, ক্লাচ বা গিয়ার নেই। রোজের যাতায়াতে যাঁরা মোটরসাইকেলের মতো বসতে পছন্দ করেন আর পার্কিংয়ের জায়গায় চার্জ দিতে পারেন, এটা তাঁদের জন্য।"
+  },
+  "suits": {
+    "en": [
+      "Daily commuters who want a motorcycle but no petrol, clutch or gears",
+      "Riders on rough city roads who prefer larger wheels than a scooter has",
+      "Riders with a longer daily run, who can look at the 4.5 kWh version"
+    ],
+    "hi": [
+      "रोज़ आने-जाने वाले, जिन्हें मोटरसाइकिल चाहिए पर पेट्रोल, क्लच और गियर नहीं",
+      "खराब सड़कों पर चलने वाले, जिन्हें स्कूटर से बड़े पहिए पसंद हैं",
+      "जिनका रोज़ का सफ़र लंबा है, वे 4.5 kWh वाला वेरिएंट देख सकते हैं"
+    ],
+    "bn": [
+      "রোজ যাতায়াত করেন, মোটরসাইকেল চান কিন্তু পেট্রোল, ক্লাচ বা গিয়ার চান না, এমন মানুষ",
+      "যাঁরা খারাপ রাস্তায় চালান আর স্কুটারের চেয়ে বড় চাকা পছন্দ করেন",
+      "যাঁদের রোজের পথ বেশি, তাঁরা 4.5 kWh ভ্যারিয়েন্ট দেখতে পারেন"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Three battery sizes, with claimed range from 140 km to 252 km",
+      "Top speed of 105 km/h on the 2.5 kWh version, against 101 km/h for the Ola S1 X 2 kWh and 68 or 69 km/h for the TVS Orbiter",
+      "18 inch front and 17 inch rear wheels; the Ola S1 X scooter has 12 inch ones",
+      "The charger works from an ordinary 5 A socket"
+    ],
+    "hi": [
+      "तीन बैटरी साइज़, कंपनी के दावे के हिसाब से रेंज 140 km से 252 km तक",
+      "2.5 kWh वेरिएंट की टॉप स्पीड 105 km/h है, जबकि Ola S1 X 2 kWh की 101 km/h और TVS Orbiter की 68 या 69 km/h",
+      "आगे 18 इंच और पीछे 17 इंच के पहिए; Ola S1 X स्कूटर में 12 इंच के हैं",
+      "चार्जर साधारण 5 A सॉकेट से चलता है"
+    ],
+    "bn": [
+      "তিন রকম ব্যাটারি, কোম্পানির দাবি অনুযায়ী রেঞ্জ 140 km থেকে 252 km",
+      "2.5 kWh ভ্যারিয়েন্টের টপ স্পিড 105 km/h, Ola S1 X 2 kWh-এর 101 km/h আর TVS Orbiter-এর 68 বা 69 km/h",
+      "সামনে 18 ইঞ্চি আর পিছনে 17 ইঞ্চির চাকা; Ola S1 X স্কুটারে 12 ইঞ্চির",
+      "চার্জার সাধারণ 5 A সকেটেই চলে"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Only 3.27 litres of storage, and only with the charger taken out; the S1 X and Orbiter scooters have a 34 litre boot",
+      "The 2.5 kWh version takes 6.2 hours to reach 80%; the S1 X 2 kWh takes 4 h 50 min",
+      "Drum brakes at both ends; the Vida VX2 Plus and the Roadster X+ have a front disc"
+    ],
+    "hi": [
+      "सामान के लिए सिर्फ़ 3.27 लीटर जगह, वह भी चार्जर निकालने पर; S1 X और Orbiter स्कूटर में 34 लीटर का बूट स्पेस है",
+      "2.5 kWh वाले वेरिएंट को 80% तक चार्ज होने में 6.2 घंटे लगते हैं; S1 X 2 kWh को 4 घंटे 50 मिनट",
+      "आगे-पीछे दोनों तरफ़ ड्रम ब्रेक; Vida VX2 Plus और Roadster X+ में आगे डिस्क है"
+    ],
+    "bn": [
+      "জিনিস রাখার জায়গা মাত্র 3.27 লিটার, তাও চার্জার খুলে রাখলে; S1 X আর Orbiter স্কুটারে 34 লিটারের বুট",
+      "2.5 kWh ভ্যারিয়েন্টের 80% চার্জ হতে 6.2 ঘণ্টা লাগে; S1 X 2 kWh-এর 4 ঘণ্টা 50 মিনিট",
+      "সামনে-পিছনে দুটোতেই ড্রাম ব্রেক; Vida VX2 Plus আর Roadster X+-এ সামনে ডিস্ক আছে"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Roadster X and the Roadster X+?",
+        "hi": "Roadster X और Roadster X+ में क्या फ़र्क है?",
+        "bn": "Roadster X আর Roadster X+-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Ola sells them as two models on one web page. The X+ has 11 kW of peak power against 7 kW, a 125 km/h top speed, a front disc brake and a 4.5 or 9.1 kWh battery. With the 4.5 kWh battery both have the same claimed range, 252 km. The prices on this page are only for the Roadster X.",
+        "hi": "Ola इन्हें एक ही वेब पेज पर दो अलग मॉडल के तौर पर बेचती है। X+ की पीक पावर 7 kW की जगह 11 kW है, टॉप स्पीड 125 km/h है, आगे डिस्क ब्रेक है और बैटरी 4.5 या 9.1 kWh की है। 4.5 kWh बैटरी के साथ दोनों की रेंज का दावा एक ही है, 252 km। इस पेज की कीमतें सिर्फ़ Roadster X की हैं।",
+        "bn": "Ola একই ওয়েব পেজে এ দুটোকে আলাদা মডেল হিসেবে বিক্রি করে। X+-এর পিক পাওয়ার 7 kW-এর বদলে 11 kW, টপ স্পিড 125 km/h, সামনে ডিস্ক ব্রেক আর ব্যাটারি 4.5 বা 9.1 kWh। 4.5 kWh ব্যাটারিতে দুটোর দাবি করা রেঞ্জ একই, 252 km। এই পেজের দামগুলো শুধু Roadster X-এর।"
+      }
+    },
+    {
+      "q": {
+        "en": "Why is the Roadster X compared with scooters here?",
+        "hi": "यहाँ Roadster X की तुलना स्कूटरों से क्यों है?",
+        "bn": "এখানে Roadster X-এর তুলনা স্কুটারের সঙ্গে কেন?"
+      },
+      "a": {
+        "en": "The Ola S1 X, TVS Orbiter and Vida VX2 are scooters; we picked them because their starting prices are close and they are electric too. They give you a floorboard and a large boot. The Roadster X gives you a motorcycle riding position and bigger wheels, but very little storage.",
+        "hi": "Ola S1 X, TVS Orbiter और Vida VX2 स्कूटर हैं; हमने इन्हें इसलिए चुना क्योंकि ये भी इलेक्ट्रिक हैं और इनकी शुरुआती कीमत आसपास है। स्कूटर में पैर रखने की सपाट जगह और बड़ा बूट स्पेस मिलता है। Roadster X में मोटरसाइकिल वाली बैठक और बड़े पहिए मिलते हैं, लेकिन सामान रखने की जगह बहुत कम है।",
+        "bn": "Ola S1 X, TVS Orbiter আর Vida VX2 স্কুটার; এগুলোও ইলেকট্রিক আর শুরুর দাম কাছাকাছি, তাই এগুলো বেছেছি। স্কুটারে পা রাখার সমতল জায়গা আর বড় বুট পাবেন। Roadster X-এ পাবেন মোটরসাইকেলের মতো বসার ভঙ্গি আর বড় চাকা, তবে জিনিস রাখার জায়গা খুব কম।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Ola Roadster X have gears or a clutch?",
+        "hi": "क्या Ola Roadster X में गियर या क्लच है?",
+        "bn": "Ola Roadster X-এ কি গিয়ার বা ক্লাচ আছে?"
+      },
+      "a": {
+        "en": "No. Ola says it has no gears: you turn the throttle and it moves. Autocar India and ZigWheels list it as automatic, so there is no clutch to work. You can switch between Eco, Normal and Sport modes, and there is cruise control and a parking assist for tight spots.",
+        "hi": "नहीं। Ola के मुताबिक इसमें गियर नहीं हैं: थ्रॉटल घुमाइए और यह चल पड़ती है। Autocar India और ZigWheels इसे ऑटोमैटिक बताते हैं, इसलिए क्लच दबाने की ज़रूरत नहीं। आप Eco, Normal और Sport मोड में से चुन सकते हैं, और क्रूज़ कंट्रोल के साथ तंग जगह के लिए पार्किंग असिस्ट भी है।",
+        "bn": "না। Ola জানিয়েছে এতে গিয়ার নেই: থ্রটল ঘোরালেই চলে। Autocar India আর ZigWheels এটাকে অটোমেটিক বলেছে, তাই ক্লাচ চাপতে হয় না। Eco, Normal আর Sport মোড বেছে নেওয়া যায়, ক্রুজ কন্ট্রোল আর সরু জায়গার জন্য পার্কিং অ্যাসিস্টও আছে।"
+      }
+    }
+  ],
+  "rivals": [
+    "ola-s1-x",
+    "tvs-orbiter",
+    "vida-vx2"
+  ],
+  "owner_note": "Roadster X only. Ola shows the Roadster X and Roadster X+ as two cards with two starting prices on one page, and the brand file has two rows, so the X+ is a question here, not a variant. Starting price 1,05,280 is on both the home page and the Roadster X page. The page's comparison table opens with old figures written into the page (94,999 for the X 4.5, 1,04,999 and 1,54,999 for the X+), but choosing each version in that table (redrawn live by the checker) gives 1,05,280, 1,26,999 and 1,35,999 for the X; ZigWheels' January 2027 Delhi prices match those. Autocar India: 1,04,999, 1,14,999, 1,29,999; its 3.5 kWh price was shown as a second figure until 2 January 2027 and then removed, because Ola's own page gives the price. Ola's home page still says prices will reset soon: recheck in January. No seat, size, tyre, torque or weight figure could be read on Ola's pages (its brochure is on a host that was not reachable), so these are from ZigWheels; the weight (127 kg, the same for all three versions) is from Autocar India and ZigWheels has no weight. ABS: the two sites disagree. Rivals: the site has no other electric motorcycle page, so the three rivals are scooters and the page says so. A petrol rival was not used because the comparison table would show cc under the battery heading. 9.5 PS is 7 kW converted."
+}

@@ -9,6 +9,8 @@ English, Hindi and Bengali are generated from them. Run `python3 tools/gen/valid
   not be read on an official page, set the variant's `price` to `null` and explain in `price_note`.
   Trade press may be used only with `"official": false`, and the page then says so.
 - Mileage and EV range are **claimed** figures with a source, or `null`. Never guess.
+- Show a second price (`also`) only when the maker's own page gives none and neither figure can be shown to be old. If the maker gives a price, that is the only one in the table.
+- `"battery_plan": true` marks a model whose battery is rented: the EMI example then says so, and the running-cost link is hidden.
 - A bike that also runs on CNG keeps `"fuel": "petrol"` and gets `"cng": true`. Its `mileage_kmpl` is the petrol figure and is labelled so; the km/kg figure goes in `mileage.text`.
 - If sources disagree on the mileage of the current version, set `headline.mileage_kmpl` to `null` and give every figure in `mileage.text`, the lower one first: the mileage list reads the first number.
 - A spec that cannot be sourced is left out. No superlatives, no first-person test claims, no ratings,
@@ -24,7 +26,7 @@ English, Hindi and Bengali are generated from them. Run `python3 tools/gen/valid
   "slug": "yamaha-r-15", "brand": "yamaha-bikes", "name": "Yamaha R15 V4", "short": "R15 V4",
   "status": "on-sale",              // or "discontinued"
   "fuel": "petrol",                 // or "electric"
-  "segment": "sports",              // commuter sports naked cruiser roadster adventure scooter
+  "segment": "sports",              // commuter sports naked cruiser roadster adventure moped scooter
   "checked": "2027-01-01",
   "sources": [{"id": "s1", "title": "Yamaha India: R15 V4", "url": "https://...", "official": true, "seen": "2027-01-01"}],
   "city": "Delhi",                  // city the prices apply to, exactly as the source states
@@ -34,6 +36,7 @@ English, Hindi and Bengali are generated from them. Run `python3 tools/gen/valid
                "mileage_kmpl": null, "battery_kwh": null, "range_km": null},   // numbers or null, used by compare
   "headline_source": "s2",
   "headline_for": "Chetak C2501",   // optional: the variant the headline figures belong to, when the others differ
+  "battery_text": "2.7 / 2.9 kWh",  // optional: shown in the rivals table when battery_kwh is null
   "mileage": {"text": {"en": "45 km/l"}, "kind": "claimed", "source": "s2"},   // or null
   "specs": [{"key": "engine", "value": {"en": "155 cc, single cylinder, liquid-cooled"}, "source": "s2"}],
   "colours": {"names": ["Racing Blue"], "source": "s1"},                       // or null
@@ -42,7 +45,7 @@ English, Hindi and Bengali are generated from them. Run `python3 tools/gen/valid
   "pros": {"en": ["..."]},          // 3-4, each follows from a sourced spec
   "cons": {"en": ["..."]},          // 2-3, honest, each follows from a sourced spec
   "faqs": [{"q": {"en": "..."}, "a": {"en": "..."}}],   // 3-4. Price, mileage and EMI questions are added by the generator
-  "rivals": ["yamaha-mt-15"],       // 2-4 slugs that exist in data/models; one with its own comparison page first, discontinued models last
+  "rivals": ["yamaha-mt-15"],       // 2-4 slugs that exist in data/models; closest first, discontinued models last. The Compare button picks the first one with its own comparison page
   "owner_note": "What changed from the old page (plain English, not published)."
 }
 ```

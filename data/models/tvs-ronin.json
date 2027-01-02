@@ -334,7 +334,7 @@
       "value": {
         "en": "Monoshock, 7-step adjustable preload",
         "hi": "मोनोशॉक, 7 स्टेप में एडजस्ट होने वाला प्रीलोड",
-        "bn": "মোনোশক, 7 ধাপে প্রিলোড অ্যাডজাস্ট করা যায়"
+        "bn": "মনোশক, 7 ধাপে প্রিলোড অ্যাডজাস্ট করা যায়"
       },
       "source": "s3"
     },
@@ -407,19 +407,19 @@
     "en": [
       "Weighs 159 to 160 kg, against 177 to 181 kg for the Hunter 350 and 195 kg for the Classic 350",
       "Every version has a rear disc brake and an upside-down fork",
-      "14 litre tank, against 13 litres on all three rivals here",
+      "14 litre tank, against 13.2 litres on the Jawa 42 and 13 litres on the other three rivals here",
       "The Top versions have traction control"
     ],
     "hi": [
       "वज़न 159 से 160 kg है, जबकि Hunter 350 का 177 से 181 kg और Classic 350 का 195 kg",
       "हर वेरिएंट में पीछे डिस्क ब्रेक और आगे अपसाइड-डाउन फ़ोर्क है",
-      "14 लीटर का टैंक, जबकि यहाँ दी गई तीनों दूसरी बाइकों में 13 लीटर का है",
+      "14 लीटर का टैंक, जबकि Jawa 42 में 13.2 लीटर और यहाँ दी गई बाकी तीनों बाइकों में 13 लीटर का है",
       "Top वेरिएंट में ट्रैक्शन कंट्रोल मिलता है"
     ],
     "bn": [
       "ওজন 159 থেকে 160 kg, Hunter 350-এর 177 থেকে 181 kg আর Classic 350-এর 195 kg",
       "সব ভ্যারিয়েন্টেই পিছনে ডিস্ক ব্রেক আর সামনে আপসাইড-ডাউন ফর্ক আছে",
-      "14 লিটারের ট্যাঙ্ক, এখানকার তিনটে প্রতিদ্বন্দ্বী বাইকেই 13 লিটার",
+      "14 লিটারের ট্যাঙ্ক, Jawa 42-এ সেটা 13.2 লিটার আর এখানকার বাকি তিনটে প্রতিদ্বন্দ্বী বাইকে 13 লিটার",
       "Top ভ্যারিয়েন্টগুলোতে ট্র্যাকশন কন্ট্রোল আছে"
     ]
   },
@@ -493,7 +493,8 @@
   "rivals": [
     "royal-enfield-hunter-350",
     "royal-enfield-classic-350",
-    "honda-unicorn"
+    "honda-unicorn",
+    "jawa-42"
   ],
   "owner_note": "New page. Delhi prices read from TVS's Ronin pricing page (the page's own price service with Delhi as the state, which names every variant) and matched with TVS's Price in Delhi table: 1,31,540 / 1,33,240 / 1,35,040 / 1,43,740 (both Base+ colours) / 1,52,790 / 1,54,090 / 1,64,890 (both Top colours) / 1,65,670. Brand row 1,31,540 agrees, and ZigWheels has the same eight prices. TVS's table also starts with a Ronin SS at 1,24,453, an old entry that the variant page leaves unnamed; TVS's own Starting From figure is 1,31,540. Pangong Teal is not in the September 2026 brochure; TVS's pricing page calls its price introductory for the first 100 bookings, so check it again soon; ZigWheels lists it with the Top equipment. Autocar India (28 December 2026) is 3 to 4 percent lower and lacks the Base+ and Pangong Teal: 1,26,690 / 1,28,990 / 1,30,990 / 1,48,040 / 1,49,340 / 1,60,140. Mileage: ZigWheels 40.77 in its introduction, 42.95 in an answer and none in its specification table; Autocar India 42; TVS none; so the headline is null. Autocar India lists 159 kg for the Mid; the TVS brochure says 160. The brochure is inconsistent on ABS modes: the table ticks every version, a picture caption says Mid and Top. Top speed is a ZigWheels estimate. No page opened states a warranty for this bike. Sources s2, s4, a1 and a2 are cited in the price note, mileage text, features row and the Glide Through answer. ZigWheels gives the Base+ 159 kg; the brochure says 160."
 }

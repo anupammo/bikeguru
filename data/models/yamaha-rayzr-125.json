@@ -71,10 +71,6 @@
       "name": "Drum",
       "price": 83140,
       "source": "s1",
-      "also": {
-        "price": 77730,
-        "source": "a1"
-      },
       "note": {
         "en": "Drum brakes, analogue meter, no Bluetooth",
         "hi": "ड्रम ब्रेक, एनालॉग मीटर, Bluetooth नहीं",
@@ -85,10 +81,6 @@
       "name": "Disc",
       "price": 91030,
       "source": "s1",
-      "also": {
-        "price": 85530,
-        "source": "a1"
-      },
       "note": {
         "en": "Front disc, LED headlamp, digital meter, Bluetooth",
         "hi": "आगे डिस्क, LED हेडलैंप, डिजिटल मीटर, Bluetooth",
@@ -117,9 +109,9 @@
     }
   ],
   "price_note": {
-    "en": "The main prices are the Delhi ex-showroom figures in the price boxes on Yamaha's two RayZR pages on 2 January 2027. ZigWheels shows the same prices for the Drum and Disc and about 1 percent less for the Street Rally versions. The second figure is from Autocar India, updated on 26 December 2026. It is 6 to 7 percent lower, and its starting price equals the last price ZigWheels gives for the older 2020-2026 version, so it may be out of date. Autocar India also lists a single Street Rally at ₹91,780 without saying whether it is the LCD or the TFT, so that figure is not in the table.",
-    "hi": "मुख्य कीमतें दिल्ली की एक्स-शोरूम कीमतें हैं, जो 2 जनवरी 2027 को Yamaha के दोनों RayZR पेजों के प्राइस बॉक्स में दी गई थीं। ZigWheels पर Drum और Disc की कीमत यही है और Street Rally वेरिएंट की करीब 1 प्रतिशत कम। दूसरी कीमत Autocar India से है, जो 26 दिसंबर 2026 को अपडेट हुई। वह 6 से 7 प्रतिशत कम है, और उसकी शुरुआती कीमत वही है जो ZigWheels ने पुराने 2020-2026 वाले मॉडल की आखिरी कीमत बताई है, इसलिए हो सकता है कि वह पुरानी हो। Autocar India पर एक ही Street Rally है, ₹91,780 की, और यह नहीं लिखा कि वह LCD है या TFT, इसलिए वह कीमत टेबल में नहीं है।",
-    "bn": "মূল দামগুলো দিল্লির এক্স-শোরুম দাম, 2 জানুয়ারি 2027-এ Yamaha-র দুটো RayZR পেজের দামের বক্সে এই দামই ছিল। ZigWheels-এ Drum ও Disc-এর দাম একই, Street Rally ভ্যারিয়েন্টগুলোর দাম প্রায় 1 শতাংশ কম। দ্বিতীয় দামটা Autocar India-র, 26 ডিসেম্বর 2026-এ আপডেট করা। সেটা 6 থেকে 7 শতাংশ কম, আর তার শুরুর দামটা ZigWheels-এ দেওয়া পুরনো 2020-2026 মডেলের শেষ দামের সমান, তাই হতে পারে ওটা পুরনো দাম। Autocar India-তে একটাই Street Rally আছে, দাম ₹91,780, কিন্তু সেটা LCD না TFT তা লেখা নেই, তাই ওই দাম টেবিলে রাখা হয়নি।"
+    "en": "These are the Delhi ex-showroom figures in the price boxes on Yamaha's two RayZR pages on 2 January 2027. ZigWheels shows the same prices for the Drum and Disc and about 1 percent less for the Street Rally versions. Autocar India's price table is 6 to 7 percent lower for the Drum and Disc, and it has a single Street Rally at ₹91,780 without saying whether it is the LCD or the TFT. Its own article of August 2026 already gave higher prices for all four, so the table is older and we do not use it. Ask the dealer to confirm the price for your city.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 2 जनवरी 2027 को Yamaha के दोनों RayZR पेजों के प्राइस बॉक्स में दी गई थीं। ZigWheels पर Drum और Disc की कीमत यही है और Street Rally वेरिएंट की करीब 1 प्रतिशत कम। Autocar India की प्राइस टेबल में Drum और Disc की कीमत 6 से 7 प्रतिशत कम है, और एक ही Street Rally है, जिसकी कीमत ₹91,780 है; यह नहीं लिखा कि वह LCD है या TFT। अगस्त 2026 के उसके अपने लेख में चारों वेरिएंट की कीमतें इससे ज़्यादा थीं, यानी वह टेबल पुरानी है, इसलिए हमने उसे नहीं लिया। अपने शहर की कीमत डीलर से पक्की कर लें।",
+    "bn": "এগুলো দিল্লির এক্স-শোরুম দাম, 2 জানুয়ারি 2027-এ Yamaha-র দুটো RayZR পেজের দামের বক্সে এই দামই ছিল। ZigWheels-এ Drum ও Disc-এর দাম একই, Street Rally ভ্যারিয়েন্টগুলোর দাম প্রায় 1 শতাংশ কম। Autocar India-র দামের টেবিলে Drum ও Disc-এর দাম 6 থেকে 7 শতাংশ কম, আর একটাই Street Rally আছে, দাম ₹91,780; সেটা LCD না TFT তা লেখা নেই। আগস্ট 2026-এ ওই সাইটেরই লেখায় চারটে ভ্যারিয়েন্টের দাম এর চেয়ে বেশি ছিল, মানে টেবিলটা পুরনো, তাই ওই দাম আমরা নিইনি। নিজের শহরের দাম ডিলারের কাছে জেনে নিন।"
   },
   "headline": {
     "cc": 125,
@@ -464,8 +456,8 @@
   "rivals": [
     "suzuki-access-125",
     "tvs-ntorq-125",
-    "honda-dio-110",
+    "yamaha-fascino-125",
     "honda-dio-125"
   ],
-  "owner_note": "New page. All four Delhi prices read in a browser from Yamaha's price boxes: Drum 83,140, Disc 91,030, Street Rally LCD 97,360, Street Rally TFT 1,03,940; both brand rows agree (83,140 and 97,360). Yamaha's hidden page data still has older prices (76,960, 80,875, 73,430), not used. ZigWheels: 83,140 / 91,030 / 96,300 / 1,02,810 (its Street Rally figures equal the second, older price field behind Yamaha's own price box). Autocar India's price page: 77,730 and 85,530, over 5 percent lower, so shown as second figures; its Street Rally page shows 91,780 for one unnamed version with older colours (Cyber Green), so that is in the note only. Its August 2026 article has 79,880 / 87,680 / 93,930 / 1,00,440. Mileage: Autocar India 49 as ARAI; ZigWheels none for the current listing and 71.33 for the 2020-2026 listing, which is a different version, so the headline uses 49. ZigWheels wrongly lists a rear disc on the Disc and navigation on the LCD; Yamaha and the Autocar India article were followed. Yamaha says the LED headlamp is only on disc versions but does not say what lamp the Drum has. Autocar India's article calls the Drum meter an LCD; Yamaha and ZigWheels say analogue. Answer Back: Yamaha marks it for select variants, the article names the TFT. Warranty and top speed are from ZigWheels only. The second figures and the ZigWheels 2020-2026 page are cited in the price note and mileage text."
+  "owner_note": "New page. All four Delhi prices read in a browser from Yamaha's price boxes: Drum 83,140, Disc 91,030, Street Rally LCD 97,360, Street Rally TFT 1,03,940; both brand rows agree (83,140 and 97,360). Yamaha's hidden page data still has older prices (76,960, 80,875, 73,430), not used. ZigWheels: 83,140 / 91,030 / 96,300 / 1,02,810 (its Street Rally figures equal the second, older price field behind Yamaha's own price box). Autocar India's price page: 77,730 and 85,530, over 5 percent lower, shown as second figures until 2 January 2027 and then removed as old; its Street Rally page shows 91,780 for one unnamed version with older colours (Cyber Green), so that is in the note only. Its article of 21 August 2026 has 79,880 / 87,680 / 93,930 / 1,00,440, all above its own price pages. Mileage: Autocar India 49 as ARAI; ZigWheels none for the current listing and 71.33 for the 2020-2026 listing, which is a different version, so the headline uses 49. ZigWheels wrongly lists a rear disc on the Disc and navigation on the LCD; Yamaha and the Autocar India article were followed. Yamaha says the LED headlamp is only on disc versions but does not say what lamp the Drum has. Autocar India's article calls the Drum meter an LCD; Yamaha and ZigWheels say analogue. Answer Back: Yamaha marks it for select variants, the article names the TFT. Warranty and top speed are from ZigWheels only. Autocar India's two price pages and its August article are cited in the price note, and the ZigWheels 2020-2026 page in the mileage text."
 }

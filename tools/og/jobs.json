@@ -95,6 +95,19 @@
 "hash": "dcb20fae1a"
 },
 {
+"name": "en-bajaj-platina-110",
+"spec": {
+"title": "Bajaj Platina 110",
+"support": "From ₹76,794 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "b81d6040ed"
+},
+{
 "name": "en-bajaj-pulsar-125",
 "spec": {
 "title": "Bajaj Pulsar 125",
@@ -106,6 +119,19 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "8c41e207c1"
+},
+{
+"name": "en-bajaj-pulsar-150",
+"spec": {
+"title": "Bajaj Pulsar 150",
+"support": "From ₹1,16,295 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "5c4afd0224"
 },
 {
 "name": "en-bajaj-pulsar-n160",
@@ -213,6 +239,19 @@
 "hash": "b079520f43"
 },
 {
+"name": "en-hero-passion-plus",
+"spec": {
+"title": "Hero Passion+",
+"support": "From ₹82,213 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "f1c8dee205"
+},
+{
 "name": "en-hero-splendor-plus",
 "spec": {
 "title": "Hero Splendor Plus",
@@ -238,6 +277,19 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "7acca0a986"
+},
+{
+"name": "en-hero-xoom-125",
+"spec": {
+"title": "Hero Xoom 125",
+"support": "From ₹85,294 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "scooter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "b043276949"
 },
 {
 "name": "en-hero-xpulse-210",
@@ -267,6 +319,19 @@
 "hash": "52dca2a8e7"
 },
 {
+"name": "en-hero-xtreme-160r-4v",
+"spec": {
+"title": "Hero Xtreme 160R 4V",
+"support": "From ₹1,27,000 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "naked",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "1f5be46afd"
+},
+{
 "name": "en-honda-activa-110",
 "spec": {
 "title": "Honda Activa 110",
@@ -293,6 +358,19 @@
 "hash": "e046b9e6ee"
 },
 {
+"name": "en-honda-activa-e",
+"spec": {
+"title": "Honda Activa e:",
+"support": "From ₹1,20,133 · ex-showroom India",
+"eyebrow": "Checked 2 January 2027",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "f9b856bfd5"
+},
+{
 "name": "en-honda-dio-110",
 "spec": {
 "title": "Honda Dio 110",
@@ -317,6 +395,32 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "5de2e0a325"
+},
+{
+"name": "en-honda-hness-cb350",
+"spec": {
+"title": "Honda H'ness CB350",
+"support": "From ₹1,93,139 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "3c0ed9d70c"
+},
+{
+"name": "en-honda-shine-100",
+"spec": {
+"title": "Honda Shine 100",
+"support": "From ₹65,642 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "9d6f3e65cc"
 },
 {
 "name": "en-honda-shine-125",
@@ -346,6 +450,19 @@
 "hash": "151995d3ff"
 },
 {
+"name": "en-honda-sp-160",
+"spec": {
+"title": "Honda SP160",
+"support": "From ₹1,18,770 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "078528da73"
+},
+{
 "name": "en-honda-unicorn",
 "spec": {
 "title": "Honda Unicorn",
@@ -357,6 +474,19 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "53849626bd"
+},
+{
+"name": "en-jawa-42",
+"spec": {
+"title": "Jawa 42",
+"support": "From ₹1,84,942 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "d9eb597552"
 },
 {
 "name": "en-jawa-perak",
@@ -371,6 +501,19 @@
 "photo": "jawa-perak"
 },
 "hash": "ace9984452"
+},
+{
+"name": "en-ktm-160-duke",
+"spec": {
+"title": "KTM 160 Duke",
+"support": "From ₹1,91,390 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "naked",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "1665d1e3b0"
 },
 {
 "name": "en-ktm-250-duke",
@@ -412,6 +555,19 @@
 "photo": "ktm-duke-390"
 },
 "hash": "34e67d9683"
+},
+{
+"name": "en-ola-roadster-x",
+"spec": {
+"title": "Ola Roadster X",
+"support": "From ₹1,05,280 · ex-showroom India",
+"eyebrow": "Checked 2 January 2027",
+"art": "commuter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "edc3e3f17d"
 },
 {
 "name": "en-ola-s1-pro",
@@ -468,6 +624,19 @@
 "hash": "7d742f69b7"
 },
 {
+"name": "en-royal-enfield-guerrilla-450",
+"spec": {
+"title": "Royal Enfield Guerrilla 450",
+"support": "From ₹2,59,498 · ex-showroom Chennai",
+"eyebrow": "Checked 2 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "0ebe34fba1"
+},
+{
 "name": "en-royal-enfield-himalayan-450",
 "spec": {
 "title": "Royal Enfield Himalayan 450",
@@ -521,6 +690,19 @@
 "hash": "dad4805e06"
 },
 {
+"name": "en-suzuki-avenis",
+"spec": {
+"title": "Suzuki Avenis",
+"support": "From ₹91,894 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "scooter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "11d72db1a0"
+},
+{
 "name": "en-suzuki-burgman-street",
 "spec": {
 "title": "Suzuki Burgman Street",
@@ -532,6 +714,19 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "9ca3565c46"
+},
+{
+"name": "en-suzuki-e-access",
+"spec": {
+"title": "Suzuki e-Access",
+"support": "From ₹1,75,200 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "b447c79813"
 },
 {
 "name": "en-suzuki-gixxer-sf-150",
@@ -548,6 +743,19 @@
 "hash": "a08d211c6f"
 },
 {
+"name": "en-suzuki-v-strom-sx",
+"spec": {
+"title": "Suzuki V-Strom SX",
+"support": "From ₹2,02,619 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "adventure",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "9b75a4f71c"
+},
+{
 "name": "en-triumph-speed-400",
 "spec": {
 "title": "Triumph Speed 400",
@@ -560,6 +768,19 @@
 "photo": "triumph-speed-400"
 },
 "hash": "222ee3284e"
+},
+{
+"name": "en-tvs-apache-rr-310",
+"spec": {
+"title": "TVS Apache RR 310",
+"support": "From ₹2,67,190 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "sports",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "23e2030d2a"
 },
 {
 "name": "en-tvs-iqube",
@@ -614,6 +835,32 @@
 "hash": "e1a4b0eb50"
 },
 {
+"name": "en-tvs-orbiter",
+"spec": {
+"title": "TVS Orbiter",
+"support": "From ₹1,02,150 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "9f14ef516a"
+},
+{
+"name": "en-tvs-radeon",
+"spec": {
+"title": "TVS Radeon",
+"support": "From ₹59,950 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "4116c68293"
+},
+{
 "name": "en-tvs-raider-125",
 "spec": {
 "title": "TVS Raider 125",
@@ -655,6 +902,32 @@
 "hash": "4eba254a51"
 },
 {
+"name": "en-tvs-sport",
+"spec": {
+"title": "TVS Sport",
+"support": "From ₹59,100 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "a399002573"
+},
+{
+"name": "en-tvs-xl100",
+"spec": {
+"title": "TVS XL100",
+"support": "From ₹48,600 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "moped",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "c576818643"
+},
+{
 "name": "en-vida-vx2",
 "spec": {
 "title": "Vida VX2",
@@ -666,6 +939,32 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "cb3e4695ea"
+},
+{
+"name": "en-yamaha-aerox-155",
+"spec": {
+"title": "Yamaha Aerox 155",
+"support": "From ₹1,49,020 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "scooter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "742d0a5a53"
+},
+{
+"name": "en-yamaha-fascino-125",
+"spec": {
+"title": "Yamaha Fascino 125",
+"support": "From ₹81,730 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "scooter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "c3b49804eb"
 },
 {
 "name": "en-yamaha-fz-s-fi",
@@ -722,18 +1021,31 @@
 "hash": "d7297615d3"
 },
 {
+"name": "en-yezdi-adventure",
+"spec": {
+"title": "Yezdi Adventure",
+"support": "From ₹2,00,877 · ex-showroom Delhi",
+"eyebrow": "Checked 2 January 2027",
+"art": "adventure",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "ba96163d3b"
+},
+{
 "name": "en-yamaha-bikes",
 "spec": {
 "title": "Yamaha bikes and scooters price list in India",
 "support": "From ₹81,730",
 "eyebrow": "Checked 1 January 2027",
-"art": "naked",
+"art": "scooter",
 "ev": false,
 "lang": "en",
 "url": "wheelguru.anupammondal.in",
 "photo": "yamaha-mt-15"
 },
-"hash": "dba72fbef0"
+"hash": "f29edc112c"
 },
 {
 "name": "en-royal-enfield",
@@ -755,13 +1067,13 @@
 "title": "TVS bikes and scooters price list in India",
 "support": "From ₹48,600",
 "eyebrow": "Checked 1 January 2027",
-"art": "scooter",
+"art": "sports",
 "ev": false,
 "lang": "en",
 "url": "wheelguru.anupammondal.in",
 "photo": "tvs-raider-125"
 },
-"hash": "5d10367935"
+"hash": "5377061ca7"
 },
 {
 "name": "en-bajaj-auto",
@@ -839,13 +1151,13 @@
 "title": "Jawa bikes price list in India",
 "support": "From ₹1,84,942",
 "eyebrow": "Checked 1 January 2027",
-"art": "cruiser",
+"art": "roadster",
 "ev": false,
 "lang": "en",
 "url": "wheelguru.anupammondal.in",
 "photo": "jawa-perak"
 },
-"hash": "e031d8f39e"
+"hash": "fbc23b1074"
 },
 {
 "name": "en-yezdi-bikes",
@@ -853,13 +1165,13 @@
 "title": "Yezdi bikes price list in India",
 "support": "From ₹1,99,969",
 "eyebrow": "Checked 1 January 2027",
-"art": "roadster",
+"art": "adventure",
 "ev": false,
 "lang": "en",
 "url": "wheelguru.anupammondal.in",
 "photo": "yezdi-bikes"
 },
-"hash": "a3dcc2306a"
+"hash": "acdd9af9bd"
 },
 {
 "name": "en-bmw-bikes",
@@ -1038,12 +1350,12 @@
 "title": "Kinetic Green electric bikes and scooters price list in India",
 "support": "From ₹69,990",
 "eyebrow": "Checked 1 January 2027",
-"art": "commuter",
+"art": "moped",
 "ev": true,
 "lang": "en",
 "url": "wheelguru.anupammondal.in"
 },
-"hash": "37581b0add"
+"hash": "4987376226"
 },
 {
 "name": "en-matter-bikes",
@@ -1077,13 +1389,13 @@
 "title": "Ola electric scooter and bike price list in India",
 "support": "From ₹91,999",
 "eyebrow": "Checked 1 January 2027",
-"art": "scooter",
+"art": "commuter",
 "ev": true,
 "lang": "en",
 "url": "wheelguru.anupammondal.in",
 "photo": "ola-s1-pro"
 },
-"hash": "239b93e98b"
+"hash": "d652ec7997"
 },
 {
 "name": "en-revolt-bikes",
@@ -1745,6 +2057,261 @@
 "hash": "ff2d0edfa5"
 },
 {
+"name": "en-activa-125-vs-destini-125",
+"spec": {
+"title": "Honda Activa 125 vs Hero Destini 125",
+"support": "₹89,656 · ₹81,888",
+"eyebrow": "Checked 2 January 2027",
+"art": "scooter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"honda-activa-125",
+"hero-destini-125"
+]
+},
+"hash": "7673345e0b"
+},
+{
+"name": "en-fz-s-fi-vs-unicorn",
+"spec": {
+"title": "Yamaha FZ-S Fi vs Honda Unicorn",
+"support": "₹1,34,200 · ₹1,17,340",
+"eyebrow": "Checked 2 January 2027",
+"art": "naked",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"yamaha-fz-s-fi",
+"honda-unicorn"
+]
+},
+"hash": "929690a63d"
+},
+{
+"name": "en-freedom-125-vs-shine-125",
+"spec": {
+"title": "Bajaj Freedom 125 vs Honda Shine 125",
+"support": "₹1,19,776 · ₹83,880",
+"eyebrow": "Checked 2 January 2027",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"bajaj-freedom-125",
+"honda-shine-125"
+]
+},
+"hash": "c9329b03ef"
+},
+{
+"name": "en-xoom-110-vs-dio-110",
+"spec": {
+"title": "Hero Xoom 110 vs Honda Dio 110",
+"support": "₹77,321 · ₹71,360",
+"eyebrow": "Checked 2 January 2027",
+"art": "scooter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"hero-xoom-110",
+"honda-dio-110"
+]
+},
+"hash": "7987ae2234"
+},
+{
+"name": "en-rayzr-125-vs-access-125",
+"spec": {
+"title": "Yamaha RayZR 125 vs Suzuki Access 125",
+"support": "₹83,140 · ₹83,086",
+"eyebrow": "Checked 2 January 2027",
+"art": "scooter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"yamaha-rayzr-125",
+"suzuki-access-125"
+]
+},
+"hash": "3b656317b2"
+},
+{
+"name": "en-rizta-vs-iqube",
+"spec": {
+"title": "Ather Rizta vs TVS iQube",
+"support": "₹1,21,999 · ₹1,21,874",
+"eyebrow": "Checked 1 January 2027",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"ather-rizta",
+"tvs-iqube"
+]
+},
+"hash": "23ee3a3cf6"
+},
+{
+"name": "en-chetak-vs-vx2",
+"spec": {
+"title": "Bajaj Chetak vs Vida VX2",
+"support": "₹1,04,802 · ₹1,15,990",
+"eyebrow": "Checked 1 January 2027",
+"art": "scooter",
+"ev": true,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"bajaj-chetak",
+"vida-vx2"
+]
+},
+"hash": "d8867fe4de"
+},
+{
+"name": "en-meteor-350-vs-bullet-350",
+"spec": {
+"title": "Meteor 350 vs Bullet 350",
+"support": "₹2,04,110 · ₹1,69,068",
+"eyebrow": "Checked 2 January 2027",
+"art": "cruiser",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"royal-enfield-meteor-350",
+"royal-enfield-bullet-350"
+]
+},
+"hash": "c9fd51c405"
+},
+{
+"name": "en-sp-125-vs-pulsar-125",
+"spec": {
+"title": "Honda SP125 vs Bajaj Pulsar 125",
+"support": "₹91,070 · ₹91,716",
+"eyebrow": "Checked 1 January 2027",
+"art": "commuter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"honda-sp-125",
+"bajaj-pulsar-125"
+]
+},
+"hash": "70ca5351df"
+},
+{
+"name": "en-250-duke-vs-speed-400",
+"spec": {
+"title": "KTM 250 Duke vs Triumph Speed 400",
+"support": "₹2,27,623 · ₹2,35,327",
+"eyebrow": "Checked 1 January 2027",
+"art": "naked",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"ktm-250-duke",
+"triumph-speed-400"
+]
+},
+"hash": "fe2f6f563a"
+},
+{
+"name": "en-classic-350-vs-meteor-350",
+"spec": {
+"title": "Classic 350 vs Meteor 350",
+"support": "₹1,91,297 · ₹2,04,110",
+"eyebrow": "Checked 2 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"royal-enfield-classic-350",
+"royal-enfield-meteor-350"
+]
+},
+"hash": "6fca8eb138"
+},
+{
+"name": "en-dio-125-vs-ntorq-125",
+"spec": {
+"title": "Honda Dio 125 vs TVS Ntorq 125",
+"support": "₹88,133 · ₹84,850",
+"eyebrow": "Checked 2 January 2027",
+"art": "scooter",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"honda-dio-125",
+"tvs-ntorq-125"
+]
+},
+"hash": "87be8eab20"
+},
+{
+"name": "en-pulsar-ns200-vs-duke-200",
+"spec": {
+"title": "Pulsar NS200 vs KTM 200 Duke",
+"support": "₹1,60,374 · ₹2,07,140",
+"eyebrow": "Checked 2 January 2027",
+"art": "naked",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"bajaj-pulsar-ns200",
+"ktm-duke-200"
+]
+},
+"hash": "d5f3ae5d2e"
+},
+{
+"name": "en-hunter-350-vs-ronin",
+"spec": {
+"title": "Hunter 350 vs TVS Ronin",
+"support": "₹1,39,705 · ₹1,31,540",
+"eyebrow": "Checked 2 January 2027",
+"art": "roadster",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"royal-enfield-hunter-350",
+"tvs-ronin"
+]
+},
+"hash": "0ff7df7312"
+},
+{
+"name": "en-xpulse-210-vs-himalayan-450",
+"spec": {
+"title": "Hero Xpulse 210 vs Himalayan 450",
+"support": "₹1,70,245 · ₹3,11,110",
+"eyebrow": "Checked 2 January 2027",
+"art": "adventure",
+"ev": false,
+"lang": "en",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"hero-xpulse-210",
+"royal-enfield-himalayan-450"
+]
+},
+"hash": "b855fc6e3f"
+},
+{
 "name": "en-bike-loan-emi-calculator",
 "spec": {
 "title": "Bike loan EMI calculator",
@@ -1961,6 +2528,19 @@
 "hash": "5ae3362568"
 },
 {
+"name": "hi-bajaj-platina-110",
+"spec": {
+"title": "Bajaj Platina 110",
+"support": "₹76,794 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "7f1ceef268"
+},
+{
 "name": "hi-bajaj-pulsar-125",
 "spec": {
 "title": "Bajaj Pulsar 125",
@@ -1972,6 +2552,19 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "0e87784d22"
+},
+{
+"name": "hi-bajaj-pulsar-150",
+"spec": {
+"title": "Bajaj Pulsar 150",
+"support": "₹1,16,295 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "18399c88bf"
 },
 {
 "name": "hi-bajaj-pulsar-n160",
@@ -2079,6 +2672,19 @@
 "hash": "8f737eccb2"
 },
 {
+"name": "hi-hero-passion-plus",
+"spec": {
+"title": "Hero Passion+",
+"support": "₹82,213 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "48bfccd822"
+},
+{
 "name": "hi-hero-splendor-plus",
 "spec": {
 "title": "Hero Splendor Plus",
@@ -2104,6 +2710,19 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "c236e8bc28"
+},
+{
+"name": "hi-hero-xoom-125",
+"spec": {
+"title": "Hero Xoom 125",
+"support": "₹85,294 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "84c770a00c"
 },
 {
 "name": "hi-hero-xpulse-210",
@@ -2133,6 +2752,19 @@
 "hash": "d00e6af80f"
 },
 {
+"name": "hi-hero-xtreme-160r-4v",
+"spec": {
+"title": "Hero Xtreme 160R 4V",
+"support": "₹1,27,000 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "naked",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "0e41f9688a"
+},
+{
 "name": "hi-honda-activa-110",
 "spec": {
 "title": "Honda Activa 110",
@@ -2159,6 +2791,19 @@
 "hash": "1f0afa4f9e"
 },
 {
+"name": "hi-honda-activa-e",
+"spec": {
+"title": "Honda Activa e:",
+"support": "₹1,20,133 से शुरू · एक्स-शोरूम भारत",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "7784d229f7"
+},
+{
 "name": "hi-honda-dio-110",
 "spec": {
 "title": "Honda Dio 110",
@@ -2183,6 +2828,32 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "ef1f65e947"
+},
+{
+"name": "hi-honda-hness-cb350",
+"spec": {
+"title": "Honda H'ness CB350",
+"support": "₹1,93,139 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "b6e0245e62"
+},
+{
+"name": "hi-honda-shine-100",
+"spec": {
+"title": "Honda Shine 100",
+"support": "₹65,642 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "9877a19618"
 },
 {
 "name": "hi-honda-shine-125",
@@ -2212,6 +2883,19 @@
 "hash": "b032d03256"
 },
 {
+"name": "hi-honda-sp-160",
+"spec": {
+"title": "Honda SP160",
+"support": "₹1,18,770 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "382b6edcbf"
+},
+{
 "name": "hi-honda-unicorn",
 "spec": {
 "title": "Honda Unicorn",
@@ -2223,6 +2907,19 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "e46cf247b2"
+},
+{
+"name": "hi-jawa-42",
+"spec": {
+"title": "Jawa 42",
+"support": "₹1,84,942 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "b6bd11dda4"
 },
 {
 "name": "hi-jawa-perak",
@@ -2237,6 +2934,19 @@
 "photo": "jawa-perak"
 },
 "hash": "1393a65204"
+},
+{
+"name": "hi-ktm-160-duke",
+"spec": {
+"title": "KTM 160 Duke",
+"support": "₹1,91,390 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "naked",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "5dda3375d3"
 },
 {
 "name": "hi-ktm-250-duke",
@@ -2278,6 +2988,19 @@
 "photo": "ktm-duke-390"
 },
 "hash": "905850068b"
+},
+{
+"name": "hi-ola-roadster-x",
+"spec": {
+"title": "Ola Roadster X",
+"support": "₹1,05,280 से शुरू · एक्स-शोरूम भारत",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "bd8149ddef"
 },
 {
 "name": "hi-ola-s1-pro",
@@ -2334,6 +3057,19 @@
 "hash": "e3bd3a25ff"
 },
 {
+"name": "hi-royal-enfield-guerrilla-450",
+"spec": {
+"title": "Royal Enfield Guerrilla 450",
+"support": "₹2,59,498 से शुरू · एक्स-शोरूम चेन्नई",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "9914a9075e"
+},
+{
 "name": "hi-royal-enfield-himalayan-450",
 "spec": {
 "title": "Royal Enfield Himalayan 450",
@@ -2387,6 +3123,19 @@
 "hash": "010cee84dc"
 },
 {
+"name": "hi-suzuki-avenis",
+"spec": {
+"title": "Suzuki Avenis",
+"support": "₹91,894 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "fa831b798f"
+},
+{
 "name": "hi-suzuki-burgman-street",
 "spec": {
 "title": "Suzuki Burgman Street",
@@ -2398,6 +3147,19 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "794e04508b"
+},
+{
+"name": "hi-suzuki-e-access",
+"spec": {
+"title": "Suzuki e-Access",
+"support": "₹1,75,200 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "bfaeb8f838"
 },
 {
 "name": "hi-suzuki-gixxer-sf-150",
@@ -2414,6 +3176,19 @@
 "hash": "88be7a2e18"
 },
 {
+"name": "hi-suzuki-v-strom-sx",
+"spec": {
+"title": "Suzuki V-Strom SX",
+"support": "₹2,02,619 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "adventure",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "eecf8f50c4"
+},
+{
 "name": "hi-triumph-speed-400",
 "spec": {
 "title": "Triumph Speed 400",
@@ -2426,6 +3201,19 @@
 "photo": "triumph-speed-400"
 },
 "hash": "6b79ce7dce"
+},
+{
+"name": "hi-tvs-apache-rr-310",
+"spec": {
+"title": "TVS Apache RR 310",
+"support": "₹2,67,190 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "sports",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "99ca52d986"
 },
 {
 "name": "hi-tvs-iqube",
@@ -2480,6 +3268,32 @@
 "hash": "ed205c675a"
 },
 {
+"name": "hi-tvs-orbiter",
+"spec": {
+"title": "TVS Orbiter",
+"support": "₹1,02,150 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "f954025fea"
+},
+{
+"name": "hi-tvs-radeon",
+"spec": {
+"title": "TVS Radeon",
+"support": "₹59,950 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "2e08ed34b5"
+},
+{
 "name": "hi-tvs-raider-125",
 "spec": {
 "title": "TVS Raider 125",
@@ -2521,6 +3335,32 @@
 "hash": "2b041ab92a"
 },
 {
+"name": "hi-tvs-sport",
+"spec": {
+"title": "TVS Sport",
+"support": "₹59,100 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "ff591772a4"
+},
+{
+"name": "hi-tvs-xl100",
+"spec": {
+"title": "TVS XL100",
+"support": "₹48,600 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "moped",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "d31ca35469"
+},
+{
 "name": "hi-vida-vx2",
 "spec": {
 "title": "Vida VX2",
@@ -2532,6 +3372,32 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "9ad14b4c64"
+},
+{
+"name": "hi-yamaha-aerox-155",
+"spec": {
+"title": "Yamaha Aerox 155",
+"support": "₹1,49,020 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "f2c71c404d"
+},
+{
+"name": "hi-yamaha-fascino-125",
+"spec": {
+"title": "Yamaha Fascino 125",
+"support": "₹81,730 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "8ef12f6f47"
 },
 {
 "name": "hi-yamaha-fz-s-fi",
@@ -2588,18 +3454,31 @@
 "hash": "16aa47f1ee"
 },
 {
+"name": "hi-yezdi-adventure",
+"spec": {
+"title": "Yezdi Adventure",
+"support": "₹2,00,877 से शुरू · एक्स-शोरूम दिल्ली",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "adventure",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "5ffba8d770"
+},
+{
 "name": "hi-yamaha-bikes",
 "spec": {
 "title": "Yamaha बाइक और स्कूटर: भारत में कीमत सूची",
 "support": "₹81,730 से शुरू",
 "eyebrow": "1 जनवरी 2027 को जाँचा गया",
-"art": "naked",
+"art": "scooter",
 "ev": false,
 "lang": "hi",
 "url": "wheelguru.anupammondal.in",
 "photo": "yamaha-mt-15"
 },
-"hash": "db14d2f0d5"
+"hash": "3578aa5e14"
 },
 {
 "name": "hi-royal-enfield",
@@ -2621,13 +3500,13 @@
 "title": "TVS बाइक और स्कूटर: भारत में कीमत सूची",
 "support": "₹48,600 से शुरू",
 "eyebrow": "1 जनवरी 2027 को जाँचा गया",
-"art": "scooter",
+"art": "sports",
 "ev": false,
 "lang": "hi",
 "url": "wheelguru.anupammondal.in",
 "photo": "tvs-raider-125"
 },
-"hash": "a1fba7bc9f"
+"hash": "5ff13bcf8a"
 },
 {
 "name": "hi-bajaj-auto",
@@ -2705,13 +3584,13 @@
 "title": "Jawa बाइक: भारत में कीमत सूची",
 "support": "₹1,84,942 से शुरू",
 "eyebrow": "1 जनवरी 2027 को जाँचा गया",
-"art": "cruiser",
+"art": "roadster",
 "ev": false,
 "lang": "hi",
 "url": "wheelguru.anupammondal.in",
 "photo": "jawa-perak"
 },
-"hash": "a431f4fdd3"
+"hash": "a79d1120c1"
 },
 {
 "name": "hi-yezdi-bikes",
@@ -2719,13 +3598,13 @@
 "title": "Yezdi बाइक: भारत में कीमत सूची",
 "support": "₹1,99,969 से शुरू",
 "eyebrow": "1 जनवरी 2027 को जाँचा गया",
-"art": "roadster",
+"art": "adventure",
 "ev": false,
 "lang": "hi",
 "url": "wheelguru.anupammondal.in",
 "photo": "yezdi-bikes"
 },
-"hash": "682b402cda"
+"hash": "0d4fac2925"
 },
 {
 "name": "hi-bmw-bikes",
@@ -2904,12 +3783,12 @@
 "title": "Kinetic Green इलेक्ट्रिक बाइक और स्कूटर: भारत में कीमत सूची",
 "support": "₹69,990 से शुरू",
 "eyebrow": "1 जनवरी 2027 को जाँचा गया",
-"art": "commuter",
+"art": "moped",
 "ev": true,
 "lang": "hi",
 "url": "wheelguru.anupammondal.in"
 },
-"hash": "b1b464e037"
+"hash": "91175ea687"
 },
 {
 "name": "hi-matter-bikes",
@@ -2943,13 +3822,13 @@
 "title": "Ola इलेक्ट्रिक स्कूटर और बाइक: भारत में कीमत सूची",
 "support": "₹91,999 से शुरू",
 "eyebrow": "1 जनवरी 2027 को जाँचा गया",
-"art": "scooter",
+"art": "commuter",
 "ev": true,
 "lang": "hi",
 "url": "wheelguru.anupammondal.in",
 "photo": "ola-s1-pro"
 },
-"hash": "49b7e3e950"
+"hash": "dc8d2f0d60"
 },
 {
 "name": "hi-revolt-bikes",
@@ -3611,6 +4490,261 @@
 "hash": "e78b398e7d"
 },
 {
+"name": "hi-activa-125-vs-destini-125",
+"spec": {
+"title": "Honda Activa 125 vs Hero Destini 125",
+"support": "₹89,656 · ₹81,888",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"honda-activa-125",
+"hero-destini-125"
+]
+},
+"hash": "cb26b732f3"
+},
+{
+"name": "hi-fz-s-fi-vs-unicorn",
+"spec": {
+"title": "Yamaha FZ-S Fi vs Honda Unicorn",
+"support": "₹1,34,200 · ₹1,17,340",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "naked",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"yamaha-fz-s-fi",
+"honda-unicorn"
+]
+},
+"hash": "7b097fa3de"
+},
+{
+"name": "hi-freedom-125-vs-shine-125",
+"spec": {
+"title": "Bajaj Freedom 125 vs Honda Shine 125",
+"support": "₹1,19,776 · ₹83,880",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"bajaj-freedom-125",
+"honda-shine-125"
+]
+},
+"hash": "f944d3eab9"
+},
+{
+"name": "hi-xoom-110-vs-dio-110",
+"spec": {
+"title": "Hero Xoom 110 vs Honda Dio 110",
+"support": "₹77,321 · ₹71,360",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"hero-xoom-110",
+"honda-dio-110"
+]
+},
+"hash": "ae6233484b"
+},
+{
+"name": "hi-rayzr-125-vs-access-125",
+"spec": {
+"title": "Yamaha RayZR 125 vs Suzuki Access 125",
+"support": "₹83,140 · ₹83,086",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"yamaha-rayzr-125",
+"suzuki-access-125"
+]
+},
+"hash": "037cfce07e"
+},
+{
+"name": "hi-rizta-vs-iqube",
+"spec": {
+"title": "Ather Rizta vs TVS iQube",
+"support": "₹1,21,999 · ₹1,21,874",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"ather-rizta",
+"tvs-iqube"
+]
+},
+"hash": "a0faae8c41"
+},
+{
+"name": "hi-chetak-vs-vx2",
+"spec": {
+"title": "Bajaj Chetak vs Vida VX2",
+"support": "₹1,04,802 · ₹1,15,990",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": true,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"bajaj-chetak",
+"vida-vx2"
+]
+},
+"hash": "4275e289e4"
+},
+{
+"name": "hi-meteor-350-vs-bullet-350",
+"spec": {
+"title": "Meteor 350 vs Bullet 350",
+"support": "₹2,04,110 · ₹1,69,068",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "cruiser",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"royal-enfield-meteor-350",
+"royal-enfield-bullet-350"
+]
+},
+"hash": "7a9e4ae263"
+},
+{
+"name": "hi-sp-125-vs-pulsar-125",
+"spec": {
+"title": "Honda SP125 vs Bajaj Pulsar 125",
+"support": "₹91,070 · ₹91,716",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "commuter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"honda-sp-125",
+"bajaj-pulsar-125"
+]
+},
+"hash": "864f9006c4"
+},
+{
+"name": "hi-250-duke-vs-speed-400",
+"spec": {
+"title": "KTM 250 Duke vs Triumph Speed 400",
+"support": "₹2,27,623 · ₹2,35,327",
+"eyebrow": "1 जनवरी 2027 को जाँचा गया",
+"art": "naked",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"ktm-250-duke",
+"triumph-speed-400"
+]
+},
+"hash": "1182322294"
+},
+{
+"name": "hi-classic-350-vs-meteor-350",
+"spec": {
+"title": "Classic 350 vs Meteor 350",
+"support": "₹1,91,297 · ₹2,04,110",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"royal-enfield-classic-350",
+"royal-enfield-meteor-350"
+]
+},
+"hash": "2e7c100c8e"
+},
+{
+"name": "hi-dio-125-vs-ntorq-125",
+"spec": {
+"title": "Honda Dio 125 vs TVS Ntorq 125",
+"support": "₹88,133 · ₹84,850",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "scooter",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"honda-dio-125",
+"tvs-ntorq-125"
+]
+},
+"hash": "7a415e9324"
+},
+{
+"name": "hi-pulsar-ns200-vs-duke-200",
+"spec": {
+"title": "Pulsar NS200 vs KTM 200 Duke",
+"support": "₹1,60,374 · ₹2,07,140",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "naked",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"bajaj-pulsar-ns200",
+"ktm-duke-200"
+]
+},
+"hash": "558b3fbaca"
+},
+{
+"name": "hi-hunter-350-vs-ronin",
+"spec": {
+"title": "Hunter 350 vs TVS Ronin",
+"support": "₹1,39,705 · ₹1,31,540",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "roadster",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"royal-enfield-hunter-350",
+"tvs-ronin"
+]
+},
+"hash": "7e6ca97840"
+},
+{
+"name": "hi-xpulse-210-vs-himalayan-450",
+"spec": {
+"title": "Hero Xpulse 210 vs Himalayan 450",
+"support": "₹1,70,245 · ₹3,11,110",
+"eyebrow": "2 जनवरी 2027 को जाँचा गया",
+"art": "adventure",
+"ev": false,
+"lang": "hi",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"hero-xpulse-210",
+"royal-enfield-himalayan-450"
+]
+},
+"hash": "04852e77f3"
+},
+{
 "name": "hi-bike-loan-emi-calculator",
 "spec": {
 "title": "बाइक लोन EMI कैलकुलेटर",
@@ -3827,6 +4961,19 @@
 "hash": "2f7a952b98"
 },
 {
+"name": "bn-bajaj-platina-110",
+"spec": {
+"title": "Bajaj Platina 110",
+"support": "₹76,794 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "0ebd87fbcf"
+},
+{
 "name": "bn-bajaj-pulsar-125",
 "spec": {
 "title": "Bajaj Pulsar 125",
@@ -3838,6 +4985,19 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "687d1b9abd"
+},
+{
+"name": "bn-bajaj-pulsar-150",
+"spec": {
+"title": "Bajaj Pulsar 150",
+"support": "₹1,16,295 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "fe3a341aef"
 },
 {
 "name": "bn-bajaj-pulsar-n160",
@@ -3945,6 +5105,19 @@
 "hash": "533c1e81a0"
 },
 {
+"name": "bn-hero-passion-plus",
+"spec": {
+"title": "Hero Passion+",
+"support": "₹82,213 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "00ef4bcf87"
+},
+{
 "name": "bn-hero-splendor-plus",
 "spec": {
 "title": "Hero Splendor Plus",
@@ -3970,6 +5143,19 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "81d4b97ac5"
+},
+{
+"name": "bn-hero-xoom-125",
+"spec": {
+"title": "Hero Xoom 125",
+"support": "₹85,294 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "d16eaaabf5"
 },
 {
 "name": "bn-hero-xpulse-210",
@@ -3999,6 +5185,19 @@
 "hash": "e3e584c2f2"
 },
 {
+"name": "bn-hero-xtreme-160r-4v",
+"spec": {
+"title": "Hero Xtreme 160R 4V",
+"support": "₹1,27,000 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "naked",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "0e5893c7df"
+},
+{
 "name": "bn-honda-activa-110",
 "spec": {
 "title": "Honda Activa 110",
@@ -4025,6 +5224,19 @@
 "hash": "56b0115290"
 },
 {
+"name": "bn-honda-activa-e",
+"spec": {
+"title": "Honda Activa e:",
+"support": "₹1,20,133 থেকে শুরু · এক্স-শোরুম ভারত",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "dfbf1fad42"
+},
+{
 "name": "bn-honda-dio-110",
 "spec": {
 "title": "Honda Dio 110",
@@ -4049,6 +5261,32 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "659f707149"
+},
+{
+"name": "bn-honda-hness-cb350",
+"spec": {
+"title": "Honda H'ness CB350",
+"support": "₹1,93,139 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "d90411b3f6"
+},
+{
+"name": "bn-honda-shine-100",
+"spec": {
+"title": "Honda Shine 100",
+"support": "₹65,642 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "668a8c5ace"
 },
 {
 "name": "bn-honda-shine-125",
@@ -4078,6 +5316,19 @@
 "hash": "8a79b30664"
 },
 {
+"name": "bn-honda-sp-160",
+"spec": {
+"title": "Honda SP160",
+"support": "₹1,18,770 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "319ae1cc15"
+},
+{
 "name": "bn-honda-unicorn",
 "spec": {
 "title": "Honda Unicorn",
@@ -4089,6 +5340,19 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "e088fb9b2c"
+},
+{
+"name": "bn-jawa-42",
+"spec": {
+"title": "Jawa 42",
+"support": "₹1,84,942 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "31e4c3f6c8"
 },
 {
 "name": "bn-jawa-perak",
@@ -4103,6 +5367,19 @@
 "photo": "jawa-perak"
 },
 "hash": "f475bac237"
+},
+{
+"name": "bn-ktm-160-duke",
+"spec": {
+"title": "KTM 160 Duke",
+"support": "₹1,91,390 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "naked",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "fbdcabbe23"
 },
 {
 "name": "bn-ktm-250-duke",
@@ -4144,6 +5421,19 @@
 "photo": "ktm-duke-390"
 },
 "hash": "e02eaa1df6"
+},
+{
+"name": "bn-ola-roadster-x",
+"spec": {
+"title": "Ola Roadster X",
+"support": "₹1,05,280 থেকে শুরু · এক্স-শোরুম ভারত",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "4489b9ffd1"
 },
 {
 "name": "bn-ola-s1-pro",
@@ -4200,6 +5490,19 @@
 "hash": "d96fb7e760"
 },
 {
+"name": "bn-royal-enfield-guerrilla-450",
+"spec": {
+"title": "Royal Enfield Guerrilla 450",
+"support": "₹2,59,498 থেকে শুরু · এক্স-শোরুম চেন্নাই",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "acd563e92c"
+},
+{
 "name": "bn-royal-enfield-himalayan-450",
 "spec": {
 "title": "Royal Enfield Himalayan 450",
@@ -4253,6 +5556,19 @@
 "hash": "6e98e518e3"
 },
 {
+"name": "bn-suzuki-avenis",
+"spec": {
+"title": "Suzuki Avenis",
+"support": "₹91,894 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "b61dd93be4"
+},
+{
 "name": "bn-suzuki-burgman-street",
 "spec": {
 "title": "Suzuki Burgman Street",
@@ -4264,6 +5580,19 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "f4a735b77a"
+},
+{
+"name": "bn-suzuki-e-access",
+"spec": {
+"title": "Suzuki e-Access",
+"support": "₹1,75,200 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "890b0e4d58"
 },
 {
 "name": "bn-suzuki-gixxer-sf-150",
@@ -4280,6 +5609,19 @@
 "hash": "1513574c9e"
 },
 {
+"name": "bn-suzuki-v-strom-sx",
+"spec": {
+"title": "Suzuki V-Strom SX",
+"support": "₹2,02,619 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "adventure",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "6584364a18"
+},
+{
 "name": "bn-triumph-speed-400",
 "spec": {
 "title": "Triumph Speed 400",
@@ -4292,6 +5634,19 @@
 "photo": "triumph-speed-400"
 },
 "hash": "9120a9d5e9"
+},
+{
+"name": "bn-tvs-apache-rr-310",
+"spec": {
+"title": "TVS Apache RR 310",
+"support": "₹2,67,190 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "sports",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "7a7add6813"
 },
 {
 "name": "bn-tvs-iqube",
@@ -4346,6 +5701,32 @@
 "hash": "5d278e8328"
 },
 {
+"name": "bn-tvs-orbiter",
+"spec": {
+"title": "TVS Orbiter",
+"support": "₹1,02,150 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "dd79932890"
+},
+{
+"name": "bn-tvs-radeon",
+"spec": {
+"title": "TVS Radeon",
+"support": "₹59,950 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "014696b7fd"
+},
+{
 "name": "bn-tvs-raider-125",
 "spec": {
 "title": "TVS Raider 125",
@@ -4387,6 +5768,32 @@
 "hash": "65e3d64920"
 },
 {
+"name": "bn-tvs-sport",
+"spec": {
+"title": "TVS Sport",
+"support": "₹59,100 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "9adff88b59"
+},
+{
+"name": "bn-tvs-xl100",
+"spec": {
+"title": "TVS XL100",
+"support": "₹48,600 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "moped",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "a182b7fd49"
+},
+{
 "name": "bn-vida-vx2",
 "spec": {
 "title": "Vida VX2",
@@ -4398,6 +5805,32 @@
 "url": "wheelguru.anupammondal.in"
 },
 "hash": "041ff556ee"
+},
+{
+"name": "bn-yamaha-aerox-155",
+"spec": {
+"title": "Yamaha Aerox 155",
+"support": "₹1,49,020 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "4c7040d817"
+},
+{
+"name": "bn-yamaha-fascino-125",
+"spec": {
+"title": "Yamaha Fascino 125",
+"support": "₹81,730 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "8e5383afc7"
 },
 {
 "name": "bn-yamaha-fz-s-fi",
@@ -4454,18 +5887,31 @@
 "hash": "feda5f592d"
 },
 {
+"name": "bn-yezdi-adventure",
+"spec": {
+"title": "Yezdi Adventure",
+"support": "₹2,00,877 থেকে শুরু · এক্স-শোরুম দিল্লি",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "adventure",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in"
+},
+"hash": "38341264d6"
+},
+{
 "name": "bn-yamaha-bikes",
 "spec": {
 "title": "Yamaha বাইক ও স্কুটার: ভারতে দামের তালিকা",
 "support": "₹81,730 থেকে শুরু",
 "eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
-"art": "naked",
+"art": "scooter",
 "ev": false,
 "lang": "bn",
 "url": "wheelguru.anupammondal.in",
 "photo": "yamaha-mt-15"
 },
-"hash": "2cea91835f"
+"hash": "e8f42a5711"
 },
 {
 "name": "bn-royal-enfield",
@@ -4487,13 +5933,13 @@
 "title": "TVS বাইক ও স্কুটার: ভারতে দামের তালিকা",
 "support": "₹48,600 থেকে শুরু",
 "eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
-"art": "scooter",
+"art": "sports",
 "ev": false,
 "lang": "bn",
 "url": "wheelguru.anupammondal.in",
 "photo": "tvs-raider-125"
 },
-"hash": "7feb45007e"
+"hash": "acdc65f4ed"
 },
 {
 "name": "bn-bajaj-auto",
@@ -4571,13 +6017,13 @@
 "title": "Jawa বাইক: ভারতে দামের তালিকা",
 "support": "₹1,84,942 থেকে শুরু",
 "eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
-"art": "cruiser",
+"art": "roadster",
 "ev": false,
 "lang": "bn",
 "url": "wheelguru.anupammondal.in",
 "photo": "jawa-perak"
 },
-"hash": "e8c877d102"
+"hash": "7965e68b8e"
 },
 {
 "name": "bn-yezdi-bikes",
@@ -4585,13 +6031,13 @@
 "title": "Yezdi বাইক: ভারতে দামের তালিকা",
 "support": "₹1,99,969 থেকে শুরু",
 "eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
-"art": "roadster",
+"art": "adventure",
 "ev": false,
 "lang": "bn",
 "url": "wheelguru.anupammondal.in",
 "photo": "yezdi-bikes"
 },
-"hash": "b87ba0cc0f"
+"hash": "6e4958c3ea"
 },
 {
 "name": "bn-bmw-bikes",
@@ -4770,12 +6216,12 @@
 "title": "Kinetic Green ইলেকট্রিক বাইক ও স্কুটার: ভারতে দামের তালিকা",
 "support": "₹69,990 থেকে শুরু",
 "eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
-"art": "commuter",
+"art": "moped",
 "ev": true,
 "lang": "bn",
 "url": "wheelguru.anupammondal.in"
 },
-"hash": "2161423d84"
+"hash": "59dc8ecff7"
 },
 {
 "name": "bn-matter-bikes",
@@ -4809,13 +6255,13 @@
 "title": "Ola ইলেকট্রিক স্কুটার ও বাইক: ভারতে দামের তালিকা",
 "support": "₹91,999 থেকে শুরু",
 "eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
-"art": "scooter",
+"art": "commuter",
 "ev": true,
 "lang": "bn",
 "url": "wheelguru.anupammondal.in",
 "photo": "ola-s1-pro"
 },
-"hash": "1bf25604e6"
+"hash": "6a54e465c7"
 },
 {
 "name": "bn-revolt-bikes",
@@ -5475,6 +6921,261 @@
 ]
 },
 "hash": "b6990eeb58"
+},
+{
+"name": "bn-activa-125-vs-destini-125",
+"spec": {
+"title": "Honda Activa 125 vs Hero Destini 125",
+"support": "₹89,656 · ₹81,888",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"honda-activa-125",
+"hero-destini-125"
+]
+},
+"hash": "24092b4a7e"
+},
+{
+"name": "bn-fz-s-fi-vs-unicorn",
+"spec": {
+"title": "Yamaha FZ-S Fi vs Honda Unicorn",
+"support": "₹1,34,200 · ₹1,17,340",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "naked",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"yamaha-fz-s-fi",
+"honda-unicorn"
+]
+},
+"hash": "208d37bae9"
+},
+{
+"name": "bn-freedom-125-vs-shine-125",
+"spec": {
+"title": "Bajaj Freedom 125 vs Honda Shine 125",
+"support": "₹1,19,776 · ₹83,880",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"bajaj-freedom-125",
+"honda-shine-125"
+]
+},
+"hash": "8fd149a68f"
+},
+{
+"name": "bn-xoom-110-vs-dio-110",
+"spec": {
+"title": "Hero Xoom 110 vs Honda Dio 110",
+"support": "₹77,321 · ₹71,360",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"hero-xoom-110",
+"honda-dio-110"
+]
+},
+"hash": "4d9ffa42e8"
+},
+{
+"name": "bn-rayzr-125-vs-access-125",
+"spec": {
+"title": "Yamaha RayZR 125 vs Suzuki Access 125",
+"support": "₹83,140 · ₹83,086",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"yamaha-rayzr-125",
+"suzuki-access-125"
+]
+},
+"hash": "6b700c91d9"
+},
+{
+"name": "bn-rizta-vs-iqube",
+"spec": {
+"title": "Ather Rizta vs TVS iQube",
+"support": "₹1,21,999 · ₹1,21,874",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"ather-rizta",
+"tvs-iqube"
+]
+},
+"hash": "39ce96fcb9"
+},
+{
+"name": "bn-chetak-vs-vx2",
+"spec": {
+"title": "Bajaj Chetak vs Vida VX2",
+"support": "₹1,04,802 · ₹1,15,990",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": true,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"bajaj-chetak",
+"vida-vx2"
+]
+},
+"hash": "851360599c"
+},
+{
+"name": "bn-meteor-350-vs-bullet-350",
+"spec": {
+"title": "Meteor 350 vs Bullet 350",
+"support": "₹2,04,110 · ₹1,69,068",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "cruiser",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"royal-enfield-meteor-350",
+"royal-enfield-bullet-350"
+]
+},
+"hash": "8622eeae5d"
+},
+{
+"name": "bn-sp-125-vs-pulsar-125",
+"spec": {
+"title": "Honda SP125 vs Bajaj Pulsar 125",
+"support": "₹91,070 · ₹91,716",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "commuter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"honda-sp-125",
+"bajaj-pulsar-125"
+]
+},
+"hash": "c95fcb2475"
+},
+{
+"name": "bn-250-duke-vs-speed-400",
+"spec": {
+"title": "KTM 250 Duke vs Triumph Speed 400",
+"support": "₹2,27,623 · ₹2,35,327",
+"eyebrow": "1 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "naked",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"ktm-250-duke",
+"triumph-speed-400"
+]
+},
+"hash": "05d5bf1471"
+},
+{
+"name": "bn-classic-350-vs-meteor-350",
+"spec": {
+"title": "Classic 350 vs Meteor 350",
+"support": "₹1,91,297 · ₹2,04,110",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"royal-enfield-classic-350",
+"royal-enfield-meteor-350"
+]
+},
+"hash": "ec1b0b7c17"
+},
+{
+"name": "bn-dio-125-vs-ntorq-125",
+"spec": {
+"title": "Honda Dio 125 vs TVS Ntorq 125",
+"support": "₹88,133 · ₹84,850",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "scooter",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"honda-dio-125",
+"tvs-ntorq-125"
+]
+},
+"hash": "56c2c7336a"
+},
+{
+"name": "bn-pulsar-ns200-vs-duke-200",
+"spec": {
+"title": "Pulsar NS200 vs KTM 200 Duke",
+"support": "₹1,60,374 · ₹2,07,140",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "naked",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"bajaj-pulsar-ns200",
+"ktm-duke-200"
+]
+},
+"hash": "00c435f0a7"
+},
+{
+"name": "bn-hunter-350-vs-ronin",
+"spec": {
+"title": "Hunter 350 vs TVS Ronin",
+"support": "₹1,39,705 · ₹1,31,540",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "roadster",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"royal-enfield-hunter-350",
+"tvs-ronin"
+]
+},
+"hash": "cee61f14bf"
+},
+{
+"name": "bn-xpulse-210-vs-himalayan-450",
+"spec": {
+"title": "Hero Xpulse 210 vs Himalayan 450",
+"support": "₹1,70,245 · ₹3,11,110",
+"eyebrow": "2 জানুয়ারি 2027 তারিখে যাচাই করা",
+"art": "adventure",
+"ev": false,
+"lang": "bn",
+"url": "wheelguru.anupammondal.in",
+"pair": [
+"hero-xpulse-210",
+"royal-enfield-himalayan-450"
+]
+},
+"hash": "3f1279c8e5"
 },
 {
 "name": "bn-bike-loan-emi-calculator",

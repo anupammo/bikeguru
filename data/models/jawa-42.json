@@ -1,0 +1,473 @@
+{
+  "slug": "jawa-42",
+  "brand": "jawa-bikes",
+  "name": "Jawa 42",
+  "short": "Jawa 42",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "roadster",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Jawa Yezdi Motorcycles: model and colour list",
+      "url": "https://www.jawayezdimotorcycles.com/",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Jawa 42",
+      "url": "https://www.zigwheels.com/jawa-bikes/42/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Jawa 42 specifications",
+      "url": "https://www.zigwheels.com/jawa-bikes/42/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Jawa All Stars 42 price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/jawa/all-stars-42/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Jawa All Stars 42 specifications",
+      "url": "https://www.autocarindia.com/bikes/jawa/all-stars-42/specifications",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a3",
+      "title": "Autocar India: Jawa All Stars 42",
+      "url": "https://www.autocarindia.com/bikes/jawa/all-stars-42",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a4",
+      "title": "Autocar India: Jawa 42 All Stars launch",
+      "url": "https://www.autocarindia.com/bike-news/jawa-42-all-stars-launched-at-rs-180-lakh-440701",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a5",
+      "title": "Autocar India: Jawa 42, earlier version",
+      "url": "https://www.autocarindia.com/bikes/jawa/42",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "All Stars Ivory",
+      "price": 184942,
+      "source": "z1",
+      "note": {
+        "en": "Lowest-priced colour; same equipment as the others",
+        "hi": "सबसे कम कीमत वाला रंग; बाकी फ़ीचर दूसरे रंगों जैसे ही",
+        "bn": "সবচেয়ে কম দামের রং; বাকি সব অন্য রঙের মতোই"
+      }
+    },
+    {
+      "name": "All Stars Nebula Blue",
+      "price": 186942,
+      "source": "z1",
+      "note": {
+        "en": "Same bike in another colour",
+        "hi": "वही बाइक, दूसरे रंग में",
+        "bn": "একই বাইক, অন্য রঙে"
+      }
+    },
+    {
+      "name": "All Stars Battle Green",
+      "price": 186942,
+      "source": "z1",
+      "note": {
+        "en": "Same bike in another colour",
+        "hi": "वही बाइक, दूसरे रंग में",
+        "bn": "একই বাইক, অন্য রঙে"
+      }
+    },
+    {
+      "name": "All Stars Moss Grey",
+      "price": 186942,
+      "source": "z1",
+      "note": {
+        "en": "Same bike in another colour",
+        "hi": "वही बाइक, दूसरे रंग में",
+        "bn": "একই বাইক, অন্য রঙে"
+      }
+    },
+    {
+      "name": "All Stars Black",
+      "price": 189942,
+      "source": "z1",
+      "note": {
+        "en": "Same bike in black, the highest-priced colour",
+        "hi": "वही बाइक काले रंग में, सबसे ज़्यादा कीमत वाला रंग",
+        "bn": "একই বাইক কালো রঙে, সবচেয়ে বেশি দামের রং"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Jawa's product page could not be opened, so these Delhi prices come from ZigWheels, which marks them January 2027. Autocar India, updated on 17 December 2026, lists one version at the same starting price. In their text about the September 2026 launch, both sites also mention a Black and Ivory colour at about ₹1.80 lakh, but it is not in ZigWheels' price table or in Jawa's own colour list, so it is not in ours. Confirm the price of your colour with a Jawa dealer.",
+    "hi": "Jawa का प्रोडक्ट पेज नहीं खुल पाया, इसलिए दिल्ली की ये कीमतें ZigWheels से ली गई हैं, जहाँ इन्हें जनवरी 2027 का बताया गया है। 17 दिसंबर 2026 को अपडेट हुए Autocar India के पेज पर एक ही वेरिएंट है और शुरुआती कीमत यही है। सितंबर 2026 के लॉन्च के बारे में दोनों साइटों ने करीब ₹1.80 लाख वाले Black and Ivory रंग का भी ज़िक्र किया है, लेकिन वह न ZigWheels की प्राइस टेबल में है, न Jawa की अपनी रंगों की लिस्ट में, इसलिए हमारी टेबल में भी नहीं है। अपने रंग की कीमत Jawa डीलर से पक्की कर लें।",
+    "bn": "Jawa-র প্রোডাক্ট পেজ খোলা যায়নি, তাই দিল্লির এই দামগুলো ZigWheels থেকে নেওয়া, সেখানে এগুলো জানুয়ারি 2027-এর দাম বলে লেখা। Autocar India-র পেজ 17 ডিসেম্বর 2026-এ আপডেট হয়েছে, সেখানে একটাই ভ্যারিয়েন্ট, শুরুর দামও একই। সেপ্টেম্বর 2026-এর লঞ্চ নিয়ে লেখায় দুটো সাইটই প্রায় ₹1.80 লাখ দামের Black and Ivory রঙের কথাও বলেছে, কিন্তু সেটা ZigWheels-এর দামের টেবিলে বা Jawa-র নিজের রঙের তালিকায় নেই, তাই আমাদের টেবিলেও রাখা হয়নি। আপনার পছন্দের রঙের দাম Jawa ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 294.72,
+    "power_ps": 27.2,
+    "torque_nm": 26.3,
+    "kerb_kg": 175,
+    "seat_mm": 795,
+    "tank_l": 13.2,
+    "mileage_kmpl": 33,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "z1",
+  "mileage": {
+    "text": {
+      "en": "33 km/l, ARAI figure listed by both ZigWheels and Autocar India",
+      "hi": "33 km/l, ZigWheels और Autocar India दोनों पर दिया गया ARAI का आँकड़ा",
+      "bn": "33 km/l, ZigWheels আর Autocar India দুই জায়গাতেই দেওয়া ARAI মাইলেজ"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, liquid-cooled, 4-stroke, DOHC, 4 valves, fuel injection",
+        "hi": "सिंगल सिलेंडर, लिक्विड कूल्ड, 4-स्ट्रोक, DOHC, 4 वाल्व, फ़्यूल इंजेक्शन",
+        "bn": "সিঙ্গল সিলিন্ডার, লিকুইড কুলড, 4-স্ট্রোক, DOHC, 4 ভালভ, ফুয়েল ইনজেকশন"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "294.72 cc",
+        "hi": "294.72 cc",
+        "bn": "294.72 cc"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "27.2 PS at 7,500 rpm, as listed by ZigWheels; Autocar India puts the peak at 7,950 rpm",
+        "hi": "27.2 PS, ZigWheels के मुताबिक 7,500 rpm पर; Autocar India के मुताबिक 7,950 rpm पर",
+        "bn": "27.2 PS, ZigWheels অনুযায়ী 7,500 rpm-এ; Autocar India অনুযায়ী 7,950 rpm-এ"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "26.3 Nm at 5,800 rpm, as listed by ZigWheels; at 6,000 rpm on Autocar India",
+        "hi": "26.3 Nm, ZigWheels के मुताबिक 5,800 rpm पर; Autocar India के मुताबिक 6,000 rpm पर",
+        "bn": "26.3 Nm, ZigWheels অনুযায়ী 5,800 rpm-এ; Autocar India অনুযায়ী 6,000 rpm-এ"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed, assist and slipper clutch",
+        "hi": "6-स्पीड, असिस्ट और स्लिपर क्लच",
+        "bn": "6-স্পিড, অ্যাসিস্ট ও স্লিপার ক্লাচ"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Liquid",
+        "hi": "लिक्विड",
+        "bn": "লিকুইড কুলড"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "13.2 litres, including 2.8 litres reserve",
+        "hi": "13.2 लीटर, जिसमें 2.8 लीटर रिज़र्व शामिल है",
+        "bn": "13.2 লিটার, এর মধ্যে 2.8 লিটার রিজার্ভ"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "130 km/h claimed, as listed by ZigWheels; Autocar India lists 125 km/h",
+        "hi": "130 km/h, ZigWheels पर दिया गया कंपनी का दावा; Autocar India पर 125 km/h है",
+        "bn": "130 km/h, ZigWheels-এ দেওয়া কোম্পানির দাবি; Autocar India-তে 125 km/h লেখা"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "175 kg",
+        "hi": "175 kg",
+        "bn": "175 kg"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "795 mm",
+        "hi": "795 mm",
+        "bn": "795 mm"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "173 mm",
+        "hi": "173 mm",
+        "bn": "173 mm"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,369 mm",
+        "hi": "1,369 mm",
+        "bn": "1,369 mm"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,071 mm long, 833 mm wide, 1,065 mm high",
+        "hi": "2,071 mm लंबी, 833 mm चौड़ी, 1,065 mm ऊँची",
+        "bn": "লম্বায় 2,071 mm, চওড়ায় 833 mm, উচ্চতায় 1,065 mm"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "280 mm disc, twin-piston caliper",
+        "hi": "280 mm डिस्क, ट्विन-पिस्टन कैलिपर",
+        "bn": "280 mm ডিস্ক, টুইন-পিস্টন ক্যালিপার"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "240 mm disc, single-piston caliper",
+        "hi": "240 mm डिस्क, सिंगल-पिस्टन कैलिपर",
+        "bn": "240 mm ডিস্ক, সিঙ্গল-পিস্টন ক্যালিপার"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel in every colour",
+        "hi": "हर रंग में डुअल-चैनल",
+        "bn": "সব রঙেই ডুয়াল-চ্যানেল"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "35 mm telescopic forks",
+        "hi": "35 mm टेलिस्कोपिक फ़ोर्क",
+        "bn": "35 mm টেলিস্কোপিক ফর্ক"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Twin gas-filled shock absorbers, adjustable preload",
+        "hi": "दो गैस-फ़िल्ड शॉक एब्ज़ॉर्बर, प्रीलोड एडजस्ट होता है",
+        "bn": "দুটো গ্যাস-ভরা শক অ্যাবজর্বার, প্রিলোড অ্যাডজাস্ট করা যায়"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "100/90-18, tubeless",
+        "hi": "100/90-18, ट्यूबलेस",
+        "bn": "100/90-18, টিউবলেস"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "150/70-17, tubeless",
+        "hi": "150/70-17, ट्यूबलेस",
+        "bn": "150/70-17, টিউবলেস"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "LED headlamp and tail lamp, digital meter with gear position and service reminder, alloy wheels, electric start only. No Bluetooth or navigation",
+        "hi": "LED हेडलैंप और टेललैंप, गियर पोज़ीशन और सर्विस रिमाइंडर दिखाने वाला डिजिटल मीटर, अलॉय व्हील, सिर्फ़ सेल्फ़ स्टार्ट। Bluetooth या नेविगेशन नहीं है",
+        "bn": "LED হেডল্যাম্প ও টেলল্যাম্প, গিয়ার পজিশন আর সার্ভিস রিমাইন্ডার-সহ ডিজিটাল মিটার, অ্যালয় হুইল, শুধু সেলফ স্টার্ট। Bluetooth বা নেভিগেশন নেই"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "4 years or 50,000 km, as listed by ZigWheels",
+        "hi": "4 साल या 50,000 km, ZigWheels के मुताबिक",
+        "bn": "4 বছর বা 50,000 km, ZigWheels-এর তথ্য অনুযায়ী"
+      },
+      "source": "z2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "All Stars Ivory",
+      "All Stars Nebula Blue",
+      "All Stars Battle Green",
+      "All Stars Moss Grey",
+      "All Stars Black"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Jawa 42 is a retro-styled roadster with a 294.72 cc liquid-cooled engine, 27.2 PS and a 6-speed gearbox. The current bike is the All Stars version launched in September 2026, sold in one specification and five colours. It suits riders who want a classic look with more power than a 350 cc Royal Enfield.",
+    "hi": "Jawa 42 रेट्रो लुक वाली रोडस्टर है, जिसमें 294.72 cc का लिक्विड कूल्ड इंजन, 27.2 PS की पावर और 6-स्पीड गियरबॉक्स है। अभी बिकने वाली बाइक सितंबर 2026 में लॉन्च हुआ All Stars वर्शन है, जिसके पाँचों रंगों में फ़ीचर एक जैसे हैं। यह उनके लिए ठीक है जिन्हें क्लासिक लुक के साथ 350 cc की Royal Enfield से ज़्यादा पावर चाहिए।",
+    "bn": "Jawa 42 রেট্রো চেহারার একটা রোডস্টার, এতে 294.72 cc লিকুইড কুলড ইঞ্জিন, 27.2 PS পাওয়ার আর 6-স্পিড গিয়ারবক্স আছে। এখন যেটা বিক্রি হচ্ছে সেটা সেপ্টেম্বর 2026-এ আসা All Stars সংস্করণ, পাঁচটা রঙে আসে, সব রঙেই ফিচার এক। যাঁরা ক্লাসিক চেহারার সঙ্গে 350 cc Royal Enfield-এর চেয়ে বেশি পাওয়ার চান, তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Riders who like retro styling but want more power than a 350 cc Royal Enfield gives",
+      "Weekend highway riders who will use the 6th gear",
+      "City riders who find the 195 kg Classic 350 too heavy"
+    ],
+    "hi": [
+      "जिन्हें रेट्रो लुक पसंद है, पर 350 cc की Royal Enfield से ज़्यादा पावर चाहिए",
+      "वीकेंड पर हाईवे पर निकलने वाले, जिनके लिए छठा गियर काम का है",
+      "शहर में चलाने वाले, जिन्हें 195 kg की Classic 350 भारी लगती है"
+    ],
+    "bn": [
+      "যাঁদের রেট্রো চেহারা পছন্দ, কিন্তু 350 cc Royal Enfield-এর চেয়ে বেশি পাওয়ার চাই",
+      "সপ্তাহান্তে হাইওয়েতে যান যাঁরা, ষষ্ঠ গিয়ারটা যাঁদের কাজে লাগবে",
+      "শহরের রাইডার, যাঁদের 195 kg-র Classic 350 ভারী লাগে"
+    ]
+  },
+  "pros": {
+    "en": [
+      "27.2 PS, against 20.2 PS for the Hunter 350 and Classic 350 and 20.4 PS for the TVS Ronin",
+      "6-speed gearbox, while the Hunter 350, Classic 350 and Ronin have 5 speeds",
+      "Rear disc and dual-channel ABS in every colour; the lowest-priced Hunter 350 and Classic 350 have a rear drum and single-channel ABS",
+      "Weighs 175 kg, 20 kg less than the Classic 350 and 12 kg less than the Jawa Perak"
+    ],
+    "hi": [
+      "27.2 PS की पावर, जबकि Hunter 350 और Classic 350 में 20.2 PS और TVS Ronin में 20.4 PS है",
+      "6-स्पीड गियरबॉक्स, जबकि Hunter 350, Classic 350 और Ronin में 5-स्पीड है",
+      "हर रंग में पीछे डिस्क और डुअल-चैनल ABS; सबसे कम कीमत वाली Hunter 350 और Classic 350 में पीछे ड्रम और सिंगल-चैनल ABS है",
+      "वज़न 175 kg है, यानी Classic 350 से 20 kg और Jawa Perak से 12 kg कम"
+    ],
+    "bn": [
+      "পাওয়ার 27.2 PS, Hunter 350 আর Classic 350-এ 20.2 PS, TVS Ronin-এ 20.4 PS",
+      "6-স্পিড গিয়ারবক্স, Hunter 350, Classic 350 আর Ronin-এ 5-স্পিড",
+      "সব রঙেই পিছনে ডিস্ক আর ডুয়াল-চ্যানেল ABS; সবচেয়ে কম দামের Hunter 350 আর Classic 350-এ পিছনে ড্রাম আর সিঙ্গল-চ্যানেল ABS",
+      "ওজন 175 kg, Classic 350-এর চেয়ে 20 kg আর Jawa Perak-এর চেয়ে 12 kg কম"
+    ]
+  },
+  "cons": {
+    "en": [
+      "26.3 Nm arrives at 5,800 rpm or above, while the Hunter 350 and Classic 350 give 27 Nm at 4,000 rpm, so it needs more revs",
+      "No Bluetooth or navigation, which the dearer Hunter 350 and TVS Ronin versions have",
+      "Its starting price is well above those of the Hunter 350 and the TVS Ronin"
+    ],
+    "hi": [
+      "26.3 Nm का टॉर्क 5,800 rpm या उससे ऊपर मिलता है, जबकि Hunter 350 और Classic 350 में 27 Nm 4,000 rpm पर ही मिल जाता है, इसलिए इसका इंजन ज़्यादा घुमाना पड़ता है",
+      "Bluetooth या नेविगेशन नहीं है, जो Hunter 350 और TVS Ronin के महँगे वेरिएंट में मिलता है",
+      "इसकी शुरुआती कीमत Hunter 350 और TVS Ronin से काफ़ी ज़्यादा है"
+    ],
+    "bn": [
+      "26.3 Nm টর্ক মেলে 5,800 rpm বা তার উপরে, Hunter 350 আর Classic 350-এ 27 Nm মেলে 4,000 rpm-এই, তাই এর ইঞ্জিন বেশি ঘোরাতে হয়",
+      "Bluetooth বা নেভিগেশন নেই, Hunter 350 আর TVS Ronin-এর বেশি দামের ভ্যারিয়েন্টে যা আছে",
+      "শুরুর দাম Hunter 350 আর TVS Ronin-এর চেয়ে অনেকটা বেশি"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Are the Jawa 42, All Stars 42 and 42 OG the same bike?",
+        "hi": "क्या Jawa 42, All Stars 42 और 42 OG एक ही बाइक हैं?",
+        "bn": "Jawa 42, All Stars 42 আর 42 OG কি একই বাইক?"
+      },
+      "a": {
+        "en": "Yes, today they are one bike. Jawa's website calls it the Jawa All Stars 42 OG, Autocar India says Jawa All Stars 42, and ZigWheels keeps the name Jawa 42. Autocar India marks the earlier Jawa 42 as discontinued in September 2026, which means the older version and not this one.",
+        "hi": "हाँ, अभी ये एक ही बाइक के नाम हैं। Jawa की वेबसाइट पर इसका नाम Jawa All Stars 42 OG है, Autocar India इसे Jawa All Stars 42 लिखता है और ZigWheels पर नाम Jawa 42 ही है। Autocar India ने पहले वाली Jawa 42 को सितंबर 2026 से बंद बताया है; वह पुराना वर्शन है, यह वाली बाइक नहीं।",
+        "bn": "হ্যাঁ, এখন এগুলো একই বাইকের নাম। Jawa-র ওয়েবসাইটে এর নাম Jawa All Stars 42 OG, Autocar India লেখে Jawa All Stars 42, আর ZigWheels-এ নাম Jawa 42-ই আছে। Autocar India আগের Jawa 42-কে সেপ্টেম্বর 2026 থেকে বন্ধ বলে দেখায়; সেটা পুরনো সংস্করণ, এই বাইকটা নয়।"
+      }
+    },
+    {
+      "q": {
+        "en": "What changed in the September 2026 All Stars update?",
+        "hi": "सितंबर 2026 के All Stars अपडेट में क्या बदला?",
+        "bn": "সেপ্টেম্বর 2026-এর All Stars আপডেটে কী বদলেছে?"
+      },
+      "a": {
+        "en": "Autocar India reports a wider 150/70-17 rear tyre, new alloy wheels, redesigned side panels, a more compact upswept twin exhaust and a seat with more cushioning, along with changes to the stiffness of the frame and swingarm. The 294.72 cc engine was carried over.",
+        "hi": "Autocar India के मुताबिक पीछे 150/70-17 का चौड़ा टायर, नए अलॉय व्हील, नए साइड पैनल, ऊपर की तरफ़ उठे हुए छोटे डबल साइलेंसर और ज़्यादा कुशन वाली सीट मिली है, और फ़्रेम व स्विंगआर्म की रिजिडिटी भी बदली गई है। 294.72 cc का इंजन पहले वाला ही है।",
+        "bn": "Autocar India জানিয়েছে, পিছনে চওড়া 150/70-17 টায়ার, নতুন অ্যালয় হুইল, নতুন সাইড প্যানেল, উপরের দিকে ওঠানো ছোট জোড়া সাইলেন্সার আর বেশি কুশনের সিট এসেছে, ফ্রেম আর সুইংআর্মের দৃঢ়তাতেও বদল হয়েছে। 294.72 cc ইঞ্জিনটা আগেরটাই।"
+      }
+    },
+    {
+      "q": {
+        "en": "How is the Jawa 42 different from the 42 FJ, 42 Bobber and Jawa 350?",
+        "hi": "42 FJ, 42 Bobber और Jawa 350 से Jawa 42 कैसे अलग है?",
+        "bn": "42 FJ, 42 Bobber আর Jawa 350-এর থেকে Jawa 42 কোথায় আলাদা?"
+      },
+      "a": {
+        "en": "They are separate models with their own prices, and all three cost more. They use a 334 cc engine, while the 42 has the 294.72 cc one. The 42 FJ makes about 29.2 PS and weighs 184 kg according to ZigWheels, 9 kg more than the 42. The Jawa 350 has less power than the 42, and the 42 Bobber has bobber styling.",
+        "hi": "ये अलग-अलग मॉडल हैं, जिनकी कीमतें भी अलग हैं, और तीनों 42 से महँगे हैं। इनमें 334 cc का इंजन है, जबकि 42 में 294.72 cc का। ZigWheels के मुताबिक 42 FJ की पावर करीब 29.2 PS और वज़न 184 kg है, यानी 42 से 9 kg ज़्यादा। Jawa 350 की पावर 42 से कम है, और 42 Bobber का लुक बॉबर वाला है।",
+        "bn": "এগুলো আলাদা মডেল, দামও আলাদা, আর তিনটেরই দাম 42-এর চেয়ে বেশি। এগুলোতে 334 cc ইঞ্জিন, 42-এ 294.72 cc। ZigWheels অনুযায়ী 42 FJ-র পাওয়ার প্রায় 29.2 PS আর ওজন 184 kg, মানে 42-এর চেয়ে 9 kg বেশি। Jawa 350-এর পাওয়ার 42-এর চেয়ে কম, আর 42 Bobber-এর চেহারা ববার ধাঁচের।"
+      }
+    },
+    {
+      "q": {
+        "en": "Do the Jawa 42 colours differ in features?",
+        "hi": "क्या Jawa 42 के अलग-अलग रंगों में फ़ीचर भी अलग हैं?",
+        "bn": "Jawa 42-এর আলাদা রঙে কি ফিচারও আলাদা?"
+      },
+      "a": {
+        "en": "No. ZigWheels lists one specification for all five: All Stars Ivory, All Stars Nebula Blue, All Stars Battle Green, All Stars Moss Grey and All Stars Black. Only the paint and the price change.",
+        "hi": "नहीं। ZigWheels के मुताबिक पाँचों रंगों में एक ही स्पेसिफ़िकेशन है: All Stars Ivory, All Stars Nebula Blue, All Stars Battle Green, All Stars Moss Grey और All Stars Black। फ़र्क सिर्फ़ रंग और कीमत का है।",
+        "bn": "না। ZigWheels অনুযায়ী পাঁচটা রঙেই স্পেসিফিকেশন এক: All Stars Ivory, All Stars Nebula Blue, All Stars Battle Green, All Stars Moss Grey আর All Stars Black। তফাত শুধু রং আর দামে।"
+      }
+    }
+  ],
+  "rivals": [
+    "royal-enfield-hunter-350",
+    "royal-enfield-classic-350",
+    "jawa-perak",
+    "tvs-ronin"
+  ],
+  "owner_note": "New page. Jawa's home page opened with an ordinary request on 2 January 2027 and names the bike Jawa All Stars 42 OG with five colours; the product page answered 429 (rate limited) on three tries spread over several minutes, so price and figures are not official. ZigWheels Delhi: 1,84,942 / 1,86,942 x3 / 1,89,942, equal to the brand row. Autocar India, 17 December 2026: one version, 1,84,942. Black and Ivory (1,79,942 in the ZigWheels text, 1.80 lakh in Autocar's launch story) is in neither price table nor Jawa's list. Autocar's launch story has Nebula Blue at 1.90 lakh; ZigWheels has 1,86,942. Autocar gives 27.19 hp in its story, 26.9 hp in its table and quotes 27.32 and 26.84 Nm from Jawa's site, which looks like the previous version. Autocar's text also says 788 mm seat and over 185 kg, its table 795 mm and 175 kg; the table and ZigWheels agree and are used. Autocar's mileage page shows no certified figure, its overview says 33. USB port left out: Autocar India's overview says it is standard, but its specification table for the All Stars 42 says there is none, and the overview still carries the older bike's figures."
+}

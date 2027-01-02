@@ -1,0 +1,425 @@
+{
+  "slug": "hero-xoom-125",
+  "brand": "hero-bikes",
+  "name": "Hero Xoom 125",
+  "short": "Xoom 125",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "scooter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Hero MotoCorp: Xoom 125 price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/scooters/xoom-125-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Hero MotoCorp: Xoom 125 product page",
+      "url": "https://www.heromotocorp.com/en-in/scooters/xoom-125.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s3",
+      "title": "Hero MotoCorp: Xoom 125 brochure (PDF)",
+      "url": "https://www.heromotocorp.com/content/dam/hero-eds-website/xoom-125-assets/Xoom-125-Brochure-L6.pdf",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Hero Xoom 125",
+      "url": "https://www.zigwheels.com/hero-bikes/xoom-125/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Hero Xoom 125",
+      "url": "https://www.autocarindia.com/bikes/hero-motocorp/xoom-125",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "VX",
+      "price": 85294,
+      "source": "s1",
+      "note": {
+        "en": "Front drum brake, digital meter, no Bluetooth, 120 kg",
+        "hi": "आगे ड्रम ब्रेक, डिजिटल मीटर, Bluetooth नहीं, 120 kg",
+        "bn": "সামনে ড্রাম ব্রেক, ডিজিটাল মিটার, Bluetooth নেই, 120 kg"
+      }
+    },
+    {
+      "name": "ZX",
+      "price": 89350,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, Bluetooth navigation, sequential indicators, boot light, 121 kg",
+        "hi": "आगे डिस्क, Bluetooth नेविगेशन, सीक्वेंशियल इंडिकेटर, सीट के नीचे लाइट, 121 kg",
+        "bn": "সামনে ডিস্ক, Bluetooth নেভিগেশন, সিকোয়েনশিয়াল ইন্ডিকেটর, সিটের নিচে আলো, 121 kg"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are from Hero's own Delhi price page on 2 January 2027. ZigWheels shows both versions about 1 percent lower, and Autocar India 3 to 4 percent lower, so ask the dealer for the current figure. The Xoom 110 and Xoom 160 are separate scooters with their own prices.",
+    "hi": "ये कीमतें 2 जनवरी 2027 को Hero के दिल्ली वाले प्राइस पेज पर दी गई थीं। ZigWheels पर दोनों वेरिएंट की कीमत करीब 1 प्रतिशत कम है और Autocar India पर 3 से 4 प्रतिशत कम, इसलिए डीलर से ताज़ा कीमत पूछ लें। Xoom 110 और Xoom 160 अलग स्कूटर हैं और उनकी कीमतें भी अलग हैं।",
+    "bn": "দামগুলো 2 জানুয়ারি 2027-এ Hero-র দিল্লির দামের পেজে দেওয়া ছিল। ZigWheels-এ দুটো ভ্যারিয়েন্টের দামই প্রায় 1 শতাংশ কম, আর Autocar India-তে 3 থেকে 4 শতাংশ কম, তাই এখনকার দাম ডিলারের কাছে জেনে নিন। Xoom 110 আর Xoom 160 আলাদা স্কুটার, দামও আলাদা।"
+  },
+  "headline": {
+    "cc": 124.6,
+    "power_ps": 9.9,
+    "torque_nm": 10.4,
+    "kerb_kg": 120,
+    "seat_mm": 777,
+    "tank_l": 5,
+    "mileage_kmpl": 52.8,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s2",
+  "headline_for": "VX",
+  "mileage": {
+    "text": {
+      "en": "52.8 km/l, ARAI figure as listed by ZigWheels; Autocar India gives the same one. Hero's Xoom 125 page gives no mileage figure.",
+      "hi": "52.8 km/l, ZigWheels पर दिया गया ARAI का आँकड़ा; Autocar India पर भी यही है। Hero के Xoom 125 पेज पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "52.8 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ; Autocar India-তেও একই। Hero-র Xoom 125 পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "124.6 cc, air-cooled, 4-stroke petrol engine with fuel injection",
+        "hi": "124.6 cc, एयर कूल्ड, फ़्यूल इंजेक्शन वाला 4-स्ट्रोक पेट्रोल इंजन",
+        "bn": "124.6 cc, এয়ার কুলড, 4-স্ট্রোক পেট্রোল ইঞ্জিন, সঙ্গে ফুয়েল ইনজেকশন"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "124.6 cc",
+        "hi": "124.6 cc",
+        "bn": "124.6 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "7.3 kW (about 9.9 PS) at 7,250 rpm",
+        "hi": "7.3 kW (करीब 9.9 PS), 7,250 rpm पर",
+        "bn": "7,250 rpm-এ 7.3 kW (প্রায় 9.9 PS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "10.4 Nm at 6,000 rpm",
+        "hi": "10.4 Nm, 6,000 rpm पर",
+        "bn": "6,000 rpm-এ 10.4 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "CVT automatic",
+        "hi": "CVT ऑटोमैटिक",
+        "bn": "CVT অটোমেটিক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "5 litres",
+        "hi": "5 लीटर",
+        "bn": "5 লিটার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "95 km/h (claimed, as listed by ZigWheels)",
+        "hi": "95 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "95 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "120 kg (VX), 121 kg (ZX)",
+        "hi": "120 kg (VX), 121 kg (ZX)",
+        "bn": "120 kg (VX), 121 kg (ZX)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "777 mm",
+        "hi": "777 mm",
+        "bn": "777 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "164 mm",
+        "hi": "164 mm",
+        "bn": "164 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,327 mm",
+        "hi": "1,327 mm",
+        "bn": "1,327 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,978 mm long, 1,131 mm high; 739 mm wide (VX), 749 mm wide (ZX)",
+        "hi": "1,978 mm लंबा, 1,131 mm ऊँचा; चौड़ाई 739 mm (VX), 749 mm (ZX)",
+        "bn": "লম্বায় 1,978 mm, উচ্চতায় 1,131 mm; চওড়ায় 739 mm (VX), 749 mm (ZX)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "Petal disc on the ZX, drum on the VX",
+        "hi": "ZX में पेटल डिस्क, VX में ड्रम",
+        "bn": "ZX-এ পেটাল ডিস্ক, VX-এ ড্রাম"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "Drum on the VX and ZX",
+        "hi": "VX और ZX दोनों में ड्रम",
+        "bn": "VX ও ZX দুটোতেই ড্রাম"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS on the VX or ZX; combined braking",
+        "hi": "VX और ZX दोनों में ABS नहीं; कंबाइंड ब्रेकिंग",
+        "bn": "VX ও ZX কোনওটাতেই ABS নেই; কম্বাইন্ড ব্রেকিং"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic, hydraulic",
+        "hi": "टेलिस्कोपिक, हाइड्रोलिक",
+        "bn": "টেলিস্কোপিক, হাইড্রলিক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Shock absorber on one side",
+        "hi": "एक तरफ़ शॉक एब्ज़ॉर्बर",
+        "bn": "এক পাশে শক অ্যাবজর্বার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "110/80-14, tubeless",
+        "hi": "110/80-14, ट्यूबलेस",
+        "bn": "110/80-14, টিউবলেস"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "120/70-14, tubeless",
+        "hi": "120/70-14, ट्यूबलेस",
+        "bn": "120/70-14, টিউবলেস"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "On the VX and ZX: LED projector headlamp, LED indicators, digital meter, external fuel lid, alloy wheels, electric and kick start. Only on the ZX: Bluetooth with turn-by-turn navigation, sequential indicators, front storage, lit start button, boot light and machined alloy wheels. USB port: Hero's brochure and Autocar India give it only to the ZX, while the table on Hero's page marks it for the VX too. i3S engine stop-start is in Hero's brochure, which does not say which version has it. Space under the seat is 17 litres, as listed by Autocar India",
+        "hi": "VX और ZX दोनों में: LED प्रोजेक्टर हेडलैंप, LED इंडिकेटर, डिजिटल मीटर, बाहर से पेट्रोल भरने की सुविधा, अलॉय व्हील, सेल्फ़ और किक स्टार्ट। सिर्फ़ ZX में: Bluetooth के साथ टर्न-बाय-टर्न नेविगेशन, सीक्वेंशियल इंडिकेटर, आगे सामान रखने की जगह, लाइट वाला स्टार्ट बटन, सीट के नीचे लाइट और मशीन्ड अलॉय व्हील। USB पोर्ट: Hero के ब्रोशर और Autocar India के मुताबिक सिर्फ़ ZX में है, जबकि Hero के पेज की टेबल में VX में भी दिखाया गया है। i3S इंजन स्टॉप-स्टार्ट Hero के ब्रोशर में है, पर यह नहीं लिखा कि किस वेरिएंट में मिलता है। Autocar India के मुताबिक सीट के नीचे 17 लीटर जगह है",
+        "bn": "VX ও ZX দুটোতেই: LED প্রোজেক্টর হেডল্যাম্প, LED ইন্ডিকেটর, ডিজিটাল মিটার, বাইরে থেকে তেল ভরার ব্যবস্থা, অ্যালয় হুইল, সেলফ ও কিক স্টার্ট। শুধু ZX-এ: Bluetooth-এ টার্ন-বাই-টার্ন নেভিগেশন, সিকোয়েনশিয়াল ইন্ডিকেটর, সামনে জিনিস রাখার জায়গা, আলো দেওয়া স্টার্ট সুইচ, সিটের নিচে আলো আর মেশিনড অ্যালয় হুইল। USB পোর্ট: Hero-র ব্রোশিওর আর Autocar India-র তথ্য অনুযায়ী শুধু ZX-এ, কিন্তু Hero-র পেজের টেবিলে VX-এও দেখানো আছে। i3S ইঞ্জিন স্টপ-স্টার্ট Hero-র ব্রোশিওরে আছে, তবে কোন ভ্যারিয়েন্টে তা লেখা নেই। Autocar India-র তথ্য অনুযায়ী সিটের নিচে 17 লিটার জায়গা"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "5 years or 50,000 km, whichever comes first",
+        "hi": "5 साल या 50,000 km, जो भी पहले हो",
+        "bn": "5 বছর বা 50,000 km, যেটা আগে হয়"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Mat Grey Silver (VX)",
+      "Vibrant Blue Metallic (VX)",
+      "Matt Giallo Lime (ZX)",
+      "Candy Blazing Red (ZX)",
+      "Pearl Blue (ZX)",
+      "Mat Grey Yellow (ZX)",
+      "Mat Grey Gold (ZX)"
+    ],
+    "source": "s2"
+  },
+  "summary": {
+    "en": "The Hero Xoom 125 is a sporty-looking 124.6 cc automatic scooter that runs on 14-inch wheels at both ends. It comes as the VX with drum brakes and the ZX with a front disc and Bluetooth navigation. It suits younger riders who want more power than most 125 cc scooters give and can live with a heavier one.",
+    "hi": "Hero Xoom 125, 124.6 cc का स्पोर्टी दिखने वाला ऑटोमैटिक स्कूटर है, जिसमें आगे-पीछे 14 इंच के पहिए हैं। यह दो वेरिएंट में आता है: ड्रम ब्रेक वाला VX, और आगे डिस्क व Bluetooth नेविगेशन वाला ZX। यह उन युवा राइडरों के लिए ठीक है जिन्हें ज़्यादातर 125 cc स्कूटरों से ज़्यादा पावर चाहिए और जिन्हें थोड़े ज़्यादा वज़न से दिक्कत नहीं है।",
+    "bn": "Hero Xoom 125 একটা স্পোর্টি চেহারার 124.6 cc অটোমেটিক স্কুটার, সামনে-পিছনে 14 ইঞ্চির চাকা। দুটো ভ্যারিয়েন্টে পাওয়া যায়: ড্রাম ব্রেকের VX, আর সামনে ডিস্ক ও Bluetooth নেভিগেশন-সহ ZX। যেসব কমবয়সি রাইডার বেশিরভাগ 125 cc স্কুটারের চেয়ে বেশি পাওয়ার চান আর যাঁদের একটু বেশি ওজনে আপত্তি নেই, তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Younger riders who want a sporty-looking 125 cc scooter",
+      "Riders who want bigger wheels than the usual 10 or 12 inches",
+      "Buyers who want directions on the meter; the ZX has them"
+    ],
+    "hi": [
+      "युवा राइडर, जिन्हें स्पोर्टी दिखने वाला 125 cc स्कूटर चाहिए",
+      "जिन्हें आम तौर पर मिलने वाले 10 या 12 इंच से बड़े पहिए चाहिए",
+      "जिन्हें मीटर पर रास्ता देखना है, वे ZX देख सकते हैं"
+    ],
+    "bn": [
+      "কমবয়সি রাইডার, যাঁরা স্পোর্টি চেহারার 125 cc স্কুটার চান",
+      "যাঁরা সাধারণ 10 বা 12 ইঞ্চির চেয়ে বড় চাকা চান",
+      "যাঁরা মিটারে রাস্তার নির্দেশ দেখতে চান, তাঁরা ZX দেখতে পারেন"
+    ]
+  },
+  "pros": {
+    "en": [
+      "About 9.9 PS, against 8.3 PS on the Honda Dio 125 and 8.7 PS on the Suzuki Avenis",
+      "14-inch wheels at both ends with a 120 mm wide rear tyre; the TVS Ntorq 125 has 12-inch wheels",
+      "164 mm of ground clearance, against 155 mm on the Ntorq 125",
+      "5-year or 50,000 km warranty and a kick starter on both versions"
+    ],
+    "hi": [
+      "पावर करीब 9.9 PS, जबकि Honda Dio 125 में 8.3 PS और Suzuki Avenis में 8.7 PS है",
+      "आगे-पीछे 14 इंच के पहिए और पीछे 120 mm चौड़ा टायर; TVS Ntorq 125 में 12 इंच के पहिए हैं",
+      "ग्राउंड क्लीयरेंस 164 mm, जबकि Ntorq 125 में 155 mm है",
+      "दोनों वेरिएंट में 5 साल या 50,000 km की वारंटी और किक स्टार्ट"
+    ],
+    "bn": [
+      "পাওয়ার প্রায় 9.9 PS, Honda Dio 125-এ সেটা 8.3 PS আর Suzuki Avenis-এ 8.7 PS",
+      "সামনে-পিছনে 14 ইঞ্চির চাকা আর পিছনে 120 mm চওড়া টায়ার; TVS Ntorq 125-এ 12 ইঞ্চির চাকা",
+      "গ্রাউন্ড ক্লিয়ারেন্স 164 mm, Ntorq 125-এ সেটা 155 mm",
+      "দুটো ভ্যারিয়েন্টেই 5 বছর বা 50,000 km ওয়ারেন্টি আর কিক স্টার্ট"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Weighs 120 to 121 kg, against 104 to 105 kg for the Dio 125 and 106 kg for the Avenis",
+      "The VX has a front drum brake and no Bluetooth, while every Ntorq 125 has a front disc and Bluetooth",
+      "17 litres under the seat as listed by Autocar India, against 21 to 22 litres on the Ntorq 125"
+    ],
+    "hi": [
+      "वज़न 120 से 121 kg है, जबकि Dio 125 का 104 से 105 kg और Avenis का 106 kg है",
+      "VX में आगे ड्रम ब्रेक है और Bluetooth नहीं है, जबकि Ntorq 125 के हर वेरिएंट में आगे डिस्क और Bluetooth है",
+      "Autocar India के मुताबिक सीट के नीचे 17 लीटर जगह है, जबकि Ntorq 125 में 21 से 22 लीटर है"
+    ],
+    "bn": [
+      "ওজন 120 থেকে 121 kg, Dio 125-এর 104 থেকে 105 kg আর Avenis-এর 106 kg",
+      "VX-এ সামনে ড্রাম ব্রেক আর Bluetooth নেই, Ntorq 125-এর সব ভ্যারিয়েন্টেই সামনে ডিস্ক আর Bluetooth আছে",
+      "Autocar India-র তথ্য অনুযায়ী সিটের নিচে 17 লিটার জায়গা, Ntorq 125-এ সেটা 21 থেকে 22 লিটার"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Xoom 125 VX and ZX?",
+        "hi": "Xoom 125 VX और ZX में क्या फ़र्क है?",
+        "bn": "Xoom 125 VX আর ZX-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine, wheel size and tank are the same. The ZX adds a front disc brake, Bluetooth navigation, sequential indicators, front storage and a light under the seat, and weighs 1 kg more. Each version also has its own colours.",
+        "hi": "दोनों में इंजन, पहियों का साइज़ और टंकी एक जैसे हैं। ZX में आगे डिस्क ब्रेक, Bluetooth नेविगेशन, सीक्वेंशियल इंडिकेटर, आगे सामान रखने की जगह और सीट के नीचे लाइट ज़्यादा मिलती है, और वज़न 1 kg ज़्यादा है। दोनों के रंग भी अलग हैं।",
+        "bn": "ইঞ্জিন, চাকার মাপ আর ট্যাঙ্ক একই। ZX-এ বাড়তি পাওয়া যায় সামনে ডিস্ক ব্রেক, Bluetooth নেভিগেশন, সিকোয়েনশিয়াল ইন্ডিকেটর, সামনে জিনিস রাখার জায়গা আর সিটের নিচে আলো, ওজনও 1 kg বেশি। দুটোর রংও আলাদা।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Xoom 125 have a USB charging port?",
+        "hi": "क्या Xoom 125 में USB चार्जिंग पोर्ट है?",
+        "bn": "Xoom 125-এ কি USB চার্জিং পোর্ট আছে?"
+      },
+      "a": {
+        "en": "The ZX has one. For the VX, Hero's own material disagrees: the table on its website shows a USB port, but its brochure says there is none, and so does Autocar India. Look for it on the scooter before you pay for a VX.",
+        "hi": "ZX में है। VX के बारे में Hero की अपनी जानकारी आपस में मेल नहीं खाती: वेबसाइट की टेबल में USB पोर्ट दिखाया गया है, पर ब्रोशर के मुताबिक नहीं है, और Autocar India भी यही कहता है। VX के पैसे देने से पहले स्कूटर में देखकर पक्का कर लें।",
+        "bn": "ZX-এ আছে। VX নিয়ে Hero-র নিজের তথ্যেই মিল নেই: ওয়েবসাইটের টেবিলে USB পোর্ট দেখানো আছে, কিন্তু ব্রোশিওর অনুযায়ী নেই, Autocar India-ও তাই বলছে। VX-এর টাকা দেওয়ার আগে স্কুটারে দেখে নিশ্চিত হয়ে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Xoom 125 a bigger Xoom 110?",
+        "hi": "क्या Xoom 125, Xoom 110 का ही बड़ा रूप है?",
+        "bn": "Xoom 125 কি Xoom 110-এরই বড় সংস্করণ?"
+      },
+      "a": {
+        "en": "They are two separate scooters. The Xoom 125 has a 124.6 cc engine and 14-inch wheels, while the Xoom 110 has a 110.9 cc engine and 12-inch wheels and is about 12 kg lighter. The Xoom 160 is a third model with a 156 cc engine.",
+        "hi": "दोनों अलग स्कूटर हैं। Xoom 125 में 124.6 cc का इंजन और 14 इंच के पहिए हैं, जबकि Xoom 110 में 110.9 cc का इंजन और 12 इंच के पहिए हैं और वह करीब 12 kg हल्का है। Xoom 160 तीसरा मॉडल है, जिसमें 156 cc का इंजन है।",
+        "bn": "দুটো আলাদা স্কুটার। Xoom 125-এ 124.6 cc ইঞ্জিন আর 14 ইঞ্চির চাকা, Xoom 110-এ 110.9 cc ইঞ্জিন আর 12 ইঞ্চির চাকা, ওজনও প্রায় 12 kg কম। Xoom 160 তৃতীয় একটা মডেল, তার ইঞ্জিন 156 cc।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Xoom 125 have ABS?",
+        "hi": "क्या Xoom 125 में ABS है?",
+        "bn": "Xoom 125-এ কি ABS আছে?"
+      },
+      "a": {
+        "en": "No. Both versions use combined braking, which works the two brakes together. The ZX has a front disc and the VX has a front drum, so look at the ZX if braking matters most to you.",
+        "hi": "नहीं। दोनों वेरिएंट में कंबाइंड ब्रेकिंग है, जिसमें दोनों ब्रेक साथ काम करते हैं। ZX में आगे डिस्क है और VX में ड्रम, इसलिए ब्रेक आपके लिए सबसे ज़रूरी हैं तो ZX देखें।",
+        "bn": "না। দুটো ভ্যারিয়েন্টেই কম্বাইন্ড ব্রেকিং, যাতে দুটো ব্রেক একসঙ্গে কাজ করে। ZX-এ সামনে ডিস্ক আর VX-এ ড্রাম, তাই ব্রেক আপনার কাছে সবচেয়ে জরুরি হলে ZX দেখুন।"
+      }
+    }
+  ],
+  "rivals": [
+    "tvs-ntorq-125",
+    "honda-dio-125",
+    "hero-destini-125",
+    "suzuki-avenis"
+  ],
+  "owner_note": "New page. Both prices read in a browser on Hero's Delhi price page on 2 January 2027: VX 85,294, ZX 89,350; the lowest agrees with the brand row. ZigWheels (January 2027): 84,294 / 88,150. Autocar India (26 December 2026): 81,994 / 86,725, 3.9 and 2.9 percent lower, so no second figure. Power 7.3 kW from Hero, converted to 9.9 PS (Hero also prints 9.8 bhp; ZigWheels 9.92 PS). Mileage 52.8 as ARAI on ZigWheels and Autocar India; Hero's Xoom 125 page and its mileage page give no figure. A Hero blog post speaks loosely of 50 to 55 km per litre depending on roads and riding; that is not a test figure and is not used. Headline weight is the VX (121 kg for the ZX). USB port on the VX: Hero's web table ticks it, Hero's brochure and a Hero blog say ZX only, Autocar India also; both sides are given. Colours are the seven in Hero's colour picker for Delhi (five ZX, two VX), which match the brochure and ZigWheels; Hero's FAQ text and Autocar India still list an older set of four with a Matt Grey and blue ZX. Hero spells one Vibrant Blue Metalic; corrected to Metallic. Tail lamp left out: LED on Autocar India, bulb on ZigWheels. Autocar India's table gives a 130 mm front brake for the ZX, which looks like the drum size, so no brake sizes are given. Hero calls it the fastest 125 cc scooter (0 to 60 km/h in 7.6 seconds, own testing); not used. Checker, 2 January 2027: every source re-opened; prices, specs, the USB conflict and both colour lists (picker clicked for each version) confirmed; only Hindi and Bengali wording changed. Hero sells it as OBD2B; that suffix is left off the version names."
+}

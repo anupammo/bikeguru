@@ -1,0 +1,394 @@
+{
+  "slug": "ktm-160-duke",
+  "brand": "ktm-bikes",
+  "name": "KTM 160 Duke",
+  "short": "160 Duke",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "naked",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "k1",
+      "title": "KTM: 160 Duke product page",
+      "url": "https://www.ktm.com/en-in/models/naked/ktm-160-duke",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: KTM 160 Duke",
+      "url": "https://www.zigwheels.com/ktm-bikes/160-duke/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: updated KTM 160 Duke launched",
+      "url": "https://www.autocarindia.com/bike-news/updated-ktm-160-duke-launched-at-rs-193-lakh-441704",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: KTM 160 Duke mileage",
+      "url": "https://www.autocarindia.com/bikes/ktm/160-duke/mileage",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "160 Duke",
+      "price": 191390,
+      "source": "k1",
+      "note": {
+        "en": "20 PS version launched in December 2026: TFT display, traction control, quickshifter for upshifts",
+        "hi": "दिसंबर 2026 में आया 20 PS वाला वर्ज़न: TFT डिस्प्ले, ट्रैक्शन कंट्रोल, गियर बढ़ाने के लिए क्विकशिफ़्टर",
+        "bn": "2026-এর ডিসেম্বরে আসা 20 PS ভার্সন: TFT ডিসপ্লে, ট্র্যাকশন কন্ট্রোল, গিয়ার তোলার কুইকশিফটার"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "The price is the Delhi ex-showroom figure shown on KTM's 160 Duke page on 2 January 2027, the same for all three colours. ZigWheels and Autocar India put the bike updated in December 2026 about 1,300 rupees higher, and by Autocar India's figures the price used here is the one from before that update. Ask the dealer for the current price.",
+    "hi": "यह दिल्ली की एक्स-शोरूम कीमत है, जो 2 जनवरी 2027 को KTM के 160 Duke पेज पर दी गई थी और तीनों रंगों के लिए एक ही है। ZigWheels और Autocar India पर दिसंबर 2026 में अपडेट हुई बाइक की कीमत करीब 1,300 रुपये ज़्यादा है, और Autocar India के हिसाब से यहाँ दी गई कीमत उस अपडेट से पहले की है। डीलर से ताज़ा कीमत पूछ लें।",
+    "bn": "এটা দিল্লির এক্স-শোরুম দাম, 2 জানুয়ারি 2027-এ KTM-এর 160 Duke পেজে দেওয়া ছিল, তিনটে রঙেরই এক দাম। ZigWheels আর Autocar India-তে 2026-এর ডিসেম্বরে আপডেট হওয়া বাইকের দাম প্রায় 1,300 টাকা বেশি, আর Autocar India-র হিসেবে এখানে দেওয়া দামটা সেই আপডেটের আগের। এখনকার দাম ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 164,
+    "power_ps": 20,
+    "torque_nm": 15.5,
+    "kerb_kg": 147,
+    "seat_mm": 815,
+    "tank_l": 13.5,
+    "mileage_kmpl": 36.5,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "k1",
+  "mileage": {
+    "text": {
+      "en": "36.5 km/l, ARAI figure listed by ZigWheels. Autocar India also gives about 36.5 km/l, for the version sold before the December 2026 update. KTM's page gives no mileage figure.",
+      "hi": "36.5 km/l, ZigWheels पर दिया गया ARAI का आँकड़ा। Autocar India भी करीब 36.5 km/l बताता है, पर दिसंबर 2026 के अपडेट से पहले वाली बाइक के लिए। KTM के पेज पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "36.5 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ। Autocar India-ও প্রায় 36.5 km/l বলছে, তবে 2026-এর ডিসেম্বরের আপডেটের আগের বাইকের জন্য। KTM-এর পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4-stroke, SOHC, fuel injection",
+        "hi": "सिंगल सिलेंडर, 4-स्ट्रोक, SOHC, फ़्यूल इंजेक्शन",
+        "bn": "সিঙ্গল সিলিন্ডার, 4-স্ট্রোক, SOHC, ফুয়েল ইনজেকশন"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "164 cc",
+        "hi": "164 cc",
+        "bn": "164 cc"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "20 PS at 10,000 rpm; ZigWheels says 9,500 rpm",
+        "hi": "20 PS, 10,000 rpm पर; ZigWheels के मुताबिक 9,500 rpm पर",
+        "bn": "10,000 rpm-এ 20 PS; ZigWheels-এর মতে 9,500 rpm-এ"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "15.5 Nm at 8,000 rpm; ZigWheels says 7,500 rpm",
+        "hi": "15.5 Nm, 8,000 rpm पर; ZigWheels के मुताबिक 7,500 rpm पर",
+        "bn": "8,000 rpm-এ 15.5 Nm; ZigWheels-এর মতে 7,500 rpm-এ"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed, slipper clutch, quickshifter; KTM's table calls it Quickshifter+, while Autocar India and ZigWheels say it works for upshifts only",
+        "hi": "6-स्पीड, स्लिपर क्लच, क्विकशिफ़्टर; KTM की टेबल में इसे Quickshifter+ लिखा है, जबकि Autocar India और ZigWheels के मुताबिक यह सिर्फ़ गियर बढ़ाने पर काम करता है",
+        "bn": "6-স্পিড, স্লিপার ক্লাচ, কুইকশিফটার; KTM-এর টেবিলে এর নাম Quickshifter+, কিন্তু Autocar India আর ZigWheels-এর মতে এটা শুধু গিয়ার তোলার সময় কাজ করে"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Liquid cooled",
+        "hi": "लिक्विड कूल्ड",
+        "bn": "লিকুইড কুলড"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "13.5 litres; the version before December 2026 had 10.1 litres",
+        "hi": "13.5 लीटर; दिसंबर 2026 से पहले वाली बाइक में 10.1 लीटर था",
+        "bn": "13.5 লিটার; 2026-এর ডিসেম্বরের আগের ভার্সনে ছিল 10.1 লিটার"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "About 130 km/h (claimed)",
+        "hi": "करीब 130 km/h (कंपनी का दावा)",
+        "bn": "প্রায় 130 km/h (কোম্পানির দাবি)"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "147 kg",
+        "hi": "147 kg",
+        "bn": "147 kg"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "815 mm",
+        "hi": "815 mm",
+        "bn": "815 mm"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "174 mm",
+        "hi": "174 mm",
+        "bn": "174 mm"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,357 mm",
+        "hi": "1,357 mm",
+        "bn": "1,357 mm"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,006 mm long, 769 mm wide",
+        "hi": "लंबाई 2,006 mm, चौड़ाई 769 mm",
+        "bn": "লম্বা 2,006 mm, চওড়া 769 mm"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "320 mm disc, radial caliper",
+        "hi": "320 mm डिस्क, रेडियल कैलिपर",
+        "bn": "320 mm ডিস্ক, রেডিয়াল ক্যালিপার"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "230 mm disc, floating caliper",
+        "hi": "230 mm डिस्क, फ़्लोटिंग कैलिपर",
+        "bn": "230 mm ডিস্ক, ফ্লোটিং ক্যালিপার"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel, with a Supermoto mode",
+        "hi": "डुअल-चैनल, Supermoto मोड के साथ",
+        "bn": "ডুয়াল-চ্যানেল, সঙ্গে Supermoto মোড"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "37 mm WP APEX upside-down fork, 138 mm travel",
+        "hi": "37 mm WP APEX अपसाइड-डाउन फ़ोर्क, 138 mm ट्रैवल",
+        "bn": "37 mm WP APEX আপসাইড-ডাউন ফর্ক, 138 mm ট্র্যাভেল"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "WP APEX monoshock, adjustable preload, 161 mm travel",
+        "hi": "WP APEX मोनोशॉक, एडजस्टेबल प्रीलोड, 161 mm ट्रैवल",
+        "bn": "WP APEX মনোশক, প্রিলোড অ্যাডজাস্ট করা যায়, 161 mm ট্র্যাভেল"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "110/70-17, tubeless",
+        "hi": "110/70-17, ट्यूबलेस",
+        "bn": "110/70-17, টিউবলেস"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "140/60 R17, tubeless",
+        "hi": "140/60 R17, ट्यूबलेस",
+        "bn": "140/60 R17, টিউবলেস"
+      },
+      "source": "k1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "5-inch TFT display with Bluetooth and turn-by-turn navigation, switchable traction control, LED lights, USB charging",
+        "hi": "Bluetooth और टर्न-बाय-टर्न नेविगेशन वाला 5 इंच का TFT डिस्प्ले, बंद किया जा सकने वाला ट्रैक्शन कंट्रोल, LED लाइट, USB चार्जिंग",
+        "bn": "Bluetooth ও টার্ন-বাই-টার্ন নেভিগেশন সহ 5 ইঞ্চির TFT ডিসপ্লে, বন্ধ করা যায় এমন ট্র্যাকশন কন্ট্রোল, LED লাইট, USB চার্জিং"
+      },
+      "source": "k1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Alpine Black",
+      "Electronic Orange",
+      "Silver Metallic Matte"
+    ],
+    "source": "k1"
+  },
+  "summary": {
+    "en": "The KTM 160 Duke is a naked street bike with a 164 cc liquid-cooled engine and the lowest starting price among KTM's Duke models. An update in December 2026 raised power to 20 PS and added traction control, a quickshifter for upshifts and a 13.5-litre tank. It costs more than most 160 cc street bikes.",
+    "hi": "KTM 160 Duke नेकेड स्ट्रीट बाइक है, जिसमें 164 cc का लिक्विड कूल्ड इंजन है और जिसकी शुरुआती कीमत KTM की Duke बाइकों में सबसे कम है। दिसंबर 2026 के अपडेट में पावर बढ़कर 20 PS हो गई और ट्रैक्शन कंट्रोल, गियर बढ़ाने के लिए क्विकशिफ़्टर और 13.5 लीटर का टैंक जुड़ा। इसकी कीमत 160 cc की ज़्यादातर स्ट्रीट बाइकों से ज़्यादा है।",
+    "bn": "KTM 160 Duke একটা নেকেড স্ট্রিট বাইক, এতে 164 cc লিকুইড কুলড ইঞ্জিন, আর KTM-এর Duke মডেলগুলোর মধ্যে এর শুরুর দামই সবচেয়ে কম। 2026-এর ডিসেম্বরের আপডেটে পাওয়ার বেড়ে 20 PS হয়েছে, আর যোগ হয়েছে ট্র্যাকশন কন্ট্রোল, গিয়ার তোলার কুইকশিফটার ও 13.5 লিটারের ট্যাঙ্ক। 160 cc-র বেশিরভাগ স্ট্রিট বাইকের চেয়ে এর দাম বেশি।"
+  },
+  "suits": {
+    "en": [
+      "Riders who want a Duke but not the price of the 200 Duke",
+      "City riders who want a light bike with a large front disc",
+      "Riders moving up from a 125 cc bike who want traction control"
+    ],
+    "hi": [
+      "जिन्हें Duke चाहिए, पर 200 Duke की कीमत ज़्यादा लगती है",
+      "शहर में चलाने वाले, जिन्हें हल्की बाइक और आगे बड़ी डिस्क चाहिए",
+      "125 cc से बड़ी बाइक पर आने वाले, जिन्हें ट्रैक्शन कंट्रोल चाहिए"
+    ],
+    "bn": [
+      "যাঁরা Duke চান, কিন্তু 200 Duke-এর দাম যাঁদের বেশি মনে হয়",
+      "শহরের রাইডার, যাঁরা হালকা বাইক আর সামনে বড় ডিস্ক চান",
+      "যাঁরা 125 cc থেকে বড় বাইকে যাচ্ছেন আর ট্র্যাকশন কন্ট্রোল চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "20 PS, against 18.4 PS for the Yamaha MT-15 and 17.55 PS for the Apache RTR 160 4V",
+      "320 mm front disc, against 282 mm on the MT-15 and up to 300 mm on the Pulsar N160",
+      "13.5-litre tank, against 10 litres on the MT-15",
+      "12 kg lighter than the 200 Duke, with a slightly lower seat"
+    ],
+    "hi": [
+      "पावर 20 PS, जबकि Yamaha MT-15 में 18.4 PS और Apache RTR 160 4V में 17.55 PS है",
+      "आगे 320 mm की डिस्क, जबकि MT-15 में 282 mm और Pulsar N160 में ज़्यादा से ज़्यादा 300 mm की है",
+      "13.5 लीटर का टैंक, जबकि MT-15 में 10 लीटर का है",
+      "200 Duke से 12 kg हल्की, और सीट भी थोड़ी नीची"
+    ],
+    "bn": [
+      "পাওয়ার 20 PS, Yamaha MT-15-এ 18.4 PS আর Apache RTR 160 4V-তে 17.55 PS",
+      "সামনে 320 mm ডিস্ক, MT-15-এ 282 mm আর Pulsar N160-তে সবচেয়ে বেশি 300 mm",
+      "13.5 লিটারের ট্যাঙ্ক, MT-15-এ সেটা 10 লিটার",
+      "200 Duke-এর চেয়ে 12 kg হালকা, সিটও একটু নিচু"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Costs more than every version of the MT-15 and the Pulsar N160",
+      "36.5 km/l as the ARAI figure, against 56.87 km/l for the MT-15",
+      "5 PS less than the 200 Duke, which has a 199 cc engine"
+    ],
+    "hi": [
+      "कीमत MT-15 और Pulsar N160 के हर वेरिएंट से ज़्यादा है",
+      "ARAI माइलेज 36.5 km/l है, जबकि MT-15 का 56.87 km/l है",
+      "पावर 199 cc इंजन वाली 200 Duke से 5 PS कम है"
+    ],
+    "bn": [
+      "দাম MT-15 আর Pulsar N160-র সব ভ্যারিয়েন্টের চেয়ে বেশি",
+      "ARAI মাইলেজ 36.5 km/l, MT-15-এর 56.87 km/l",
+      "পাওয়ার 199 cc ইঞ্জিনের 200 Duke-এর চেয়ে 5 PS কম"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What changed in the December 2026 update of the KTM 160 Duke?",
+        "hi": "दिसंबर 2026 के अपडेट में KTM 160 Duke में क्या बदला?",
+        "bn": "2026-এর ডিসেম্বরের আপডেটে KTM 160 Duke-এ কী বদলেছে?"
+      },
+      "a": {
+        "en": "Autocar India lists three main changes. Power went up from 19 to 20 PS, the tank grew from 10.1 to 13.5 litres, and the bike gained switchable traction control and a quickshifter that works only for upshifts. Torque stays at 15.5 Nm. The price rose only slightly.",
+        "hi": "Autocar India के मुताबिक तीन मुख्य बदलाव हैं। पावर 19 से बढ़कर 20 PS हो गई, टैंक 10.1 से बढ़कर 13.5 लीटर का हो गया, और बंद किया जा सकने वाला ट्रैक्शन कंट्रोल व सिर्फ़ गियर बढ़ाने पर काम करने वाला क्विकशिफ़्टर जुड़ा। टॉर्क 15.5 Nm ही है। कीमत थोड़ी ही बढ़ी।",
+        "bn": "Autocar India-র মতে মূল বদল তিনটে। পাওয়ার 19 থেকে বেড়ে 20 PS হয়েছে, ট্যাঙ্ক 10.1 থেকে বেড়ে 13.5 লিটার, আর যোগ হয়েছে বন্ধ করা যায় এমন ট্র্যাকশন কন্ট্রোল ও শুধু গিয়ার তোলার সময় কাজ করা কুইকশিফটার। টর্ক 15.5 Nm-ই আছে। দাম সামান্যই বেড়েছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "How can I tell the new 160 Duke from the old one?",
+        "hi": "नई 160 Duke और पुरानी में फ़र्क कैसे पहचानें?",
+        "bn": "নতুন 160 Duke আর পুরনোটার তফাত কীভাবে বুঝব?"
+      },
+      "a": {
+        "en": "Ask the dealer to show you the quickshifter and the traction control setting, and check that the tank is the 13.5-litre one. A bike with 19 PS and a 10.1-litre tank is the earlier version, even if it is unused. KTM's own page still mixes the two: its table has the new figures, while some of its answers quote the old ones.",
+        "hi": "डीलर से क्विकशिफ़्टर और ट्रैक्शन कंट्रोल की सेटिंग दिखाने को कहें, और देख लें कि टैंक 13.5 लीटर का है। 19 PS और 10.1 लीटर टैंक वाली बाइक पुराना वर्ज़न है, भले ही वह चली न हो। KTM के अपने पेज पर दोनों मिले हुए हैं: टेबल में नए आँकड़े हैं, जबकि कुछ जवाबों में पुराने।",
+        "bn": "ডিলারকে কুইকশিফটার আর ট্র্যাকশন কন্ট্রোলের সেটিং দেখাতে বলুন, আর দেখে নিন ট্যাঙ্কটা 13.5 লিটারের কি না। 19 PS আর 10.1 লিটার ট্যাঙ্কের বাইক আগের ভার্সন, একেবারে না চালানো হলেও। KTM-এর নিজের পেজে দুটো মিশে আছে: টেবিলে নতুন তথ্য, কিন্তু কয়েকটা উত্তরে পুরনো তথ্য।"
+      }
+    },
+    {
+      "q": {
+        "en": "160 Duke or 200 Duke?",
+        "hi": "160 Duke लें या 200 Duke?",
+        "bn": "160 Duke নাকি 200 Duke?"
+      },
+      "a": {
+        "en": "Both now have a 13.5-litre tank, a 5-inch TFT, traction control and a 320 mm front disc. The 200 Duke makes 25 PS against 20, which helps on highways. The 160 Duke costs less, weighs 147 kg against 159 and has an 815 mm seat against 822 mm, so it is easier to handle in town.",
+        "hi": "अब दोनों में 13.5 लीटर का टैंक, 5 इंच का TFT, ट्रैक्शन कंट्रोल और आगे 320 mm की डिस्क है। 200 Duke में 25 PS है और 160 Duke में 20 PS, जिसका फ़र्क हाईवे पर दिखता है। 160 Duke की कीमत कम है, वज़न 147 kg है जबकि 200 Duke का 159 kg, और सीट 815 mm की है जबकि 200 Duke में 822 mm, इसलिए शहर में इसे सँभालना आसान है।",
+        "bn": "এখন দুটোতেই 13.5 লিটারের ট্যাঙ্ক, 5 ইঞ্চির TFT, ট্র্যাকশন কন্ট্রোল আর সামনে 320 mm ডিস্ক আছে। 200 Duke-এর পাওয়ার 25 PS, 160 Duke-এর 20 PS, হাইওয়েতে সেটা কাজে দেয়। 160 Duke-এর দাম কম, ওজন 147 kg, 200 Duke-এর 159 kg, আর সিট 815 mm, 200 Duke-এ 822 mm, তাই শহরে সামলানো সহজ।"
+      }
+    },
+    {
+      "q": {
+        "en": "KTM 160 Duke or Yamaha MT-15?",
+        "hi": "KTM 160 Duke लें या Yamaha MT-15?",
+        "bn": "KTM 160 Duke নাকি Yamaha MT-15?"
+      },
+      "a": {
+        "en": "The Duke has more power, a larger front disc and a bigger tank. The MT-15 is 6 kg lighter, costs less and has a much higher claimed mileage, 56.87 km/l against 36.5. If fuel cost matters most, look at the MT-15; if power and brakes matter more, the Duke.",
+        "hi": "Duke में ज़्यादा पावर, आगे बड़ी डिस्क और बड़ा टैंक है। MT-15, 6 kg हल्की है, कीमत कम है और दावे वाला माइलेज कहीं ज़्यादा है, 56.87 km/l बनाम 36.5 km/l। पेट्रोल का खर्च सबसे अहम है तो MT-15 देखें; पावर और ब्रेक ज़्यादा ज़रूरी हैं तो Duke।",
+        "bn": "Duke-এ পাওয়ার বেশি, সামনের ডিস্ক আর ট্যাঙ্কও বড়। MT-15 6 kg হালকা, দাম কম, আর দাবি করা মাইলেজ অনেক বেশি, 56.87 km/l বনাম 36.5 km/l। তেলের খরচ সবচেয়ে জরুরি হলে MT-15 দেখুন; পাওয়ার আর ব্রেক বেশি জরুরি হলে Duke।"
+      }
+    }
+  ],
+  "rivals": [
+    "ktm-duke-200",
+    "yamaha-mt-15",
+    "tvs-rtr",
+    "bajaj-pulsar-n160"
+  ],
+  "owner_note": "New page. KTM's 160 Duke page showed 1,91,390 ex-showroom Delhi in its visible price box on 2 January 2027 once the page had loaded fully, for all three colours; KTM's price service and the page's structured data give the same figure, and it matches the brand row. (A plain download of the page shows 0 in that box, because the price is filled in later.) ZigWheels has 1,92,653. Autocar India (29 December 2026) says the updated bike costs 1.93 lakh, 1,263 rupees more than before; 1,92,653 minus 1,263 is exactly 1,91,390, and Autocar India's Delhi page for the older 19 PS TFT bike also has 1,91,390. So KTM may not have updated its price yet: check again soon and change the brand row at the same time. Autocar India's model page still has an LCD version at 1,83,655; KTM's page and ZigWheels show only the TFT one, so one variant is shown. KTM's page mixes old and new figures: its specification table has 20 PS and 13.5 litres, its text and answers 19 PS and 10.1 litres; the table agrees with Autocar India and ZigWheels and is followed. The text also says DOHC and a 240 mm rear disc, the table SOHC and 230 mm. KTM's table says Quickshifter+, its name for a two-way quickshifter, but Autocar India and ZigWheels both say upshifts only, so that is what the page says. The top speed comes from an answer that may have been written for the earlier version. Autocar India's 36.5 ARAI figure is on its page for the 10.1-litre bike. Colours: KTM's colour picker and ZigWheels have Alpine Black, Electronic Orange and Silver Metallic Matte; one KTM answer still says Atlantic Blue. Warranty is not stated clearly on any page opened (ZigWheels shows only an extended 10 years), so it is left out."
+}

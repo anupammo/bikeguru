@@ -1,0 +1,460 @@
+{
+  "slug": "honda-hness-cb350",
+  "brand": "honda-bikes",
+  "name": "Honda H'ness CB350",
+  "short": "H'ness CB350",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "roadster",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Honda Motorcycle and Scooter India: H'ness CB350",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/cb350-hness",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Honda Motorcycle and Scooter India: CB350 (earlier version)",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/CB350",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s3",
+      "title": "Honda Motorcycle and Scooter India: CB350 (newer version)",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/cb350-2026",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s4",
+      "title": "Honda Motorcycle and Scooter India: CB350RS",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/CB350RS",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s5",
+      "title": "Honda Motorcycle and Scooter India: CB350C",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/CB350C",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Honda CB350 H'ness",
+      "url": "https://www.zigwheels.com/honda-bikes/hness-cb350/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Honda CB350 H'ness specifications",
+      "url": "https://www.zigwheels.com/honda-bikes/hness-cb350/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z3",
+      "title": "ZigWheels: Honda H'ness CB350 variants explained",
+      "url": "https://www.zigwheels.com/news-features/general-news/honda-hness-cb350-variants-explained/54657/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Honda CB350 H'ness",
+      "url": "https://www.autocarindia.com/bikes/honda-bikes/hness-cb350",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "DLX",
+      "price": 193139,
+      "source": "s1",
+      "note": {
+        "en": "Grey or Pearl Igneous Black",
+        "hi": "रंग Grey या Pearl Igneous Black",
+        "bn": "রং Grey বা Pearl Igneous Black"
+      }
+    },
+    {
+      "name": "DLX Pro",
+      "price": 195939,
+      "source": "s1",
+      "note": {
+        "en": "Precious Red Metallic, Pearl Deep Ground Gray or Pearl Igneous Black",
+        "hi": "रंग Precious Red Metallic, Pearl Deep Ground Gray या Pearl Igneous Black",
+        "bn": "রং Precious Red Metallic, Pearl Deep Ground Gray বা Pearl Igneous Black"
+      }
+    },
+    {
+      "name": "DLX Pro Chrome",
+      "price": 197939,
+      "source": "s1",
+      "note": {
+        "en": "Decent Blue Metallic, Pearl Deep Ground Gray or Pearl Igneous Black",
+        "hi": "रंग Decent Blue Metallic, Pearl Deep Ground Gray या Pearl Igneous Black",
+        "bn": "রং Decent Blue Metallic, Pearl Deep Ground Gray বা Pearl Igneous Black"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "These are the Delhi prices in Honda's own price box on 2 January 2027. ZigWheels lists the same three figures for Delhi. Autocar India marks the H'ness as discontinued since September 2026, although Honda still lists it, so ask a Honda BigWing dealer about stock before you set a budget.",
+    "hi": "ये दिल्ली की कीमतें हैं, जो 2 जनवरी 2027 को Honda की अपनी साइट के प्राइस बॉक्स में दिख रही थीं। ZigWheels पर भी दिल्ली के लिए यही तीनों कीमतें हैं। Autocar India के मुताबिक H'ness सितंबर 2026 से बंद है, जबकि Honda की साइट पर यह अब भी है, इसलिए बजट तय करने से पहले Honda BigWing डीलर से स्टॉक पूछ लें।",
+    "bn": "এগুলো দিল্লির দাম, 2 জানুয়ারি 2027-এ Honda-র নিজের সাইটের দামের বক্সে দেখা গেছে। ZigWheels-এও দিল্লির জন্য এই তিনটে দামই আছে। Autocar India-র মতে H'ness সেপ্টেম্বর 2026 থেকে বন্ধ, অথচ Honda-র সাইটে এটা এখনও আছে, তাই বাজেট ঠিক করার আগে Honda BigWing ডিলারের কাছে স্টক আছে কি না জেনে নিন।"
+  },
+  "headline": {
+    "cc": 348.36,
+    "power_ps": 21.07,
+    "torque_nm": 30,
+    "kerb_kg": 181,
+    "seat_mm": 800,
+    "tank_l": 15,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "42 km/l, the approximate ARAI figure according to Autocar India. ZigWheels lists 45.8 km/l as the ARAI figure for all three versions, though its comparison table gives a range of 42.17 to 45.8 km/l. Honda's page gives no mileage figure.",
+      "hi": "42 km/l के आसपास, Autocar India के मुताबिक ARAI का आँकड़ा। ZigWheels पर तीनों वेरिएंट के लिए ARAI का आँकड़ा 45.8 km/l दिया है, हालाँकि उसी की तुलना वाली टेबल में 42.17 से 45.8 km/l लिखा है। Honda के पेज पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "42 km/l-এর কাছাকাছি, Autocar India-র হিসেবে ARAI মাইলেজ। ZigWheels-এ তিনটে ভ্যারিয়েন্টের জন্যই ARAI মাইলেজ লেখা 45.8 km/l, তবে ওই সাইটেরই তুলনার টেবিলে আছে 42.17 থেকে 45.8 km/l। Honda-র পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "a1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4-stroke, 4 valves, fuel injection",
+        "hi": "सिंगल सिलेंडर, 4-स्ट्रोक, 4 वाल्व, फ़्यूल इंजेक्शन",
+        "bn": "সিঙ্গল সিলিন্ডার, 4-স্ট্রোক, 4 ভালভ, ফুয়েল ইনজেকশন"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "348.36 cc",
+        "hi": "348.36 cc",
+        "bn": "348.36 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "15.5 kW (21.07 PS) at 5,500 rpm",
+        "hi": "15.5 kW (21.07 PS), 5,500 rpm पर",
+        "bn": "5,500 rpm-এ 15.5 kW (21.07 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "30 Nm at 3,000 rpm",
+        "hi": "30 Nm, 3,000 rpm पर",
+        "bn": "3,000 rpm-এ 30 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed, assist and slipper clutch",
+        "hi": "5-स्पीड, असिस्ट और स्लिपर क्लच",
+        "bn": "5-স্পিড, অ্যাসিস্ট ও স্লিপার ক্লাচ"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air cooled",
+        "hi": "एयर कूल्ड",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "15 litres",
+        "hi": "15 लीटर",
+        "bn": "15 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "121 km/h claimed, as listed by ZigWheels",
+        "hi": "121 km/h, ZigWheels पर दिया गया कंपनी का दावा",
+        "bn": "121 km/h, ZigWheels-এ দেওয়া কোম্পানির দাবি"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "181 kg (DLX, DLX Pro, DLX Pro Chrome)",
+        "hi": "181 kg (DLX, DLX Pro, DLX Pro Chrome)",
+        "bn": "181 kg (DLX, DLX Pro, DLX Pro Chrome)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "800 mm",
+        "hi": "800 mm",
+        "bn": "800 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "166 mm",
+        "hi": "166 mm",
+        "bn": "166 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,441 mm",
+        "hi": "1,441 mm",
+        "bn": "1,441 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,163 x 789 x 1,107 mm",
+        "hi": "2,163 x 789 x 1,107 mm",
+        "bn": "2,163 x 789 x 1,107 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "310 mm disc with twin-piston caliper on all three versions",
+        "hi": "तीनों वेरिएंट में 310 mm डिस्क, ट्विन-पिस्टन कैलिपर",
+        "bn": "তিনটে ভ্যারিয়েন্টেই 310 mm ডিস্ক, টুইন-পিস্টন ক্যালিপার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "240 mm disc with single-piston caliper on all three versions",
+        "hi": "तीनों वेरिएंट में 240 mm डिस्क, सिंगल-पिस्टन कैलिपर",
+        "bn": "তিনটে ভ্যারিয়েন্টেই 240 mm ডিস্ক, সিঙ্গল-পিস্টন ক্যালিপার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel",
+        "hi": "डुअल-चैनल",
+        "bn": "ডুয়াল-চ্যানেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic forks",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Twin hydraulic shock absorbers",
+        "hi": "ट्विन हाइड्रोलिक शॉक एब्ज़ॉर्बर",
+        "bn": "টুইন হাইড্রলিক শক অ্যাবজর্বার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "100/90-19, tubeless, on an alloy wheel",
+        "hi": "100/90-19, ट्यूबलेस, अलॉय व्हील पर",
+        "bn": "100/90-19, টিউবলেস, অ্যালয় হুইলে"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "130/70-18, tubeless, on an alloy wheel",
+        "hi": "130/70-18, ट्यूबलेस, अलॉय व्हील पर",
+        "bn": "130/70-18, টিউবলেস, অ্যালয় হুইলে"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Honda gives the same list for the DLX, DLX Pro and DLX Pro Chrome: LED headlamp, tail lamp and indicators, analogue and digital meter with gear indicator, Honda Selectable Torque Control, hazard lights and USB charging, with Bluetooth and navigation marked optional. The page also describes an emergency stop signal. A 2024 ZigWheels guide gives voice control and twin horns only to the DLX Pro and DLX Pro Chrome",
+        "hi": "Honda ने DLX, DLX Pro और DLX Pro Chrome के लिए एक ही सूची दी है: LED हेडलैंप, टेललैंप और इंडिकेटर, गियर इंडिकेटर वाला एनालॉग और डिजिटल मीटर, Honda Selectable Torque Control, हैज़र्ड लाइट और USB चार्जिंग; Bluetooth और नेविगेशन ऑप्शनल लिखे हैं। पेज पर इमरजेंसी स्टॉप सिग्नल का भी ज़िक्र है। ZigWheels की 2024 की एक गाइड के मुताबिक वॉइस कंट्रोल और दो हॉर्न सिर्फ़ DLX Pro और DLX Pro Chrome में हैं",
+        "bn": "DLX, DLX Pro আর DLX Pro Chrome-এর জন্য Honda একই তালিকা দিয়েছে: LED হেডল্যাম্প, টেলল্যাম্প ও ইন্ডিকেটর, গিয়ার ইন্ডিকেটর সহ অ্যানালগ ও ডিজিটাল মিটার, Honda Selectable Torque Control, হ্যাজার্ড লাইট আর USB চার্জিং; Bluetooth আর নেভিগেশন অপশনাল বলে লেখা। পেজে ইমার্জেন্সি স্টপ সিগন্যালের কথাও আছে। ZigWheels-এর 2024-এর একটা গাইড অনুযায়ী ভয়েস কন্ট্রোল আর দুটো হর্ন শুধু DLX Pro আর DLX Pro Chrome-এ আছে"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 42,000 km, as listed by ZigWheels",
+        "hi": "3 साल या 42,000 km, जैसा ZigWheels पर दिया है",
+        "bn": "3 বছর বা 42,000 km, ZigWheels-এর তালিকা অনুযায়ী"
+      },
+      "source": "z2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Grey",
+      "Pearl Igneous Black",
+      "Precious Red Metallic",
+      "Pearl Deep Ground Gray",
+      "Decent Blue Metallic"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Honda H'ness CB350 is a retro-styled roadster with a 348.36 cc air-cooled engine that makes its 30 Nm of torque at 3,000 rpm. It comes as the DLX, DLX Pro and DLX Pro Chrome, which share the engine, brakes and dimensions and differ mainly in colour and finish. Honda still lists it with prices, but Autocar India marks it as discontinued, so check stock first.",
+    "hi": "Honda H'ness CB350 रेट्रो लुक वाली रोडस्टर है, जिसमें 348.36 cc का एयर कूल्ड इंजन 3,000 rpm पर 30 Nm टॉर्क देता है। यह DLX, DLX Pro और DLX Pro Chrome वेरिएंट में आती है; इंजन, ब्रेक और नाप सबमें एक जैसे हैं, फ़र्क ज़्यादातर रंग और फ़िनिश का है। Honda की साइट पर यह अब भी कीमत के साथ है, लेकिन Autocar India इसे बंद बताती है, इसलिए पहले स्टॉक पूछ लें।",
+    "bn": "Honda H'ness CB350 রেট্রো চেহারার রোডস্টার, এর 348.36 cc এয়ার কুলড ইঞ্জিন 3,000 rpm-এ 30 Nm টর্ক দেয়। DLX, DLX Pro আর DLX Pro Chrome, এই তিন ভ্যারিয়েন্টে পাওয়া যায়; ইঞ্জিন, ব্রেক আর মাপ সবগুলোতে এক, তফাত মূলত রং আর ফিনিশে। Honda-র সাইটে দাম সহ এটা এখনও আছে, কিন্তু Autocar India একে বন্ধ বলে দেখায়, তাই আগে স্টক আছে কি না জেনে নিন।"
+  },
+  "suits": {
+    "en": [
+      "Riders who like an upright seating position and pull at low engine speed",
+      "Riders who take longer trips and want a 15-litre tank",
+      "Buyers who want dual-channel ABS and torque control even on the lowest-priced version"
+    ],
+    "hi": [
+      "जिन्हें सीधे बैठकर चलाना और कम rpm पर अच्छा खिंचाव पसंद है",
+      "जो लंबे सफ़र पर जाते हैं और 15 लीटर का टैंक चाहते हैं",
+      "जिन्हें सबसे कम कीमत वाले वेरिएंट में भी डुअल-चैनल ABS और टॉर्क कंट्रोल चाहिए"
+    ],
+    "bn": [
+      "যাঁরা সোজা হয়ে বসে চালাতে আর কম rpm-এ ভালো টান পেতে পছন্দ করেন",
+      "যাঁরা লম্বা পথে যান আর 15 লিটারের ট্যাঙ্ক চান",
+      "যাঁরা সবচেয়ে কম দামের ভ্যারিয়েন্টেও ডুয়াল-চ্যানেল ABS আর টর্ক কন্ট্রোল চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "30 Nm at 3,000 rpm, against 27 Nm at 4,000 rpm on the Classic 350, Meteor 350 and Hunter 350",
+      "Dual-channel ABS on every version, while the lowest-priced Classic 350 and Hunter 350 have single-channel",
+      "15-litre tank, against 13 litres on the Classic 350 and Hunter 350",
+      "181 kg, lighter than the 195 kg Classic 350 and the 191 kg Meteor 350"
+    ],
+    "hi": [
+      "3,000 rpm पर 30 Nm टॉर्क, जबकि Classic 350, Meteor 350 और Hunter 350 में 4,000 rpm पर 27 Nm है",
+      "हर वेरिएंट में डुअल-चैनल ABS, जबकि सबसे कम कीमत वाली Classic 350 और Hunter 350 में सिंगल-चैनल है",
+      "15 लीटर का टैंक, जबकि Classic 350 और Hunter 350 में 13 लीटर का है",
+      "वज़न 181 kg, 195 kg की Classic 350 और 191 kg की Meteor 350 से हल्की"
+    ],
+    "bn": [
+      "3,000 rpm-এ 30 Nm টর্ক, Classic 350, Meteor 350 আর Hunter 350-এ সেটা 4,000 rpm-এ 27 Nm",
+      "সব ভ্যারিয়েন্টেই ডুয়াল-চ্যানেল ABS, অথচ সবচেয়ে কম দামের Classic 350 আর Hunter 350-এ সিঙ্গল-চ্যানেল",
+      "15 লিটারের ট্যাঙ্ক, Classic 350 আর Hunter 350-এ সেটা 13 লিটার",
+      "ওজন 181 kg, 195 kg-র Classic 350 আর 191 kg-র Meteor 350-এর চেয়ে হালকা"
+    ]
+  },
+  "cons": {
+    "en": [
+      "21.07 PS and a 5-speed gearbox, against 29.9 PS and 6 speeds on the Jawa Perak",
+      "800 mm seat, higher than the Jawa Perak at 750 mm, Meteor 350 at 765 mm and Hunter 350 at 790 mm",
+      "Honda marks Bluetooth and navigation as optional, while every Meteor 350 has Tripper navigation"
+    ],
+    "hi": [
+      "21.07 PS और 5-स्पीड गियरबॉक्स, जबकि Jawa Perak में 29.9 PS और 6 गियर हैं",
+      "800 mm की सीट, जो Jawa Perak (750 mm), Meteor 350 (765 mm) और Hunter 350 (790 mm) से ऊँची है",
+      "Honda ने Bluetooth और नेविगेशन को ऑप्शनल लिखा है, जबकि हर Meteor 350 में Tripper नेविगेशन मिलता है"
+    ],
+    "bn": [
+      "21.07 PS আর 5-স্পিড গিয়ারবক্স, Jawa Perak-এ 29.9 PS আর 6টা গিয়ার",
+      "800 mm সিট, Jawa Perak (750 mm), Meteor 350 (765 mm) আর Hunter 350 (790 mm)-এর চেয়ে উঁচু",
+      "Bluetooth আর নেভিগেশনকে Honda অপশনাল লিখেছে, অথচ Meteor 350-এর সব ভ্যারিয়েন্টেই Tripper নেভিগেশন আছে"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the H'ness CB350 DLX, DLX Pro and DLX Pro Chrome?",
+        "hi": "H'ness CB350 के DLX, DLX Pro और DLX Pro Chrome में क्या फ़र्क है?",
+        "bn": "H'ness CB350-এর DLX, DLX Pro আর DLX Pro Chrome-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Honda's specification table is the same for all three. The colours differ: Grey comes only on the DLX, Precious Red Metallic only on the DLX Pro and Decent Blue Metallic only on the DLX Pro Chrome. A ZigWheels guide from 2024 adds that the DLX Pro has voice control and twin horns, and that the DLX Pro Chrome has the same equipment with chrome fenders. ZigWheels' current table shows no extra equipment on the two costlier versions, and the colours have changed since the guide, so ask the dealer to confirm the equipment.",
+        "hi": "Honda की स्पेसिफ़िकेशन टेबल तीनों के लिए एक ही है। फ़र्क रंगों का है: Grey सिर्फ़ DLX में, Precious Red Metallic सिर्फ़ DLX Pro में और Decent Blue Metallic सिर्फ़ DLX Pro Chrome में आता है। ZigWheels की 2024 की एक गाइड के मुताबिक DLX Pro में वॉइस कंट्रोल और दो हॉर्न मिलते हैं, और DLX Pro Chrome में यही सब क्रोम फ़ेंडर के साथ। ZigWheels की मौजूदा टेबल में दोनों महंगे वेरिएंट में कोई अतिरिक्त फ़ीचर नहीं दिखता और गाइड के बाद रंग भी बदल चुके हैं, इसलिए डीलर से पक्का कर लें कि किसमें क्या मिलता है।",
+        "bn": "Honda-র স্পেসিফিকেশন টেবিল তিনটের জন্যই এক। তফাত রঙে: Grey শুধু DLX-এ, Precious Red Metallic শুধু DLX Pro-তে আর Decent Blue Metallic শুধু DLX Pro Chrome-এ পাওয়া যায়। ZigWheels-এর 2024-এর একটা গাইড অনুযায়ী DLX Pro-তে ভয়েস কন্ট্রোল আর দুটো হর্ন আছে, DLX Pro Chrome-এ সেই একই জিনিস, সঙ্গে ক্রোম ফেন্ডার। ZigWheels-এর এখনকার টেবিলে বেশি দামের দুটো ভ্যারিয়েন্টে বাড়তি কোনও ফিচার দেখানো নেই, আর গাইডের পরে রংও বদলেছে, তাই কোনটায় কী আছে ডিলারের কাছে নিশ্চিত হয়ে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the H'ness CB350 the same as the CB350, CB350RS and CB350C?",
+        "hi": "क्या H'ness CB350 और CB350, CB350RS, CB350C एक ही बाइक हैं?",
+        "bn": "H'ness CB350 আর CB350, CB350RS, CB350C কি একই বাইক?"
+      },
+      "a": {
+        "en": "No, Honda sells them as separate bikes, all with a 348.36 cc engine rated at 15.5 kW. The CB350RS has a 17-inch rear wheel, a more aggressive riding position and weighs 180 kg. The CB350C is 2,207 mm long and weighs 186 kg. Honda lists two versions of the CB350: the earlier one has the same length and weight as the CB350C, and the newer one matches the H'ness at 2,163 mm and 181 kg. This page covers only the H'ness.",
+        "hi": "नहीं, Honda इन्हें अलग-अलग बाइक के तौर पर बेचती है, हालाँकि सबमें 15.5 kW वाला 348.36 cc इंजन है। CB350RS में पिछला पहिया 17 इंच का है, बैठने का तरीका ज़्यादा स्पोर्टी है और वज़न 180 kg है। CB350C 2,207 mm लंबी है और उसका वज़न 186 kg है। Honda की साइट पर CB350 के दो वर्शन हैं: पुराने की लंबाई और वज़न CB350C जितने हैं, और नया 2,163 mm और 181 kg के साथ H'ness के बराबर है। यह पेज सिर्फ़ H'ness के बारे में है।",
+        "bn": "না, Honda এগুলো আলাদা বাইক হিসেবে বিক্রি করে, তবে সবগুলোতেই 15.5 kW-এর 348.36 cc ইঞ্জিন। CB350RS-এর পিছনের চাকা 17 ইঞ্চির, বসার ভঙ্গি বেশি স্পোর্টি আর ওজন 180 kg। CB350C 2,207 mm লম্বা, ওজন 186 kg। Honda-র সাইটে CB350-এর দুটো সংস্করণ আছে: আগেরটার দৈর্ঘ্য আর ওজন CB350C-র সমান, আর নতুনটা 2,163 mm আর 181 kg নিয়ে H'ness-এর সমান। এই পেজটা শুধু H'ness নিয়ে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Has the Honda H'ness CB350 been discontinued?",
+        "hi": "क्या Honda H'ness CB350 बंद हो गई है?",
+        "bn": "Honda H'ness CB350 কি বন্ধ হয়ে গেছে?"
+      },
+      "a": {
+        "en": "The sources disagree. On 2 January 2027 Honda's site still had the H'ness in its menu with Delhi prices for all three versions, and ZigWheels listed it as on sale. Autocar India marks it as discontinued in September 2026. A Honda BigWing dealer can tell you whether it can still be ordered.",
+        "hi": "इस पर स्रोत एकमत नहीं हैं। 2 जनवरी 2027 को Honda की साइट के मेन्यू में H'ness मौजूद थी और तीनों वेरिएंट की दिल्ली की कीमतें भी दी थीं, और ZigWheels पर भी यह बिक्री में दिख रही थी। Autocar India के मुताबिक यह सितंबर 2026 में बंद हो गई। इसे अब भी बुक किया जा सकता है या नहीं, यह Honda BigWing डीलर बता सकता है।",
+        "bn": "এ নিয়ে সূত্রগুলো একমত নয়। 2 জানুয়ারি 2027-এ Honda-র সাইটের মেনুতে H'ness ছিল, তিনটে ভ্যারিয়েন্টেরই দিল্লির দাম দেওয়া ছিল, আর ZigWheels-এও এটা বিক্রি হচ্ছে বলে দেখাচ্ছিল। Autocar India-র মতে এটা সেপ্টেম্বর 2026-এ বন্ধ হয়েছে। এখনও বুক করা যায় কি না, Honda BigWing ডিলার বলতে পারবেন।"
+      }
+    },
+    {
+      "q": {
+        "en": "H'ness CB350 or Classic 350?",
+        "hi": "H'ness CB350 लें या Classic 350?",
+        "bn": "H'ness CB350 নাকি Classic 350?"
+      },
+      "a": {
+        "en": "The H'ness has 30 Nm against 27 Nm, a 15-litre tank against 13 litres, and weighs 181 kg against 195 kg. It also has dual-channel ABS and tubeless tyres on every version, while the Classic has tube-type tyres on its spoke wheels. The Classic offers nine colours to choose from, and there is no doubt that it is still on sale. Their lowest prices are close, so a ride on both will help you decide.",
+        "hi": "H'ness में 27 Nm के मुकाबले 30 Nm टॉर्क और 13 लीटर के मुकाबले 15 लीटर का टैंक है, और वज़न 195 kg के मुकाबले 181 kg है। हर वेरिएंट में डुअल-चैनल ABS और ट्यूबलेस टायर भी हैं, जबकि Classic के स्पोक व्हील में ट्यूब वाले टायर आते हैं। Classic में नौ रंग मिलते हैं और उसके बिक्री में होने पर कोई सवाल नहीं है। दोनों की शुरुआती कीमत आसपास है, इसलिए दोनों चलाकर देखें, फिर तय करें।",
+        "bn": "H'ness-এ 27 Nm-এর জায়গায় 30 Nm টর্ক, 13 লিটারের জায়গায় 15 লিটারের ট্যাঙ্ক, আর ওজন 195 kg-র জায়গায় 181 kg। সব ভ্যারিয়েন্টে ডুয়াল-চ্যানেল ABS আর টিউবলেস টায়ারও আছে, Classic-এর স্পোক হুইলে টিউব টায়ার। Classic-এ নটা রং পাওয়া যায়, আর সেটা যে এখনও বিক্রি হচ্ছে তাতে সন্দেহ নেই। দুটোর শুরুর দাম কাছাকাছি, তাই দুটোই চালিয়ে দেখে ঠিক করুন।"
+      }
+    }
+  ],
+  "rivals": [
+    "royal-enfield-classic-350",
+    "royal-enfield-meteor-350",
+    "royal-enfield-hunter-350",
+    "jawa-perak"
+  ],
+  "owner_note": "New page. Delhi prices read in a browser from Honda's price box on 2 January 2027 by choosing each version: DLX 1,93,139, DLX Pro 1,95,939, DLX Pro Chrome 1,97,939. The lowest agrees with the brand row. ZigWheels shows the same three Delhi prices (an earlier read on the same day still had 1,98,758 for the DLX Pro Chrome). DISCONTINUED? Autocar India marks the bike as discontinued on Sep 2026, last recorded price 1.93 to 1.98 lakh; Honda's menu and price box and ZigWheels still have it, so the page says on sale and states the disagreement. The newer CB350 (STD, DLX, Chrome) has the same size and weight, so it may have replaced the H'ness; no page read says so. Mileage conflict: Autocar India around 42 (ARAI), ZigWheels 45.8 (ARAI) per version but 42.17 to 45.8 in its comparison table, headline left empty; owner figures not used. The mileage text must start with a digit because the mileage list reads it, so 'around 42' is written as an approximate 42. Power 15.5 kW is Honda's; 21.07 PS is the ZigWheels figure for the same output. Honda's table marks Bluetooth and navigation Optional for all three, ZigWheels lists both and voice assist as standard, and the ZigWheels guide of October 2024 gives voice control and twin horns only to the two Pro versions; fender finish is also from that guide. Top speed: ZigWheels 121, Autocar India's table 125; the claimed figure is used. Honda's brochure is on a host that could not be opened."
+}

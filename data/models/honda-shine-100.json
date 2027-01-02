@@ -1,0 +1,410 @@
+{
+  "slug": "honda-shine-100",
+  "brand": "honda-bikes",
+  "name": "Honda Shine 100",
+  "short": "Shine 100",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "commuter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Honda Motorcycle and Scooter India: Shine 100",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/shine-100",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Honda Motorcycle and Scooter India: Shine 100 DX",
+      "url": "https://www.honda2wheelersindia.com/motorcycle/shine-100-dx",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Honda Shine 100",
+      "url": "https://www.zigwheels.com/honda-bikes/shine-100/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Honda Shine 100 DX",
+      "url": "https://www.zigwheels.com/honda-bikes/shine-100-dx/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Honda Shine 100",
+      "url": "https://www.autocarindia.com/bikes/honda-bikes/shine-100",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Honda Shine 100 price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/honda-bikes/shine-100/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Standard",
+      "price": 65642,
+      "source": "s1",
+      "note": {
+        "en": "Self and kick start, drum brakes, tube tyres, alloy wheels",
+        "hi": "सेल्फ़ और किक स्टार्ट, ड्रम ब्रेक, ट्यूब वाले टायर, अलॉय व्हील",
+        "bn": "সেলফ ও কিক স্টার্ট, ড্রাম ব্রেক, টিউব টায়ার, অ্যালয় হুইল"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "The price is the Delhi ex-showroom figure on Honda's own page on 2 January 2027. Autocar India shows the same price, and ZigWheels shows one rupee more. The Shine 100 DX has its own page and price on Honda's site, so it is not in this table.",
+    "hi": "यह दिल्ली की एक्स-शोरूम कीमत है, जो 2 जनवरी 2027 को Honda के अपने पेज पर दी गई थी। Autocar India पर भी यही कीमत है, और ZigWheels पर एक रुपया ज़्यादा है। Honda की साइट पर Shine 100 DX का पेज और कीमत अलग है, इसलिए वह इस टेबल में नहीं है।",
+    "bn": "এটা 2 জানুয়ারি 2027-এ Honda-র নিজের পেজে দেওয়া দিল্লির এক্স-শোরুম দাম। Autocar India-তেও একই দাম, আর ZigWheels-এ এক টাকা বেশি। Honda-র সাইটে Shine 100 DX-এর পেজ ও দাম আলাদা, তাই সেটা এই টেবিলে নেই।"
+  },
+  "headline": {
+    "cc": 98.98,
+    "power_ps": 7.4,
+    "torque_nm": 8.05,
+    "kerb_kg": 99,
+    "seat_mm": 786,
+    "tank_l": 9,
+    "mileage_kmpl": 55,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "55 km/l, ARAI figure as listed by ZigWheels. Honda's page gives no mileage figure.",
+      "hi": "55 km/l, ZigWheels पर दिया गया ARAI का आँकड़ा। Honda के पेज पर माइलेज का कोई आँकड़ा नहीं दिया गया है।",
+      "bn": "55 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ। Honda-র পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "4-stroke petrol engine with PGM-FI fuel injection",
+        "hi": "PGM-FI फ़्यूल इंजेक्शन वाला 4-स्ट्रोक पेट्रोल इंजन",
+        "bn": "4-স্ট্রোক পেট্রোল ইঞ্জিন, সঙ্গে PGM-FI ফুয়েল ইনজেকশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "98.98 cc",
+        "hi": "98.98 cc",
+        "bn": "98.98 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "5.43 kW (about 7.4 PS) at 7,500 rpm",
+        "hi": "5.43 kW (करीब 7.4 PS), 7,500 rpm पर",
+        "bn": "7,500 rpm-এ 5.43 kW (প্রায় 7.4 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "8.05 Nm at 5,000 rpm",
+        "hi": "8.05 Nm, 5,000 rpm पर",
+        "bn": "5,000 rpm-এ 8.05 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "4-speed",
+        "hi": "4-स्पीड",
+        "bn": "4-স্পিড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "9 litres",
+        "hi": "9 लीटर",
+        "bn": "9 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "85 km/h (claimed, as listed by ZigWheels)",
+        "hi": "85 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "85 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "99 kg",
+        "hi": "99 kg",
+        "bn": "99 kg"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "786 mm",
+        "hi": "786 mm",
+        "bn": "786 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "168 mm",
+        "hi": "168 mm",
+        "bn": "168 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,245 mm",
+        "hi": "1,245 mm",
+        "bn": "1,245 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,955 mm long, 754 mm wide, 1,050 mm high",
+        "hi": "1,955 mm लंबी, 754 mm चौड़ी, 1,050 mm ऊँची",
+        "bn": "লম্বায় 1,955 mm, চওড়ায় 754 mm, উচ্চতায় 1,050 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "110 mm drum, with combined braking (CBS)",
+        "hi": "110 mm ड्रम, कंबाइंड ब्रेकिंग (CBS) के साथ",
+        "bn": "110 mm ড্রাম, সঙ্গে কম্বাইন্ড ব্রেকিং (CBS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Twin shock absorbers",
+        "hi": "दो शॉक एब्ज़ॉर्बर",
+        "bn": "দুটো শক অ্যাবজর্বার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "2.75-17, tube type",
+        "hi": "2.75-17, ट्यूब वाला",
+        "bn": "2.75-17, টিউব টায়ার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "3.00-17, tube type",
+        "hi": "3.00-17, ट्यूब वाला",
+        "bn": "3.00-17, টিউব টায়ার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Self and kick start, side stand engine cut-off, alloy wheels, 676 mm long seat, pillion grab rail; analogue meter, according to ZigWheels and Autocar India",
+        "hi": "सेल्फ़ और किक स्टार्ट, साइड स्टैंड इंजन कट-ऑफ़, अलॉय व्हील, 676 mm लंबी सीट, पीछे बैठने वाले के लिए ग्रैब रेल; ZigWheels और Autocar India के मुताबिक एनालॉग मीटर",
+        "bn": "সেলফ ও কিক স্টার্ট, সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ, অ্যালয় হুইল, 676 mm লম্বা সিট, পিছনের যাত্রীর গ্র্যাব রেল; ZigWheels ও Autocar India অনুযায়ী অ্যানালগ মিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 42,000 km, extendable by up to 7 years at extra cost",
+        "hi": "3 साल या 42,000 km, अलग से पैसे देकर 7 साल तक और बढ़ा सकते हैं",
+        "bn": "3 বছর বা 42,000 km, বাড়তি খরচে আরও 7 বছর পর্যন্ত"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Red with Black",
+      "Blue with Black",
+      "Gray with Black",
+      "Green with Black",
+      "Orange with Black"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Honda Shine 100 is a 98.98 cc commuter motorcycle with a 4-speed gearbox and a kerb weight of 99 kg. It is sold in one version, with both self and kick start. It suits short daily trips where a light bike matters more than speed.",
+    "hi": "Honda Shine 100 एक 98.98 cc की कम्यूटर बाइक है, जिसमें 4-स्पीड गियरबॉक्स है और जिसका कर्ब वज़न 99 kg है। यह एक ही वेरिएंट में आती है, जिसमें सेल्फ़ और किक स्टार्ट दोनों हैं। यह रोज़ के छोटे सफ़र के लिए ठीक है, जहाँ स्पीड से ज़्यादा हल्की बाइक मायने रखती है।",
+    "bn": "Honda Shine 100 একটা 98.98 cc কমিউটার মোটরসাইকেল, এতে আছে 4-স্পিড গিয়ারবক্স, আর কার্ব ওয়েট 99 kg। একটাই ভ্যারিয়েন্ট, তাতে সেলফ ও কিক দুরকম স্টার্টই আছে। রোজকার অল্প দূরত্বের যাতায়াতে মানানসই, যেখানে স্পিডের চেয়ে হালকা বাইক বেশি জরুরি।"
+  },
+  "suits": {
+    "en": [
+      "New riders who want a light bike that is easy to hold up",
+      "Commuters who ride short distances at town speeds",
+      "Buyers who want self start without paying for extra features"
+    ],
+    "hi": [
+      "नए राइडर, जिन्हें ऐसी हल्की बाइक चाहिए जिसे संभालना आसान हो",
+      "रोज़ शहर की स्पीड पर कम दूरी तय करने वाले लोग",
+      "जिन्हें सेल्फ़ स्टार्ट चाहिए, पर बाकी फ़ीचर के लिए ज़्यादा पैसे नहीं देने"
+    ],
+    "bn": [
+      "নতুন চালক, যাঁরা সহজে সামলানো যায় এমন হালকা বাইক চান",
+      "যাঁরা রোজ শহরের স্পিডে অল্প দূরত্ব চালান",
+      "যাঁরা সেলফ স্টার্ট চান, কিন্তু বাড়তি ফিচারের জন্য বেশি খরচ করতে চান না"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Kerb weight of 99 kg, against 110 kg or more for the four rivals here",
+      "Self start and kick start both come as standard",
+      "Combined braking (CBS) and a side stand engine cut-off",
+      "Seat is 786 mm high, lower than on the HF Deluxe and Platina 110, which have 805 and 807 mm"
+    ],
+    "hi": [
+      "कर्ब वज़न 99 kg है, जबकि यहाँ दी गई चारों दूसरी बाइकें 110 kg या उससे भारी हैं",
+      "सेल्फ़ स्टार्ट और किक स्टार्ट दोनों स्टैंडर्ड मिलते हैं",
+      "कंबाइंड ब्रेकिंग (CBS) और साइड स्टैंड इंजन कट-ऑफ़",
+      "सीट 786 mm ऊँची है, जो HF Deluxe (805 mm) और Platina 110 (807 mm) से नीची है"
+    ],
+    "bn": [
+      "কার্ব ওয়েট 99 kg, এখানকার চারটে প্রতিদ্বন্দ্বী বাইকের ওজন 110 kg বা তার বেশি",
+      "সেলফ ও কিক স্টার্ট দুটোই স্ট্যান্ডার্ড",
+      "কম্বাইন্ড ব্রেকিং (CBS) আর সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ",
+      "সিট 786 mm উঁচু, HF Deluxe (805 mm) আর Platina 110 (807 mm)-এর চেয়ে নিচু"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Tube tyres, while the HF Deluxe, Splendor+ and Platina 110 have tubeless ones",
+      "9 litre tank, against 9.6 to 11 litres on the rivals here",
+      "About 7.4 PS, while the rivals here make about 8 to 9.5 PS"
+    ],
+    "hi": [
+      "टायर ट्यूब वाले हैं, जबकि HF Deluxe, Splendor+ और Platina 110 में ट्यूबलेस हैं",
+      "टैंक 9 लीटर का है, जबकि यहाँ दी गई दूसरी बाइकों में 9.6 से 11 लीटर का",
+      "पावर करीब 7.4 PS है, जबकि यहाँ दी गई दूसरी बाइकों की करीब 8 से 9.5 PS"
+    ],
+    "bn": [
+      "টিউব টায়ার, অথচ HF Deluxe, Splendor+ আর Platina 110-এ টিউবলেস",
+      "ট্যাঙ্ক 9 লিটারের, এখানকার প্রতিদ্বন্দ্বীগুলোতে 9.6 থেকে 11 লিটার",
+      "পাওয়ার প্রায় 7.4 PS, এখানকার প্রতিদ্বন্দ্বীগুলোর প্রায় 8 থেকে 9.5 PS"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Shine 100 and the Shine 100 DX?",
+        "hi": "Shine 100 और Shine 100 DX में क्या फ़र्क है?",
+        "bn": "Shine 100 আর Shine 100 DX-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "They share the same 98.98 cc engine, power and torque. The DX costs more and has a 10 litre tank, tubeless tyres and rear shocks with 5-step adjustment, and it weighs 103 kg. The DX also has a digital meter, while ZigWheels and Autocar India list an analogue one on the Shine 100.",
+        "hi": "दोनों में वही 98.98 cc का इंजन है और पावर व टॉर्क भी बराबर हैं। DX की कीमत ज़्यादा है। उसमें 10 लीटर का टैंक, ट्यूबलेस टायर और 5-स्टेप एडजस्टेबल रियर शॉक मिलते हैं, और उसका वज़न 103 kg है। DX में डिजिटल मीटर भी है, जबकि ZigWheels और Autocar India के मुताबिक Shine 100 में एनालॉग मीटर है।",
+        "bn": "দুটোতেই একই 98.98 cc ইঞ্জিন, পাওয়ার আর টর্কও সমান। DX-এর দাম বেশি। তাতে আছে 10 লিটারের ট্যাঙ্ক, টিউবলেস টায়ার আর 5-স্টেপ অ্যাডজাস্টেবল রিয়ার শক, ওজন 103 kg। DX-এ ডিজিটাল মিটারও আছে, আর ZigWheels ও Autocar India-র তথ্য অনুযায়ী Shine 100-এর মিটার অ্যানালগ।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Honda Shine 100 have tubeless tyres?",
+        "hi": "क्या Honda Shine 100 में ट्यूबलेस टायर हैं?",
+        "bn": "Honda Shine 100-এ কি টিউবলেস টায়ার আছে?"
+      },
+      "a": {
+        "en": "No. Honda lists tube type tyres at both ends, and Autocar India says the same. ZigWheels' spec table says tubeless, which does not match Honda's page. The Shine 100 DX has tubeless tyres.",
+        "hi": "नहीं। Honda के मुताबिक आगे और पीछे दोनों टायर ट्यूब वाले हैं, और Autocar India भी यही बताती है। ZigWheels की स्पेसिफ़िकेशन टेबल में ट्यूबलेस लिखा है, जो Honda के पेज से मेल नहीं खाता। ट्यूबलेस टायर Shine 100 DX में हैं।",
+        "bn": "না। Honda-র তথ্য অনুযায়ী সামনে-পিছনে দুটোই টিউব টায়ার, Autocar India-ও তাই লিখেছে। ZigWheels-এর স্পেসিফিকেশন টেবিলে টিউবলেস লেখা, যা Honda-র পেজের সঙ্গে মেলে না। টিউবলেস টায়ার আছে Shine 100 DX-এ।"
+      }
+    },
+    {
+      "q": {
+        "en": "How many gears does the Shine 100 have?",
+        "hi": "Shine 100 में कितने गियर हैं?",
+        "bn": "Shine 100-এ কটা গিয়ার?"
+      },
+      "a": {
+        "en": "It has a 4-speed gearbox with a multiplate wet clutch.",
+        "hi": "इसमें मल्टीप्लेट वेट क्लच के साथ 4-स्पीड गियरबॉक्स है।",
+        "bn": "এতে 4-স্পিড গিয়ারবক্স, সঙ্গে মাল্টিপ্লেট ওয়েট ক্লাচ।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Shine 100 the same bike as the Shine 125?",
+        "hi": "क्या Shine 100 और Shine 125 एक ही बाइक हैं?",
+        "bn": "Shine 100 আর Shine 125 কি একই বাইক?"
+      },
+      "a": {
+        "en": "No. The Shine 125 is a separate model with a 124 cc engine, a 5-speed gearbox and a kerb weight of 113 kg. It is also offered with a front disc brake, which the Shine 100 is not.",
+        "hi": "नहीं। Shine 125 एक अलग मॉडल है, जिसमें 124 cc का इंजन और 5-स्पीड गियरबॉक्स है और कर्ब वज़न 113 kg है। वह आगे डिस्क ब्रेक के साथ भी मिलती है, जो Shine 100 में नहीं मिलता।",
+        "bn": "না। Shine 125 আলাদা মডেল, তাতে 124 cc ইঞ্জিন আর 5-স্পিড গিয়ারবক্স, কার্ব ওয়েট 113 kg। সেটা সামনে ডিস্ক ব্রেক-সহও পাওয়া যায়, Shine 100-এ সেই সুযোগ নেই।"
+      }
+    }
+  ],
+  "rivals": [
+    "hero-hf-deluxe",
+    "hero-splendor-plus",
+    "tvs-sport",
+    "bajaj-platina-110"
+  ],
+  "owner_note": "New page. Price, sizes and engine read on Honda's rendered page (Delhi) on 2 January 2027: 65,642, the same as the brand row and Autocar India (updated 26 December 2026); ZigWheels shows 65,643. Honda sells the Shine 100 DX (72,150) as a separate menu entry with its own page, so it is a FAQ and not a variant. Honda's variant box only says Shine 100; the name Standard is from ZigWheels and Autocar India. Mileage: ZigWheels lists 55 km/l ARAI for the Shine 100 but 65 for the DX with the same engine; Honda publishes none and Autocar India says so. Autocar India's road-test and owner figures are left out. ZigWheels' table says tubeless tyres, but its own review says tube tyres and Honda says tube type. Autocar India gives a length of 1,995 mm; Honda's 1,955 is used. Honda's brochure is on a host this check could not open. The Shine 125 figures in the FAQ are from our own Shine 125 page."
+}

@@ -1,0 +1,433 @@
+{
+  "slug": "yamaha-aerox-155",
+  "brand": "yamaha-bikes",
+  "name": "Yamaha Aerox 155",
+  "short": "Aerox 155",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "scooter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Yamaha India: Aerox 155",
+      "url": "https://www.yamaha-motor-india.com/yamaha-aerox.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Yamaha India: Aerox 155 Version S",
+      "url": "https://www.yamaha-motor-india.com/yamaha-aerox155versions.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Yamaha Aerox 155",
+      "url": "https://www.zigwheels.com/yamaha-bikes/aerox-155/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Yamaha Aerox 155 specifications",
+      "url": "https://www.zigwheels.com/yamaha-bikes/aerox-155/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Yamaha Aerox 155",
+      "url": "https://www.autocarindia.com/bikes/yamaha/aerox-155",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Yamaha Aerox 155 Version S",
+      "url": "https://www.autocarindia.com/bikes/yamaha/aerox-155-version-s",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a3",
+      "title": "Autocar India: Aerox 155 price and variants explained",
+      "url": "https://www.autocarindia.com/auto-features/yamaha-aerox-155-price-and-variants-explained-440305",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Aerox 155",
+      "price": 149020,
+      "source": "s1",
+      "note": {
+        "en": "Ordinary key; Metallic Black only",
+        "hi": "साधारण चाबी; सिर्फ़ Metallic Black रंग",
+        "bn": "সাধারণ চাবি; শুধু Metallic Black রং"
+      }
+    },
+    {
+      "name": "Aerox 155 Version S",
+      "price": 153080,
+      "source": "s2",
+      "note": {
+        "en": "Smart key with Answer Back; Racing Blue or Ice Fluo Vermillion",
+        "hi": "Answer Back वाली स्मार्ट चाबी; Racing Blue या Ice Fluo Vermillion",
+        "bn": "Answer Back-সহ স্মার্ট চাবি; Racing Blue বা Ice Fluo Vermillion"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are the Delhi ex-showroom figures in the price boxes on Yamaha's two Aerox 155 pages on 2 January 2027, and ZigWheels shows the same ones. Autocar India's figures, updated on 25 December 2026, are 3 to 4 percent lower, so ask the dealer for the current price.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 2 जनवरी 2027 को Yamaha के दोनों Aerox 155 पेजों के प्राइस बॉक्स में दी गई थीं। ZigWheels पर भी यही कीमतें हैं। Autocar India की कीमतें 25 दिसंबर 2026 को अपडेट हुईं और 3 से 4 प्रतिशत कम हैं, इसलिए डीलर से ताज़ा कीमत पूछ लें।",
+    "bn": "দামগুলো 2 জানুয়ারি 2027-এ Yamaha-র দুটো Aerox 155 পেজের দামের বক্সে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels-এও একই দাম। Autocar India-র দাম 25 ডিসেম্বর 2026-এ আপডেট করা আর 3 থেকে 4 শতাংশ কম, তাই এখনকার দাম ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 155,
+    "power_ps": 15,
+    "torque_nm": 13.9,
+    "kerb_kg": 126,
+    "seat_mm": 790,
+    "tank_l": 5.5,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "40 km/l, ARAI figure as listed by Autocar India for both versions. ZigWheels lists 48.62 km/l for the Aerox 155 and 45 km/l for the Version S. Yamaha's pages give no km/l figure.",
+      "hi": "40 km/l, Autocar India पर दोनों वेरिएंट के लिए दिया गया ARAI का आँकड़ा। ZigWheels पर Aerox 155 का 48.62 km/l और Version S का 45 km/l दिया है। Yamaha के पेजों पर km/l में कोई आँकड़ा नहीं है।",
+      "bn": "40 km/l, Autocar India-তে দুটো ভ্যারিয়েন্টের জন্যই দেওয়া ARAI মাইলেজ। ZigWheels-এ Aerox 155-এর জন্য 48.62 km/l আর Version S-এর জন্য 45 km/l লেখা। Yamaha-র পেজে km/l-এ কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "a1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "155 cc, liquid-cooled, 4-stroke, SOHC, 4 valves, fuel injection, variable valve actuation (VVA)",
+        "hi": "155 cc, लिक्विड कूल्ड, 4-स्ट्रोक, SOHC, 4 वाल्व, फ़्यूल इंजेक्शन, वेरिएबल वाल्व एक्चुएशन (VVA)",
+        "bn": "155 cc, লিকুইড কুলড, 4-স্ট্রোক, SOHC, 4 ভালভ, ফুয়েল ইনজেকশন, ভেরিয়েবল ভালভ অ্যাকচুয়েশন (VVA)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "155 cc",
+        "hi": "155 cc",
+        "bn": "155 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "11.0 kW (15 PS) at 8,000 rpm",
+        "hi": "11.0 kW (15 PS), 8,000 rpm पर",
+        "bn": "8,000 rpm-এ 11.0 kW (15 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "13.9 Nm at 6,500 rpm",
+        "hi": "13.9 Nm, 6,500 rpm पर",
+        "bn": "6,500 rpm-এ 13.9 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "V-belt automatic",
+        "hi": "V-बेल्ट ऑटोमैटिक",
+        "bn": "V-বেল্ট অটোমেটিক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Liquid",
+        "hi": "लिक्विड",
+        "bn": "লিকুইড কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "5.5 litres",
+        "hi": "5.5 लीटर",
+        "bn": "5.5 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "111 km/h (claimed, as listed by ZigWheels)",
+        "hi": "111 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "111 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "126 kg on the Aerox 155 and Version S, with a full tank",
+        "hi": "Aerox 155 और Version S दोनों में 126 kg, टंकी भरी होने पर",
+        "bn": "Aerox 155 ও Version S দুটোতেই 126 kg, ট্যাঙ্ক ভরা অবস্থায়"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "790 mm",
+        "hi": "790 mm",
+        "bn": "790 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "145 mm",
+        "hi": "145 mm",
+        "bn": "145 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,350 mm",
+        "hi": "1,350 mm",
+        "bn": "1,350 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,980 mm long, 700 mm wide, 1,150 mm high",
+        "hi": "1,980 mm लंबा, 700 mm चौड़ा, 1,150 mm ऊँचा",
+        "bn": "লম্বায় 1,980 mm, চওড়ায় 700 mm, উচ্চতায় 1,150 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "230 mm disc on the Aerox 155 and Version S",
+        "hi": "Aerox 155 और Version S दोनों में 230 mm डिस्क",
+        "bn": "Aerox 155 ও Version S দুটোতেই 230 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum on the Aerox 155 and Version S",
+        "hi": "Aerox 155 और Version S दोनों में 130 mm ड्रम",
+        "bn": "Aerox 155 ও Version S দুটোতেই 130 mm ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Single-channel on the Aerox 155 and Version S",
+        "hi": "Aerox 155 और Version S दोनों में सिंगल-चैनल",
+        "bn": "Aerox 155 ও Version S দুটোতেই সিঙ্গল-চ্যানেল"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Unit swing with two shock absorbers",
+        "hi": "यूनिट स्विंग, दो शॉक एब्ज़ॉर्बर के साथ",
+        "bn": "ইউনিট সুইং, সঙ্গে দুটো শক অ্যাবজর্বার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "110/80-14, tubeless",
+        "hi": "110/80-14, ट्यूबलेस",
+        "bn": "110/80-14, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "140/70-14, tubeless",
+        "hi": "140/70-14, ट्यूबलेस",
+        "bn": "140/70-14, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "On the Aerox 155 and Version S: traction control, LED headlamp and tail lamp, LCD meter, Y-Connect Bluetooth with call, SMS and email alerts, automatic engine stop-start, external fuel lid, 24.5 litre under-seat storage, front pocket with power socket, hazard lights, side stand engine cut-off, electric start only. Only on the Version S: smart key with keyless ignition and Answer Back, which flashes the indicators and sounds a buzzer so you can find the scooter",
+        "hi": "Aerox 155 और Version S दोनों में: ट्रैक्शन कंट्रोल, LED हेडलैंप और टेललैंप, LCD मीटर, कॉल, SMS और ईमेल अलर्ट वाला Y-Connect Bluetooth, इंजन का ऑटोमैटिक स्टॉप-स्टार्ट, बाहर से पेट्रोल भरने की सुविधा, सीट के नीचे 24.5 लीटर जगह, आगे पावर सॉकेट वाली पॉकेट, हैज़र्ड लाइट, साइड स्टैंड इंजन कट-ऑफ़, सिर्फ़ सेल्फ़ स्टार्ट। सिर्फ़ Version S में: बिना चाबी लगाए स्टार्ट करने वाली स्मार्ट चाबी और Answer Back, जिससे इंडिकेटर जलते हैं और बज़र बजता है, ताकि स्कूटर ढूँढना आसान हो",
+        "bn": "Aerox 155 ও Version S দুটোতেই: ট্র্যাকশন কন্ট্রোল, LED হেডল্যাম্প ও টেলল্যাম্প, LCD মিটার, কল, SMS ও ইমেল অ্যালার্ট-সহ Y-Connect Bluetooth, ইঞ্জিনের অটোমেটিক স্টপ-স্টার্ট, বাইরে থেকে তেল ভরার ব্যবস্থা, সিটের নিচে 24.5 লিটার জায়গা, সামনে পাওয়ার সকেট-সহ পকেট, হ্যাজার্ড লাইট, সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ, শুধু সেলফ স্টার্ট। শুধু Version S-এ: চাবি না ঢুকিয়েই স্টার্ট করার স্মার্ট চাবি আর Answer Back, যাতে ইন্ডিকেটর জ্বলে আর আওয়াজ হয়, তাই স্কুটার খুঁজে পাওয়া সহজ"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "2 years or 30,000 km, as listed by ZigWheels",
+        "hi": "2 साल या 30,000 km, ZigWheels के मुताबिक",
+        "bn": "2 বছর বা 30,000 km, ZigWheels-এর তথ্য অনুযায়ী"
+      },
+      "source": "z2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Metallic Black (Aerox 155)",
+      "Racing Blue (Version S)",
+      "Ice Fluo Vermillion (Version S)"
+    ],
+    "source": "s2"
+  },
+  "summary": {
+    "en": "The Yamaha Aerox 155 is a maxi-style automatic scooter with a 155 cc liquid-cooled engine that makes 15 PS. It is sold as the Aerox 155 and the Version S, which adds a smart key; both have single-channel ABS and traction control. It suits riders who want far more power than a 125 cc scooter and do not need a flat footboard.",
+    "hi": "Yamaha Aerox 155 मैक्सी स्टाइल का ऑटोमैटिक स्कूटर है, जिसमें 15 PS वाला 155 cc का लिक्विड कूल्ड इंजन है। यह दो वेरिएंट में आता है: Aerox 155 और Version S, जिसमें स्मार्ट चाबी भी मिलती है। दोनों में सिंगल-चैनल ABS और ट्रैक्शन कंट्रोल है। यह उनके लिए ठीक है जिन्हें 125 cc स्कूटर से काफ़ी ज़्यादा पावर चाहिए और पैर रखने की सपाट जगह ज़रूरी नहीं है।",
+    "bn": "Yamaha Aerox 155 একটা ম্যাক্সি ধাঁচের অটোমেটিক স্কুটার, 155 cc লিকুইড কুলড ইঞ্জিন থেকে 15 PS পাওয়ার পাওয়া যায়। দুটো ভ্যারিয়েন্ট: Aerox 155 আর Version S, যাতে বাড়তি স্মার্ট চাবি আছে। দুটোতেই সিঙ্গল-চ্যানেল ABS আর ট্র্যাকশন কন্ট্রোল। যাঁরা 125 cc স্কুটারের চেয়ে অনেক বেশি পাওয়ার চান আর যাঁদের পা রাখার সমান পাটাতন দরকার নেই, তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Riders who find 125 cc scooters short of power",
+      "Motorcycle riders who want to stop changing gears but keep a sporty machine",
+      "Buyers who want ABS and traction control on a petrol scooter"
+    ],
+    "hi": [
+      "जिन्हें 125 cc स्कूटरों की पावर कम लगती है",
+      "बाइक चलाने वाले, जो गियर बदलना नहीं चाहते पर स्पोर्टी गाड़ी चाहते हैं",
+      "जिन्हें पेट्रोल स्कूटर में ABS और ट्रैक्शन कंट्रोल चाहिए"
+    ],
+    "bn": [
+      "যাঁদের কাছে 125 cc স্কুটারের পাওয়ার কম মনে হয়",
+      "বাইকচালক, যাঁরা আর গিয়ার বদলাতে চান না কিন্তু স্পোর্টি গাড়ি চান",
+      "যাঁরা পেট্রোল স্কুটারে ABS আর ট্র্যাকশন কন্ট্রোল চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "15 PS from 155 cc, against 9.9 PS on the Hero Xoom 125 and 9.5 to 10.2 PS on the TVS Ntorq 125, which have smaller engines",
+      "Single-channel ABS and traction control on both versions; the Ntorq 125, Xoom 125 and RayZR 125 have no ABS",
+      "140 mm wide rear tyre on a 14-inch wheel; the rear tyre is 120 mm wide on the Xoom 125 and 110 mm on the Ntorq 125",
+      "24.5 litres under the seat, against 21 litres on the RayZR 125"
+    ],
+    "hi": [
+      "155 cc इंजन से 15 PS, जबकि छोटे इंजन वाले Hero Xoom 125 में 9.9 PS और TVS Ntorq 125 में 9.5 से 10.2 PS है",
+      "दोनों वेरिएंट में सिंगल-चैनल ABS और ट्रैक्शन कंट्रोल; Ntorq 125, Xoom 125 और RayZR 125 में ABS नहीं है",
+      "पीछे 14 इंच के पहिए पर 140 mm चौड़ा टायर; Xoom 125 का पिछला टायर 120 mm और Ntorq 125 का 110 mm चौड़ा है",
+      "सीट के नीचे 24.5 लीटर जगह, जबकि RayZR 125 में 21 लीटर है"
+    ],
+    "bn": [
+      "155 cc ইঞ্জিন থেকে 15 PS; ছোট ইঞ্জিনের Hero Xoom 125-এ 9.9 PS আর TVS Ntorq 125-এ 9.5 থেকে 10.2 PS",
+      "দুটো ভ্যারিয়েন্টেই সিঙ্গল-চ্যানেল ABS আর ট্র্যাকশন কন্ট্রোল; Ntorq 125, Xoom 125 আর RayZR 125-এ ABS নেই",
+      "পিছনে 14 ইঞ্চির চাকায় 140 mm চওড়া টায়ার; Xoom 125-এর পিছনের টায়ার 120 mm আর Ntorq 125-এর 110 mm চওড়া",
+      "সিটের নিচে 24.5 লিটার জায়গা, RayZR 125-এ সেটা 21 লিটার"
+    ]
+  },
+  "cons": {
+    "en": [
+      "A raised centre section takes the place of a flat footboard, so there is no room for a bag at your feet",
+      "No navigation on the meter, according to Autocar India, while every Ntorq 125 has it",
+      "126 kg and 145 mm of ground clearance; the Ntorq 125 weighs 109 to 111 kg and has 155 mm"
+    ],
+    "hi": [
+      "बीच का हिस्सा ऊँचा है और सपाट फ़ुटबोर्ड नहीं है, इसलिए पैरों के पास बैग रखने की जगह नहीं मिलती",
+      "Autocar India के मुताबिक मीटर पर नेविगेशन नहीं है, जबकि Ntorq 125 के हर वेरिएंट में है",
+      "वज़न 126 kg और ग्राउंड क्लीयरेंस 145 mm; Ntorq 125 का वज़न 109 से 111 kg और क्लीयरेंस 155 mm है"
+    ],
+    "bn": [
+      "মাঝখানটা উঁচু, সমান পাটাতন নেই, তাই পায়ের কাছে ব্যাগ রাখার জায়গা পাওয়া যায় না",
+      "Autocar India-র তথ্য অনুযায়ী মিটারে নেভিগেশন নেই, Ntorq 125-এর সব ভ্যারিয়েন্টেই সেটা আছে",
+      "ওজন 126 kg আর গ্রাউন্ড ক্লিয়ারেন্স 145 mm; Ntorq 125-এর ওজন 109 থেকে 111 kg আর ক্লিয়ারেন্স 155 mm"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Aerox 155 and the Version S?",
+        "hi": "Aerox 155 और Version S में क्या फ़र्क है?",
+        "bn": "Aerox 155 আর Version S-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The key and the colours. The Version S has a smart key: with it in your pocket you can start the scooter and open the seat and fuel flap. It comes in Racing Blue and Ice Fluo Vermillion, while the Aerox 155 has an ordinary key and comes in Metallic Black. The engine, brakes and weight are the same.",
+        "hi": "फ़र्क चाबी और रंगों का है। Version S में स्मार्ट चाबी है: इसे जेब में रखकर ही आप स्कूटर स्टार्ट कर सकते हैं और सीट व पेट्रोल का ढक्कन खोल सकते हैं। यह Racing Blue और Ice Fluo Vermillion में आता है, जबकि Aerox 155 में साधारण चाबी है और वह Metallic Black में आता है। इंजन, ब्रेक और वज़न एक जैसे हैं।",
+        "bn": "তফাত চাবি আর রঙে। Version S-এ স্মার্ট চাবি: সেটা পকেটে রেখেই স্কুটার স্টার্ট করা যায়, সিট আর তেলের ঢাকনাও খোলা যায়। এটা Racing Blue আর Ice Fluo Vermillion রঙে পাওয়া যায়; Aerox 155-এ সাধারণ চাবি, রং Metallic Black। ইঞ্জিন, ব্রেক আর ওজন একই।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Aerox 155 in the same class as the Ntorq 125?",
+        "hi": "क्या Aerox 155 और Ntorq 125 एक ही क्लास के स्कूटर हैं?",
+        "bn": "Aerox 155 আর Ntorq 125 কি একই ক্লাসের স্কুটার?"
+      },
+      "a": {
+        "en": "No. The TVS Ntorq 125, Hero Xoom 125 and Yamaha RayZR 125 we list beside it have smaller engines of about 125 cc, make less power and start at a much lower price. We compare them because buyers who want a sporty scooter often look at both sizes.",
+        "hi": "नहीं। हमने इसके साथ जो TVS Ntorq 125, Hero Xoom 125 और Yamaha RayZR 125 दिए हैं, उनके इंजन छोटे हैं, करीब 125 cc के। उनकी पावर कम है और शुरुआती कीमत भी काफ़ी कम है। तुलना इसलिए दी है कि स्पोर्टी स्कूटर लेने वाले अक्सर दोनों साइज़ देखते हैं।",
+        "bn": "না। পাশে যে TVS Ntorq 125, Hero Xoom 125 আর Yamaha RayZR 125 দেওয়া আছে, সেগুলোর ইঞ্জিন ছোট, প্রায় 125 cc। পাওয়ার কম, শুরুর দামও অনেক কম। তুলনা দেওয়ার কারণ, যাঁরা স্পোর্টি স্কুটার কেনেন তাঁরা অনেক সময় দুটো মাপই দেখেন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Aerox 155 have ABS on both wheels?",
+        "hi": "क्या Aerox 155 के दोनों पहियों में ABS है?",
+        "bn": "Aerox 155-এর দুটো চাকাতেই কি ABS আছে?"
+      },
+      "a": {
+        "en": "No. It is single-channel ABS, which works on the 230 mm front disc. The rear brake is a 130 mm drum without ABS. This is the same on the Aerox 155 and the Version S.",
+        "hi": "नहीं। इसमें सिंगल-चैनल ABS है, जो आगे की 230 mm डिस्क पर काम करता है। पीछे 130 mm का ड्रम ब्रेक है, जिसमें ABS नहीं है। Aerox 155 और Version S दोनों में यही है।",
+        "bn": "না। এতে সিঙ্গল-চ্যানেল ABS, যা সামনের 230 mm ডিস্কে কাজ করে। পিছনে 130 mm ড্রাম ব্রেক, তাতে ABS নেই। Aerox 155 আর Version S দুটোতেই একই ব্যবস্থা।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Aerox E the electric version of this scooter?",
+        "hi": "क्या Aerox E इसी स्कूटर का इलेक्ट्रिक वेरिएंट है?",
+        "bn": "Aerox E কি এই স্কুটারেরই ইলেকট্রিক ভ্যারিয়েন্ট?"
+      },
+      "a": {
+        "en": "Yamaha sells the Aerox E as a separate electric scooter with its own price. The Aerox 155 on this page runs on petrol only.",
+        "hi": "Yamaha, Aerox E को अलग इलेक्ट्रिक स्कूटर के रूप में बेचती है और उसकी कीमत भी अलग है। इस पेज का Aerox 155 सिर्फ़ पेट्रोल से चलता है।",
+        "bn": "Yamaha Aerox E-কে আলাদা ইলেকট্রিক স্কুটার হিসেবে বিক্রি করে, তার দামও আলাদা। এই পেজের Aerox 155 শুধু পেট্রোলে চলে।"
+      }
+    }
+  ],
+  "rivals": [
+    "tvs-ntorq-125",
+    "hero-xoom-125",
+    "yamaha-rayzr-125"
+  ],
+  "owner_note": "New page. Both Delhi prices read in a browser from Yamaha's price boxes on 2 January 2027: Aerox 155 1,49,020 and Version S 1,53,080 (the same for Racing Blue and Ice Fluo Vermillion). Both brand rows agree. Yamaha's hidden page data still has older prices (1,50,600 and 1,49,990 on the Version S page), not used. ZigWheels (January 2027): the same two prices; one of its reader answers still says 1,65,044. Autocar India (25 December 2026): 1,44,530 and 1,47,550, 3.0 and 3.6 percent lower, so no second figure; its March 2026 article has 1.40 and 1.43 lakh. The Version S is treated as a variant: Yamaha gives it a page of its own, but the name, engine, size, weight and brake tables are identical and only the key and colours differ; Autocar India and ZigWheels also call the two variants of one scooter. Mileage conflict: Autocar India 40 as ARAI for both versions; ZigWheels 48.62 as ARAI for the base (its review gives 48.625 as its own city test, so the ARAI label is doubtful) and 45 for the S; the order is base version first and lower first, headline empty. Single-channel ABS and the warranty are from ZigWheels; Yamaha only says ABS with the front disc. No-navigation and the missing flat footboard are from Autocar India. The rear suspension is called firm in press tests; not used, because the site makes no test claims. Checker, 2 January 2027: every source re-opened, both spec tables compared line by line and the price box read for all three colours; all confirmed. The colour list cites the Version S page; Metallic Black is on the Aerox 155 page. The tyre pro now has rival figures. The RayZR, Ntorq and Xoom figures in pros and cons are from our own pages."
+}

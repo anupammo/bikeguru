@@ -1,0 +1,452 @@
+{
+  "slug": "tvs-radeon",
+  "brand": "tvs-bikes",
+  "name": "TVS Radeon",
+  "short": "Radeon",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "commuter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "TVS: Radeon price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs_radeon/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "TVS: New Radeon",
+      "url": "https://www.tvsmotor.com/commuter/tvs-radeon/digi",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s3",
+      "title": "TVS: Radeon (earlier version)",
+      "url": "https://www.tvsmotor.com/tvs_radeon",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s4",
+      "title": "TVS: Sport specifications",
+      "url": "https://www.tvsmotor.com/tvs-sport/technical-specification",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: TVS Radeon",
+      "url": "https://www.zigwheels.com/tvs-bikes/radeon/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: TVS Radeon specifications",
+      "url": "https://www.zigwheels.com/tvs-bikes/radeon/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: TVS Radeon",
+      "url": "https://www.autocarindia.com/bikes/tvs/radeon",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "All Black Edition",
+      "price": 59950,
+      "source": "s1",
+      "note": {
+        "en": "Earlier Radeon with a bulb headlamp; ask if it is still in stock.",
+        "hi": "पहले वाली Radeon, बल्ब वाले हेडलैंप के साथ; पूछ लें कि अभी स्टॉक में है या नहीं।",
+        "bn": "আগের Radeon, বাল্বের হেডল্যাম্প; এখনও স্টকে আছে কি না জেনে নিন।"
+      }
+    },
+    {
+      "name": "New Radeon Black Edition",
+      "price": 64600,
+      "source": "s2",
+      "note": {
+        "en": "LED lamps, analogue meter.",
+        "hi": "LED लाइटें, एनालॉग मीटर।",
+        "bn": "LED আলো, অ্যানালগ মিটার।"
+      }
+    },
+    {
+      "name": "New Radeon Base",
+      "price": 67100,
+      "source": "s2",
+      "note": {
+        "en": "LED lamps, analogue meter, a choice of colours.",
+        "hi": "LED लाइटें, एनालॉग मीटर, कई रंगों का विकल्प।",
+        "bn": "LED আলো, অ্যানালগ মিটার, একাধিক রঙের বিকল্প।"
+      }
+    },
+    {
+      "name": "New Radeon Digi Drum",
+      "price": 70100,
+      "source": "s2",
+      "note": {
+        "en": "Digital meter with real-time mileage.",
+        "hi": "रियल-टाइम माइलेज वाला डिजिटल मीटर।",
+        "bn": "রিয়েল-টাইম মাইলেজ-সহ ডিজিটাল মিটার।"
+      }
+    },
+    {
+      "name": "New Radeon Digi Disc",
+      "price": 73100,
+      "source": "s2",
+      "note": {
+        "en": "Digital meter and a 240 mm front disc.",
+        "hi": "डिजिटल मीटर और आगे 240 mm की डिस्क।",
+        "bn": "ডিজিটাল মিটার আর সামনে 240 mm ডিস্ক।"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "TVS updated the Radeon in October 2026. Its Delhi price page still gives ₹59,950, the All Black Edition of the earlier bike, as the starting price, while the four New Radeon prices come from TVS's Delhi price service. ZigWheels shows the same five figures. The earlier Base, Digi Drum and Digi Disc are left out: TVS's older page and ZigWheels still show them, at up to ₹81,700, but TVS's price service no longer returns them. Confirm with the dealer which Radeon you are being quoted for.",
+    "hi": "TVS ने अक्टूबर 2026 में Radeon को अपडेट किया। कंपनी का दिल्ली वाला प्राइस पेज अब भी ₹59,950 से शुरुआत दिखाता है, जो पहले वाली बाइक के All Black Edition की कीमत है। New Radeon की चारों कीमतें TVS की दिल्ली की प्राइस सर्विस से ली गई हैं। ZigWheels पर भी यही पाँचों कीमतें हैं। पहले वाले Base, Digi Drum और Digi Disc यहाँ शामिल नहीं हैं: TVS के पुराने पेज और ZigWheels पर वे अब भी ₹81,700 तक की कीमत पर दिखते हैं, लेकिन TVS की प्राइस सर्विस में अब नहीं आते। डीलर से पक्का कर लें कि कीमत किस Radeon की बताई जा रही है।",
+    "bn": "TVS 2026 সালের অক্টোবরে Radeon আপডেট করেছে। কোম্পানির দিল্লির দামের পেজে এখনও শুরুর দাম ₹59,950, যেটা আগের বাইকের All Black Edition-এর দাম। New Radeon-এর চারটে দাম TVS-এর দিল্লির প্রাইস সার্ভিস থেকে নেওয়া। ZigWheels-এও এই পাঁচটা দামই আছে। আগের Base, Digi Drum আর Digi Disc এখানে রাখা হয়নি: TVS-এর পুরনো পেজে আর ZigWheels-এ সেগুলো এখনও ₹81,700 পর্যন্ত দামে দেখাচ্ছে, কিন্তু TVS-এর প্রাইস সার্ভিসে আর আসে না। কোন Radeon-এর দাম বলা হচ্ছে, ডিলারের কাছে নিশ্চিত হয়ে নিন।"
+  },
+  "headline": {
+    "cc": 109.7,
+    "power_ps": 8.2,
+    "torque_nm": 8.7,
+    "kerb_kg": 113,
+    "seat_mm": 780,
+    "tank_l": 10,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s2",
+  "mileage": null,
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "109.7 cc, single cylinder, air-cooled, 4-stroke, fuel injection",
+        "hi": "109.7 cc, सिंगल सिलेंडर, एयर कूल्ड, 4-स्ट्रोक, फ़्यूल इंजेक्शन",
+        "bn": "109.7 cc, সিঙ্গল সিলিন্ডার, এয়ার কুলড, 4-স্ট্রোক, ফুয়েল ইনজেকশন"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "109.7 cc",
+        "hi": "109.7 cc",
+        "bn": "109.7 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "6.03 kW (about 8.2 PS) at 7,350 rpm",
+        "hi": "6.03 kW (करीब 8.2 PS), 7,350 rpm पर",
+        "bn": "7,350 rpm-এ 6.03 kW (প্রায় 8.2 PS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "8.7 Nm at 4,500 rpm",
+        "hi": "8.7 Nm, 4,500 rpm पर",
+        "bn": "4,500 rpm-এ 8.7 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "4-speed",
+        "hi": "4-स्पीड",
+        "bn": "4-স্পিড"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "90 km/h (claimed)",
+        "hi": "90 km/h (कंपनी का दावा)",
+        "bn": "90 km/h (কোম্পানির দাবি)"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "10 litres",
+        "hi": "10 लीटर",
+        "bn": "10 লিটার"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "113 kg (All Black Edition, New Radeon Black Edition, New Radeon Base, New Radeon Digi Drum); 115 kg (New Radeon Digi Disc)",
+        "hi": "113 kg (All Black Edition, New Radeon Black Edition, New Radeon Base, New Radeon Digi Drum); 115 kg (New Radeon Digi Disc)",
+        "bn": "113 kg (All Black Edition, New Radeon Black Edition, New Radeon Base, New Radeon Digi Drum); 115 kg (New Radeon Digi Disc)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "780 mm, as listed by ZigWheels",
+        "hi": "780 mm, ZigWheels के मुताबिक",
+        "bn": "780 mm, ZigWheels-এর তথ্য অনুযায়ী"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "180 mm",
+        "hi": "180 mm",
+        "bn": "180 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,265 mm",
+        "hi": "1,265 mm",
+        "bn": "1,265 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,025 mm long, 705 mm wide, 1,080 mm high",
+        "hi": "2,025 mm लंबी, 705 mm चौड़ी, 1,080 mm ऊँची",
+        "bn": "লম্বায় 2,025 mm, চওড়ায় 705 mm, উচ্চতায় 1,080 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "130 mm drum (All Black Edition, New Radeon Black Edition, New Radeon Base, New Radeon Digi Drum); 240 mm disc (New Radeon Digi Disc)",
+        "hi": "130 mm ड्रम (All Black Edition, New Radeon Black Edition, New Radeon Base, New Radeon Digi Drum); 240 mm डिस्क (New Radeon Digi Disc)",
+        "bn": "130 mm ড্রাম (All Black Edition, New Radeon Black Edition, New Radeon Base, New Radeon Digi Drum); 240 mm ডিস্ক (New Radeon Digi Disc)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "110 mm drum with synchronised braking (SBT)",
+        "hi": "110 mm ड्रम, सिंक्रोनाइज़्ड ब्रेकिंग (SBT) के साथ",
+        "bn": "110 mm ড্রাম, সঙ্গে সিঙ্ক্রোনাইজড ব্রেকিং (SBT)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork, oil damped",
+        "hi": "टेलिस्कोपिक फ़ोर्क, ऑयल डैंप्ड",
+        "bn": "টেলিস্কোপিক ফর্ক, অয়েল ড্যাম্পড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Hydraulic shock absorbers, 5-step adjustable",
+        "hi": "हाइड्रोलिक शॉक एब्ज़ॉर्बर, 5-स्टेप एडजस्टेबल",
+        "bn": "হাইড্রলিক শক অ্যাবজর্বার, 5-স্টেপ অ্যাডজাস্টেবল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "2.75-18, tubeless",
+        "hi": "2.75-18, ट्यूबलेस",
+        "bn": "2.75-18, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "3.00-18, tubeless",
+        "hi": "3.00-18, ट्यूबलेस",
+        "bn": "3.00-18, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Self and kick start, alloy wheels. Lamps: LED headlamp, tail lamp and indicators on the New Radeon Black Edition, New Radeon Base, New Radeon Digi Drum and New Radeon Digi Disc; bulb headlamp with an LED daytime light on the All Black Edition. Meter: analogue on the All Black Edition, New Radeon Black Edition and New Radeon Base; digital with real-time mileage, clock and service reminder on the New Radeon Digi Drum and New Radeon Digi Disc. USB-C port: TVS names it for the New Radeon; Autocar India lists it on the two Digi variants and not on the New Radeon Base",
+        "hi": "सेल्फ़ और किक स्टार्ट, अलॉय व्हील। लाइट: New Radeon Black Edition, New Radeon Base, New Radeon Digi Drum और New Radeon Digi Disc में LED हेडलैंप, टेल लैंप और इंडिकेटर; All Black Edition में बल्ब वाला हेडलैंप और LED डे-टाइम लाइट। मीटर: All Black Edition, New Radeon Black Edition और New Radeon Base में एनालॉग; New Radeon Digi Drum और New Radeon Digi Disc में रियल-टाइम माइलेज, घड़ी और सर्विस रिमाइंडर वाला डिजिटल मीटर। USB-C पोर्ट: TVS इसे New Radeon के फ़ीचर में गिनाती है; Autocar India के मुताबिक यह दोनों Digi वेरिएंट में है, New Radeon Base में नहीं",
+        "bn": "সেলফ ও কিক স্টার্ট, অ্যালয় হুইল। আলো: New Radeon Black Edition, New Radeon Base, New Radeon Digi Drum ও New Radeon Digi Disc-এ LED হেডল্যাম্প, টেল ল্যাম্প ও ইন্ডিকেটর; All Black Edition-এ বাল্বের হেডল্যাম্প, সঙ্গে LED ডে-টাইম লাইট। মিটার: All Black Edition, New Radeon Black Edition ও New Radeon Base-এ অ্যানালগ; New Radeon Digi Drum ও New Radeon Digi Disc-এ রিয়েল-টাইম মাইলেজ, ঘড়ি আর সার্ভিস রিমাইন্ডার-সহ ডিজিটাল মিটার। USB-C পোর্ট: TVS এটাকে New Radeon-এর ফিচার বলেছে; Autocar India-র তথ্য অনুযায়ী এটা দুটো Digi ভ্যারিয়েন্টে আছে, New Radeon Base-এ নেই"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "5 years or 60,000 km, whichever comes first",
+        "hi": "5 साल या 60,000 km, जो भी पहले हो",
+        "bn": "5 বছর বা 60,000 km, যেটা আগে হয়"
+      },
+      "source": "s3"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Black & Orange",
+      "Red & Black DT",
+      "Black & Red",
+      "Black & Blue",
+      "Elite Green",
+      "Starlight Blue",
+      "Graphite Black",
+      "All Black"
+    ],
+    "source": "s2"
+  },
+  "summary": {
+    "en": "The TVS Radeon is a 109.7 cc commuter motorcycle with a 4-speed gearbox, a 10 litre tank and 180 mm of ground clearance. TVS updated it in October 2026 with LED lamps, and the earlier All Black Edition is still listed on its website. It suits everyday riding in towns and villages.",
+    "hi": "TVS Radeon 109.7 cc की कम्यूटर बाइक है, जिसमें 4-स्पीड गियरबॉक्स, 10 लीटर का टैंक और 180 mm का ग्राउंड क्लीयरेंस है। अक्टूबर 2026 में TVS ने इसे LED लाइटों के साथ अपडेट किया, और पहले वाला All Black Edition अब भी उसकी वेबसाइट पर है। यह शहर और गाँव में रोज़ चलाने के लिए ठीक है।",
+    "bn": "TVS Radeon একটা 109.7 cc কমিউটার মোটরসাইকেল, এতে আছে 4-স্পিড গিয়ারবক্স, 10 লিটারের ট্যাঙ্ক আর 180 mm গ্রাউন্ড ক্লিয়ারেন্স। 2026 সালের অক্টোবরে LED আলো দিয়ে TVS এটা আপডেট করেছে, আর আগের All Black Edition এখনও তাদের সাইটে আছে। শহরে ও গ্রামে রোজ চালানোর জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Daily riders who deal with speed breakers and broken roads",
+      "Riders who want a front disc on a bike of about 110 cc",
+      "Buyers who do not need phone connectivity on a commuter bike"
+    ],
+    "hi": [
+      "रोज़ चलाने वाले, जिन्हें स्पीड ब्रेकर और टूटी सड़कों से गुज़रना पड़ता है",
+      "जिन्हें करीब 110 cc की बाइक में आगे डिस्क ब्रेक चाहिए",
+      "जिन्हें कम्यूटर बाइक में फ़ोन कनेक्टिविटी की ज़रूरत नहीं है"
+    ],
+    "bn": [
+      "যাঁদের রোজ স্পিড ব্রেকার আর ভাঙা রাস্তা পেরোতে হয়",
+      "যাঁরা প্রায় 110 cc-র বাইকে সামনে ডিস্ক ব্রেক চান",
+      "কমিউটার বাইকে যাঁদের ফোন কানেক্টিভিটির দরকার নেই"
+    ]
+  },
+  "pros": {
+    "en": [
+      "8.7 Nm at 4,500 rpm, against 8.05 Nm at 6,000 rpm on the Splendor+, HF Deluxe and Passion+",
+      "180 mm of ground clearance, against 165 to 168 mm on those three",
+      "LED headlamp, tail lamp and indicators on every New Radeon",
+      "Tubeless tyres and alloy wheels on all five versions"
+    ],
+    "hi": [
+      "4,500 rpm पर 8.7 Nm टॉर्क, जबकि Splendor+, HF Deluxe और Passion+ में 6,000 rpm पर 8.05 Nm है",
+      "180 mm का ग्राउंड क्लीयरेंस, जबकि उन तीनों में 165 से 168 mm है",
+      "हर New Radeon में LED हेडलैंप, टेल लैंप और इंडिकेटर",
+      "पाँचों वेरिएंट में ट्यूबलेस टायर और अलॉय व्हील"
+    ],
+    "bn": [
+      "4,500 rpm-এ 8.7 Nm টর্ক, Splendor+, HF Deluxe আর Passion+-এ 6,000 rpm-এ 8.05 Nm",
+      "গ্রাউন্ড ক্লিয়ারেন্স 180 mm, ওই তিনটেতে 165 থেকে 168 mm",
+      "সব New Radeon-এই LED হেডল্যাম্প, টেল ল্যাম্প ও ইন্ডিকেটর",
+      "পাঁচটা ভ্যারিয়েন্টেই টিউবলেস টায়ার আর অ্যালয় হুইল"
+    ]
+  },
+  "cons": {
+    "en": [
+      "110 mm rear drum, smaller than the 130 mm one on the Splendor+, HF Deluxe and Passion+",
+      "No Bluetooth on any version, while the Splendor+ XTEC and the Passion+ Disc have it",
+      "Warranty ends at 60,000 km, against 70,000 km on all three Hero bikes; both run for 5 years"
+    ],
+    "hi": [
+      "पीछे 110 mm का ड्रम, जो Splendor+, HF Deluxe और Passion+ के 130 mm वाले ड्रम से छोटा है",
+      "किसी भी वेरिएंट में Bluetooth नहीं है, जबकि Splendor+ XTEC और Passion+ Disc में मिलता है",
+      "वारंटी 60,000 km तक की है, जबकि Hero की तीनों बाइकों पर 70,000 km तक की है; समय दोनों में 5 साल है"
+    ],
+    "bn": [
+      "পিছনে 110 mm ড্রাম, Splendor+, HF Deluxe আর Passion+-এর 130 mm ড্রামের চেয়ে ছোট",
+      "কোনও ভ্যারিয়েন্টেই Bluetooth নেই, অথচ Splendor+ XTEC আর Passion+ Disc-এ আছে",
+      "ওয়ারেন্টি 60,000 km পর্যন্ত, Hero-র তিনটে বাইকেই 70,000 km পর্যন্ত; মেয়াদ দুটোতেই 5 বছর"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Radeon and the New Radeon?",
+        "hi": "Radeon और New Radeon में क्या फ़र्क है?",
+        "bn": "Radeon আর New Radeon-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The New Radeon arrived in October 2026 with LED lamps all round and new colours. It also brought a USB-C port, which Autocar India lists only on the two Digi versions. TVS gives both the same engine size, power, torque, weight and dimensions. In the table here, only the All Black Edition is the earlier bike.",
+        "hi": "New Radeon अक्टूबर 2026 में आई। इसमें सभी लाइटें LED हैं और रंग नए हैं। USB-C पोर्ट भी जुड़ा है, जो Autocar India के मुताबिक सिर्फ़ दोनों Digi वेरिएंट में है। TVS के मुताबिक दोनों के इंजन का साइज़, पावर, टॉर्क, वज़न और लंबाई-चौड़ाई एक जैसी है। यहाँ के टेबल में सिर्फ़ All Black Edition पहले वाली बाइक है।",
+        "bn": "New Radeon এসেছে 2026 সালের অক্টোবরে। এতে সব আলো LED, রংও নতুন। USB-C পোর্টও যোগ হয়েছে, Autocar India-র তথ্য অনুযায়ী সেটা শুধু দুটো Digi ভ্যারিয়েন্টে। TVS-এর তথ্য অনুযায়ী দুটোর ইঞ্জিনের মাপ, পাওয়ার, টর্ক, ওজন আর মাপজোখ একই। এখানকার তালিকায় শুধু All Black Edition আগের বাইক।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the TVS Radeon the same as the TVS Sport?",
+        "hi": "क्या TVS Radeon और TVS Sport एक ही बाइक हैं?",
+        "bn": "TVS Radeon আর TVS Sport কি একই বাইক?"
+      },
+      "a": {
+        "en": "No. TVS sells them as two bikes, though both have a 109.7 cc engine with the same power and torque, a 4-speed gearbox and a 10 litre tank. The Radeon is longer between the wheels, at 1,265 mm against 1,236 mm. It also sits higher, with 180 mm of ground clearance against 175 mm.",
+        "hi": "नहीं। TVS इन्हें दो अलग बाइकों के तौर पर बेचती है, हालाँकि दोनों में 109.7 cc का इंजन, एक जैसी पावर और टॉर्क, 4-स्पीड गियरबॉक्स और 10 लीटर का टैंक है। Radeon का व्हीलबेस ज़्यादा है, 1,236 mm के मुकाबले 1,265 mm। ग्राउंड क्लीयरेंस भी ज़्यादा है, 175 mm के मुकाबले 180 mm।",
+        "bn": "না। TVS এগুলো দুটো আলাদা বাইক হিসেবে বিক্রি করে, যদিও দুটোতেই 109.7 cc ইঞ্জিন, একই পাওয়ার ও টর্ক, 4-স্পিড গিয়ারবক্স আর 10 লিটারের ট্যাঙ্ক। Radeon-এর হুইলবেস বেশি, 1,236 mm-এর জায়গায় 1,265 mm। গ্রাউন্ড ক্লিয়ারেন্সও বেশি, 175 mm-এর জায়গায় 180 mm।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Radeon has a disc brake?",
+        "hi": "Radeon के किस वेरिएंट में डिस्क ब्रेक है?",
+        "bn": "Radeon-এর কোন ভ্যারিয়েন্টে ডিস্ক ব্রেক আছে?"
+      },
+      "a": {
+        "en": "The New Radeon Digi Disc, which has a 240 mm disc at the front. The other four versions listed here have a 130 mm front drum. All five have a 110 mm drum at the rear.",
+        "hi": "New Radeon Digi Disc में, जिसमें आगे 240 mm की डिस्क है। यहाँ दिए गए बाकी चारों वेरिएंट में आगे 130 mm का ड्रम है। पाँचों में पीछे 110 mm का ड्रम है।",
+        "bn": "New Radeon Digi Disc-এ, এতে সামনে 240 mm ডিস্ক। এখানে দেওয়া বাকি চারটে ভ্যারিয়েন্টে সামনে 130 mm ড্রাম। পাঁচটাতেই পিছনে 110 mm ড্রাম।"
+      }
+    },
+    {
+      "q": {
+        "en": "What mileage does the TVS Radeon give?",
+        "hi": "TVS Radeon का माइलेज कितना है?",
+        "bn": "TVS Radeon কত মাইলেজ দেয়?"
+      },
+      "a": {
+        "en": "TVS gives no km/l figure on the pages we checked. ZigWheels mentions 73.68 km/l and Autocar India 73.69 km/l as the ARAI figure, but neither has it in its specification table, and ZigWheels also gives the same number as a result of its own. So we do not list it as the claimed mileage.",
+        "hi": "TVS के जो पेज हमने देखे, उनमें km/l का कोई आँकड़ा नहीं है। ZigWheels ने 73.68 km/l और Autocar India ने 73.69 km/l को ARAI का आँकड़ा बताया है, लेकिन दोनों के स्पेसिफ़िकेशन टेबल में यह नहीं है, और ZigWheels यही संख्या अपने खुद के नतीजे के तौर पर भी देती है। इसलिए हम इसे कंपनी के दावे वाला माइलेज नहीं मान रहे।",
+        "bn": "TVS-এর যে পেজগুলো আমরা দেখেছি, সেখানে km/l-এ কোনও সংখ্যা নেই। ZigWheels 73.68 km/l আর Autocar India 73.69 km/l-কে ARAI মাইলেজ বলেছে, কিন্তু দুটো সাইটের কোনওটার স্পেসিফিকেশন তালিকায় এটা নেই, আর ZigWheels এই একই সংখ্যা নিজেদের পাওয়া ফল হিসেবেও দিয়েছে। তাই আমরা এটাকে দাবি করা মাইলেজ হিসেবে দেখাচ্ছি না।"
+      }
+    }
+  ],
+  "rivals": [
+    "hero-splendor-plus",
+    "hero-hf-deluxe",
+    "hero-passion-plus",
+    "tvs-sport"
+  ],
+  "owner_note": "New page. Two generations overlap. TVS's Delhi page says 'Starting From 59,950' on 2 January 2027, which agrees with the brand row; TVS's Radeon page ties that figure to the All Black Edition. TVS's own price service (GetVehicleDetails, vehicle 'New Radeon', Delhi), the one its Delhi pages call, returns Black Edition 64,600, Base 67,100, Digi Drum 70,100 and Digi Disc 73,100, and nothing for the earlier Radeon. ZigWheels shows all of these for Delhi. Left out: earlier Base 66,950, Digi Drum 79,450 and Digi Disc 81,700, still on TVS's older page and on ZigWheels; the two Digi ones cost more than the newer bikes that replace them. Autocar India has the new Base and Digi prices only and dates the launch 12 October 2026. When TVS drops 59,950 from its Delhi page, remove the All Black Edition and raise the brand row to 64,600. Mileage: 73.68 (ZigWheels answer to a reader, no date, written when there were three variants) and 73.69 (Autocar India's text; its own table says NA). ZigWheels also gives 73.68 as its own road-test city result, so the ARAI label may be a mix-up. Mileage is therefore empty and the figures are explained in a FAQ; with them in the mileage field the Radeon would top the site's mileage list. PS converted from kW; TVS's FAQ says 8.19 PS. USB: TVS says Type-C without naming variants, Autocar India says not on the Base, ZigWheels says USB on every variant. ZigWheels' review text still describes a halogen headlamp on the Base; TVS and Autocar India say LED on all. ZigWheels lists 220 mm for the earlier disc, TVS says 240. Colours are the picker names on TVS's New Radeon page plus All Black from the earlier page. Engine cooling and gearbox are stated on TVS's earlier page; Autocar India confirms both for the update. Checker, 2 January 2027: all five prices re-read; TVS's price service gives the four New Radeon prices for Delhi and nothing for the earlier bike. TVS's New Radeon page shows no price until a state and city are chosen. The All Black Edition name and price are on TVS's earlier Radeon page; its Delhi page gives only the amount. TVS's page code also holds a seat height of 780 mm and a top speed of 95; its visible answer says 90. The con about a missing km/l figure was replaced by the shorter warranty distance."
+}

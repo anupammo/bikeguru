@@ -1,0 +1,440 @@
+{
+  "slug": "yamaha-fascino-125",
+  "brand": "yamaha-bikes",
+  "name": "Yamaha Fascino 125",
+  "short": "Fascino 125",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "scooter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Yamaha India: New Fascino 125 Fi",
+      "url": "https://www.yamaha-motor-india.com/yamaha-newfascino125fi.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Yamaha Fascino 125 Fi Hybrid",
+      "url": "https://www.zigwheels.com/yamaha-bikes/fascino/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Yamaha Fascino 125 Fi Hybrid (2019-2025)",
+      "url": "https://www.zigwheels.com/yamaha-bikes/fascino-2019-2025/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Yamaha Fascino 125 Fi",
+      "url": "https://www.autocarindia.com/bikes/yamaha/fascino-125",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Yamaha Fascino 125 Fi specifications",
+      "url": "https://www.autocarindia.com/bikes/yamaha/fascino-125/specifications",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a3",
+      "title": "Autocar India: Yamaha Fascino 125 Fi Drum",
+      "url": "https://www.autocarindia.com/bikes/yamaha/fascino-125/drum",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a4",
+      "title": "Autocar India: Fascino 125 Fi price and variants explained",
+      "url": "https://www.autocarindia.com/auto-features/yamaha-fascino-125-fi-price-and-variants-explained-440947",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Drum",
+      "price": 81730,
+      "source": "s1",
+      "note": {
+        "en": "Drum brakes, analogue meter, no Bluetooth",
+        "hi": "ड्रम ब्रेक, एनालॉग मीटर, Bluetooth नहीं",
+        "bn": "ড্রাম ব্রেক, অ্যানালগ মিটার, Bluetooth নেই"
+      }
+    },
+    {
+      "name": "Disc",
+      "price": 93960,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, LED headlamp, digital meter, Bluetooth",
+        "hi": "आगे डिस्क, LED हेडलैंप, डिजिटल मीटर, Bluetooth",
+        "bn": "সামনে ডিস্ক, LED হেডল্যাম্প, ডিজিটাল মিটার, Bluetooth"
+      }
+    },
+    {
+      "name": "S",
+      "price": 102000,
+      "source": "s1",
+      "note": {
+        "en": "Front disc, LED headlamp, colour TFT meter with navigation, Bluetooth",
+        "hi": "आगे डिस्क, LED हेडलैंप, नेविगेशन वाला कलर TFT मीटर, Bluetooth",
+        "bn": "সামনে ডিস্ক, LED হেডল্যাম্প, নেভিগেশন-সহ কালার TFT মিটার, Bluetooth"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are the Delhi ex-showroom figures in the price box on Yamaha's Fascino page on 2 January 2027, and ZigWheels shows the same ones. The price does not change with the colour. Autocar India is 4 to 5 percent lower for all three variants. Yamaha and ZigWheels call the top variant S; Autocar India also writes Special or SPL.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 2 जनवरी 2027 को Yamaha के Fascino पेज के प्राइस बॉक्स में दी गई थीं, और ZigWheels पर भी यही हैं। रंग बदलने से कीमत नहीं बदलती। Autocar India पर तीनों वेरिएंट की कीमत 4 से 5 प्रतिशत कम है। सबसे ऊपर वाले वेरिएंट को Yamaha और ZigWheels S कहते हैं; Autocar India उसे Special या SPL भी लिखती है।",
+    "bn": "এগুলো 2 জানুয়ারি 2027-এ Yamaha-র Fascino পেজের দামের বক্সে দেওয়া দিল্লির এক্স-শোরুম দাম, ZigWheels-এও একই। রং বদলালে দাম বদলায় না। Autocar India-তে তিনটে ভ্যারিয়েন্টেরই দাম 4 থেকে 5 শতাংশ কম। সবচেয়ে দামি ভ্যারিয়েন্টকে Yamaha আর ZigWheels S বলে; Autocar India সেটাকে Special বা SPL-ও লেখে।"
+  },
+  "headline": {
+    "cc": 125,
+    "power_ps": 8.2,
+    "torque_nm": 10.3,
+    "kerb_kg": 98,
+    "seat_mm": 780,
+    "tank_l": 5.2,
+    "mileage_kmpl": 49,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "49 km/l, ARAI figure as listed by Autocar India. ZigWheels gives no ARAI figure for the current version and 68.75 km/l for the older 2019-2025 one. Yamaha's page gives no km/l figure.",
+      "hi": "49 km/l, Autocar India पर दिया गया ARAI का आँकड़ा। ZigWheels पर मौजूदा मॉडल के लिए ARAI का कोई आँकड़ा नहीं है, और पुराने 2019-2025 मॉडल के लिए 68.75 km/l है। Yamaha के पेज पर km/l का कोई आँकड़ा नहीं है।",
+      "bn": "49 km/l, Autocar India-তে দেওয়া ARAI মাইলেজ। ZigWheels-এ এখনকার মডেলের কোনও ARAI মাইলেজ নেই, পুরনো 2019-2025 মডেলের জন্য 68.75 km/l লেখা। Yamaha-র পেজে km/l-এর কোনও হিসাব দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "a1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "125 cc, air-cooled, 4-stroke, SOHC, 2 valves, fuel injection, with hybrid power assist",
+        "hi": "125 cc, एयर कूल्ड, 4-स्ट्रोक, SOHC, 2 वाल्व, फ़्यूल इंजेक्शन, साथ में हाइब्रिड पावर असिस्ट",
+        "bn": "125 cc, এয়ার কুলড, 4-স্ট্রোক, SOHC, 2 ভালভ, ফুয়েল ইনজেকশন, সঙ্গে হাইব্রিড পাওয়ার অ্যাসিস্ট"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "125 cc",
+        "hi": "125 cc",
+        "bn": "125 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "6.0 kW (8.2 PS) at 6,500 rpm",
+        "hi": "6.0 kW (8.2 PS), 6,500 rpm पर",
+        "bn": "6,500 rpm-এ 6.0 kW (8.2 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "10.3 Nm at 5,000 rpm, with the hybrid assist working",
+        "hi": "10.3 Nm, 5,000 rpm पर, हाइब्रिड असिस्ट चालू रहने पर",
+        "bn": "5,000 rpm-এ 10.3 Nm, হাইব্রিড অ্যাসিস্ট চালু থাকলে"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "V-belt automatic",
+        "hi": "V-बेल्ट ऑटोमैटिक",
+        "bn": "V-বেল্ট অটোমেটিক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "5.2 litres",
+        "hi": "5.2 लीटर",
+        "bn": "5.2 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "90 km/h, as listed by Autocar India",
+        "hi": "90 km/h, Autocar India के मुताबिक",
+        "bn": "90 km/h, Autocar India-র তথ্য অনুযায়ী"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "98 kg with a full tank; the same for the Drum, Disc and S",
+        "hi": "98 kg, टंकी भरी होने पर; Drum, Disc और S तीनों का एक जैसा",
+        "bn": "98 kg, ট্যাঙ্ক ভরা অবস্থায়; Drum, Disc ও S তিনটেরই এক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "780 mm",
+        "hi": "780 mm",
+        "bn": "780 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "145 mm",
+        "hi": "145 mm",
+        "bn": "145 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,280 mm",
+        "hi": "1,280 mm",
+        "bn": "1,280 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,920 mm long, 685 mm wide, 1,150 mm high",
+        "hi": "1,920 mm लंबा, 685 mm चौड़ा, 1,150 mm ऊँचा",
+        "bn": "লম্বায় 1,920 mm, চওড়ায় 685 mm, উচ্চতায় 1,150 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "190 mm disc on the Disc and S; drum on the Drum",
+        "hi": "Disc और S में 190 mm डिस्क; Drum में ड्रम",
+        "bn": "Disc ও S-এ 190 mm ডিস্ক; Drum-এ ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "Drum",
+        "hi": "ड्रम",
+        "bn": "ড্রাম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS; unified braking system (UBS) on the Drum, Disc and S",
+        "hi": "ABS नहीं; Drum, Disc और S तीनों में यूनिफ़ाइड ब्रेकिंग सिस्टम (UBS)",
+        "bn": "ABS নেই; Drum, Disc ও S তিনটেতেই ইউনিফায়েড ব্রেকিং সিস্টেম (UBS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Unit swing",
+        "hi": "यूनिट स्विंग",
+        "bn": "ইউনিট সুইং"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12, tubeless",
+        "hi": "90/90-12, ट्यूबलेस",
+        "bn": "90/90-12, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "110/90-10, tubeless",
+        "hi": "110/90-10, ट्यूबलेस",
+        "bn": "110/90-10, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "On all three variants: 21 litre under-seat storage, automatic engine stop-start, silent electric start, side stand engine cut-off. Disc and S: LED headlamp, LED daytime light, LED tail lamp and Y-Connect Bluetooth with call, SMS and email alerts. S only: colour TFT meter with turn-by-turn navigation and music control, and Answer Back, which helps you find the scooter. Meter: analogue on the Drum, digital on the Disc. The Drum has a bulb tail lamp; for its headlamp, Autocar India says halogen and ZigWheels says LED",
+        "hi": "तीनों वेरिएंट में: सीट के नीचे 21 लीटर जगह, इंजन का ऑटोमैटिक स्टॉप-स्टार्ट, साइलेंट इलेक्ट्रिक स्टार्ट, साइड स्टैंड इंजन कट-ऑफ़। Disc और S में: LED हेडलैंप, LED डेटाइम लाइट, LED टेललैंप और कॉल, SMS व ईमेल अलर्ट वाला Y-Connect Bluetooth। सिर्फ़ S में: टर्न-बाय-टर्न नेविगेशन और म्यूज़िक कंट्रोल वाला कलर TFT मीटर, और स्कूटर ढूँढने में मदद करने वाला Answer Back। मीटर: Drum में एनालॉग, Disc में डिजिटल। Drum में टेललैंप बल्ब वाला है; उसका हेडलैंप Autocar India के मुताबिक हैलोजन है और ZigWheels के मुताबिक LED",
+        "bn": "তিনটে ভ্যারিয়েন্টেই: সিটের নিচে 21 লিটার জায়গা, ইঞ্জিনের অটোমেটিক স্টপ-স্টার্ট, সাইলেন্ট ইলেকট্রিক স্টার্ট, সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ। Disc ও S-এ: LED হেডল্যাম্প, LED ডেটাইম লাইট, LED টেলল্যাম্প আর কল, SMS ও ইমেল অ্যালার্ট-সহ Y-Connect Bluetooth। শুধু S-এ: টার্ন-বাই-টার্ন নেভিগেশন ও মিউজিক কন্ট্রোল-সহ কালার TFT মিটার, আর স্কুটার খুঁজে পেতে সাহায্য করার Answer Back। মিটার: Drum-এ অ্যানালগ, Disc-এ ডিজিটাল। Drum-এর টেলল্যাম্প বাল্বের; হেডল্যাম্প Autocar India-র মতে হ্যালোজেন, ZigWheels-এর মতে LED"
+      },
+      "source": "s1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Yellow Cocktail",
+      "Metallic Black",
+      "Matte Black",
+      "Metallic Light Green",
+      "Cool Blue Metallic",
+      "Dark Matte Blue",
+      "Metallic Orangish Gray SPL",
+      "Matte Black SPL"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Yamaha Fascino 125 is a 125 cc automatic scooter with retro-inspired styling and a kerb weight of 98 kg. A small hybrid system helps the engine when you pull away. It comes as the Drum, Disc and S, and suits city riders who want a light scooter that is easy to handle.",
+    "hi": "Yamaha Fascino 125, 125 cc का ऑटोमैटिक स्कूटर है, जिसका लुक रेट्रो अंदाज़ का है और वज़न 98 kg है। इसमें छोटा हाइब्रिड सिस्टम है, जो चलना शुरू करते समय इंजन की मदद करता है। यह Drum, Disc और S वेरिएंट में आता है, और शहर में चलाने वाले उन लोगों के लिए ठीक है जिन्हें हल्का और आसानी से संभलने वाला स्कूटर चाहिए।",
+    "bn": "Yamaha Fascino 125 একটা 125 cc অটোমেটিক স্কুটার, চেহারা রেট্রো ধাঁচের, ওজন 98 kg। এতে ছোট একটা হাইব্রিড সিস্টেম আছে, যা চলা শুরু করার সময় ইঞ্জিনকে সাহায্য করে। Drum, Disc আর S ভ্যারিয়েন্টে পাওয়া যায়। শহরের যেসব রাইডার হালকা, সহজে সামলানো যায় এমন স্কুটার চান, তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Riders who find most 125 class scooters heavy to park and turn",
+      "City riders who stop often at signals",
+      "Buyers who like retro looks more than the sporty style of the RayZR"
+    ],
+    "hi": [
+      "जिन्हें 125 क्लास के ज़्यादातर स्कूटर पार्क करने और मोड़ने में भारी लगते हैं",
+      "शहर में चलाने वाले, जिन्हें सिग्नल पर बार-बार रुकना पड़ता है",
+      "जिन्हें RayZR के स्पोर्टी लुक से ज़्यादा रेट्रो लुक पसंद है"
+    ],
+    "bn": [
+      "যাঁদের 125 ক্লাসের বেশিরভাগ স্কুটার পার্ক করতে বা ঘোরাতে ভারী লাগে",
+      "শহরের রাইডার, যাঁদের সিগন্যালে বারবার থামতে হয়",
+      "যাঁদের RayZR-এর স্পোর্টি চেহারার চেয়ে রেট্রো চেহারা বেশি পছন্দ"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Weighs 98 kg, against 106 to 107 kg for the Honda Activa 125 and Suzuki Access 125",
+      "Hybrid power assist comes on every variant; the TVS Jupiter 125 leaves its assist off the Drum Alloy and Disc",
+      "The engine stops by itself at a halt, and the electric start is silent",
+      "The S has a colour TFT meter with turn-by-turn navigation"
+    ],
+    "hi": [
+      "वज़न 98 kg, जबकि Honda Activa 125 और Suzuki Access 125 का 106 से 107 kg है",
+      "हाइब्रिड पावर असिस्ट हर वेरिएंट में है; TVS Jupiter 125 के Drum Alloy और Disc में असिस्ट नहीं मिलता",
+      "रुकने पर इंजन अपने आप बंद होता है, और इलेक्ट्रिक स्टार्ट बिना शोर का है",
+      "S में टर्न-बाय-टर्न नेविगेशन वाला कलर TFT मीटर है"
+    ],
+    "bn": [
+      "ওজন 98 kg, Honda Activa 125 আর Suzuki Access 125-এর ওজন 106 থেকে 107 kg",
+      "সব ভ্যারিয়েন্টেই হাইব্রিড পাওয়ার অ্যাসিস্ট আছে; TVS Jupiter 125-এর Drum Alloy আর Disc-এ অ্যাসিস্ট নেই",
+      "থামলে ইঞ্জিন নিজে থেকে বন্ধ হয়, আর ইলেকট্রিক স্টার্টে শব্দ হয় না",
+      "S-এ টার্ন-বাই-টার্ন নেভিগেশন-সহ কালার TFT মিটার আছে"
+    ]
+  },
+  "cons": {
+    "en": [
+      "No variant has ABS, which the Suzuki Access 125 and TVS Jupiter 125 offer on some versions",
+      "145 mm of ground clearance, against 160 mm on the Access 125 and 162 mm on the Activa 125",
+      "21 litres under the seat, while the Jupiter 125 has 33 litres and the Access 125 has 24.4 litres"
+    ],
+    "hi": [
+      "किसी भी वेरिएंट में ABS नहीं है, जबकि Suzuki Access 125 और TVS Jupiter 125 के कुछ वेरिएंट में मिलता है",
+      "ग्राउंड क्लीयरेंस 145 mm है, जबकि Access 125 में 160 mm और Activa 125 में 162 mm है",
+      "सीट के नीचे 21 लीटर जगह है, जबकि Jupiter 125 में 33 लीटर और Access 125 में 24.4 लीटर है"
+    ],
+    "bn": [
+      "কোনও ভ্যারিয়েন্টেই ABS নেই, Suzuki Access 125 আর TVS Jupiter 125-এর কিছু ভ্যারিয়েন্টে আছে",
+      "গ্রাউন্ড ক্লিয়ারেন্স 145 mm, Access 125-এ সেটা 160 mm আর Activa 125-এ 162 mm",
+      "সিটের নিচে 21 লিটার জায়গা, Jupiter 125-এ সেটা 33 লিটার আর Access 125-এ 24.4 লিটার"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Fascino 125 and the RayZR 125?",
+        "hi": "Fascino 125 और RayZR 125 में क्या फ़र्क है?",
+        "bn": "Fascino 125 আর RayZR 125-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Mostly the looks. Both are 125 cc Yamaha hybrids with 8.2 PS, 21 litres of storage and 145 mm of ground clearance. The Fascino has a retro look, weighs 98 kg and has a 780 mm seat. The RayZR is sportier, weighs 99 kg, has a 785 mm seat and also comes as the Street Rally with hand guards.",
+        "hi": "फ़र्क ज़्यादातर लुक का है। दोनों Yamaha के 125 cc हाइब्रिड स्कूटर हैं, जिनमें 8.2 PS की पावर, 21 लीटर स्टोरेज और 145 mm का ग्राउंड क्लीयरेंस है। Fascino रेट्रो लुक वाला है, वज़न 98 kg और सीट 780 mm ऊँची है। RayZR ज़्यादा स्पोर्टी है, वज़न 99 kg और सीट 785 mm ऊँची है, और वह हैंड गार्ड वाले Street Rally वेरिएंट में भी आता है।",
+        "bn": "তফাত মূলত চেহারায়। দুটোই Yamaha-র 125 cc হাইব্রিড স্কুটার, পাওয়ার 8.2 PS, স্টোরেজ 21 লিটার আর গ্রাউন্ড ক্লিয়ারেন্স 145 mm। Fascino-র চেহারা রেট্রো, ওজন 98 kg, সিট 780 mm উঁচু। RayZR বেশি স্পোর্টি, ওজন 99 kg, সিট 785 mm উঁচু, আর হ্যান্ড গার্ড-সহ Street Rally ভ্যারিয়েন্টেও পাওয়া যায়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Fascino 125 has Bluetooth and navigation?",
+        "hi": "किस Fascino 125 में Bluetooth और नेविगेशन है?",
+        "bn": "কোন Fascino 125-এ Bluetooth আর নেভিগেশন আছে?"
+      },
+      "a": {
+        "en": "The Disc and S connect to Yamaha's Y-Connect app for call, SMS and email alerts. Turn-by-turn navigation is only on the S, on its colour TFT meter. The Drum has neither.",
+        "hi": "Disc और S, Yamaha के Y-Connect ऐप से जुड़कर कॉल, SMS और ईमेल अलर्ट दिखाते हैं। टर्न-बाय-टर्न नेविगेशन सिर्फ़ S में, उसके कलर TFT मीटर पर है। Drum में दोनों ही नहीं हैं।",
+        "bn": "Disc আর S Yamaha-র Y-Connect অ্যাপের সঙ্গে জুড়ে কল, SMS ও ইমেল অ্যালার্ট দেখায়। টার্ন-বাই-টার্ন নেভিগেশন শুধু S-এ, তার কালার TFT মিটারে। Drum-এ দুটোর কোনওটাই নেই।"
+      }
+    },
+    {
+      "q": {
+        "en": "Do I need to charge the Fascino 125 hybrid?",
+        "hi": "क्या Fascino 125 हाइब्रिड को चार्ज करना पड़ता है?",
+        "bn": "Fascino 125 হাইব্রিড কি চার্জ দিতে হয়?"
+      },
+      "a": {
+        "en": "No. It runs on petrol, and the engine charges the battery as you ride. The small motor only helps the engine with extra pull and starts it quietly. It does not drive the scooter by itself.",
+        "hi": "नहीं। यह पेट्रोल से चलता है, और चलते समय इंजन ही बैटरी चार्ज करता है। छोटी मोटर सिर्फ़ इंजन को थोड़ा अतिरिक्त दम देती है और उसे बिना शोर के स्टार्ट करती है। वह अकेले स्कूटर नहीं चलाती।",
+        "bn": "না। এটা পেট্রোলে চলে, আর চলার সময় ইঞ্জিনই ব্যাটারি চার্জ করে। ছোট মোটরটা শুধু ইঞ্জিনকে একটু বাড়তি জোর দেয় আর শব্দ ছাড়া স্টার্ট করে। সেটা একা স্কুটার চালায় না।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which colours come with each Fascino 125 variant?",
+        "hi": "Fascino 125 के किस वेरिएंट में कौन से रंग मिलते हैं?",
+        "bn": "Fascino 125-এর কোন ভ্যারিয়েন্টে কোন কোন রং পাওয়া যায়?"
+      },
+      "a": {
+        "en": "The Drum comes in Yellow Cocktail and Metallic Black. The Disc comes in Matte Black, Metallic Light Green, Cool Blue Metallic and Dark Matte Blue. The S comes in Metallic Orangish Gray SPL and Matte Black SPL.",
+        "hi": "Drum: Yellow Cocktail और Metallic Black। Disc: Matte Black, Metallic Light Green, Cool Blue Metallic और Dark Matte Blue। S: Metallic Orangish Gray SPL और Matte Black SPL।",
+        "bn": "Drum: Yellow Cocktail ও Metallic Black। Disc: Matte Black, Metallic Light Green, Cool Blue Metallic ও Dark Matte Blue। S: Metallic Orangish Gray SPL ও Matte Black SPL।"
+      }
+    }
+  ],
+  "rivals": [
+    "yamaha-rayzr-125",
+    "suzuki-access-125",
+    "honda-activa-125",
+    "tvs-jupiter-125"
+  ],
+  "owner_note": "New page for the brand row Fascino 125 Fi. All three Delhi prices read in a browser by choosing each variant and colour in Yamaha's price box on 2 January 2027: Drum 81,730, Disc 93,960, S 1,02,000, the same for every colour. The lowest agrees with the brand row and ZigWheels (January 2027) is identical. Autocar India: 77,980 / 90,070 / 97,530, which is 4.6, 4.1 and 4.4 percent lower, just under the 5 percent limit, so no second figure (the RayZR gap is over 5 percent, but its second figure was removed on 2 January 2027 as old). Its August 2026 article has 78,980 / 91,070 / 99,030. Yamaha's page description still says 77,200, which is old. Name: Yamaha writes New Fascino 125 Fi; Yamaha Fascino 125 keeps the title under 60 characters. Mileage: 49 as ARAI on Autocar India; ZigWheels none for the current listing and 68.75 for the 2019-2025 listing, a different version, so the headline uses 49. Autocar India's road-test figures and owner figures are not used. Meter on the Drum: Yamaha and ZigWheels say analogue, one Autocar India article says LCD; Yamaha is followed. Headlamp on the Drum: Yamaha marks the LED headlamp as select variant, Autocar India says halogen, ZigWheels LED; shown as a conflict. Colours are from Yamaha's picker; Autocar India's page lists older ones (Vivid Red, Metallic White, Matte Grey). Yamaha does not give the drum size, and no opened page gives a warranty, so both are left out. Top speed is from Autocar India only. Yamaha's first page load is sometimes blank and needs a reload."
+}

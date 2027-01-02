@@ -1,0 +1,440 @@
+{
+  "slug": "bajaj-pulsar-150",
+  "brand": "bajaj-auto",
+  "name": "Bajaj Pulsar 150",
+  "short": "Pulsar 150",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "commuter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Bajaj Auto: Pulsar 150",
+      "url": "https://www.bajajauto.com/bikes/pulsar/pulsar-150",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Bajaj Auto: Pulsar NS160",
+      "url": "https://www.bajajauto.com/bikes/pulsar/pulsar-ns160",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Bajaj Pulsar 150",
+      "url": "https://www.zigwheels.com/bajaj-bikes/pulsar-150/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Bajaj Pulsar 150 specifications",
+      "url": "https://www.zigwheels.com/bajaj-bikes/pulsar-150/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z3",
+      "title": "ZigWheels: Bajaj Pulsar N150 (discontinued)",
+      "url": "https://www.zigwheels.com/bajaj-bikes/pulsar-n150/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Bajaj Pulsar 150",
+      "url": "https://www.autocarindia.com/bikes/bajaj/pulsar-150",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Pulsar 150 SD Single Seat",
+      "price": 116295,
+      "source": "s1",
+      "note": {
+        "en": "Rear drum brake, 5 inch LCD meter, single-piece seat",
+        "hi": "पीछे ड्रम ब्रेक, 5 इंच का LCD मीटर, एक पीस वाली सीट",
+        "bn": "পিছনে ড্রাম ব্রেক, 5 ইঞ্চির LCD মিটার, এক পিসের সিট"
+      }
+    },
+    {
+      "name": "Pulsar 150 TD Single Seat",
+      "price": 123328,
+      "source": "s1",
+      "note": {
+        "en": "Rear disc brake, 5 inch TFT meter, silent start, single-piece seat",
+        "hi": "पीछे डिस्क ब्रेक, 5 इंच का TFT मीटर, साइलेंट स्टार्ट, एक पीस वाली सीट",
+        "bn": "পিছনে ডিস্ক ব্রেক, 5 ইঞ্চির TFT মিটার, সাইলেন্ট স্টার্ট, এক পিসের সিট"
+      }
+    },
+    {
+      "name": "Pulsar 150 TD Split Seat",
+      "price": 124449,
+      "source": "s1",
+      "note": {
+        "en": "Rear disc brake, 5 inch TFT meter with Google Maps mirroring, silent start, split seat",
+        "hi": "पीछे डिस्क ब्रेक, Google Maps मिररिंग वाला 5 इंच का TFT मीटर, साइलेंट स्टार्ट, स्प्लिट सीट",
+        "bn": "পিছনে ডিস্ক ব্রেক, Google Maps মিররিং-সহ 5 ইঞ্চির TFT মিটার, সাইলেন্ট স্টার্ট, স্প্লিট সিট"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are the Delhi ex-showroom figures on Bajaj's own page on 2 January 2027, and ZigWheels shows the same ones. Autocar India is about 1 percent lower for the two single-seat variants and about 3 percent higher for the TD Split Seat. An answer further down Bajaj's page still gives lower prices from the older Pulsar 150.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 2 जनवरी 2027 को Bajaj के अपने पेज पर दी गई थीं, और ZigWheels पर भी यही हैं। Autocar India पर सिंगल सीट वाले दोनों वेरिएंट की कीमत करीब 1 प्रतिशत कम और TD Split Seat की करीब 3 प्रतिशत ज़्यादा है। Bajaj के पेज पर नीचे एक जवाब में अब भी पुरानी Pulsar 150 की कम कीमतें लिखी हैं।",
+    "bn": "এগুলো 2 জানুয়ারি 2027-এ Bajaj-এর নিজের পেজে দেওয়া দিল্লির এক্স-শোরুম দাম, ZigWheels-এও একই। Autocar India-তে সিঙ্গল সিটের দুটো ভ্যারিয়েন্টের দাম প্রায় 1 শতাংশ কম, আর TD Split Seat-এর দাম প্রায় 3 শতাংশ বেশি। Bajaj-এর পেজে নিচের দিকে একটা উত্তরে এখনও পুরনো Pulsar 150 মডেলের কম দাম লেখা আছে।"
+  },
+  "headline": {
+    "cc": 149.5,
+    "power_ps": 14,
+    "torque_nm": 14.1,
+    "kerb_kg": 141,
+    "seat_mm": null,
+    "tank_l": 15,
+    "mileage_kmpl": 47.5,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "headline_for": "Pulsar 150 SD Single Seat",
+  "mileage": {
+    "text": {
+      "en": "47.5 km/l, ARAI figure as listed by ZigWheels; Autocar India gives the same one. Bajaj's page gives no mileage figure.",
+      "hi": "47.5 km/l, ZigWheels पर दिया गया ARAI का आँकड़ा; Autocar India पर भी यही है। Bajaj के पेज पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "47.5 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ; Autocar India-তেও একই। Bajaj-এর পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "149.5 cc, 4-stroke, 2 valves, fuel injection",
+        "hi": "149.5 cc, 4-स्ट्रोक, 2 वाल्व, फ़्यूल इंजेक्शन",
+        "bn": "149.5 cc, 4-স্ট্রোক, 2 ভালভ, ফুয়েল ইনজেকশন"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "149.5 cc",
+        "hi": "149.5 cc",
+        "bn": "149.5 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "14 PS at 8,000 rpm",
+        "hi": "14 PS, 8,000 rpm पर",
+        "bn": "8,000 rpm-এ 14 PS"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "14.1 Nm at 6,500 rpm",
+        "hi": "14.1 Nm, 6,500 rpm पर",
+        "bn": "6,500 rpm-এ 14.1 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed",
+        "hi": "5-स्पीड",
+        "bn": "5-স্পিড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air and oil according to Autocar India; the specification table on ZigWheels says air",
+        "hi": "Autocar India के मुताबिक एयर और ऑयल; ZigWheels की स्पेसिफ़िकेशन टेबल में एयर लिखा है",
+        "bn": "Autocar India-র তথ্য অনুযায়ী এয়ার ও অয়েল কুলড; ZigWheels-এর স্পেসিফিকেশন টেবিলে এয়ার কুলড লেখা"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "15 litres; Autocar India lists 14 litres",
+        "hi": "15 लीटर; Autocar India पर 14 लीटर लिखा है",
+        "bn": "15 লিটার; Autocar India-তে 14 লিটার লেখা"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "115 km/h (claimed, as listed by ZigWheels)",
+        "hi": "115 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "115 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "141 kg (SD Single Seat), 142 kg (TD Single Seat and TD Split Seat)",
+        "hi": "141 kg (SD Single Seat), 142 kg (TD Single Seat और TD Split Seat)",
+        "bn": "141 kg (SD Single Seat), 142 kg (TD Single Seat ও TD Split Seat)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "795 mm in Bajaj's table; the specification pages of ZigWheels and Autocar India say 785 mm",
+        "hi": "Bajaj की टेबल में 795 mm; ZigWheels और Autocar India के स्पेसिफ़िकेशन में 785 mm लिखा है",
+        "bn": "Bajaj-এর টেবিলে 795 mm; ZigWheels ও Autocar India-র স্পেসিফিকেশনে 785 mm লেখা"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "186 mm; Autocar India lists 165 mm, which ZigWheels gives as the figure for the older bike",
+        "hi": "186 mm; Autocar India पर 165 mm लिखा है, जो ZigWheels के मुताबिक पुरानी बाइक का आँकड़ा है",
+        "bn": "186 mm; Autocar India-তে 165 mm লেখা, যা ZigWheels-এর তথ্য অনুযায়ী পুরনো বাইকের মাপ"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,346 mm according to Bajaj; ZigWheels and Autocar India list 1,320 mm",
+        "hi": "Bajaj के मुताबिक 1,346 mm; ZigWheels और Autocar India पर 1,320 mm लिखा है",
+        "bn": "Bajaj-এর তথ্য অনুযায়ী 1,346 mm; ZigWheels ও Autocar India-তে 1,320 mm লেখা"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,055 mm long, 765 mm wide, 1,060 mm high",
+        "hi": "2,055 mm लंबी, 765 mm चौड़ी, 1,060 mm ऊँची",
+        "bn": "লম্বায় 2,055 mm, চওড়ায় 765 mm, উচ্চতায় 1,060 mm"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "260 mm disc on all three variants",
+        "hi": "तीनों वेरिएंट में 260 mm डिस्क",
+        "bn": "তিনটে ভ্যারিয়েন্টেই 260 mm ডিস্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum (SD Single Seat); 230 mm disc (TD Single Seat and TD Split Seat)",
+        "hi": "130 mm ड्रम (SD Single Seat); 230 mm डिस्क (TD Single Seat और TD Split Seat)",
+        "bn": "130 mm ড্রাম (SD Single Seat); 230 mm ডিস্ক (TD Single Seat ও TD Split Seat)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Single-channel on all three variants",
+        "hi": "तीनों वेरिएंट में सिंगल-चैनल",
+        "bn": "তিনটে ভ্যারিয়েন্টেই সিঙ্গল-চ্যানেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork, 33 mm",
+        "hi": "टेलिस्कोपिक फ़ोर्क, 33 mm",
+        "bn": "টেলিস্কোপিক ফর্ক, 33 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Monoshock",
+        "hi": "मोनोशॉक",
+        "bn": "মনোশক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "80/100-17, tubeless",
+        "hi": "80/100-17, ट्यूबलेस",
+        "bn": "80/100-17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "100/90-17, tubeless",
+        "hi": "100/90-17, ट्यूबलेस",
+        "bn": "100/90-17, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "On all three variants: LED headlamp and tail lamp, ride modes (Road, Rain and Sport in Autocar India's list), self and kick start, and Bluetooth with call alerts and turn-by-turn navigation, as listed by Autocar India. Meter: 5 inch LCD on the SD Single Seat, 5 inch TFT on the TD Single Seat and TD Split Seat. The two TD variants add a starter generator for silent starts, LED indicators and hazard lights; the SD Single Seat has bulb indicators. Autocar India lists Google Maps mirroring only on the TD Split Seat. Bajaj's table lists USB charging on every variant, while Autocar India lists the USB-C port only on the two TD variants",
+        "hi": "तीनों वेरिएंट में: LED हेडलैंप और टेललैंप, राइड मोड (Autocar India के मुताबिक Road, Rain और Sport), सेल्फ़ और किक स्टार्ट, और Autocar India के मुताबिक कॉल अलर्ट व टर्न-बाय-टर्न नेविगेशन वाला Bluetooth। मीटर: SD Single Seat में 5 इंच का LCD, TD Single Seat और TD Split Seat में 5 इंच का TFT। दोनों TD वेरिएंट में बिना शोर के स्टार्ट करने वाला स्टार्टर जनरेटर, LED इंडिकेटर और हैज़र्ड लाइट भी हैं; SD Single Seat में बल्ब वाले इंडिकेटर हैं। Autocar India के मुताबिक Google Maps मिररिंग सिर्फ़ TD Split Seat में है। Bajaj की टेबल में USB चार्जिंग हर वेरिएंट में है, जबकि Autocar India के मुताबिक USB-C पोर्ट सिर्फ़ दोनों TD वेरिएंट में है",
+        "bn": "তিনটে ভ্যারিয়েন্টেই: LED হেডল্যাম্প ও টেলল্যাম্প, রাইড মোড (Autocar India-র তথ্য অনুযায়ী Road, Rain ও Sport), সেলফ ও কিক স্টার্ট, আর Autocar India-র তথ্য অনুযায়ী কল অ্যালার্ট ও টার্ন-বাই-টার্ন নেভিগেশন-সহ Bluetooth। মিটার: SD Single Seat-এ 5 ইঞ্চির LCD, TD Single Seat ও TD Split Seat-এ 5 ইঞ্চির TFT। দুটো TD ভ্যারিয়েন্টে বাড়তি আছে শব্দ ছাড়া স্টার্টের জন্য স্টার্টার জেনারেটর, LED ইন্ডিকেটর আর হ্যাজার্ড লাইট; SD Single Seat-এ বাল্বের ইন্ডিকেটর। Autocar India-র মতে Google Maps মিররিং শুধু TD Split Seat-এ আছে। Bajaj-এর টেবিলে সব ভ্যারিয়েন্টেই USB চার্জিং আছে, কিন্তু Autocar India-র মতে USB-C পোর্ট শুধু দুটো TD ভ্যারিয়েন্টে"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "5 years or 75,000 km, as listed by ZigWheels",
+        "hi": "5 साल या 75,000 km, ZigWheels के मुताबिक",
+        "bn": "5 বছর বা 75,000 km, ZigWheels-এর তথ্য অনুযায়ী"
+      },
+      "source": "z2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Pearl Metallic White and Metallic Red",
+      "Fury Red and Light Orange",
+      "Saffire Blue and Blue Silver",
+      "Ebony Black and Ink Blue",
+      "Ebony Black and Magenta Red"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Bajaj Pulsar 150 is a 149.5 cc commuter bike with the classic Pulsar shape, 14 PS of power and a 15 litre tank. The current bike, new in August 2026, has a monoshock and single-channel ABS. It suits daily riders who want more pull than a 125 and a familiar look.",
+    "hi": "Bajaj Pulsar 150, 149.5 cc की कम्यूटर बाइक है, जिसमें क्लासिक Pulsar वाला लुक, 14 PS की पावर और 15 लीटर का टैंक है। मौजूदा मॉडल अगस्त 2026 में आया, और उसमें पीछे मोनोशॉक और सिंगल-चैनल ABS है। यह रोज़ चलाने वाले उन लोगों के लिए ठीक है जिन्हें 125 से ज़्यादा दम और जाना-पहचाना लुक चाहिए।",
+    "bn": "Bajaj Pulsar 150 একটা 149.5 cc কমিউটার বাইক, চেহারা ক্লাসিক Pulsar-এর মতো, পাওয়ার 14 PS আর ট্যাঙ্ক 15 লিটারের। এখনকার মডেলটা আগস্ট 2026-এ এসেছে, তাতে পিছনে মনোশক আর সিঙ্গল-চ্যানেল ABS আছে। রোজকার যেসব রাইডার 125-এর চেয়ে বেশি জোর আর চেনা চেহারা চান, তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "Daily riders moving up from a 100 or 125 cc bike",
+      "Long-distance commuters who want fewer fuel stops",
+      "Fans of the older Pulsar who want its shape with phone alerts and ride modes"
+    ],
+    "hi": [
+      "100 या 125 cc से आगे बढ़ने वाले, जो रोज़ बाइक चलाते हैं",
+      "रोज़ लंबी दूरी तय करने वाले, जो बार-बार पेट्रोल पंप पर नहीं रुकना चाहते",
+      "पुरानी Pulsar के शौकीन, जिन्हें वही लुक फ़ोन अलर्ट और राइड मोड के साथ चाहिए"
+    ],
+    "bn": [
+      "রোজকার রাইডার, যাঁরা 100 বা 125 cc থেকে বড় বাইকে আসছেন",
+      "যাঁরা রোজ অনেকটা পথ যান আর বারবার তেল ভরতে চান না",
+      "পুরনো Pulsar-এর ভক্ত, যাঁরা সেই চেহারার সঙ্গে ফোন অ্যালার্ট আর রাইড মোডও চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "15 litre tank, against 13 litres on the Honda Unicorn and 12 litres on the Honda SP160",
+      "186 mm of ground clearance, while the Yamaha FZ-S Fi and Pulsar N160 have 165 mm",
+      "Kick start as well as self start on every variant; the Honda SP160 and FZ-S Fi have self start only",
+      "5-year or 75,000 km warranty as listed by ZigWheels, against 3 years on the Honda SP160"
+    ],
+    "hi": [
+      "15 लीटर का टैंक, जबकि Honda Unicorn में 13 लीटर और Honda SP160 में 12 लीटर का है",
+      "186 mm का ग्राउंड क्लीयरेंस, जबकि Yamaha FZ-S Fi और Pulsar N160 में 165 mm है",
+      "हर वेरिएंट में सेल्फ़ के साथ किक स्टार्ट भी है; Honda SP160 और FZ-S Fi में सिर्फ़ सेल्फ़ स्टार्ट है",
+      "ZigWheels के मुताबिक 5 साल या 75,000 km की वारंटी, जबकि Honda SP160 पर 3 साल की है"
+    ],
+    "bn": [
+      "15 লিটারের ট্যাঙ্ক, Honda Unicorn-এ সেটা 13 লিটার আর Honda SP160-তে 12 লিটার",
+      "186 mm গ্রাউন্ড ক্লিয়ারেন্স, Yamaha FZ-S Fi আর Pulsar N160-তে সেটা 165 mm",
+      "সব ভ্যারিয়েন্টেই সেলফের সঙ্গে কিক স্টার্টও আছে; Honda SP160 আর FZ-S Fi-তে শুধু সেলফ স্টার্ট",
+      "ZigWheels-এর তথ্য অনুযায়ী 5 বছর বা 75,000 km ওয়ারেন্টি, Honda SP160-তে সেটা 3 বছর"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Narrow 100/90-17 rear tyre, where the Honda SP160 and Pulsar N160 use 130/70-17",
+      "Only single-channel ABS, while the Pulsar N160 also comes with dual-channel",
+      "The SD Single Seat has a rear drum, bulb indicators and no hazard lights; the SP160 has hazard lights on both versions"
+    ],
+    "hi": [
+      "पीछे का टायर पतला (100/90-17) है, जबकि Honda SP160 और Pulsar N160 में 130/70-17 है",
+      "ABS सिर्फ़ सिंगल-चैनल है, जबकि Pulsar N160 डुअल-चैनल में भी आती है",
+      "SD Single Seat में पीछे ड्रम ब्रेक और बल्ब वाले इंडिकेटर हैं, और हैज़र्ड लाइट नहीं है; SP160 के दोनों वेरिएंट में हैज़र्ड लाइट है"
+    ],
+    "bn": [
+      "পিছনের টায়ার সরু, 100/90-17, Honda SP160 আর Pulsar N160-তে সেটা 130/70-17",
+      "শুধু সিঙ্গল-চ্যানেল ABS, Pulsar N160 ডুয়াল-চ্যানেলেও পাওয়া যায়",
+      "SD Single Seat-এ পিছনে ড্রাম ব্রেক আর বাল্বের ইন্ডিকেটর, হ্যাজার্ড লাইটও নেই; SP160-র দুটো ভ্যারিয়েন্টেই হ্যাজার্ড লাইট আছে"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Is the Pulsar 150 the same as the Pulsar N150, N160 or NS160?",
+        "hi": "क्या Pulsar 150 और Pulsar N150, N160 या NS160 एक ही बाइक हैं?",
+        "bn": "Pulsar 150 আর Pulsar N150, N160 বা NS160 কি একই বাইক?"
+      },
+      "a": {
+        "en": "No, they are separate bikes. ZigWheels says the N150 was discontinued in July 2025. The N160 has a 164.82 cc engine with 16 PS, or a 164.9 cc one with 18.5 PS. The NS160 has an oil-cooled 160.3 cc engine with 17 PS and weighs 153 kg. The Pulsar 150 is the one with the classic shape.",
+        "hi": "नहीं, ये अलग-अलग बाइक हैं। ZigWheels के मुताबिक N150 जुलाई 2025 में बंद हो गई। N160 में 16 PS वाला 164.82 cc या 18.5 PS वाला 164.9 cc का इंजन आता है। NS160 में 17 PS वाला 160.3 cc का ऑयल कूल्ड इंजन है और उसका वज़न 153 kg है। क्लासिक लुक वाली बाइक Pulsar 150 है।",
+        "bn": "না, এগুলো আলাদা বাইক। ZigWheels-এর তথ্য অনুযায়ী N150 জুলাই 2025-এ বন্ধ হয়ে গেছে। N160-তে 16 PS-এর 164.82 cc বা 18.5 PS-এর 164.9 cc ইঞ্জিন পাওয়া যায়। NS160-তে 17 PS-এর 160.3 cc অয়েল কুলড ইঞ্জিন, ওজন 153 kg। ক্লাসিক চেহারার বাইকটা হল Pulsar 150।"
+      }
+    },
+    {
+      "q": {
+        "en": "What changed in the 2026 Pulsar 150?",
+        "hi": "2026 की Pulsar 150 में क्या बदला?",
+        "bn": "2026-এর Pulsar 150 মডেলে কী বদলেছে?"
+      },
+      "a": {
+        "en": "The frame, engine and rear suspension are new. A monoshock replaces the two rear shock absorbers, torque goes up from 13.25 to 14.1 Nm, and power stays at 14 PS. ZigWheels gives 148 to 150 kg for the older bike, so the new one is lighter. If a dealer offers a lower price, check that it is not old stock.",
+        "hi": "फ़्रेम, इंजन और पीछे का सस्पेंशन नया है। पीछे दो शॉक एब्ज़ॉर्बर की जगह मोनोशॉक है, टॉर्क 13.25 से बढ़कर 14.1 Nm हो गया है और पावर 14 PS ही है। ZigWheels के मुताबिक पुरानी बाइक का वज़न 148 से 150 kg था, यानी नई बाइक हल्की है। कोई डीलर कम कीमत बताए, तो देख लें कि वह पुराना स्टॉक तो नहीं है।",
+        "bn": "ফ্রেম, ইঞ্জিন আর পিছনের সাসপেনশন নতুন। পিছনে দুটো শক অ্যাবজর্বারের জায়গায় মনোশক এসেছে, টর্ক 13.25 থেকে বেড়ে 14.1 Nm হয়েছে, পাওয়ার 14 PS-ই আছে। ZigWheels-এর তথ্য অনুযায়ী পুরনো বাইকের ওজন ছিল 148 থেকে 150 kg, মানে নতুনটা হালকা। কোনও ডিলার কম দাম বললে দেখে নিন সেটা পুরনো স্টক কি না।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the difference between the SD and TD variants?",
+        "hi": "SD और TD वेरिएंट में क्या फ़र्क है?",
+        "bn": "SD আর TD ভ্যারিয়েন্টের মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "SD means single disc and TD means twin disc. The SD Single Seat has a rear drum and an LCD meter. The TD Single Seat and TD Split Seat have a 230 mm rear disc, a TFT meter, silent start, LED indicators and hazard lights. Engine, tyres, ABS and front brake are the same on all three.",
+        "hi": "SD यानी सिंगल डिस्क और TD यानी ट्विन डिस्क। SD Single Seat में पीछे ड्रम और LCD मीटर है। TD Single Seat और TD Split Seat में पीछे 230 mm की डिस्क, TFT मीटर, साइलेंट स्टार्ट, LED इंडिकेटर और हैज़र्ड लाइट मिलती है। इंजन, टायर, ABS और आगे का ब्रेक तीनों में एक जैसा है।",
+        "bn": "SD মানে সিঙ্গল ডিস্ক আর TD মানে টুইন ডিস্ক। SD Single Seat-এ পিছনে ড্রাম আর LCD মিটার। TD Single Seat ও TD Split Seat-এ পিছনে 230 mm ডিস্ক, TFT মিটার, সাইলেন্ট স্টার্ট, LED ইন্ডিকেটর আর হ্যাজার্ড লাইট। ইঞ্জিন, টায়ার, ABS আর সামনের ব্রেক তিনটেতেই এক।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Pulsar 150 show Google Maps?",
+        "hi": "क्या Pulsar 150 में Google Maps दिखता है?",
+        "bn": "Pulsar 150 মডেলে কি Google Maps দেখা যায়?"
+      },
+      "a": {
+        "en": "Autocar India says only the TD Split Seat can mirror Google Maps on its meter. The SD Single Seat and TD Single Seat connect over Bluetooth and give turn-by-turn directions instead. Ask for a demo with your own phone before you choose.",
+        "hi": "Autocar India के मुताबिक मीटर पर Google Maps की मिररिंग सिर्फ़ TD Split Seat में होती है। SD Single Seat और TD Single Seat, Bluetooth से जुड़कर टर्न-बाय-टर्न रास्ता बताते हैं। चुनने से पहले अपने फ़ोन से जोड़कर देख लें।",
+        "bn": "Autocar India-র মতে মিটারে Google Maps মিররিং শুধু TD Split Seat-এ হয়। SD Single Seat আর TD Single Seat Bluetooth-এ জুড়ে টার্ন-বাই-টার্ন পথ দেখায়। বাছাইয়ের আগে নিজের ফোন জুড়ে দেখে নিন।"
+      }
+    }
+  ],
+  "rivals": [
+    "honda-unicorn",
+    "bajaj-pulsar-n160",
+    "honda-sp-160",
+    "yamaha-fz-s-fi"
+  ],
+  "owner_note": "New page. All three Delhi prices read in a browser on Bajaj's page on 2 January 2027: 1,16,295 / 1,23,328 / 1,24,449; the lowest agrees with the brand row and ZigWheels (January 2027) is identical. Autocar India: 1,15,233 / 1,22,183 / 1,28,650 (its review and ZigWheels' launch text say about 1.23 lakh for the top variant), all under 5 percent, so no second figure. This is the August 2026 bike. The question-and-answer part of Bajaj's page still describes the older one (14 PS at 8,500 rpm, 13.25 Nm, four old colours, 1,11,669 and 1,15,481) and is not used. CONFLICTS shown in the text: seat (Bajaj 795 mm, trade tables 785 mm, though ZigWheels' highlights and an Autocar India comparison say 795), clearance (Bajaj and ZigWheels 186, Autocar India 165, which ZigWheels says was the older bike), tank (15 or 14), wheelbase (1,346 or 1,320), cooling and USB port. Weight: Bajaj 141 kg SD and 142 kg TD, trade sites 141 for all; the headline weight belongs to the SD Single Seat. Variant names carry 'Pulsar 150' so that the compare tool, which prints headline_for, still names the bike. Belly pan: Bajaj's table says all variants, the trade sites only the TD ones, so it is left out. Colours are from Bajaj's picker: the SD Single Seat does not come in Ebony Black and Magenta Red. Bluetooth by variant, Google Maps mirroring and the names of the ride modes are from Autocar India; ZigWheels agrees. Warranty, top speed, length, width and height are from ZigWheels only. NS160 figures are from Bajaj's NS160 page; N160 figures from our own page. The headline seat height is left empty because of the 795 or 785 mm conflict, as on the Pulsar N160 page; the tank stays at 15 because ZigWheels agrees with Bajaj."
+}

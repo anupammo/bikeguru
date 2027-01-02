@@ -1,0 +1,470 @@
+{
+  "slug": "hero-xtreme-160r-4v",
+  "brand": "hero-bikes",
+  "name": "Hero Xtreme 160R 4V",
+  "short": "Xtreme 160R 4V",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "naked",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Hero MotoCorp: Xtreme 160R 4V price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-160r-4v-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Hero MotoCorp: Xtreme 160R 4V",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-160r-4v.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s3",
+      "title": "Hero MotoCorp: Xtreme 160R 4V brochure (PDF)",
+      "url": "https://www.heromotocorp.com/content/dam/hero-eds-website/xtreme-160r-4v-new-layout/brochure/xtreme-160r-4v-brochure.pdf",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s4",
+      "title": "Hero MotoCorp: Xtreme 160R 4V mileage",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-160r-4v-mileage.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s5",
+      "title": "Hero MotoCorp: Xtreme 160R price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/xtreme-160r-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Hero Xtreme 160R 4V",
+      "url": "https://www.zigwheels.com/hero-bikes/xtreme-160r-4v/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Hero Xtreme 160R 4V variants explained",
+      "url": "https://www.autocarindia.com/auto-features/hero-xtreme-160r-4v-prices-and-variants-explained-441224",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: updated Hero Xtreme 160R 4V launch",
+      "url": "https://www.autocarindia.com/bike-news/updated-hero-xtreme-160r-4v-launched-from-rs-127-lakh-441070",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a3",
+      "title": "Autocar India: Hero Xtreme 160R 4V price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/hero-motocorp/xtreme-160r-4v/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a4",
+      "title": "Autocar India: Hero Xtreme 160R 4V",
+      "url": "https://www.autocarindia.com/bikes/hero-motocorp/xtreme-160r-4v",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Standard",
+      "price": 127000,
+      "source": "s1",
+      "note": {
+        "en": "Single-channel ABS, telescopic fork, cable throttle, colour LCD meter; check whether dealers have it yet",
+        "hi": "सिंगल-चैनल ABS, टेलिस्कोपिक फ़ोर्क, केबल वाला थ्रॉटल, कलर LCD मीटर; डीलर से पूछ लें कि यह आ गया है या नहीं",
+        "bn": "সিঙ্গল-চ্যানেল ABS, টেলিস্কোপিক ফর্ক, কেবল থ্রটল, কালার LCD মিটার; ডিলারের কাছে এসেছে কি না জেনে নিন"
+      }
+    },
+    {
+      "name": "Pro",
+      "price": 137000,
+      "source": "s1",
+      "note": {
+        "en": "Adds dual-channel ABS, upside-down fork, three ride modes and cruise control",
+        "hi": "साथ में डुअल-चैनल ABS, अपसाइड-डाउन फ़ोर्क, तीन राइड मोड और क्रूज़ कंट्रोल",
+        "bn": "সঙ্গে ডুয়াল-চ্যানেল ABS, আপসাইড-ডাউন ফর্ক, তিনটে রাইড মোড আর ক্রুজ কন্ট্রোল"
+      }
+    },
+    {
+      "name": "Carbon",
+      "price": 141000,
+      "source": "s1",
+      "note": {
+        "en": "Pro equipment plus TFT meter, adjustable levers and backlit switches",
+        "hi": "Pro के सारे फ़ीचर, साथ में TFT मीटर, एडजस्ट होने वाले लीवर और बैकलिट स्विच",
+        "bn": "Pro-র সব ফিচার, সঙ্গে TFT মিটার, অ্যাডজাস্ট করা যায় এমন লিভার আর ব্যাকলিট সুইচ"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are from Hero's own Delhi price page on 2 January 2027, and ZigWheels shows the same three. Autocar India reported in October 2026 that Hero called these prices introductory and that the Standard would arrive by January 2027; its Delhi page, updated on 29 December 2026, still marked the Standard as upcoming. Hero's page shows its price without an arrival date, so ask the dealer whether you can take delivery.",
+    "hi": "ये कीमतें 2 जनवरी 2027 को Hero के दिल्ली वाले प्राइस पेज पर थीं, और ZigWheels पर भी तीनों कीमतें यही हैं। Autocar India ने अक्टूबर 2026 में बताया था कि Hero ने इन्हें लॉन्च के समय की इंट्रोडक्टरी कीमतें कहा है और Standard जनवरी 2027 तक आ जाएगा; 29 दिसंबर 2026 को अपडेट हुए उसके दिल्ली वाले पेज पर Standard के आगे तब भी 'आने वाला' लिखा था। Hero के पेज पर इसकी कीमत है, पर आने की तारीख नहीं, इसलिए डीलर से पूछ लें कि डिलीवरी मिल रही है या नहीं।",
+    "bn": "দামগুলো 2 জানুয়ারি 2027-এ Hero-র দিল্লির দামের পেজে দেওয়া ছিল, ZigWheels-এও তিনটে দাম একই। Autocar India অক্টোবর 2026-এ জানিয়েছিল, Hero এগুলোকে লঞ্চের সময়ের ইন্ট্রোডাক্টরি দাম বলেছে আর Standard জানুয়ারি 2027-এর মধ্যে এসে যাবে; 29 ডিসেম্বর 2026-এ আপডেট হওয়া তাদের দিল্লির পেজে তখনও Standard-এর পাশে 'আসছে' লেখা ছিল। Hero-র পেজে এর দাম আছে, কিন্তু আসার তারিখ নেই, তাই ডেলিভারি মিলছে কি না ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 163.2,
+    "power_ps": 17.1,
+    "torque_nm": 14.6,
+    "kerb_kg": 149,
+    "seat_mm": 805,
+    "tank_l": 12,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s2",
+  "mileage": {
+    "text": {
+      "en": "45 km/l to 50 km/l, an approximate figure on Hero's mileage page. ZigWheels lists 48 km/l as the ARAI figure for all three versions.",
+      "hi": "45 km/l से 50 km/l, Hero के माइलेज पेज पर दिया गया अनुमानित आँकड़ा। ZigWheels पर तीनों वेरिएंट के लिए ARAI का आँकड़ा 48 km/l है।",
+      "bn": "45 km/l থেকে 50 km/l, Hero-র মাইলেজ পেজে দেওয়া আনুমানিক হিসাব। ZigWheels-এ তিনটে ভ্যারিয়েন্টেরই ARAI মাইলেজ 48 km/l।"
+    },
+    "kind": "claimed",
+    "source": "s4"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, oil-cooled, 4-stroke, 4 valves, fuel injection",
+        "hi": "सिंगल सिलेंडर, ऑयल कूल्ड, 4-स्ट्रोक, 4 वाल्व, फ़्यूल इंजेक्शन",
+        "bn": "সিঙ্গল সিলিন্ডার, অয়েল কুলড, 4-স্ট্রোক, 4 ভালভ, ফুয়েল ইনজেকশন"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "163.2 cc",
+        "hi": "163.2 cc",
+        "bn": "163.2 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "17.1 PS at 8,750 rpm",
+        "hi": "17.1 PS, 8,750 rpm पर",
+        "bn": "8,750 rpm-এ 17.1 PS"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "14.6 Nm at 6,500 rpm",
+        "hi": "14.6 Nm, 6,500 rpm पर",
+        "bn": "6,500 rpm-এ 14.6 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "5-speed",
+        "hi": "5-स्पीड",
+        "bn": "5-স্পিড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Oil",
+        "hi": "ऑयल",
+        "bn": "অয়েল কুলড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "12 litres",
+        "hi": "12 लीटर",
+        "bn": "12 লিটার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "115 km/h (claimed, as listed by ZigWheels)",
+        "hi": "115 km/h (ZigWheels पर दिया गया कंपनी का दावा)",
+        "bn": "115 km/h (ZigWheels-এ দেওয়া কোম্পানির দাবি)"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "149 kg (Pro and Carbon, in Hero's brochure). Autocar India says the Standard weighs the same",
+        "hi": "149 kg (Pro और Carbon, Hero के ब्रोशर के मुताबिक)। Autocar India के मुताबिक Standard का वज़न भी यही है",
+        "bn": "149 kg (Pro ও Carbon, Hero-র ব্রোশিওর অনুযায়ী)। Autocar India অনুযায়ী Standard-এর ওজনও একই"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "805 mm",
+        "hi": "805 mm",
+        "bn": "805 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "165 mm",
+        "hi": "165 mm",
+        "bn": "165 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,329 mm",
+        "hi": "1,329 mm",
+        "bn": "1,329 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,977 mm long, 793 mm wide, 1,052 mm high",
+        "hi": "1,977 mm लंबी, 793 mm चौड़ी, 1,052 mm ऊँची",
+        "bn": "লম্বায় 1,977 mm, চওড়ায় 793 mm, উচ্চতায় 1,052 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "276 mm disc on the Standard, Pro and Carbon",
+        "hi": "Standard, Pro और Carbon तीनों में 276 mm डिस्क",
+        "bn": "Standard, Pro ও Carbon তিনটেতেই 276 mm ডিস্ক"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "220 mm disc on the Standard, Pro and Carbon",
+        "hi": "Standard, Pro और Carbon तीनों में 220 mm डिस्क",
+        "bn": "Standard, Pro ও Carbon তিনটেতেই 220 mm ডিস্ক"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Single-channel on the Standard; dual-channel on the Pro and Carbon",
+        "hi": "Standard में सिंगल-चैनल; Pro और Carbon में डुअल-चैनल",
+        "bn": "Standard-এ সিঙ্গল-চ্যানেল; Pro ও Carbon-এ ডুয়াল-চ্যানেল"
+      },
+      "source": "a1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork (Standard); 37 mm upside-down fork (Pro and Carbon)",
+        "hi": "टेलिस्कोपिक फ़ोर्क (Standard); 37 mm अपसाइड-डाउन फ़ोर्क (Pro और Carbon)",
+        "bn": "টেলিস্কোপিক ফর্ক (Standard); 37 mm আপসাইড-ডাউন ফর্ক (Pro ও Carbon)"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Monoshock, 7-step adjustable",
+        "hi": "मोनोशॉक, 7-स्टेप एडजस्टेबल",
+        "bn": "মনোশক, 7 ধাপে অ্যাডজাস্ট করা যায়"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "100/80-17, tubeless",
+        "hi": "100/80-17, ट्यूबलेस",
+        "bn": "100/80-17, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "130/70 R17, tubeless radial",
+        "hi": "130/70 R17, ट्यूबलेस रेडियल",
+        "bn": "130/70 R17, টিউবলেস রেডিয়াল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Standard, Pro and Carbon: LED headlamp that switches on by itself, LED tail lamp, and indicators that flash under hard braking. Standard and Pro: colour LCD meter. Pro and Carbon: electronic throttle with Rain, Road and Sport modes, and cruise control. Carbon: 4.2 inch TFT meter with a drag timer, 5-step adjustable levers and backlit switches. Autocar India lists phone connectivity only on the Carbon and USB charging on the Pro and Carbon, while ZigWheels lists Bluetooth on every version",
+        "hi": "Standard, Pro और Carbon में: अपने-आप जलने वाला LED हेडलैंप, LED टेललैंप और तेज़ ब्रेक लगाने पर चमकने वाले इंडिकेटर। Standard और Pro में: कलर LCD मीटर। Pro और Carbon में: Rain, Road और Sport मोड वाला इलेक्ट्रॉनिक थ्रॉटल और क्रूज़ कंट्रोल। Carbon में: ड्रैग टाइमर वाला 4.2 इंच का TFT मीटर, 5 स्टेप में एडजस्ट होने वाले लीवर और बैकलिट स्विच। Autocar India के मुताबिक फ़ोन कनेक्टिविटी सिर्फ़ Carbon में और USB चार्जिंग Pro और Carbon में है, जबकि ZigWheels पर Bluetooth हर वेरिएंट में बताया गया है",
+        "bn": "Standard, Pro ও Carbon-এ: নিজে থেকে জ্বলে ওঠা LED হেডল্যাম্প, LED টেলল্যাম্প আর জোরে ব্রেক করলে জ্বলা-নেভা করা ইন্ডিকেটর। Standard ও Pro-তে: কালার LCD মিটার। Pro ও Carbon-এ: Rain, Road ও Sport মোড-সহ ইলেকট্রনিক থ্রটল আর ক্রুজ কন্ট্রোল। Carbon-এ: ড্র্যাগ টাইমার-সহ 4.2 ইঞ্চির TFT মিটার, 5 ধাপে অ্যাডজাস্ট করা যায় এমন লিভার আর ব্যাকলিট সুইচ। Autocar India অনুযায়ী ফোন কানেক্টিভিটি শুধু Carbon-এ আর USB চার্জিং Pro ও Carbon-এ, কিন্তু ZigWheels-এ সব ভ্যারিয়েন্টেই Bluetooth আছে বলে লেখা"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "5 years or 70,000 km, whichever comes first",
+        "hi": "5 साल या 70,000 km, जो भी पहले हो",
+        "bn": "5 বছর বা 70,000 km, যেটা আগে হয়"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Firestorm Red",
+      "Pearl Black",
+      "Pro Red",
+      "Pro Black",
+      "Carbon Red",
+      "Carbon Grey",
+      "Carbon Black",
+      "Abrax Orange"
+    ],
+    "source": "a1"
+  },
+  "summary": {
+    "en": "The Hero Xtreme 160R 4V is a 163.2 cc naked bike with an oil-cooled 4-valve engine that makes 17.1 PS. It comes as the Standard, Pro and Carbon; the two dearer versions have cruise control, ride modes and dual-channel ABS. It suits city riders who want a quick 160 cc bike and also take it on the highway.",
+    "hi": "Hero Xtreme 160R 4V, 163.2 cc की नेकेड बाइक है, जिसका ऑयल कूल्ड 4-वाल्व इंजन 17.1 PS की पावर देता है। यह Standard, Pro और Carbon वेरिएंट में आती है; दोनों महँगे वेरिएंट में क्रूज़ कंट्रोल, राइड मोड और डुअल-चैनल ABS मिलता है। यह शहर में चलाने वाले उन लोगों के लिए ठीक है जिन्हें 160 cc की फुर्तीली बाइक चाहिए और जो हाईवे पर भी जाते हैं।",
+    "bn": "Hero Xtreme 160R 4V একটা 163.2 cc নেকেড বাইক, এর অয়েল কুলড 4-ভালভ ইঞ্জিনের পাওয়ার 17.1 PS। Standard, Pro আর Carbon, এই তিন ভ্যারিয়েন্টে পাওয়া যায়; বেশি দামের দুটোতে ক্রুজ কন্ট্রোল, রাইড মোড আর ডুয়াল-চ্যানেল ABS আছে। শহরের যেসব রাইডার চটপটে 160 cc বাইক চান আর হাইওয়েতেও যান, তাঁদের জন্য মানানসই।"
+  },
+  "suits": {
+    "en": [
+      "City riders who want more power than a Honda Unicorn or Yamaha FZ-S Fi gives",
+      "Riders who do long highway stretches and will use cruise control (Pro and Carbon)",
+      "Owners who plan to keep the bike for years and want a 5-year warranty"
+    ],
+    "hi": [
+      "शहर में चलाने वाले, जिन्हें Honda Unicorn या Yamaha FZ-S Fi से ज़्यादा पावर चाहिए",
+      "हाईवे पर लंबी दूरी तय करने वाले, जिनके लिए क्रूज़ कंट्रोल काम का है (Pro और Carbon)",
+      "बाइक को कई साल रखने वाले, जिन्हें 5 साल की वारंटी चाहिए"
+    ],
+    "bn": [
+      "শহরের রাইডার, যাঁরা Honda Unicorn বা Yamaha FZ-S Fi-র চেয়ে বেশি পাওয়ার চান",
+      "হাইওয়েতে লম্বা পথ চালান যাঁরা, ক্রুজ কন্ট্রোল যাঁদের কাজে লাগবে (Pro ও Carbon)",
+      "যাঁরা বাইক অনেক বছর রাখবেন আর 5 বছরের ওয়ারেন্টি চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "17.1 PS, against 16 PS for the lowest-priced Pulsar N160, 13.2 PS for the Honda Unicorn and 12.4 PS for the Yamaha FZ-S Fi",
+      "Every version has a rear disc brake, while the Honda Unicorn and the lowest-priced Pulsar N160 have a drum",
+      "The Pro and Carbon have cruise control, three ride modes, a 37 mm upside-down fork and dual-channel ABS",
+      "5-year or 70,000 km warranty, against 3 years or 42,000 km on the Honda Unicorn"
+    ],
+    "hi": [
+      "17.1 PS की पावर, जबकि सबसे कम कीमत वाली Pulsar N160 में 16 PS, Honda Unicorn में 13.2 PS और Yamaha FZ-S Fi में 12.4 PS है",
+      "हर वेरिएंट में पीछे डिस्क ब्रेक है, जबकि Honda Unicorn और सबसे कम कीमत वाली Pulsar N160 में ड्रम है",
+      "Pro और Carbon में क्रूज़ कंट्रोल, तीन राइड मोड, 37 mm का अपसाइड-डाउन फ़ोर्क और डुअल-चैनल ABS है",
+      "5 साल या 70,000 km की वारंटी, जबकि Honda Unicorn पर 3 साल या 42,000 km की है"
+    ],
+    "bn": [
+      "পাওয়ার 17.1 PS, সবচেয়ে কম দামের Pulsar N160-তে 16 PS, Honda Unicorn-এ 13.2 PS আর Yamaha FZ-S Fi-তে 12.4 PS",
+      "সব ভ্যারিয়েন্টেই পিছনে ডিস্ক ব্রেক, Honda Unicorn আর সবচেয়ে কম দামের Pulsar N160-তে ড্রাম",
+      "Pro আর Carbon-এ ক্রুজ কন্ট্রোল, তিনটে রাইড মোড, 37 mm আপসাইড-ডাউন ফর্ক আর ডুয়াল-চ্যানেল ABS আছে",
+      "5 বছর বা 70,000 km ওয়ারেন্টি, Honda Unicorn-এ 3 বছর বা 42,000 km"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Hero lists no traction control, which the Yamaha FZ-S Fi has and some Pulsar N160 and Apache RTR 160 4V versions offer",
+      "Weighs 149 kg, 10 kg more than the Honda Unicorn and 12 kg more than the Yamaha FZ-S Fi",
+      "12 litre tank, against 13 litres on the Honda Unicorn and Yamaha FZ-S Fi and 14 litres on the Pulsar N160"
+    ],
+    "hi": [
+      "Hero ने इसमें ट्रैक्शन कंट्रोल नहीं बताया है, जो Yamaha FZ-S Fi में और Pulsar N160 व Apache RTR 160 4V के कुछ वेरिएंट में मिलता है",
+      "वज़न 149 kg है, यानी Honda Unicorn से 10 kg और Yamaha FZ-S Fi से 12 kg ज़्यादा",
+      "12 लीटर का टैंक, जबकि Honda Unicorn और Yamaha FZ-S Fi में 13 लीटर और Pulsar N160 में 14 लीटर का है"
+    ],
+    "bn": [
+      "Hero এতে ট্র্যাকশন কন্ট্রোলের কথা লেখেনি, যা Yamaha FZ-S Fi-তে আর Pulsar N160 ও Apache RTR 160 4V-র কিছু ভ্যারিয়েন্টে আছে",
+      "ওজন 149 kg, Honda Unicorn-এর চেয়ে 10 kg আর Yamaha FZ-S Fi-র চেয়ে 12 kg বেশি",
+      "12 লিটারের ট্যাঙ্ক, Honda Unicorn আর Yamaha FZ-S Fi-তে 13 লিটার, Pulsar N160-তে 14 লিটার"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Xtreme 160R 4V Standard, Pro and Carbon?",
+        "hi": "Xtreme 160R 4V के Standard, Pro और Carbon में क्या फ़र्क है?",
+        "bn": "Xtreme 160R 4V-র Standard, Pro আর Carbon-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine and brake discs are the same. The Standard has single-channel ABS, a telescopic fork and a cable throttle, in Firestorm Red or Pearl Black. The Pro adds dual-channel ABS, an upside-down fork, ride modes and cruise control, in Pro Red or Pro Black. The Carbon adds a TFT meter, adjustable levers and backlit switches, in Carbon Red, Carbon Grey, Carbon Black or Abrax Orange.",
+        "hi": "इंजन और ब्रेक डिस्क एक जैसे हैं। Standard में सिंगल-चैनल ABS, टेलिस्कोपिक फ़ोर्क और केबल वाला थ्रॉटल है, और रंग Firestorm Red या Pearl Black हैं। Pro में डुअल-चैनल ABS, अपसाइड-डाउन फ़ोर्क, राइड मोड और क्रूज़ कंट्रोल भी मिलते हैं, रंग Pro Red या Pro Black। Carbon में इनके साथ TFT मीटर, एडजस्ट होने वाले लीवर और बैकलिट स्विच हैं, रंग Carbon Red, Carbon Grey, Carbon Black या Abrax Orange।",
+        "bn": "ইঞ্জিন আর ব্রেক ডিস্ক একই। Standard-এ সিঙ্গল-চ্যানেল ABS, টেলিস্কোপিক ফর্ক আর কেবল থ্রটল, রং Firestorm Red বা Pearl Black। Pro-তে বাড়তি আছে ডুয়াল-চ্যানেল ABS, আপসাইড-ডাউন ফর্ক, রাইড মোড আর ক্রুজ কন্ট্রোল, রং Pro Red বা Pro Black। Carbon-এ এর উপরে আছে TFT মিটার, অ্যাডজাস্ট করা যায় এমন লিভার আর ব্যাকলিট সুইচ, রং Carbon Red, Carbon Grey, Carbon Black বা Abrax Orange।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Xtreme 160R the same as the Xtreme 160R 4V?",
+        "hi": "क्या Xtreme 160R और Xtreme 160R 4V एक ही बाइक हैं?",
+        "bn": "Xtreme 160R আর Xtreme 160R 4V কি একই বাইক?"
+      },
+      "a": {
+        "en": "No. Hero sells the Xtreme 160R as a separate, lower-priced bike, in single disc and double disc versions. It has an air-cooled engine with 2 valves and an LCD meter, and no electronic throttle or cruise control. The 4V has an oil-cooled engine with 4 valves. This page covers only the 4V.",
+        "hi": "नहीं। Hero, Xtreme 160R को अलग और कम कीमत वाली बाइक के तौर पर सिंगल डिस्क और डबल डिस्क वेरिएंट में बेचती है। उसमें 2 वाल्व वाला एयर कूल्ड इंजन और LCD मीटर है, पर इलेक्ट्रॉनिक थ्रॉटल या क्रूज़ कंट्रोल नहीं। 4V में 4 वाल्व वाला ऑयल कूल्ड इंजन है। यह पेज सिर्फ़ 4V के बारे में है।",
+        "bn": "না। Hero Xtreme 160R-কে আলাদা, কম দামের বাইক হিসেবে সিঙ্গল ডিস্ক আর ডাবল ডিস্ক ভ্যারিয়েন্টে বিক্রি করে। তাতে 2 ভালভের এয়ার কুলড ইঞ্জিন আর LCD মিটার, ইলেকট্রনিক থ্রটল বা ক্রুজ কন্ট্রোল নেই। 4V-তে 4 ভালভের অয়েল কুলড ইঞ্জিন। এই পেজটা শুধু 4V নিয়ে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Xtreme 160R 4V Standard available at dealers?",
+        "hi": "क्या Xtreme 160R 4V का Standard वेरिएंट डीलरों के पास मिल रहा है?",
+        "bn": "Xtreme 160R 4V-র Standard ভ্যারিয়েন্ট কি ডিলারের কাছে পাওয়া যাচ্ছে?"
+      },
+      "a": {
+        "en": "We could not confirm it. Hero's Delhi page shows a price for it, but Autocar India still marked it as upcoming in late December 2026 and had reported that it would arrive by January 2027. The Pro and Carbon were due to reach buyers from November 2026. Ask a Hero Premia dealer before you plan around the Standard.",
+        "hi": "इसकी पुष्टि नहीं हो पाई। Hero के दिल्ली वाले पेज पर इसकी कीमत है, लेकिन Autocar India दिसंबर 2026 के आखिर में भी इसे आने वाला वेरिएंट बता रहा था, और उसने पहले बताया था कि यह जनवरी 2027 तक आ जाएगा। Pro और Carbon की डिलीवरी नवंबर 2026 से शुरू होनी थी। Standard लेने का मन हो तो पहले Hero Premia डीलर से पूछ लें।",
+        "bn": "এটা নিশ্চিত করা যায়নি। Hero-র দিল্লির পেজে এর দাম আছে, কিন্তু Autocar India ডিসেম্বর 2026-এর শেষেও এটাকে আসন্ন ভ্যারিয়েন্ট বলে দেখাচ্ছিল, আর তাদের খবর অনুযায়ী এটা জানুয়ারি 2027-এর মধ্যে আসার কথা। Pro আর Carbon-এর ডেলিভারি নভেম্বর 2026 থেকে শুরু হওয়ার কথা ছিল। Standard নিতে চাইলে আগে Hero Premia ডিলারের কাছে জেনে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Xtreme 160R 4V have Bluetooth?",
+        "hi": "क्या Xtreme 160R 4V में Bluetooth है?",
+        "bn": "Xtreme 160R 4V-তে কি Bluetooth আছে?"
+      },
+      "a": {
+        "en": "The Carbon does, through its TFT meter. For the Standard and Pro the sources disagree: Autocar India shows no phone connectivity on them, while ZigWheels lists Bluetooth on every version. Ask the dealer to show you before you pay.",
+        "hi": "Carbon में है, उसके TFT मीटर के साथ। Standard और Pro के बारे में स्रोत एकमत नहीं हैं: Autocar India के मुताबिक इनमें फ़ोन कनेक्टिविटी नहीं है, जबकि ZigWheels पर Bluetooth हर वेरिएंट में बताया गया है। पैसे देने से पहले डीलर से चलाकर दिखाने को कहें।",
+        "bn": "Carbon-এ আছে, তার TFT মিটারের সঙ্গে। Standard আর Pro নিয়ে সূত্রগুলো একমত নয়: Autocar India অনুযায়ী এগুলোতে ফোন কানেক্টিভিটি নেই, কিন্তু ZigWheels-এ সব ভ্যারিয়েন্টেই Bluetooth আছে বলে লেখা। টাকা দেওয়ার আগে ডিলারকে চালিয়ে দেখাতে বলুন।"
+      }
+    }
+  ],
+  "rivals": [
+    "tvs-rtr",
+    "bajaj-pulsar-n160",
+    "honda-unicorn",
+    "yamaha-fz-s-fi"
+  ],
+  "owner_note": "New page. Hero's Delhi price page, 2 January 2027: Standard 1,27,000, Pro 1,37,000, Carbon 1,41,000; equal to the brand row and to ZigWheels. Autocar India's Delhi page (29 December 2026) has 1,37,000 and 1,41,000 and marks the Standard Upcoming. Hero's brochure (December 2026) and the colour answer on its page cover only the Pro and Carbon, so Standard equipment is from Autocar India and ZigWheels. If Standard deliveries are confirmed, edit its variant note, the price note and the FAQ. Mileage: Hero's own page says approximately 45 to 50 and its tank sum works out to 48; ZigWheels lists 48 as ARAI; headline left null because the maker gives a range. ZigWheels' spec table still has the older 16.9 PS, 147.5 kg, 803 mm and 2,029 mm; its highlights text has the new figures, which match Hero. ZigWheels' table lists an upside-down fork on the Standard, its highlights and Autocar India say telescopic. Autocar's launch story prints 164.32 cc; Hero says 163.2. Hero's page code also holds old prices and old colour names, not used. Hero's 0-60 claim was left out. Top speed is from ZigWheels. Phone connectivity and USB by version come from Autocar India's model page (source a4)."
+}

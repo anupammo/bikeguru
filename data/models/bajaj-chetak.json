@@ -42,6 +42,20 @@
       "url": "https://www.autocarindia.com/bikes/bajaj/chetak/specifications",
       "official": false,
       "seen": "2027-01-01"
+    },
+    {
+      "id": "a4",
+      "title": "Autocar India, 5 October 2026: Chetak C2501 range test",
+      "url": "https://www.autocarindia.com/auto-features/bajaj-chetak-c2501-real-world-range-tested-and-explained-441124",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a5",
+      "title": "Autocar India, 13 July 2026: Vida VX2 4.4 kWh and rivals compared",
+      "url": "https://www.autocarindia.com/auto-features/vida-vx2-44kwh-vs-rivals-price-and-specification-comparison-440794",
+      "official": false,
+      "seen": "2027-01-02"
     }
   ],
   "city": "Delhi",
@@ -50,10 +64,6 @@
       "name": "Chetak C2501",
       "price": 104802,
       "source": "z2",
-      "also": {
-        "price": 96399,
-        "source": "a1"
-      },
       "note": {
         "en": "2.5 kWh battery, 113 km IDC range, front disc brake",
         "hi": "2.5 kWh बैटरी, 113 km की IDC रेंज, आगे डिस्क ब्रेक",
@@ -64,10 +74,6 @@
       "name": "Chetak C3001",
       "price": 121483,
       "source": "z1",
-      "also": {
-        "price": 99500,
-        "source": "a1"
-      },
       "note": {
         "en": "3 kWh battery, 131 km IDC range, front drum brake",
         "hi": "3 kWh बैटरी, 131 km की IDC रेंज, आगे ड्रम ब्रेक",
@@ -78,10 +84,6 @@
       "name": "Chetak C3503",
       "price": 131697,
       "source": "z1",
-      "also": {
-        "price": 109500,
-        "source": "a1"
-      },
       "note": {
         "en": "3.5 kWh battery, 151 km IDC range, front drum brake",
         "hi": "3.5 kWh बैटरी, 151 km की IDC रेंज, आगे ड्रम ब्रेक",
@@ -92,10 +94,6 @@
       "name": "Chetak C3502",
       "price": 147588,
       "source": "z1",
-      "also": {
-        "price": 122500,
-        "source": "a1"
-      },
       "note": {
         "en": "3.5 kWh battery, 153 km IDC range, front disc brake",
         "hi": "3.5 kWh बैटरी, 153 km की IDC रेंज, आगे डिस्क ब्रेक",
@@ -106,10 +104,6 @@
       "name": "Chetak C3501",
       "price": 158850,
       "source": "z1",
-      "also": {
-        "price": 134500,
-        "source": "a1"
-      },
       "note": {
         "en": "3.5 kWh battery, 153 km IDC range, front disc brake",
         "hi": "3.5 kWh बैटरी, 153 km की IDC रेंज, आगे डिस्क ब्रेक",
@@ -118,9 +112,9 @@
     }
   ],
   "price_note": {
-    "en": "These are not Bajaj's own figures, because the Chetak website could not be opened. The main price is from ZigWheels, marked January 2027. The second is from Autocar India, updated on 28 December 2026, and it is lower for every version. Both are ex-showroom prices for Delhi. Neither site says whether a subsidy is included or explains the gap, so ask a Chetak dealer for a written quote.",
-    "hi": "ये Bajaj की अपनी दी हुई कीमतें नहीं हैं, क्योंकि Chetak की वेबसाइट नहीं खुल पाई। मुख्य कीमत ZigWheels से है, जिस पर जनवरी 2027 लिखा है। दूसरी कीमत Autocar India से है, जो 28 दिसंबर 2026 को अपडेट हुई, और हर वेरिएंट के लिए कम है। दोनों दिल्ली की एक्स-शोरूम कीमतें हैं। किसी भी साइट ने यह नहीं बताया कि सब्सिडी शामिल है या नहीं, न ही फ़र्क की वजह बताई है, इसलिए Chetak डीलर से लिखित कोटेशन लें।",
-    "bn": "এগুলো Bajaj-এর নিজের দেওয়া দাম নয়, কারণ Chetak-এর ওয়েবসাইট খোলা যায়নি। মূল দামটা ZigWheels থেকে নেওয়া, সেখানে জানুয়ারি 2027 লেখা। দ্বিতীয় দামটা Autocar India-র, 28 ডিসেম্বর 2026-এ আপডেট করা, আর সব ভ্যারিয়েন্টেই সেটা কম। দুটোই দিল্লির এক্স-শোরুম দাম। ভর্তুকি ধরা আছে কি না, বা দামে এত তফাত কেন, কোনও সাইটই তা জানায়নি। তাই Chetak ডিলারের কাছ থেকে লিখিত কোটেশন নিন।"
+    "en": "These are not Bajaj's own figures, because the Chetak website could not be opened. They are ZigWheels' ex-showroom prices for Delhi, marked January 2027. Autocar India's price table is 8 to 18 percent lower, but its own articles from July and October 2026 already give higher prices for the C3501 and C2501, so we do not use that table. ZigWheels does not say whether a subsidy is included, so ask a Chetak dealer for a written quote.",
+    "hi": "ये Bajaj की अपनी दी हुई कीमतें नहीं हैं, क्योंकि Chetak की वेबसाइट नहीं खुल पाई। ये ZigWheels पर दी गई दिल्ली की एक्स-शोरूम कीमतें हैं, जिन पर जनवरी 2027 लिखा है। Autocar India की प्राइस टेबल में कीमतें 8 से 18 प्रतिशत कम हैं, लेकिन जुलाई और अक्टूबर 2026 के उसके अपने लेखों में C3501 और C2501 की कीमतें उस टेबल से ज़्यादा हैं, इसलिए हमने वह टेबल नहीं ली। ZigWheels ने यह नहीं बताया कि सब्सिडी शामिल है या नहीं, इसलिए Chetak डीलर से लिखित कोटेशन लें।",
+    "bn": "এগুলো Bajaj-এর নিজের দেওয়া দাম নয়, কারণ Chetak-এর ওয়েবসাইট খোলা যায়নি। এগুলো ZigWheels-এ দেওয়া দিল্লির এক্স-শোরুম দাম, সেখানে জানুয়ারি 2027 লেখা। Autocar India-র দামের টেবিলে দাম 8 থেকে 18 শতাংশ কম, কিন্তু জুলাই ও অক্টোবর 2026-এ ওই সাইটেরই লেখায় C3501 আর C2501-এর দাম টেবিলের চেয়ে বেশি, তাই টেবিলের দাম আমরা নিইনি। ভর্তুকি ধরা আছে কি না, ZigWheels তা জানায়নি। তাই Chetak ডিলারের কাছ থেকে লিখিত কোটেশন নিন।"
   },
   "headline": {
     "cc": null,
@@ -454,8 +448,9 @@
   "rivals": [
     "tvs-iqube",
     "vida-vx2",
-    "ather-rizta"
+    "ather-rizta",
+    "tvs-orbiter"
   ],
-  "owner_note": "New page. Chetak's own site (chetak.com) was refused by the network, and bajajauto.com/chetak returned 404, so nothing here is official. All ten prices match the brand file's rows and second figures. CONFLICTS to confirm with Bajaj: prices (Autocar India 8 to 18 percent lower), top speed (Autocar India 7 to 8 km/h lower, or 5 on the C2501), range of the C3001, range of the C3503 (Autocar India gives 155 km in its variant table but 151 km in its text), and 0 to 80% charging of the C3001 (ZigWheels 2 hr 55 min, Autocar India 3.5 hr). C2501 weight is 107 kg on ZigWheels and 108 kg on Autocar India; the latter is used. Rear tyre left out: 90/100-12 on ZigWheels, 90/90-12 on Autocar India. Headline figures are the C2501's, the lowest-priced version. PS converted from kW. C2501 ground clearance and wheelbase are from ZigWheels' separate C2501 page (z2). ZigWheels lists Racing Red twice among its 13 colours.",
+  "owner_note": "New page. Chetak's own site (chetak.com) was refused by the network, and bajajauto.com/chetak returned 404, so nothing here is official. All five prices match the brand file's rows. Autocar India's table figures (8 to 18 percent lower) were removed on 2 January 2027, because its own articles show they are old: 1.43 lakh for the C3501 on 13 July 2026 (Bengaluru), 1.05 lakh for the C2501 on 5 October 2026 (Mumbai, before subsidies), and about 1.10 lakh for the C3503 and 1.22 lakh for the C3502 back in June 2025. No dated article with a newer C3001 price was found. To confirm with Bajaj: all five prices, which rest on ZigWheels alone. CONFLICTS to confirm with Bajaj: top speed (Autocar India 7 to 8 km/h lower, or 5 on the C2501), range of the C3001, range of the C3503 (Autocar India gives 155 km in its variant table but 151 km in its text), and 0 to 80% charging of the C3001 (ZigWheels 2 hr 55 min, Autocar India 3.5 hr). C2501 weight is 107 kg on ZigWheels and 108 kg on Autocar India; the latter is used. Rear tyre left out: 90/100-12 on ZigWheels, 90/90-12 on Autocar India. Headline figures are the C2501's, the lowest-priced version. PS converted from kW. C2501 ground clearance and wheelbase are from ZigWheels' separate C2501 page (z2). ZigWheels lists Racing Red twice among its 13 colours.",
   "headline_for": "Chetak C2501"
 }

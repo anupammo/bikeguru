@@ -1,0 +1,499 @@
+{
+  "slug": "royal-enfield-guerrilla-450",
+  "brand": "royal-enfield",
+  "name": "Royal Enfield Guerrilla 450",
+  "short": "Guerrilla 450",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "roadster",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Royal Enfield India: Guerrilla 450",
+      "url": "https://www.royalenfield.com/in/en/motorcycles/guerrilla-450/",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Royal Enfield India: Guerrilla 450 brochure (PDF)",
+      "url": "https://www.royalenfield.com/content/dam/open-pdf/royal-enfield-guerrilla-450-technical-specifications_IN.pdf",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Royal Enfield Guerrilla 450",
+      "url": "https://www.zigwheels.com/royal-enfield-bikes/guerrilla-450/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Royal Enfield Guerrilla 450 specifications",
+      "url": "https://www.zigwheels.com/royal-enfield-bikes/guerrilla-450/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Royal Enfield Guerrilla 450",
+      "url": "https://www.autocarindia.com/bikes/royal-enfield/guerrilla-450",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Guerrilla 450 Apex vs Guerrilla 450",
+      "url": "https://www.autocarindia.com/auto-features/royal-enfield-guerrilla-450-apex-vs-guerrilla-450-differences-explained-440394",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a3",
+      "title": "Autocar India: KTM 390 Duke vs Guerrilla 450 Apex",
+      "url": "https://www.autocarindia.com/auto-features/ktm-390-duke-vs-re-guerrilla-450-apex-price-and-specification-comparison-440929",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Chennai",
+  "variants": [
+    {
+      "name": "Apex Red",
+      "price": 259498,
+      "source": "s1",
+      "note": {
+        "en": "Apex version: lower handlebar, front cowl, removable rear seat cowl, Vredestein tyres",
+        "hi": "Apex वेरिएंट: नीचा हैंडलबार, आगे काउल, हटाया जा सकने वाला पिछली सीट का काउल, Vredestein टायर",
+        "bn": "Apex ভ্যারিয়েন্ট: নিচু হ্যান্ডেলবার, সামনে কাউল, খোলা যায় এমন পিছনের সিট কাউল, Vredestein টায়ার"
+      }
+    },
+    {
+      "name": "Twilight Blue",
+      "price": 259498,
+      "source": "s1",
+      "note": {
+        "en": "Dash version: upright handlebar, CEAT tyres, hand guards and headlamp grille",
+        "hi": "Dash वेरिएंट: सीधे बैठकर चलाने वाला हैंडलबार, CEAT टायर, हैंड गार्ड और हेडलैंप ग्रिल",
+        "bn": "Dash ভ্যারিয়েন্ট: সোজা হয়ে বসার হ্যান্ডেলবার, CEAT টায়ার, হ্যান্ড গার্ড আর হেডল্যাম্প গ্রিল"
+      }
+    },
+    {
+      "name": "Apex Black",
+      "price": 269499,
+      "source": "s1",
+      "note": {
+        "en": "Apex version, equipped like Apex Red",
+        "hi": "Apex वेरिएंट, बाकी सब Apex Red जैसा",
+        "bn": "Apex ভ্যারিয়েন্ট, বাকি সব Apex Red-এর মতো"
+      }
+    },
+    {
+      "name": "Apex Green",
+      "price": 269499,
+      "source": "s1",
+      "note": {
+        "en": "Apex version, equipped like Apex Red",
+        "hi": "Apex वेरिएंट, बाकी सब Apex Red जैसा",
+        "bn": "Apex ভ্যারিয়েন্ট, বাকি সব Apex Red-এর মতো"
+      }
+    },
+    {
+      "name": "Shadow Ash",
+      "price": 279498,
+      "source": "s1",
+      "note": {
+        "en": "Dash version: upright handlebar, CEAT tyres",
+        "hi": "Dash वेरिएंट: सीधे बैठकर चलाने वाला हैंडलबार, CEAT टायर",
+        "bn": "Dash ভ্যারিয়েন্ট: সোজা হয়ে বসার হ্যান্ডেলবার, CEAT টায়ার"
+      }
+    },
+    {
+      "name": "Peix Bronze",
+      "price": 279498,
+      "source": "s1",
+      "note": {
+        "en": "Dash version: upright handlebar, CEAT tyres",
+        "hi": "Dash वेरिएंट: सीधे बैठकर चलाने वाला हैंडलबार, CEAT टायर",
+        "bn": "Dash ভ্যারিয়েন্ট: সোজা হয়ে বসার হ্যান্ডেলবার, CEAT টায়ার"
+      }
+    },
+    {
+      "name": "Smoke Silver",
+      "price": 279498,
+      "source": "s1",
+      "note": {
+        "en": "Dash version: upright handlebar, CEAT tyres",
+        "hi": "Dash वेरिएंट: सीधे बैठकर चलाने वाला हैंडलबार, CEAT टायर",
+        "bn": "Dash ভ্যারিয়েন্ট: সোজা হয়ে বসার হ্যান্ডেলবার, CEAT টায়ার"
+      }
+    },
+    {
+      "name": "Brava Blue",
+      "price": 284498,
+      "source": "s1",
+      "note": {
+        "en": "Flash version: upright handlebar, CEAT tyres",
+        "hi": "Flash वेरिएंट: सीधे बैठकर चलाने वाला हैंडलबार, CEAT टायर",
+        "bn": "Flash ভ্যারিয়েন্ট: সোজা হয়ে বসার হ্যান্ডেলবার, CEAT টায়ার"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "These are the colour prices on Royal Enfield's own page on 2 January 2027, labelled ex-showroom Chennai. ZigWheels lists the same eight prices for Delhi. Autocar India is about 4 percent lower for Delhi, so confirm the amount with the dealer.",
+    "hi": "ये रंगों के हिसाब से दी गई कीमतें हैं, जो 2 जनवरी 2027 को Royal Enfield के अपने पेज पर एक्स-शोरूम चेन्नई के तौर पर लिखी थीं। ZigWheels पर दिल्ली के लिए भी यही आठ कीमतें हैं। Autocar India पर दिल्ली की कीमत करीब 4 प्रतिशत कम है, इसलिए डीलर से सही कीमत पक्की कर लें।",
+    "bn": "এগুলো রং অনুযায়ী দেওয়া দাম, 2 জানুয়ারি 2027-এ Royal Enfield-এর নিজের পেজে চেন্নাইয়ের এক্স-শোরুম দাম বলে লেখা ছিল। ZigWheels-এ দিল্লির জন্যও এই আটটা দামই আছে। Autocar India-তে দিল্লির দাম প্রায় 4 শতাংশ কম, তাই ডিলারের কাছে ঠিক দামটা জেনে নিন।"
+  },
+  "headline": {
+    "cc": 452,
+    "power_ps": 40.02,
+    "torque_nm": 40,
+    "kerb_kg": 185,
+    "seat_mm": 780,
+    "tank_l": 11,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "29.5 km/l, ARAI figure listed by ZigWheels for the Dash and Flash colours, with none shown for the Apex. Autocar India puts the ARAI figure at around 29.6 km/l. Royal Enfield's page gives no mileage figure.",
+      "hi": "29.5 km/l, ZigWheels पर Dash और Flash वाले रंगों के लिए दिया गया ARAI का आँकड़ा; Apex के लिए वहाँ कोई आँकड़ा नहीं है। Autocar India के मुताबिक ARAI का आँकड़ा करीब 29.6 km/l है। Royal Enfield के पेज पर माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "29.5 km/l, ZigWheels-এ Dash আর Flash-এর রংগুলোর জন্য দেওয়া ARAI মাইলেজ; Apex-এর জন্য সেখানে কোনও হিসাব নেই। Autocar India-র হিসেবে ARAI মাইলেজ প্রায় 29.6 km/l। Royal Enfield-এর পেজে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, DOHC, 4 valves, fuel injection, ride-by-wire",
+        "hi": "सिंगल सिलेंडर, DOHC, 4 वाल्व, फ़्यूल इंजेक्शन, राइड-बाय-वायर",
+        "bn": "সিঙ্গল সিলিন্ডার, DOHC, 4 ভালভ, ফুয়েল ইনজেকশন, রাইড-বাই-ওয়্যার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "452 cc",
+        "hi": "452 cc",
+        "bn": "452 cc"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "40.02 PS (29.44 kW) at 8,000 rpm",
+        "hi": "40.02 PS (29.44 kW), 8,000 rpm पर",
+        "bn": "8,000 rpm-এ 40.02 PS (29.44 kW)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "40 Nm at 5,500 rpm",
+        "hi": "40 Nm, 5,500 rpm पर",
+        "bn": "5,500 rpm-এ 40 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed, wet multi-plate slip and assist clutch",
+        "hi": "6-स्पीड, वेट मल्टी-प्लेट स्लिप और असिस्ट क्लच",
+        "bn": "6-স্পিড, ওয়েট মাল্টি-প্লেট স্লিপ ও অ্যাসিস্ট ক্লাচ"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Liquid cooled",
+        "hi": "लिक्विड कूल्ड",
+        "bn": "লিকুইড কুলড"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "11 litres",
+        "hi": "11 लीटर",
+        "bn": "11 লিটার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "140 km/h claimed, as listed by ZigWheels; an answer on Autocar India says around 160 to 170 km/h",
+        "hi": "140 km/h, ZigWheels पर दिया गया कंपनी का दावा; Autocar India के एक जवाब में करीब 160 से 170 km/h लिखा है",
+        "bn": "140 km/h, ZigWheels-এ দেওয়া কোম্পানির দাবি; Autocar India-র একটা উত্তরে লেখা আছে প্রায় 160 থেকে 170 km/h"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "185 kg, with 90% fuel and oil",
+        "hi": "185 kg, 90% फ़्यूल और ऑयल के साथ",
+        "bn": "185 kg, 90% ফুয়েল ও অয়েল সহ"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "780 mm",
+        "hi": "780 mm",
+        "bn": "780 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "169 mm",
+        "hi": "169 mm",
+        "bn": "169 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,440 mm",
+        "hi": "1,440 mm",
+        "bn": "1,440 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,090 x 855 x 1,095 mm, without mirrors",
+        "hi": "2,090 x 855 x 1,095 mm, बिना मिरर के",
+        "bn": "2,090 x 855 x 1,095 mm, মিরর ছাড়া"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "310 mm ventilated disc, twin-piston caliper",
+        "hi": "310 mm वेंटिलेटेड डिस्क, ट्विन-पिस्टन कैलिपर",
+        "bn": "310 mm ভেন্টিলেটেড ডিস্ক, টুইন-পিস্টন ক্যালিপার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "270 mm ventilated disc, single-piston caliper",
+        "hi": "270 mm वेंटिलेटेड डिस्क, सिंगल-पिस्टन कैलिपर",
+        "bn": "270 mm ভেন্টিলেটেড ডিস্ক, সিঙ্গল-পিস্টন ক্যালিপার"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel",
+        "hi": "डुअल-चैनल",
+        "bn": "ডুয়াল-চ্যানেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "43 mm telescopic forks, 140 mm travel",
+        "hi": "43 mm टेलिस्कोपिक फ़ोर्क, 140 mm ट्रैवल",
+        "bn": "43 mm টেলিস্কোপিক ফর্ক, 140 mm ট্র্যাভেল"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Linkage-type monoshock with adjustable preload, 150 mm travel",
+        "hi": "लिंकेज टाइप मोनोशॉक, एडजस्टेबल प्रीलोड, 150 mm ट्रैवल",
+        "bn": "লিঙ্কেজ টাইপ মনোশক, অ্যাডজাস্টেবল প্রিলোড, 150 mm ট্র্যাভেল"
+      },
+      "source": "a3"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "120/70 R17, tubeless, on an alloy wheel: Vredestein Centauro ST+ on the Apex, CEAT Gripp XL on the Dash and Flash",
+        "hi": "120/70 R17, ट्यूबलेस, अलॉय व्हील पर: Apex में Vredestein Centauro ST+, Dash और Flash में CEAT Gripp XL",
+        "bn": "120/70 R17, টিউবলেস, অ্যালয় হুইলে: Apex-এ Vredestein Centauro ST+, Dash ও Flash-এ CEAT Gripp XL"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "160/60 R17, tubeless, on an alloy wheel, of the same make as the front",
+        "hi": "160/60 R17, ट्यूबलेस, अलॉय व्हील पर, उसी कंपनी का जिसका अगला टायर है",
+        "bn": "160/60 R17, টিউবলেস, অ্যালয় হুইলে, সামনের টায়ার যে কোম্পানির সেটারই"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "All eight colours: LED headlamp and indicators, two ride modes, USB Type-C charging. Apex Red, Apex Black and Apex Green: lower aluminium handlebar, front cowl, removable rear seat cowl. Dash (Twilight Blue, Shadow Ash, Peix Bronze, Smoke Silver) and Flash (Brava Blue): 4-inch round TFT with Google Maps navigation and upright handlebar; Twilight Blue adds hand guards and a headlamp grille. For the Apex, Royal Enfield's text describes the same TFT, but the table on its page lists that display for the Dash and Flash, and ZigWheels lists an LCD meter without navigation",
+        "hi": "आठों रंगों में: LED हेडलैंप और इंडिकेटर, दो राइड मोड, USB Type-C चार्जिंग। Apex Red, Apex Black और Apex Green: नीचा एल्युमिनियम हैंडलबार, आगे काउल, हटाया जा सकने वाला पिछली सीट का काउल। Dash (Twilight Blue, Shadow Ash, Peix Bronze, Smoke Silver) और Flash (Brava Blue): Google Maps नेविगेशन वाला 4 इंच का गोल TFT और सीधे बैठकर चलाने वाला हैंडलबार; Twilight Blue में हैंड गार्ड और हेडलैंप ग्रिल भी। Apex के ब्योरे में Royal Enfield ने यही TFT बताया है, लेकिन उसी के पेज की टेबल में यह डिस्प्ले Dash और Flash के लिए लिखा है, और ZigWheels पर Apex के लिए बिना नेविगेशन वाला LCD मीटर दिया है",
+        "bn": "আটটা রঙেই: LED হেডল্যাম্প ও ইন্ডিকেটর, দুটো রাইড মোড, USB Type-C চার্জিং। Apex Red, Apex Black আর Apex Green: নিচু অ্যালুমিনিয়াম হ্যান্ডেলবার, সামনে কাউল, খোলা যায় এমন পিছনের সিট কাউল। Dash (Twilight Blue, Shadow Ash, Peix Bronze, Smoke Silver) আর Flash (Brava Blue): Google Maps নেভিগেশন সহ 4 ইঞ্চির গোল TFT আর সোজা হয়ে বসার হ্যান্ডেলবার; Twilight Blue-তে হ্যান্ড গার্ড আর হেডল্যাম্প গ্রিলও আছে। Apex-এর বিবরণে Royal Enfield একই TFT-র কথা বলেছে, কিন্তু তাদেরই পেজের টেবিলে এই ডিসপ্লে Dash আর Flash-এর জন্য লেখা, আর ZigWheels-এ Apex-এর জন্য নেভিগেশন ছাড়া LCD মিটার লেখা"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 30,000 km, as listed by ZigWheels",
+        "hi": "3 साल या 30,000 km, जैसा ZigWheels पर दिया है",
+        "bn": "3 বছর বা 30,000 km, ZigWheels-এর তালিকা অনুযায়ী"
+      },
+      "source": "z2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Apex Red",
+      "Apex Black",
+      "Apex Green",
+      "Twilight Blue",
+      "Shadow Ash",
+      "Peix Bronze",
+      "Smoke Silver",
+      "Brava Blue"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Guerrilla 450 is Royal Enfield's road-focused roadster with the same 452 cc liquid-cooled engine as the Himalayan 450, 17-inch wheels and a 780 mm seat. It comes as the Apex, Dash and Flash in eight colours. The Apex has a lower handlebar and road-biased tyres, and the other two seat the rider more upright.",
+    "hi": "Guerrilla 450, Royal Enfield की पक्की सड़क के लिए बनी रोडस्टर है, जिसमें Himalayan 450 वाला ही 452 cc का लिक्विड कूल्ड इंजन, 17 इंच के पहिए और 780 mm की सीट है। यह Apex, Dash और Flash वेरिएंट में, कुल आठ रंगों में आती है। Apex में नीचा हैंडलबार और सड़क के हिसाब से बने टायर हैं, जबकि बाकी दोनों में राइडर ज़्यादा सीधा बैठता है।",
+    "bn": "Guerrilla 450 হল Royal Enfield-এর পাকা রাস্তার রোডস্টার, এতে আছে Himalayan 450-এর সেই 452 cc লিকুইড কুলড ইঞ্জিন, 17 ইঞ্চির চাকা আর 780 mm উঁচু সিট। Apex, Dash আর Flash ভ্যারিয়েন্টে, মোট আটটা রঙে পাওয়া যায়। Apex-এ নিচু হ্যান্ডেলবার আর পাকা রাস্তার উপযোগী টায়ার, বাকি দুটোয় চালক বেশি সোজা হয়ে বসেন।"
+  },
+  "suits": {
+    "en": [
+      "Riders who want the Himalayan 450's engine for city streets and paved roads",
+      "Shorter riders who find the 800 mm seats of the KTM Dukes high",
+      "Riders moving up from a 350 cc bike who want more power"
+    ],
+    "hi": [
+      "जिन्हें शहर और पक्की सड़कों के लिए Himalayan 450 वाला इंजन चाहिए",
+      "कम कद वाले राइडर, जिन्हें KTM Duke की 800 mm की सीट ऊँची लगती है",
+      "350 cc की बाइक से आगे बढ़ने वाले, जिन्हें ज़्यादा पावर चाहिए"
+    ],
+    "bn": [
+      "যাঁরা শহর আর পাকা রাস্তার জন্য Himalayan 450-এর ইঞ্জিনটা চান",
+      "কম উচ্চতার রাইডার, যাঁদের KTM Duke-এর 800 mm সিট উঁচু লাগে",
+      "যাঁরা 350 cc বাইক ছেড়ে বেশি পাওয়ারের বাইকে যেতে চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "40 Nm of torque, against 32 Nm on the Speed 400, 33.5 Nm on the standard 390 Duke and 25 Nm on the 250 Duke",
+      "780 mm seat, lower than the Himalayan 450 (825 mm), Speed 400 (803 mm) and both KTM Dukes (800 mm)",
+      "Same 40.02 PS engine as the Himalayan 450 at a lower starting price",
+      "Dual-channel ABS and tubeless tyres in all eight colours"
+    ],
+    "hi": [
+      "40 Nm टॉर्क, जबकि Speed 400 में 32 Nm, साधारण 390 Duke में 33.5 Nm और 250 Duke में 25 Nm है",
+      "780 mm की सीट, जो Himalayan 450 (825 mm), Speed 400 (803 mm) और दोनों KTM Duke (800 mm) से नीची है",
+      "Himalayan 450 वाला ही 40.02 PS का इंजन, उससे कम शुरुआती कीमत पर",
+      "आठों रंगों में डुअल-चैनल ABS और ट्यूबलेस टायर"
+    ],
+    "bn": [
+      "40 Nm টর্ক, Speed 400-এ সেটা 32 Nm, সাধারণ 390 Duke-এ 33.5 Nm আর 250 Duke-এ 25 Nm",
+      "780 mm সিট, Himalayan 450 (825 mm), Speed 400 (803 mm) আর দুটো KTM Duke (800 mm)-এর চেয়ে নিচু",
+      "Himalayan 450-এর সেই 40.02 PS ইঞ্জিন, তার চেয়ে কম শুরুর দামে",
+      "আটটা রঙেই ডুয়াল-চ্যানেল ABS আর টিউবলেস টায়ার"
+    ]
+  },
+  "cons": {
+    "en": [
+      "11-litre tank, against 13 litres on the Speed 400, 15 on the KTM Dukes and 17 on the Himalayan 450",
+      "185 kg, heavier than the 390 Duke (168.3 kg), 250 Duke (162.8 kg) and Speed 400 (179 kg)",
+      "No traction control or quickshifter, both of which the 390 Duke has"
+    ],
+    "hi": [
+      "11 लीटर का टैंक, जबकि Speed 400 में 13, KTM Duke में 15 और Himalayan 450 में 17 लीटर का है",
+      "वज़न 185 kg, जो 390 Duke (168.3 kg), 250 Duke (162.8 kg) और Speed 400 (179 kg) से ज़्यादा है",
+      "ट्रैक्शन कंट्रोल और क्विकशिफ़्टर नहीं हैं, जबकि 390 Duke में दोनों मिलते हैं"
+    ],
+    "bn": [
+      "11 লিটারের ট্যাঙ্ক, Speed 400-এ সেটা 13, KTM Duke-এ 15 আর Himalayan 450-এ 17 লিটার",
+      "ওজন 185 kg, 390 Duke (168.3 kg), 250 Duke (162.8 kg) আর Speed 400 (179 kg)-এর চেয়ে বেশি",
+      "ট্র্যাকশন কন্ট্রোল আর কুইকশিফটার নেই, 390 Duke-এ দুটোই আছে"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Guerrilla 450 Apex, Dash and Flash?",
+        "hi": "Guerrilla 450 के Apex, Dash और Flash में क्या फ़र्क है?",
+        "bn": "Guerrilla 450-এর Apex, Dash আর Flash-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine, brakes and suspension are the same. The Apex has an aluminium handlebar set 56 mm lower and 57 mm further forward, a front cowl, a removable rear seat cowl and Vredestein road tyres, in red, black or green. The Dash and Flash have an upright riding position and CEAT tyres. The Dash comes in Twilight Blue, Shadow Ash, Peix Bronze and Smoke Silver, and the Flash only in Brava Blue. Twilight Blue also has hand guards and a headlamp grille.",
+        "hi": "इंजन, ब्रेक और सस्पेंशन एक जैसे हैं। Apex में एल्युमिनियम हैंडलबार है, जो 56 mm नीचे और 57 mm आगे लगा है, साथ में आगे काउल, हटाया जा सकने वाला पिछली सीट का काउल और सड़क के लिए बने Vredestein टायर; रंग लाल, काला या हरा। Dash और Flash में सीधे बैठकर चलाते हैं और टायर CEAT के हैं। Dash के रंग Twilight Blue, Shadow Ash, Peix Bronze और Smoke Silver हैं, और Flash सिर्फ़ Brava Blue में आता है। Twilight Blue में हैंड गार्ड और हेडलैंप ग्रिल भी मिलते हैं।",
+        "bn": "ইঞ্জিন, ব্রেক আর সাসপেনশন একই। Apex-এ অ্যালুমিনিয়াম হ্যান্ডেলবার 56 mm নিচে আর 57 mm সামনে বসানো, সঙ্গে সামনে কাউল, খোলা যায় এমন পিছনের সিট কাউল আর রাস্তার উপযোগী Vredestein টায়ার; রং লাল, কালো বা সবুজ। Dash আর Flash-এ সোজা হয়ে বসে চালাতে হয়, টায়ার CEAT-এর। Dash পাওয়া যায় Twilight Blue, Shadow Ash, Peix Bronze আর Smoke Silver রঙে, Flash শুধু Brava Blue-তে। Twilight Blue-তে হ্যান্ড গার্ড আর হেডল্যাম্প গ্রিলও আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Guerrilla 450 Apex have the TFT display with navigation?",
+        "hi": "क्या Guerrilla 450 Apex में नेविगेशन वाला TFT डिस्प्ले मिलता है?",
+        "bn": "Guerrilla 450 Apex-এ কি নেভিগেশন সহ TFT ডিসপ্লে আছে?"
+      },
+      "a": {
+        "en": "The sources disagree. Royal Enfield's page and brochure describe the Tripper Dash, a 4-inch TFT with Google Maps, on the Apex, and an Autocar India comparison says the same. But the specification table on Royal Enfield's page lists the TFT for the Dash and Flash, followed by a part-analogue meter with navigation as an option. ZigWheels lists an LCD meter without navigation for the three Apex colours, and Autocar India's variant table calls the Apex meter semi-digital. Look at the meter on the bike at the dealer before you book an Apex.",
+        "hi": "इस पर स्रोत एकमत नहीं हैं। Royal Enfield के पेज और ब्रोशर में Apex के साथ Tripper Dash बताया गया है, यानी Google Maps वाला 4 इंच का TFT, और Autocar India की एक तुलना में भी यही लिखा है। लेकिन Royal Enfield के पेज की स्पेसिफ़िकेशन टेबल में TFT को Dash और Flash का बताया गया है, और उसके नीचे एक डिजिटल-एनालॉग मीटर भी है, जिसमें नेविगेशन ऑप्शनल है। ZigWheels पर Apex के तीनों रंगों के लिए बिना नेविगेशन वाला LCD मीटर लिखा है, और Autocar India की वेरिएंट टेबल में Apex का मीटर सेमी-डिजिटल बताया गया है। Apex बुक करने से पहले डीलर के यहाँ बाइक का मीटर देख लें।",
+        "bn": "এ নিয়ে সূত্রগুলো একমত নয়। Royal Enfield-এর পেজ আর ব্রোশিওরে Apex-এর সঙ্গে Tripper Dash-এর কথা আছে, মানে Google Maps সহ 4 ইঞ্চির TFT, আর Autocar India-র একটা তুলনাতেও তাই লেখা। কিন্তু Royal Enfield-এর পেজের স্পেসিফিকেশন টেবিলে TFT-টা Dash আর Flash-এর বলে লেখা, আর তার নিচে একটা ডিজিটাল-অ্যানালগ মিটারও আছে, যাতে নেভিগেশন অপশনাল। ZigWheels-এ Apex-এর তিনটে রঙের জন্যই নেভিগেশন ছাড়া LCD মিটার লেখা, আর Autocar India-র ভ্যারিয়েন্ট টেবিলে Apex-এর মিটারকে সেমি-ডিজিটাল বলা হয়েছে। Apex বুক করার আগে ডিলারের কাছে বাইকের মিটারটা দেখে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Guerrilla 450 or Himalayan 450?",
+        "hi": "Guerrilla 450 लें या Himalayan 450?",
+        "bn": "Guerrilla 450 নাকি Himalayan 450?"
+      },
+      "a": {
+        "en": "Both have the same 452 cc, 40.02 PS engine. The Guerrilla is for paved roads: a 780 mm seat, 17-inch tubeless tyres, 185 kg and a lower price. The Himalayan is for rough roads and long trips: 230 mm of ground clearance against 169 mm, 200 mm of suspension travel at both ends and a 17-litre tank against 11 litres, but its seat is 825 mm high and it weighs 196 kg.",
+        "hi": "दोनों में 452 cc का 40.02 PS वाला एक ही इंजन है। Guerrilla पक्की सड़कों के लिए है: 780 mm की सीट, 17 इंच के ट्यूबलेस टायर, 185 kg वज़न और कम कीमत। Himalayan खराब रास्तों और लंबे सफ़र के लिए है: 169 mm के मुकाबले 230 mm का ग्राउंड क्लीयरेंस, आगे-पीछे 200 mm का सस्पेंशन ट्रैवल और 11 लीटर के मुकाबले 17 लीटर का टैंक, लेकिन उसकी सीट 825 mm ऊँची है और वज़न 196 kg है।",
+        "bn": "দুটোতেই একই 452 cc, 40.02 PS ইঞ্জিন। Guerrilla পাকা রাস্তার জন্য: 780 mm সিট, 17 ইঞ্চির টিউবলেস টায়ার, ওজন 185 kg আর দাম কম। Himalayan খারাপ রাস্তা আর লম্বা পথের জন্য: 169 mm-এর জায়গায় 230 mm গ্রাউন্ড ক্লিয়ারেন্স, সামনে-পিছনে 200 mm সাসপেনশন ট্র্যাভেল আর 11 লিটারের জায়গায় 17 লিটারের ট্যাঙ্ক, তবে তার সিট 825 mm উঁচু আর ওজন 196 kg।"
+      }
+    },
+    {
+      "q": {
+        "en": "Guerrilla 450, Triumph Speed 400 or KTM 390 Duke?",
+        "hi": "Guerrilla 450, Triumph Speed 400 या KTM 390 Duke, कौन सी लें?",
+        "bn": "Guerrilla 450, Triumph Speed 400 নাকি KTM 390 Duke?"
+      },
+      "a": {
+        "en": "The Guerrilla has more torque than either, 40 Nm, and the lowest seat of the three. The Speed 400 has 37 PS and a 13-litre tank, weighs 179 kg and starts at a lower price. The standard 390 Duke has 41.5 PS, weighs 168.3 kg and adds traction control, cornering ABS and a quickshifter, at a higher starting price. If you ride long distances, remember that the Guerrilla's tank holds 11 litres.",
+        "hi": "Guerrilla में टॉर्क दोनों से ज़्यादा, 40 Nm, है और सीट तीनों में सबसे नीची। Speed 400 में 37 PS और 13 लीटर का टैंक है, वज़न 179 kg है और शुरुआती कीमत कम है। साधारण 390 Duke में 41.5 PS है, वज़न 168.3 kg है और ट्रैक्शन कंट्रोल, कॉर्नरिंग ABS और क्विकशिफ़्टर भी मिलते हैं, पर शुरुआती कीमत ज़्यादा है। लंबी दूरी चलते हैं तो ध्यान रखें कि Guerrilla का टैंक 11 लीटर का है।",
+        "bn": "Guerrilla-র টর্ক দুটোর চেয়েই বেশি, 40 Nm, আর সিট তিনটের মধ্যে সবচেয়ে নিচু। Speed 400-এ 37 PS আর 13 লিটারের ট্যাঙ্ক, ওজন 179 kg, শুরুর দাম কম। সাধারণ 390 Duke-এ 41.5 PS, ওজন 168.3 kg, সঙ্গে ট্র্যাকশন কন্ট্রোল, কর্নারিং ABS আর কুইকশিফটারও আছে, তবে শুরুর দাম বেশি। লম্বা পথ চললে মনে রাখবেন, Guerrilla-র ট্যাঙ্ক 11 লিটারের।"
+      }
+    }
+  ],
+  "rivals": [
+    "royal-enfield-himalayan-450",
+    "triumph-speed-400",
+    "ktm-duke-390",
+    "ktm-250-duke"
+  ],
+  "owner_note": "New page. The lowest price agrees with the brand row (2,59,498). All eight are colour prices on Royal Enfield's page, labelled ex-showroom Chennai; the page holds the same amounts for Delhi and Mumbai, and ZigWheels Delhi (January 2027) is identical. Autocar India Delhi: Apex and Dash 2,49,194, Flash 2,72,479, about 4 percent lower, so no second figure. Two colours share the lowest price: Apex Red and Twilight Blue. Apex, Dash and Flash are the version names in Royal Enfield's brochure. CONFLICT on the Apex meter: Royal Enfield and two Autocar India articles say the TFT Tripper Dash; Royal Enfield's own web table gives the TFT to 'Dash & Flash' and has a second line for a digi-analogue cluster with an optional Tripper pod; ZigWheels says LCD without navigation and Autocar India's model page says semi-digital. Autocar India's variant table also marks navigation as No on the Dash, against its own text, Royal Enfield and ZigWheels; not used. Mileage: ZigWheels 29.5 (ARAI) for Dash and Flash and blank for the Apex; Autocar India around 29.6 in an answer that still names the older Analogue version; headline left empty. Road-test and owner mileage not used. Size and weight: ZigWheels lists 184 kg and 2,145 x 833 x 1,125 mm for all versions; Royal Enfield's figures are used. Top speed: ZigWheels 140 claimed; Autocar India 140 in its table and 160 to 170 in an answer. Older colours still named by Autocar India (Yellow Ribbon, Gold Dip, Playa Black, Smoke) are not on Royal Enfield's page and are left out. Warranty is from ZigWheels only."
+}

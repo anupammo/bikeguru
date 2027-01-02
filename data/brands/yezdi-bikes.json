@@ -67,7 +67,7 @@
       "price_from": 200877,
       "city": "Delhi",
       "source": "s3",
-      "model": null
+      "model": "yezdi-adventure"
     }
   ],
   "faqs": [
@@ -108,5 +108,5 @@
       }
     }
   ],
-  "owner_note": "Removed the unsourced museum and environment claims. Yezdi sells only three models now, so the table has three rows. Prices are from ZigWheels pages marked January 2027, not official, because the brand site refuses automated visits. No Yezdi model page exists on the site yet. Checker: Autocar India (December 2026) starts the Roadster at 1,96,950 and the Adventure at 2,04,950, against 1,99,969 and 2,00,877 on ZigWheels (January 2027). The newer page is used; the difference is stated in an FAQ."
+  "owner_note": "Removed the unsourced museum and environment claims. Yezdi sells only three models now, so the table has three rows. Prices are from ZigWheels pages marked January 2027, not official, because the brand site refuses automated visits. The Yezdi Adventure has a model page; the other two do not. Checker: Autocar India (December 2026) starts the Roadster at 1,96,950 and the Adventure at 2,04,950, against 1,99,969 and 2,00,877 on ZigWheels (January 2027). The newer page is used; the difference is stated in an FAQ."
 }

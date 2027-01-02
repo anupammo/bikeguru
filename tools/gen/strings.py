@@ -18,7 +18,7 @@ S = {
  'breadcrumb': ('Breadcrumb', 'ब्रेडक्रंब', 'ব্রেডক্রাম্ব'),
  # segments
  'seg_commuter': ('Commuter', 'कम्यूटर', 'কমিউটার'), 'seg_sports': ('Sports', 'स्पोर्ट्स', 'স্পোর্টস'), 'seg_naked': ('Naked', 'नेकेड', 'নেকেড'),
- 'seg_cruiser': ('Cruiser', 'क्रूज़र', 'ক্রুজার'), 'seg_roadster': ('Roadster', 'रोडस्टर', 'রোডস্টার'), 'seg_scooter': ('Scooter', 'स्कूटर', 'স্কুটার'), 'seg_adventure': ('Adventure', 'एडवेंचर', 'অ্যাডভেঞ্চার'),
+ 'seg_moped': ('Moped', 'मोपेड', 'মোপেড'), 'seg_cruiser': ('Cruiser', 'क्रूज़र', 'ক্রুজার'), 'seg_roadster': ('Roadster', 'रोडस्टर', 'রোডস্টার'), 'seg_scooter': ('Scooter', 'स्कूटर', 'স্কুটার'), 'seg_adventure': ('Adventure', 'एडवेंचर', 'অ্যাডভেঞ্চার'),
  'cng': ('CNG + petrol', 'CNG + पेट्रोल', 'CNG + পেট্রোল'), 'electric': ('Electric', 'इलेक्ट्रिक', 'ইলেকট্রিক'), 'petrol': ('Petrol', 'पेट्रोल', 'পেট্রোল'), 'discontinued': ('Discontinued', 'बंद हो चुकी', 'উৎপাদন বন্ধ'),
  # prices
  'from': ('From {p}', '{p} से शुरू', '{p} থেকে শুরু'), 'exshow': ('ex-showroom {c}', 'एक्स-शोरूम {c}', 'এক্স-শোরুম {c}'),
@@ -36,7 +36,7 @@ S = {
  'h_price': ('Price and variants', 'कीमत और वेरिएंट', 'দাম ও ভ্যারিয়েন্ট'), 'h_specs': ('Specifications', 'स्पेसिफ़िकेशन', 'স্পেসিফিকেশন'),
  'h_mileage': ('Mileage', 'माइलेज', 'মাইলেজ'), 'h_range': ('Range', 'रेंज', 'রেঞ্জ'), 'h_colours': ('Colours', 'रंग', 'রং'),
  'h_suits': ('Who it suits', 'किसके लिए सही है', 'কাদের জন্য মানানসই'), 'h_pros': ('Good points', 'खूबियाँ', 'ভালো দিক'), 'h_cons': ('Points to consider', 'ध्यान देने वाली बातें', 'যা ভেবে দেখা দরকার'),
- 'h_rivals': ('Rivals compared', 'मुकाबले के मॉडल से तुलना', 'প্রতিদ্বন্দ্বীদের সঙ্গে তুলনা'), 'h_emi': ('EMI example', 'EMI का उदाहरण', 'EMI-এর উদাহরণ'), 'h_faq': ('Questions and answers', 'सवाल-जवाब', 'প্রশ্ন ও উত্তর'),
+ 'h_rivals': ('Rivals compared', 'मुकाबले के मॉडल से तुलना', 'প্রতিদ্বন্দ্বীদের সঙ্গে তুলনা'), 'h_emi': ('EMI example', 'EMI का उदाहरण', 'EMI-র উদাহরণ'), 'h_faq': ('Questions and answers', 'सवाल-जवाब', 'প্রশ্ন ও উত্তর'),
  'h_related': ('Keep reading', 'आगे पढ़ें', 'আরও পড়ুন'), 'h_models': ('Models we cover in detail', 'इन मॉडल की पूरी जानकारी', 'যে মডেলগুলোর বিস্তারিত আছে'),
  'h_range_table': ('{b} models and starting prices', '{b} के मॉडल और शुरुआती कीमतें', '{b}-এর মডেল ও শুরুর দাম'), 'h_other_brands': ('Other brands', 'दूसरे ब्रांड', 'অন্য ব্র্যান্ড'),
  'h_latest': ('Prices checked recently', 'हाल में जाँची गई कीमतें', 'সম্প্রতি যাচাই করা দাম'), 'h_tools': ('Work out the cost', 'खर्च का हिसाब लगाएँ', 'খরচের হিসাব করুন'), 'h_popular': ('Popular comparisons', 'लोकप्रिय तुलनाएँ', 'জনপ্রিয় তুলনা'), 'h_budget': ('Browse by budget', 'बजट के हिसाब से देखें', 'বাজেট অনুযায়ী দেখুন'),
@@ -48,7 +48,7 @@ S = {
  'no_range': ('We have not found an official claimed range, so we do not show one.', 'आधिकारिक रेंज हमें नहीं मिली, इसलिए हम कोई आँकड़ा नहीं दे रहे।', 'কোম্পানির দাবি করা কোনও রেঞ্জ আমরা পাইনি, তাই কোনও সংখ্যা দিচ্ছি না।'),
  'fuel_cta': ('Work out your fuel cost', 'अपना पेट्रोल खर्च निकालें', 'আপনার জ্বালানি খরচ হিসাব করুন'), 'ev_cta': ('Compare running cost with petrol', 'चलाने के खर्च की पेट्रोल से तुलना करें', 'পেট্রোলের সঙ্গে খরচ তুলনা করুন'),
  'emi_text': ('For a price of {p}, a 20% down payment of {d} leaves a loan of {l}. At an assumed 10.5% a year for 36 months, the EMI is about {e}.', '{p} की कीमत पर 20% यानी {d} डाउन पेमेंट देने के बाद {l} का लोन बचता है। 10.5% सालाना ब्याज मानें और 36 महीने लें, तो EMI करीब {e} होगी।', '{p} দামে 20% অর্থাৎ {d} ডাউন পেমেন্ট দিলে {l} ঋণ থাকে। বছরে 10.5% সুদ ধরে 36 মাসে EMI হবে প্রায় {e}।'),
- 'emi_note': ('This is an example, not a loan offer. The rate is an assumption.', 'यह सिर्फ़ उदाहरण है, लोन का ऑफ़र नहीं। ब्याज दर मानी हुई है।', 'এটি শুধু উদাহরণ, ঋণের প্রস্তাব নয়। সুদের হার ধরে নেওয়া।'), 'emi_cta': ('Calculate your own EMI', 'अपनी EMI निकालें', 'নিজের EMI হিসাব করুন'),
+ 'emi_plan': ('The monthly battery plan, which this model needs, is extra and not included here.', 'इस मॉडल के लिए बैटरी का मासिक प्लान लेना ज़रूरी है; उसका खर्च इसमें शामिल नहीं है।', 'এই মডেলের জন্য মাসিক ব্যাটারি প্ল্যান নিতেই হয়; তার খরচ এখানে ধরা নেই।'), 'emi_note': ('This is an example, not a loan offer. The rate is an assumption.', 'यह सिर्फ़ उदाहरण है, लोन का ऑफ़र नहीं। ब्याज दर मानी हुई है।', 'এটি শুধু উদাহরণ, ঋণের প্রস্তাব নয়। সুদের হার ধরে নেওয়া।'), 'emi_cta': ('Calculate your own EMI', 'अपनी EMI निकालें', 'নিজের EMI হিসাব করুন'),
  'cmp_cta': ('Compare {a} and {b}', '{a} और {b} की तुलना करें', '{a} ও {b} তুলনা করুন'), 'vs': ('{a} vs {b}', '{a} बनाम {b}', '{a} বনাম {b}'),
  'photo_note': ('Photo for reference. Colours, graphics and details can differ from the bike on sale now.', 'फ़ोटो सिर्फ़ पहचान के लिए है। रंग, ग्राफ़िक्स और दूसरी बारीकियाँ अभी बिक रहे मॉडल से अलग हो सकती हैं।', 'ছবিটি শুধু চেনার জন্য। রং, গ্রাফিক্স ও খুঁটিনাটি এখন বিক্রি হওয়া মডেলের থেকে আলাদা হতে পারে।'),
  'duo_note': ('The line drawing shows the body style only.', 'लाइन वाला चित्र सिर्फ़ बॉडी स्टाइल दिखाता है।', 'রেখায় আঁকা ছবিটি শুধু বডি স্টাইল দেখায়।'),
@@ -73,7 +73,7 @@ S = {
  'fq_price': ('What is the price of the {n}?', '{n} की कीमत कितनी है?', '{n}-এর দাম কত?'),
  'fa_price1': ('The {n} costs {a} ex-showroom in {c}, checked on {d}. On-road prices are higher and depend on your state.', '{d} को जाँची गई {c} की एक्स-शोरूम कीमत {a} है। ऑन-रोड कीमत इससे ज़्यादा होगी और राज्य पर निर्भर है।', '{d} তারিখে যাচাই করা এক্স-শোরুম দাম ({c}) {a}। অন-রোড দাম এর চেয়ে বেশি এবং রাজ্যের উপর নির্ভর করে।'),
  'fa_price2': ('The {n} ranges from {a} to {b} ex-showroom in {c}, checked on {d}. On-road prices are higher and depend on your state.', '{d} को जाँची गई {c} की एक्स-शोरूम कीमत {a} से {b} तक है। ऑन-रोड कीमत इससे ज़्यादा होगी और राज्य पर निर्भर है।', '{d} তারিখে যাচাই করা এক্স-শোরুম দাম ({c}) {a} থেকে {b}। অন-রোড দাম এর চেয়ে বেশি এবং রাজ্যের উপর নির্ভর করে।'),
- 'fq_mil': ('What mileage does the {n} give?', '{n} का माइलेज कितना है?', '{n} কত মাইলেজ দেয়?'), 'fq_range': ('What is the range of the {n}?', '{n} एक चार्ज में कितना चलता है?', '{n} এক চার্জে কত কিমি চলে?'),
+ 'fq_mil': ('What mileage does the {n} give?', '{n} का माइलेज कितना है?', '{n} কত মাইলেজ দেয়?'), 'fq_range': ('What is the range of the {n}?', '{n} की रेंज कितनी है?', '{n} এক চার্জে কত কিমি চলে?'),
  'fa_mil': ('{v}. Expect less in city traffic.', '{v}। शहर के ट्रैफ़िक में इससे कम मानकर चलें।', '{v}। শহরের যানজটে এর চেয়ে কম পাবেন।'),
  # share
  'share': ('Share', 'शेयर करें', 'শেয়ার করুন'), 'share_t': ('Know someone buying a bike or scooter?', 'कोई बाइक या स्कूटर खरीदने वाला है?', 'চেনা কেউ বাইক বা স্কুটার কিনছেন?'), 'share_s': ('Send them this page with the checked date.', 'जाँच की तारीख के साथ यह पेज उन्हें भेजें।', 'যাচাইয়ের তারিখ সহ এই পাতাটি পাঠিয়ে দিন।'),

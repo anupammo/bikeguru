@@ -1,0 +1,422 @@
+{
+  "slug": "hero-passion-plus",
+  "brand": "hero-bikes",
+  "name": "Hero Passion+",
+  "short": "Passion+",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "commuter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Hero MotoCorp: Passion+ price in Delhi",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/passion-plus-price-in-delhi-in-del.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Hero MotoCorp: Passion+ product page",
+      "url": "https://www.heromotocorp.com/en-in/motorcycles/passion-plus.html",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s3",
+      "title": "Hero MotoCorp: Passion+ brochure (PDF)",
+      "url": "https://www.heromotocorp.com/content/dam/hero-commerce/in/en/products/executive/content-fragments/passion-plus/assets/phase-2-assets/brochure/passion-plus-digital-brochure.pdf",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Hero Passion Plus",
+      "url": "https://www.zigwheels.com/hero-bikes/passion-plus/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: Hero Passion Plus specifications",
+      "url": "https://www.zigwheels.com/hero-bikes/passion-plus/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Drum Brake OBD2B",
+      "price": 82213,
+      "source": "s1",
+      "note": {
+        "en": "Front drum brake, part-digital meter, no Bluetooth.",
+        "hi": "आगे ड्रम ब्रेक, आधा डिजिटल मीटर, Bluetooth नहीं।",
+        "bn": "সামনে ড্রাম ব্রেক, আংশিক ডিজিটাল মিটার, Bluetooth নেই।"
+      }
+    },
+    {
+      "name": "125 Million Edition",
+      "price": 82459,
+      "source": "s1",
+      "note": {
+        "en": "Front drum brake. ZigWheels lists no extra features over the Drum.",
+        "hi": "आगे ड्रम ब्रेक। ZigWheels के मुताबिक Drum से ज़्यादा कोई फ़ीचर नहीं।",
+        "bn": "সামনে ড্রাম ব্রেক। ZigWheels-এর তথ্য অনুযায়ী Drum-এর চেয়ে বাড়তি কোনও ফিচার নেই।"
+      }
+    },
+    {
+      "name": "Disc",
+      "price": 86013,
+      "source": "s1",
+      "note": {
+        "en": "Front disc brake and a full digital meter with Bluetooth call and SMS alerts.",
+        "hi": "आगे डिस्क ब्रेक और पूरा डिजिटल मीटर, Bluetooth कॉल और SMS अलर्ट के साथ।",
+        "bn": "সামনে ডিস্ক ব্রেক আর পুরো ডিজিটাল মিটার, সঙ্গে Bluetooth কল ও SMS অ্যালার্ট।"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are from Hero's Delhi price page on 2 January 2027, which carries no effective date. ZigWheels still shows older prices, ₹800 lower for each variant. Ask the dealer for the current figure.",
+    "hi": "ये कीमतें 2 जनवरी 2027 को Hero के दिल्ली वाले प्राइस पेज पर दी गई थीं। उस पेज पर यह नहीं लिखा कि कीमतें किस तारीख से लागू हैं। ZigWheels पर अभी पुरानी कीमतें दिख रही हैं, जो हर वेरिएंट में ₹800 कम हैं। ताज़ा कीमत डीलर से पूछ लें।",
+    "bn": "দামগুলো 2 জানুয়ারি 2027-এ Hero-র দিল্লির দামের পেজে দেওয়া ছিল, সেখানে কবে থেকে এই দাম চালু তা লেখা নেই। ZigWheels এখনও পুরনো দাম দেখাচ্ছে, প্রতিটা ভ্যারিয়েন্টে ₹800 কম। এখনকার দাম ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 97.2,
+    "power_ps": 8.0,
+    "torque_nm": 8.05,
+    "kerb_kg": 115,
+    "seat_mm": 790,
+    "tank_l": 11,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s2",
+  "mileage": {
+    "text": {
+      "en": "70 km/l on Hero's product page for both the Drum and the Disc. Hero's brochure and ZigWheels give 71 km/l.",
+      "hi": "70 km/l, Hero के प्रोडक्ट पेज पर, Drum और Disc दोनों के लिए। Hero के ब्रोशर और ZigWheels में 71 km/l दिया है।",
+      "bn": "70 km/l, Hero-র প্রোডাক্ট পেজে Drum আর Disc দুটোর জন্যই। Hero-র ব্রোশিওর আর ZigWheels-এ লেখা 71 km/l।"
+    },
+    "kind": "claimed",
+    "source": "s2"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "97.2 cc, single cylinder, air-cooled, 4-stroke, fuel injection",
+        "hi": "97.2 cc, सिंगल सिलेंडर, एयर कूल्ड, 4-स्ट्रोक, फ़्यूल इंजेक्शन",
+        "bn": "97.2 cc, সিঙ্গল সিলিন্ডার, এয়ার কুলড, 4-স্ট্রোক, ফুয়েল ইনজেকশন"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "97.2 cc",
+        "hi": "97.2 cc",
+        "bn": "97.2 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "5.9 kW (about 8 PS) at 8,000 rpm",
+        "hi": "5.9 kW (करीब 8 PS), 8,000 rpm पर",
+        "bn": "8,000 rpm-এ 5.9 kW (প্রায় 8 PS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "8.05 Nm at 6,000 rpm",
+        "hi": "8.05 Nm, 6,000 rpm पर",
+        "bn": "6,000 rpm-এ 8.05 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "4-speed",
+        "hi": "4-स्पीड",
+        "bn": "4-স্পিড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "11 litres",
+        "hi": "11 लीटर",
+        "bn": "11 লিটার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "115 kg (Drum Brake OBD2B, 125 Million Edition); 116 kg (Disc)",
+        "hi": "115 kg (Drum Brake OBD2B, 125 Million Edition); 116 kg (Disc)",
+        "bn": "115 kg (Drum Brake OBD2B, 125 Million Edition); 116 kg (Disc)"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "790 mm",
+        "hi": "790 mm",
+        "bn": "790 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "168 mm",
+        "hi": "168 mm",
+        "bn": "168 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,235 mm",
+        "hi": "1,235 mm",
+        "bn": "1,235 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,982 mm long, 770 mm wide, 1,087 mm high",
+        "hi": "1,982 mm लंबी, 770 mm चौड़ी, 1,087 mm ऊँची",
+        "bn": "লম্বায় 1,982 mm, চওড়ায় 770 mm, উচ্চতায় 1,087 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "130 mm drum (Drum Brake OBD2B, 125 Million Edition); 240 mm disc (Disc)",
+        "hi": "130 mm ड्रम (Drum Brake OBD2B, 125 Million Edition); 240 mm डिस्क (Disc)",
+        "bn": "130 mm ড্রাম (Drum Brake OBD2B, 125 Million Edition); 240 mm ডিস্ক (Disc)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum with integrated braking system",
+        "hi": "130 mm ड्रम, इंटीग्रेटेड ब्रेकिंग सिस्टम के साथ",
+        "bn": "130 mm ড্রাম, সঙ্গে ইন্টিগ্রেটেড ব্রেকিং সিস্টেম"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS; combined braking system (CBS)",
+        "hi": "ABS नहीं; कंबाइंड ब्रेकिंग सिस्टम (CBS)",
+        "bn": "ABS নেই; কম্বাইন্ড ব্রেকিং সিস্টেম (CBS)"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Twin-tube shock absorbers",
+        "hi": "ट्विन-ट्यूब शॉक एब्ज़ॉर्बर",
+        "bn": "টুইন-টিউব শক অ্যাবজর্বার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "80/100-18, tubeless",
+        "hi": "80/100-18, ट्यूबलेस",
+        "bn": "80/100-18, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "80/100-18, tubeless",
+        "hi": "80/100-18, ट्यूबलेस",
+        "bn": "80/100-18, টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "LED projector headlamp, i3S idle stop-start, self and kick start, USB charging port, utility box, side stand engine cut-off. Meter: part digital and part analogue, without Bluetooth, on the Drum Brake OBD2B and 125 Million Edition; full digital with Bluetooth call and SMS alerts on the Disc",
+        "hi": "LED प्रोजेक्टर हेडलैंप, i3S आइडल स्टॉप-स्टार्ट, सेल्फ़ और किक स्टार्ट, USB चार्जिंग पोर्ट, छोटा सामान रखने का बॉक्स, साइड स्टैंड इंजन कट-ऑफ़। मीटर: Drum Brake OBD2B और 125 Million Edition में आधा डिजिटल और आधा एनालॉग, Bluetooth के बिना; Disc में पूरा डिजिटल, Bluetooth कॉल और SMS अलर्ट के साथ",
+        "bn": "LED প্রোজেক্টর হেডল্যাম্প, i3S আইডল স্টপ-স্টার্ট, সেলফ ও কিক স্টার্ট, USB চার্জিং পোর্ট, ছোটখাটো জিনিস রাখার বক্স, সাইড স্ট্যান্ড ইঞ্জিন কাট-অফ। মিটার: Drum Brake OBD2B ও 125 Million Edition-এ কিছুটা ডিজিটাল, কিছুটা অ্যানালগ, Bluetooth নেই; Disc-এ পুরো ডিজিটাল, সঙ্গে Bluetooth কল ও SMS অ্যালার্ট"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "5 years or 70,000 km, whichever comes first",
+        "hi": "5 साल या 70,000 km, जो भी पहले हो",
+        "bn": "5 বছর বা 70,000 km, যেটা আগে হয়"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Black Heavy Grey",
+      "Black Nexus Blue",
+      "Black Brown Stripes",
+      "Sports Red Black",
+      "Industrial Dark Grey"
+    ],
+    "source": "s2"
+  },
+  "summary": {
+    "en": "The Hero Passion+ is a 97.2 cc commuter motorcycle with a 4-speed gearbox, an 11 litre tank and a 790 mm seat. Its engine figures match those of the Splendor+, which is a separate bike. The Disc version adds a front disc brake, a full digital meter and Bluetooth alerts.",
+    "hi": "Hero Passion+ 97.2 cc की कम्यूटर बाइक है, जिसमें 4-स्पीड गियरबॉक्स, 11 लीटर का टैंक और 790 mm ऊँची सीट है। इसके इंजन के आँकड़े Splendor+ जैसे ही हैं, लेकिन Splendor+ अलग बाइक है। Disc वेरिएंट में आगे डिस्क ब्रेक, पूरा डिजिटल मीटर और Bluetooth अलर्ट भी मिलते हैं।",
+    "bn": "Hero Passion+ একটা 97.2 cc কমিউটার মোটরসাইকেল, এতে আছে 4-স্পিড গিয়ারবক্স, 11 লিটারের ট্যাঙ্ক আর 790 mm উঁচু সিট। ইঞ্জিনের পাওয়ার ও টর্ক Splendor+-এর সমান, তবে Splendor+ আলাদা বাইক। Disc ভ্যারিয়েন্টে বাড়তি পাওয়া যায় সামনে ডিস্ক ব্রেক, পুরো ডিজিটাল মিটার আর Bluetooth অ্যালার্ট।"
+  },
+  "suits": {
+    "en": [
+      "Daily commuters who want fewer stops for fuel than on a smaller tank",
+      "Riders who go out after dark and want an LED projector headlamp on a 100 cc class bike",
+      "Buyers who want a front disc and phone alerts without moving up to a 125 cc bike"
+    ],
+    "hi": [
+      "रोज़ आने-जाने वाले, जो बार-बार पेट्रोल पंप पर नहीं रुकना चाहते",
+      "अँधेरे में चलाने वाले, जिन्हें 100 cc क्लास की बाइक में LED प्रोजेक्टर हेडलैंप चाहिए",
+      "जिन्हें 125 cc की बाइक लिए बिना आगे डिस्क ब्रेक और फ़ोन अलर्ट चाहिए"
+    ],
+    "bn": [
+      "যাঁরা রোজ যাতায়াত করেন আর বারবার পেট্রোল পাম্পে থামতে চান না",
+      "যাঁরা অন্ধকারেও চালান আর 100 cc ক্লাসের বাইকে LED প্রোজেক্টর হেডল্যাম্প চান",
+      "যাঁরা 125 cc বাইকে না গিয়েও সামনে ডিস্ক ব্রেক আর ফোন অ্যালার্ট চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "11 litre tank, against 9.8 litres on the Splendor+ and 9.6 litres on the HF Deluxe",
+      "Hero lists an LED projector headlamp for both the Drum and the Disc",
+      "A 240 mm front disc is offered, which no HF Deluxe has",
+      "Standard warranty of 5 years or 70,000 km, against 3 years or 42,000 km on the Honda Shine 125"
+    ],
+    "hi": [
+      "11 लीटर का टैंक, जबकि Splendor+ में 9.8 लीटर और HF Deluxe में 9.6 लीटर का है",
+      "Hero के मुताबिक Drum और Disc दोनों में LED प्रोजेक्टर हेडलैंप है",
+      "240 mm की आगे की डिस्क का विकल्प है, जो HF Deluxe के किसी वेरिएंट में नहीं है",
+      "5 साल या 70,000 km की स्टैंडर्ड वारंटी, जबकि Honda Shine 125 पर 3 साल या 42,000 km की है"
+    ],
+    "bn": [
+      "11 লিটারের ট্যাঙ্ক, Splendor+-এ 9.8 লিটার আর HF Deluxe-এ 9.6 লিটার",
+      "Hero-র তথ্য অনুযায়ী Drum আর Disc দুটোতেই LED প্রোজেক্টর হেডল্যাম্প আছে",
+      "সামনে 240 mm ডিস্ক নেওয়া যায়, HF Deluxe-এর কোনও ভ্যারিয়েন্টে সেটা নেই",
+      "স্ট্যান্ডার্ড ওয়ারেন্টি 5 বছর বা 70,000 km, Honda Shine 125-এ সেটা 3 বছর বা 42,000 km"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Starts at a higher price than the Splendor+ and the HF Deluxe, with the same engine power",
+      "About 8 PS and 4 gears, against 10.8 PS and 5 gears on the Honda Shine 125",
+      "Weighs 115 to 116 kg, a little more than the 112 kg Splendor+"
+    ],
+    "hi": [
+      "इंजन की पावर उतनी ही है, फिर भी शुरुआती कीमत Splendor+ और HF Deluxe से ज़्यादा है",
+      "पावर करीब 8 PS और 4 गियर, जबकि Honda Shine 125 में 10.8 PS और 5 गियर हैं",
+      "वज़न 115 से 116 kg है, यानी 112 kg की Splendor+ से थोड़ा ज़्यादा"
+    ],
+    "bn": [
+      "ইঞ্জিনের পাওয়ার একই, অথচ শুরুর দাম Splendor+ আর HF Deluxe-এর চেয়ে বেশি",
+      "পাওয়ার প্রায় 8 PS আর গিয়ার 4টে, Honda Shine 125-এ 10.8 PS আর 5টা গিয়ার",
+      "ওজন 115 থেকে 116 kg, 112 kg-র Splendor+-এর চেয়ে একটু বেশি"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Passion+ and the Splendor+?",
+        "hi": "Passion+ और Splendor+ में क्या फ़र्क है?",
+        "bn": "Passion+ আর Splendor+-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "They are separate Hero bikes with the same 97.2 cc engine size, power and torque. The Passion+ has a bigger tank, at 11 litres against 9.8, and a seat 5 mm higher. It is 3 kg heavier than the standard Splendor+ in its drum version.",
+        "hi": "दोनों Hero की अलग-अलग बाइकें हैं, लेकिन इंजन का साइज़ 97.2 cc, पावर और टॉर्क एक जैसे हैं। Passion+ का टैंक बड़ा है, 9.8 लीटर के मुकाबले 11 लीटर, और सीट 5 mm ऊँची है। इसका ड्रम वेरिएंट स्टैंडर्ड Splendor+ से 3 kg भारी है।",
+        "bn": "দুটো Hero-র আলাদা বাইক, তবে ইঞ্জিনের মাপ 97.2 cc, পাওয়ার আর টর্ক একই। Passion+-এর ট্যাঙ্ক বড়, 9.8 লিটারের জায়গায় 11 লিটার, আর সিট 5 mm উঁচু। এর ড্রাম ভ্যারিয়েন্ট সাধারণ Splendor+-এর চেয়ে 3 kg ভারী।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Passion+ has Bluetooth?",
+        "hi": "Passion+ के किस वेरिएंट में Bluetooth है?",
+        "bn": "Passion+-এর কোন ভ্যারিয়েন্টে Bluetooth আছে?"
+      },
+      "a": {
+        "en": "Only the Disc. It shows call and SMS alerts on a full digital meter. The Drum Brake OBD2B and the 125 Million Edition do not have Bluetooth.",
+        "hi": "सिर्फ़ Disc में। इसके पूरे डिजिटल मीटर पर कॉल और SMS के अलर्ट दिखते हैं। Drum Brake OBD2B और 125 Million Edition में Bluetooth नहीं है।",
+        "bn": "শুধু Disc-এ। এর পুরো ডিজিটাল মিটারে কল আর SMS অ্যালার্ট দেখা যায়। Drum Brake OBD2B আর 125 Million Edition-এ Bluetooth নেই।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Hero Passion+ have a disc brake?",
+        "hi": "क्या Hero Passion+ में डिस्क ब्रेक आता है?",
+        "bn": "Hero Passion+-এ কি ডিস্ক ব্রেক পাওয়া যায়?"
+      },
+      "a": {
+        "en": "Yes, on the Disc version, which has a 240 mm front disc. The Drum Brake OBD2B and the 125 Million Edition have a 130 mm front drum. All three have a 130 mm drum at the rear.",
+        "hi": "हाँ, Disc वेरिएंट में, जिसमें आगे 240 mm की डिस्क है। Drum Brake OBD2B और 125 Million Edition में आगे 130 mm का ड्रम है। तीनों में पीछे 130 mm का ड्रम है।",
+        "bn": "হ্যাঁ, Disc ভ্যারিয়েন্টে, এতে সামনে 240 mm ডিস্ক। Drum Brake OBD2B আর 125 Million Edition-এ সামনে 130 mm ড্রাম। তিনটেতেই পিছনে 130 mm ড্রাম।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the Passion+ have i3S?",
+        "hi": "क्या Passion+ में i3S है?",
+        "bn": "Passion+-এ কি i3S আছে?"
+      },
+      "a": {
+        "en": "Yes. Hero lists self start with i3S, its stop-start system, and a kick starter. i3S switches the engine off when the bike idles, for example at a red light, to save fuel.",
+        "hi": "हाँ। Hero के मुताबिक इसमें i3S वाला सेल्फ़ स्टार्ट और किक स्टार्ट दोनों हैं। i3S, Hero का स्टॉप-स्टार्ट सिस्टम है, जो रेड लाइट जैसी जगह पर रुकने पर फ़्यूल बचाने के लिए इंजन बंद कर देता है।",
+        "bn": "হ্যাঁ। Hero-র তথ্য অনুযায়ী এতে i3S-সহ সেলফ স্টার্ট আর কিক স্টার্ট দুটোই আছে। i3S হল Hero-র স্টপ-স্টার্ট সিস্টেম, লাল সিগন্যালের মতো জায়গায় দাঁড়ালে তেল বাঁচাতে এটা ইঞ্জিন বন্ধ করে দেয়।"
+      }
+    }
+  ],
+  "rivals": [
+    "hero-splendor-plus",
+    "hero-hf-deluxe",
+    "honda-shine-125"
+  ],
+  "owner_note": "New page. Prices read on Hero's Delhi page on 2 January 2027: Drum 82,213, 125 Million Edition 82,459, Disc 86,013; the lowest agrees with the brand row. ZigWheels: 81,413, 81,659 and 85,213, under 1 percent lower, so no second figure. Hero's product page carries old hidden figures (76,941 and 78,324), not used. Mileage: 70 on Hero's product page, 71 in Hero's brochure (June 2026) and on ZigWheels, so the headline is null. Hero's product page specification block writes the front brake as 'Disc 130mm/Disc 240mm'; its version table and the brochure say drum or disc, and ZigWheels gives 130 mm for the drum. Hero's page says IBS for the rear brake, the brochure says CBS. Colours are the five in the product page's data; the visible FAQ there names four, the brochure names Pearl Red, Nexus Blue, Heavy Grey and Dark Industrial Grey, and ZigWheels lists nine. The 125 Million Edition is not in Hero's version table: its weight, brake and lack of extra features come from ZigWheels. TVS Raider 125 left out of the rivals: it is a sportier and dearer 125. Checker, 2 January 2027: all three prices re-read. The ABS row is printed under the label 'ABS / CBS', so it now says CBS yes, ABS no, as in Hero's brochure and on ZigWheels."
+}

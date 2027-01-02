@@ -42,6 +42,13 @@
       "url": "https://www.autocarindia.com/bikes/suzuki/burgman-street-125",
       "official": false,
       "seen": "2027-01-02"
+    },
+    {
+      "id": "a3",
+      "title": "Autocar India, 26 March 2026: new Burgman teased",
+      "url": "https://www.autocarindia.com/bike-news/suzuki-burgman-new-generation-teased-ahead-of-launch-439294",
+      "official": false,
+      "seen": "2027-01-02"
     }
   ],
   "city": "Delhi",
@@ -60,10 +67,6 @@
       "name": "Burgman Street EX",
       "price": 114703,
       "source": "s2",
-      "also": {
-        "price": 107902,
-        "source": "a1"
-      },
       "note": {
         "en": "Engine auto stop-start, silent starter, 21.5 litre storage",
         "hi": "इंजन ऑटो स्टॉप-स्टार्ट, साइलेंट स्टार्टर, 21.5 लीटर स्टोरेज",
@@ -82,9 +85,9 @@
     }
   ],
   "price_note": {
-    "en": "The main prices are the Delhi ex-showroom figures in the price tables on Suzuki's two Burgman Street pages on 2 January 2027, and ZigWheels shows the same ones. The second figure for the EX is from Autocar India, updated on 25 December 2026, and is about 6 percent lower. Autocar India is also 2 to 3 percent lower for the other two versions.",
-    "hi": "मुख्य कीमतें दिल्ली की एक्स-शोरूम कीमतें हैं, जो 2 जनवरी 2027 को Suzuki के दोनों Burgman Street पेजों की प्राइस टेबल में दी गई थीं। ZigWheels पर भी यही कीमतें हैं। EX की दूसरी कीमत Autocar India से है, जो 25 दिसंबर 2026 को अपडेट हुई, और करीब 6 प्रतिशत कम है। बाकी दोनों वेरिएंट की कीमत भी Autocar India पर 2 से 3 प्रतिशत कम है।",
-    "bn": "মূল দামগুলো 2 জানুয়ারি 2027-এ Suzuki-র দুটো Burgman Street পেজের দামের টেবিলে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels-এও একই দাম দেখাচ্ছে। EX-এর দ্বিতীয় দামটা Autocar India-র, 25 ডিসেম্বর 2026-এ আপডেট করা, আর প্রায় 6 শতাংশ কম। বাকি দুটো ভ্যারিয়েন্টের দামও Autocar India-তে 2 থেকে 3 শতাংশ কম।"
+    "en": "These are the Delhi ex-showroom figures in the price tables on Suzuki's two Burgman Street pages on 2 January 2027, and ZigWheels shows the same ones. Autocar India's price table is about 6 percent lower for the EX and 2 to 3 percent lower for the other two versions. Its EX price is about the same as in its story of March 2026, so it is an older figure and we do not use it. Ask the dealer to confirm the price for your city.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 2 जनवरी 2027 को Suzuki के दोनों Burgman Street पेजों की प्राइस टेबल में दी गई थीं। ZigWheels पर भी यही कीमतें हैं। Autocar India की प्राइस टेबल में EX की कीमत करीब 6 प्रतिशत कम है और बाकी दोनों वेरिएंट की 2 से 3 प्रतिशत कम। वहाँ EX की कीमत लगभग वही है जो उसकी मार्च 2026 की खबर में थी, यानी पुरानी है, इसलिए हमने उसे नहीं लिया। अपने शहर की कीमत डीलर से पक्की कर लें।",
+    "bn": "এগুলো 2 জানুয়ারি 2027-এ Suzuki-র দুটো Burgman Street পেজের দামের টেবিলে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels-এও একই দাম দেখাচ্ছে। Autocar India-র দামের টেবিলে EX-এর দাম প্রায় 6 শতাংশ কম, আর বাকি দুটো ভ্যারিয়েন্টের দাম 2 থেকে 3 শতাংশ কম। সেখানে EX-এর দাম ওই সাইটেরই মার্চ 2026-এর খবরে দেওয়া দামের প্রায় সমান, মানে পুরনো, তাই সেটা আমরা নিইনি। নিজের শহরের দাম ডিলারের কাছে জেনে নিন।"
   },
   "headline": {
     "cc": 124,
@@ -436,7 +439,8 @@
   "rivals": [
     "suzuki-access-125",
     "tvs-ntorq-125",
-    "honda-activa-125"
+    "honda-activa-125",
+    "suzuki-avenis"
   ],
-  "owner_note": "New page. Delhi prices read in a browser from the price tables on Suzuki's two pages (state Delhi, first district, Central): Ride Connect Edition 1,05,444, Ride Connect TFT Edition 1,15,720, EX 1,14,703; both brand rows agree and ZigWheels is identical. Autocar India: EX 1,07,902 (6 percent lower, shown as a second figure), Ride Connect Edition 1,01,944 and Ride Connect TFT Edition 1,13,220 (2 to 3 percent lower, so note only). Headline figures are for the Ride Connect Edition. The title built from the model name is 61 characters. Mileage conflict: ZigWheels 48 as ARAI for every version, Autocar India 58.5 as ARAI, so the headline is empty; test and user figures are not used. The EX seems to keep the earlier body (our reading, not stated by Suzuki): its length, wheelbase, seat height, storage and weight differ. Suzuki does not give a rear drum size for the EX, and the 120 mm discs and drums ZigWheels lists for it contradict Suzuki's 190 mm disc. Suzuki calls the base meter a monochrome LED display, the press calls it an LCD, so the page says single-colour meter. Top speed conflict: Autocar India lists 95 km/h (Ride Connect TFT Edition); ZigWheels says 104 km/h in its text but leaves the field empty in its table. Both are shown. Colours: the picker on Suzuki's Burgman Street page has five single colours (Ride Connect Edition) and five with Luxe Copper (Ride Connect TFT Edition); Suzuki's EX picker shows three: Pearl Glacier White / Metallic Oort Gray (EX only), Metallic Matte Black No. 2 and Metallic Royal Bronze. Met. and Prl. are written out as Metallic and Pearl, as on the Access page. Warranty: Suzuki's EX page says the standard warranty is 2 years and the same for both; ZigWheels adds a 24,000 km limit for the EX. PS converted from kW for the two Ride Connect versions."
+  "owner_note": "New page. Delhi prices read in a browser from the price tables on Suzuki's two pages (state Delhi, first district, Central): Ride Connect Edition 1,05,444, Ride Connect TFT Edition 1,15,720, EX 1,14,703; both brand rows agree and ZigWheels is identical. Autocar India: EX 1,07,902 (6 percent lower; its story of 26 March 2026 already had 1.08 lakh, so this is an old price and the second figure was removed on 2 January 2027), Ride Connect Edition 1,01,944 and Ride Connect TFT Edition 1,13,220 (2 to 3 percent lower, so note only). Headline figures are for the Ride Connect Edition. The title built from the model name is 61 characters. Mileage conflict: ZigWheels 48 as ARAI for every version, Autocar India 58.5 as ARAI, so the headline is empty; test and user figures are not used. The EX seems to keep the earlier body (our reading, not stated by Suzuki): its length, wheelbase, seat height, storage and weight differ. Suzuki does not give a rear drum size for the EX, and the 120 mm discs and drums ZigWheels lists for it contradict Suzuki's 190 mm disc. Suzuki calls the base meter a monochrome LED display, the press calls it an LCD, so the page says single-colour meter. Top speed conflict: Autocar India lists 95 km/h (Ride Connect TFT Edition); ZigWheels says 104 km/h in its text but leaves the field empty in its table. Both are shown. Colours: the picker on Suzuki's Burgman Street page has five single colours (Ride Connect Edition) and five with Luxe Copper (Ride Connect TFT Edition); Suzuki's EX picker shows three: Pearl Glacier White / Metallic Oort Gray (EX only), Metallic Matte Black No. 2 and Metallic Royal Bronze. Met. and Prl. are written out as Metallic and Pearl, as on the Access page. Warranty: Suzuki's EX page says the standard warranty is 2 years and the same for both; ZigWheels adds a 24,000 km limit for the EX. PS converted from kW for the two Ride Connect versions."
 }

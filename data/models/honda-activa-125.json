@@ -64,9 +64,9 @@
     }
   ],
   "price_note": {
-    "en": "Prices are the Delhi ex-showroom figures on Honda's own pages on 1 January 2027. ZigWheels lists the same price for the Anniversary Edition and slightly lower ones for the DLX and H-Smart. The Anniversary Edition is the lowest-priced version, but it has its own page on Honda's site, so ask the dealer if it is in stock.",
-    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 1 जनवरी 2027 को Honda के अपने पेजों पर दी गई थीं। ZigWheels पर Anniversary Edition की कीमत यही है और DLX व H-Smart की थोड़ी कम। सबसे कम कीमत Anniversary Edition की है, लेकिन Honda की साइट पर उसका पेज अलग है, इसलिए डीलर से पूछ लें कि वह स्टॉक में है या नहीं।",
-    "bn": "দামগুলো 1 জানুয়ারি 2027-এ Honda-র নিজের পেজে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels-এ Anniversary Edition-এর দাম একই, DLX ও H-Smart-এর দাম একটু কম। সবচেয়ে কম দাম Anniversary Edition-এর, তবে Honda-র সাইটে তার পেজ আলাদা, তাই সেটা স্টকে আছে কি না ডিলারের কাছে জেনে নিন।"
+    "en": "Prices are the Delhi ex-showroom figures on Honda's own pages on 1 January 2027. ZigWheels lists the same prices. The Anniversary Edition is the lowest-priced version, but it has its own page on Honda's site, so ask the dealer if it is in stock.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 1 जनवरी 2027 को Honda के अपने पेजों पर दी गई थीं। ZigWheels पर भी यही कीमतें हैं। सबसे कम कीमत Anniversary Edition की है, लेकिन Honda की साइट पर उसका पेज अलग है, इसलिए डीलर से पूछ लें कि वह स्टॉक में है या नहीं।",
+    "bn": "দামগুলো 1 জানুয়ারি 2027-এ Honda-র নিজের পেজে দেওয়া দিল্লির এক্স-শোরুম দাম। ZigWheels-এও একই দাম। সবচেয়ে কম দাম Anniversary Edition-এর, তবে Honda-র সাইটে তার পেজ আলাদা, তাই সেটা স্টকে আছে কি না ডিলারের কাছে জেনে নিন।"
   },
   "headline": {
     "cc": 123.92,
@@ -413,8 +413,8 @@
   "rivals": [
     "tvs-jupiter-125",
     "suzuki-access-125",
-    "suzuki-burgman-street",
+    "yamaha-fascino-125",
     "honda-activa-110"
   ],
-  "owner_note": "New page. All three Delhi prices read on Honda's own pages opened in a browser: DLX 92,070 and H-Smart 96,130 on the Activa 125 page, Anniversary Edition 89,656 on its own page. ZigWheels (January 2027): 89,656 / 91,679 / 96,122. Autocar India Delhi page: 89,656 / 90,803 / 95,247. All under 5 percent apart, so no second figure. The Honda brand row now starts at 89,656, the Anniversary Edition; before this page it showed the DLX price, 92,070. Mileage: ZigWheels gives 47 km/l as the ARAI figure in its mileage section and specification page but 66.8 in its introduction, so the headline is empty; Autocar India has only user figures, not used. Bluetooth: ZigWheels lists it for the Anniversary Edition too, but Honda's page for that edition does not mention it, so only the H-Smart is named. Autocar India describes the TFT meter as an H-Smart feature; ZigWheels lists it on every version and Honda shows it on the Anniversary Edition as well. Headline weight is for the DLX and Anniversary Edition (H-Smart 106 kg). The Anniversary Edition page gives no seat height. Colours are for the main model. Honda's brochure could not be opened. PS converted from kW."
+  "owner_note": "New page. All three Delhi prices read on Honda's own pages opened in a browser: DLX 92,070 and H-Smart 96,130 on the Activa 125 page, Anniversary Edition 89,656 on its own page. ZigWheels (January 2027): 89,656 / 92,070 / 96,130, the same as Honda; an earlier check had 91,679 and 96,122. Autocar India Delhi page: 89,656 / 90,803 / 95,247. All under 5 percent apart, so no second figure. The Honda brand row now starts at 89,656, the Anniversary Edition; before this page it showed the DLX price, 92,070. Mileage: ZigWheels gives 47 km/l as the ARAI figure in its mileage section and specification page but 66.8 in its introduction, so the headline is empty; Autocar India has only user figures, not used. Bluetooth: ZigWheels lists it for the Anniversary Edition too, but Honda's page for that edition does not mention it, so only the H-Smart is named. Autocar India describes the TFT meter as an H-Smart feature; ZigWheels lists it on every version and Honda shows it on the Anniversary Edition as well. Headline weight is for the DLX and Anniversary Edition (H-Smart 106 kg). The Anniversary Edition page gives no seat height. Colours are for the main model. Honda's brochure could not be opened. PS converted from kW."
 }

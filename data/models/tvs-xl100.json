@@ -1,0 +1,473 @@
+{
+  "slug": "tvs-xl100",
+  "brand": "tvs-bikes",
+  "name": "TVS XL100",
+  "short": "XL100",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "moped",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "TVS: XL100 price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-xl100/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "TVS: XL100 Heavy Duty",
+      "url": "https://www.tvsmotor.com/tvs-xl100/tvs-xl100-heavy-duty",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s3",
+      "title": "TVS: XL100 HD Alloy",
+      "url": "https://www.tvsmotor.com/tvs-xl100/tvs-xl100-heavy-duty-alloy",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s4",
+      "title": "TVS: XL100 Heavy Duty i-Touchstart",
+      "url": "https://www.tvsmotor.com/tvs-xl100/tvs-xl100-heavy-duty-i-touch-start",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s5",
+      "title": "TVS: XL100 Win Edition",
+      "url": "https://www.tvsmotor.com/tvs-xl100/tvs-xl100-win-edition",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s6",
+      "title": "TVS: XL100 Comfort i-Touchstart",
+      "url": "https://www.tvsmotor.com/tvs-xl100/tvs-xl100-comfort-i-touch-start",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s7",
+      "title": "TVS: XL100 questions and answers",
+      "url": "https://www.tvsmotor.com/tvs-xl100/faq",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: TVS XL100",
+      "url": "https://www.zigwheels.com/tvs-bikes/xl100/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: TVS XL100 specifications",
+      "url": "https://www.zigwheels.com/tvs-bikes/xl100/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Heavy Duty",
+      "price": 48600,
+      "source": "s1",
+      "note": {
+        "en": "Kick start only.",
+        "hi": "सिर्फ़ किक स्टार्ट।",
+        "bn": "শুধু কিক স্টার্ট।"
+      }
+    },
+    {
+      "name": "Heavy Duty i-Touchstart",
+      "price": 57460,
+      "source": "s1",
+      "note": {
+        "en": "Adds electric start and a mobile charging port.",
+        "hi": "इलेक्ट्रिक स्टार्ट और मोबाइल चार्जिंग पोर्ट भी।",
+        "bn": "সঙ্গে ইলেকট্রিক স্টার্ট আর মোবাইল চার্জিং পোর্ট।"
+      }
+    },
+    {
+      "name": "Win Edition",
+      "price": 60680,
+      "source": "s1",
+      "note": {
+        "en": "Electric start, dual-tone seat and chrome mirrors.",
+        "hi": "इलेक्ट्रिक स्टार्ट, दो रंगों वाली सीट और क्रोम मिरर।",
+        "bn": "ইলেকট্রিক স্টার্ট, দুই রঙের সিট আর ক্রোম মিরর।"
+      }
+    },
+    {
+      "name": "Comfort i-Touchstart",
+      "price": 60980,
+      "source": "s1",
+      "note": {
+        "en": "Electric start and one long fixed seat with a back rest.",
+        "hi": "इलेक्ट्रिक स्टार्ट और बैक रेस्ट वाली एक लंबी फ़िक्स सीट।",
+        "bn": "ইলেকট্রিক স্টার্ট আর ব্যাক রেস্ট-সহ একটা লম্বা ফিক্সড সিট।"
+      }
+    },
+    {
+      "name": "HD Alloy",
+      "price": 62160,
+      "source": "s1",
+      "note": {
+        "en": "Electric start, alloy wheels, tubeless tyres and an LED headlamp.",
+        "hi": "इलेक्ट्रिक स्टार्ट, अलॉय व्हील, ट्यूबलेस टायर और LED हेडलैंप।",
+        "bn": "ইলেকট্রিক স্টার্ট, অ্যালয় হুইল, টিউবলেস টায়ার আর LED হেডল্যাম্প।"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "Prices are from TVS's own Delhi price page, and ZigWheels shows the same five. TVS's table also still carries an older Comfort version at ₹46,841, below the starting price the page itself gives. TVS no longer lists that version among its models, so it is left out. The same table has the Comfort i-Touchstart twice, at ₹60,480 and ₹60,980; we use the higher price, which ZigWheels also shows.",
+    "hi": "ये कीमतें TVS के दिल्ली वाले प्राइस पेज से ली गई हैं, और ZigWheels पर भी यही पाँचों कीमतें हैं। TVS के टेबल में ₹46,841 का एक पुराना Comfort वेरिएंट भी दिख रहा है, जो उसी पेज पर दी गई शुरुआती कीमत से कम है। TVS अब जो मॉडल गिनाती है, उनमें यह वेरिएंट नहीं है, इसलिए इसे यहाँ शामिल नहीं किया गया है। उसी टेबल में Comfort i-Touchstart दो बार है, ₹60,480 और ₹60,980 पर; हमने ज़्यादा वाली कीमत ली है, जो ZigWheels पर भी है।",
+    "bn": "দামগুলো TVS-এর নিজের দিল্লির দামের পেজ থেকে নেওয়া, ZigWheels-এও এই পাঁচটা দামই আছে। TVS-এর তালিকায় ₹46,841 দামের একটা পুরনো Comfort ভ্যারিয়েন্টও দেখাচ্ছে, যেটা ওই পেজেই দেওয়া শুরুর দামের চেয়ে কম। TVS এখন যে মডেলগুলোর নাম দেয় তাতে এই ভ্যারিয়েন্ট নেই, তাই এখানে রাখা হয়নি। ওই তালিকাতেই Comfort i-Touchstart দুবার আছে, ₹60,480 আর ₹60,980 দামে; আমরা বেশি দামটা নিয়েছি, ZigWheels-এও সেটাই আছে।"
+  },
+  "headline": {
+    "cc": 99.7,
+    "power_ps": 4.35,
+    "torque_nm": 6.5,
+    "kerb_kg": 88,
+    "seat_mm": 787,
+    "tank_l": 4,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s2",
+  "headline_for": "Heavy Duty",
+  "mileage": {
+    "text": {
+      "en": "65 km/l for every variant in ZigWheels' price list, or 80 km/l in the introduction on the same page. ZigWheels calls both the ARAI figure. TVS gives no km/l figure.",
+      "hi": "65 km/l, ZigWheels की प्राइस लिस्ट में हर वेरिएंट के लिए; उसी पेज के परिचय में 80 km/l लिखा है। ZigWheels दोनों को ARAI का आँकड़ा बताता है। TVS ने km/l का कोई आँकड़ा नहीं दिया है।",
+      "bn": "65 km/l, ZigWheels-এর দামের তালিকায় সব ভ্যারিয়েন্টের জন্য; ওই পেজেরই ভূমিকায় লেখা 80 km/l। ZigWheels দুটোকেই ARAI মাইলেজ বলেছে। TVS km/l-এ কোনও সংখ্যা দেয়নি।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "99.7 cc, single cylinder, air-cooled, 4-stroke, fuel injection",
+        "hi": "99.7 cc, सिंगल सिलेंडर, एयर कूल्ड, 4-स्ट्रोक, फ़्यूल इंजेक्शन",
+        "bn": "99.7 cc, সিঙ্গল সিলিন্ডার, এয়ার কুলড, 4-স্ট্রোক, ফুয়েল ইনজেকশন"
+      },
+      "source": "s7"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "99.7 cc",
+        "hi": "99.7 cc",
+        "bn": "99.7 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "3.2 kW (4.35 PS) at 6,000 rpm",
+        "hi": "3.2 kW (4.35 PS), 6,000 rpm पर",
+        "bn": "6,000 rpm-এ 3.2 kW (4.35 PS)"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "6.5 Nm at 3,500 rpm",
+        "hi": "6.5 Nm, 3,500 rpm पर",
+        "bn": "3,500 rpm-এ 6.5 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "Single speed with a centrifugal clutch; no gears to change",
+        "hi": "सिंगल स्पीड, सेंट्रीफ़्यूगल क्लच के साथ; गियर नहीं बदलने पड़ते",
+        "bn": "সিঙ্গল স্পিড, সেন্ট্রিফিউগাল ক্লাচ; গিয়ার বদলাতে হয় না"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s7"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "About 58 km/h, says TVS; ZigWheels lists 65 km/h as the claimed figure",
+        "hi": "TVS के मुताबिक करीब 58 km/h; ZigWheels पर कंपनी का दावा 65 km/h लिखा है",
+        "bn": "TVS-এর তথ্য অনুযায়ী প্রায় 58 km/h; ZigWheels-এ কোম্পানির দাবি হিসেবে 65 km/h লেখা"
+      },
+      "source": "s7"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "4 litres, including 1.25 litres of reserve",
+        "hi": "4 लीटर, जिसमें 1.25 लीटर रिज़र्व शामिल है",
+        "bn": "4 লিটার, এর মধ্যে 1.25 লিটার রিজার্ভ"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "88 kg (Heavy Duty); 89 kg (Heavy Duty i-Touchstart, Win Edition, Comfort i-Touchstart, HD Alloy)",
+        "hi": "88 kg (Heavy Duty); 89 kg (Heavy Duty i-Touchstart, Win Edition, Comfort i-Touchstart, HD Alloy)",
+        "bn": "88 kg (Heavy Duty); 89 kg (Heavy Duty i-Touchstart, Win Edition, Comfort i-Touchstart, HD Alloy)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "787 mm",
+        "hi": "787 mm",
+        "bn": "787 mm"
+      },
+      "source": "s7"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "145 mm on TVS's questions page; 150 mm on its HD Alloy page",
+        "hi": "TVS के सवाल-जवाब वाले पेज पर 145 mm; HD Alloy के पेज पर 150 mm",
+        "bn": "TVS-এর প্রশ্নোত্তরের পেজে 145 mm; HD Alloy-এর পেজে 150 mm"
+      },
+      "source": "s7"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,228 mm",
+        "hi": "1,228 mm",
+        "bn": "1,228 mm"
+      },
+      "source": "s6"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,895 mm long, 670 mm wide, 1,077 mm high",
+        "hi": "1,895 mm लंबी, 670 mm चौड़ी, 1,077 mm ऊँची",
+        "bn": "লম্বায় 1,895 mm, চওড়ায় 670 mm, উচ্চতায় 1,077 mm"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "110 mm drum",
+        "hi": "110 mm ड्रम",
+        "bn": "110 mm ড্রাম"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "110 mm drum with synchronised braking (SBT)",
+        "hi": "110 mm ड्रम, सिंक्रोनाइज़्ड ब्रेकिंग (SBT) के साथ",
+        "bn": "110 mm ড্রাম, সঙ্গে সিঙ্ক্রোনাইজড ব্রেকিং (SBT)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic, spring type",
+        "hi": "टेलिस्कोपिक, स्प्रिंग वाला",
+        "bn": "টেলিস্কোপিক, স্প্রিং টাইপ"
+      },
+      "source": "s5"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Swingarm with hydraulic shock absorbers",
+        "hi": "स्विंगआर्म, हाइड्रोलिक शॉक एब्ज़ॉर्बर के साथ",
+        "bn": "সুইংআর্ম, সঙ্গে হাইড্রলিক শক অ্যাবজর্বার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "2.5-16; tubeless on the HD Alloy",
+        "hi": "2.5-16; HD Alloy में ट्यूबलेस",
+        "bn": "2.5-16; HD Alloy-এ টিউবলেস"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "2.5-16; tubeless on the HD Alloy",
+        "hi": "2.5-16; HD Alloy में ट्यूबलेस",
+        "bn": "2.5-16; HD Alloy-এ টিউবলেস"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "On all five versions: 150 kg payload, low-fuel light and a sensor that stops the engine after a fall. Starting: kick only on the Heavy Duty; i-Touchstart electric start on the Heavy Duty i-Touchstart, Win Edition, Comfort i-Touchstart and HD Alloy. Seat: removable rear seat on the Heavy Duty, Heavy Duty i-Touchstart, Win Edition and HD Alloy; fixed on the Comfort i-Touchstart. Headlamp: LED on the HD Alloy, bulb on the other four. Mobile charging port: on the page of every version except the Heavy Duty, though TVS also calls it an optional accessory",
+        "hi": "पाँचों वेरिएंट में: 150 kg तक वज़न ले जाने की क्षमता, कम पेट्रोल की चेतावनी वाली लाइट और गिरने पर इंजन बंद करने वाला सेंसर। स्टार्ट: Heavy Duty में सिर्फ़ किक; Heavy Duty i-Touchstart, Win Edition, Comfort i-Touchstart और HD Alloy में i-Touchstart इलेक्ट्रिक स्टार्ट। सीट: Heavy Duty, Heavy Duty i-Touchstart, Win Edition और HD Alloy में पीछे की सीट निकाली जा सकती है; Comfort i-Touchstart में सीट फ़िक्स है। हेडलैंप: HD Alloy में LED, बाकी चारों में बल्ब वाला। मोबाइल चार्जिंग पोर्ट: Heavy Duty को छोड़कर हर वेरिएंट के पेज पर दिया है, हालाँकि TVS इसे वैकल्पिक एक्सेसरी भी बताती है",
+        "bn": "পাঁচটা ভ্যারিয়েন্টেই: 150 kg পর্যন্ত ওজন বইবার ক্ষমতা, তেল কমলে সতর্ক করার আলো আর পড়ে গেলে ইঞ্জিন বন্ধ করার সেন্সর। স্টার্ট: Heavy Duty-তে শুধু কিক; Heavy Duty i-Touchstart, Win Edition, Comfort i-Touchstart ও HD Alloy-এ i-Touchstart ইলেকট্রিক স্টার্ট। সিট: Heavy Duty, Heavy Duty i-Touchstart, Win Edition ও HD Alloy-এ পিছনের সিট খোলা যায়; Comfort i-Touchstart-এ সিট ফিক্সড। হেডল্যাম্প: HD Alloy-এ LED, বাকি চারটেতে বাল্ব। মোবাইল চার্জিং পোর্ট: Heavy Duty বাদে সব ভ্যারিয়েন্টের পেজে দেওয়া আছে, যদিও TVS এটাকে ঐচ্ছিক অ্যাকসেসরিও বলেছে"
+      },
+      "source": "s7"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 36,000 km, whichever comes first",
+        "hi": "3 साल या 36,000 km, जो भी पहले हो",
+        "bn": "3 বছর বা 36,000 km, যেটা আগে হয়"
+      },
+      "source": "s7"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Black",
+      "Blue",
+      "Green",
+      "Red",
+      "Mineral Purple",
+      "Grey",
+      "Mint Blue",
+      "Delight Blue"
+    ],
+    "source": "s4"
+  },
+  "summary": {
+    "en": "The TVS XL100 is a moped, not a motorcycle: it has a 99.7 cc engine, a single speed and no gears to change. It weighs 88 to 89 kg, and TVS rates it to carry 150 kg. It is made for short trips and for moving goods at low speeds.",
+    "hi": "TVS XL100 मोपेड है, मोटरसाइकल नहीं: इसमें 99.7 cc का इंजन और सिंगल स्पीड है, गियर नहीं बदलने पड़ते। इसका वज़न 88 से 89 kg है, और TVS के मुताबिक यह 150 kg तक वज़न ले जा सकती है। यह छोटी दूरी और कम स्पीड पर सामान ढोने के लिए बनी है।",
+    "bn": "TVS XL100 একটা মোপেড, মোটরসাইকেল নয়: এতে 99.7 cc ইঞ্জিন আর সিঙ্গল স্পিড, গিয়ার বদলাতে হয় না। ওজন 88 থেকে 89 kg, আর TVS-এর তথ্য অনুযায়ী এটা 150 kg পর্যন্ত ওজন বইতে পারে। অল্প দূরত্বের যাতায়াত আর কম স্পিডে মালপত্র বওয়ার জন্য তৈরি।"
+  },
+  "suits": {
+    "en": [
+      "Shopkeepers, farmers and delivery riders who carry goods over short distances",
+      "Riders who do not want to use a clutch or change gears",
+      "People who find a 110 kg motorcycle too heavy to handle"
+    ],
+    "hi": [
+      "दुकानदार, किसान और डिलीवरी करने वाले, जो थोड़ी दूरी तक सामान ले जाते हैं",
+      "जो क्लच दबाना और गियर बदलना नहीं चाहते",
+      "जिन्हें 110 kg की मोटरसाइकल सँभालना भारी लगता है"
+    ],
+    "bn": [
+      "দোকানদার, কৃষক আর ডেলিভারির কাজ করা মানুষ, যাঁরা অল্প দূরত্বে মালপত্র নিয়ে যান",
+      "যাঁরা ক্লাচ চাপতে বা গিয়ার বদলাতে চান না",
+      "110 kg-র মোটরসাইকেল সামলানো যাঁদের কাছে ভারী লাগে"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Weighs 88 to 89 kg, against 110 to 112 kg for the Hero HF Deluxe",
+      "No clutch lever or gears to work in traffic",
+      "The rear seat comes off for cargo on every version except the Comfort i-Touchstart",
+      "TVS rates it to carry 150 kg"
+    ],
+    "hi": [
+      "वज़न 88 से 89 kg है, जबकि Hero HF Deluxe का 110 से 112 kg है",
+      "ट्रैफ़िक में क्लच दबाने या गियर बदलने की ज़रूरत नहीं",
+      "Comfort i-Touchstart को छोड़कर हर वेरिएंट में सामान रखने के लिए पीछे की सीट निकाली जा सकती है",
+      "TVS के मुताबिक 150 kg तक वज़न ले जा सकती है"
+    ],
+    "bn": [
+      "ওজন 88 থেকে 89 kg, Hero HF Deluxe-এর ওজন 110 থেকে 112 kg",
+      "ট্র্যাফিকে ক্লাচ চাপা বা গিয়ার বদলানোর ঝামেলা নেই",
+      "Comfort i-Touchstart বাদে সব ভ্যারিয়েন্টেই মাল রাখার জন্য পিছনের সিট খোলা যায়",
+      "TVS-এর তথ্য অনুযায়ী 150 kg পর্যন্ত ওজন বইতে পারে"
+    ]
+  },
+  "cons": {
+    "en": [
+      "TVS gives a top speed of about 58 km/h, against 90 km/h for the Radeon, so it is not for highways",
+      "4 litre tank, against 9.6 litres on the HF Deluxe and 10 litres on the Radeon",
+      "Tubeless tyres only on the HD Alloy, while every HF Deluxe and Radeon has them"
+    ],
+    "hi": [
+      "TVS के मुताबिक टॉप स्पीड करीब 58 km/h है, जबकि Radeon की 90 km/h है, इसलिए यह हाईवे के लिए नहीं है",
+      "4 लीटर का टैंक, जबकि HF Deluxe में 9.6 लीटर और Radeon में 10 लीटर का है",
+      "ट्यूबलेस टायर सिर्फ़ HD Alloy में हैं, जबकि HF Deluxe और Radeon के हर वेरिएंट में मिलते हैं"
+    ],
+    "bn": [
+      "TVS-এর তথ্য অনুযায়ী টপ স্পিড প্রায় 58 km/h, Radeon-এর 90 km/h, তাই হাইওয়ের জন্য নয়",
+      "4 লিটারের ট্যাঙ্ক, HF Deluxe-এ 9.6 লিটার আর Radeon-এ 10 লিটার",
+      "টিউবলেস টায়ার শুধু HD Alloy-এ, HF Deluxe আর Radeon-এর সব ভ্যারিয়েন্টেই সেটা আছে"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Is the TVS XL100 a moped or a scooter?",
+        "hi": "TVS XL100 मोपेड है या स्कूटर?",
+        "bn": "TVS XL100 মোপেড নাকি স্কুটার?"
+      },
+      "a": {
+        "en": "It is a moped, and TVS sells it under that heading. Like a scooter it needs no gear changes, but it has larger 16-inch wheels and a chain drive.",
+        "hi": "यह मोपेड है, और TVS इसे इसी नाम से बेचती है। स्कूटर की तरह इसमें भी गियर नहीं बदलने पड़ते, लेकिन इसके पहिए बड़े हैं, 16 इंच के, और यह चेन से चलती है।",
+        "bn": "এটা মোপেড, TVS-ও একে মোপেড হিসেবেই বিক্রি করে। স্কুটারের মতো এতেও গিয়ার বদলাতে হয় না, তবে এর চাকা বড়, 16 ইঞ্চির, আর এটা চেনে চলে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which XL100 versions have electric start?",
+        "hi": "XL100 के किन वेरिएंट में इलेक्ट्रिक स्टार्ट है?",
+        "bn": "XL100-এর কোন কোন ভ্যারিয়েন্টে ইলেকট্রিক স্টার্ট আছে?"
+      },
+      "a": {
+        "en": "The Heavy Duty i-Touchstart, Win Edition, Comfort i-Touchstart and HD Alloy have TVS's i-Touchstart electric start. The Heavy Duty has a kick starter only.",
+        "hi": "Heavy Duty i-Touchstart, Win Edition, Comfort i-Touchstart और HD Alloy में TVS का i-Touchstart इलेक्ट्रिक स्टार्ट है। Heavy Duty में सिर्फ़ किक स्टार्ट है।",
+        "bn": "Heavy Duty i-Touchstart, Win Edition, Comfort i-Touchstart আর HD Alloy-এ TVS-এর i-Touchstart ইলেকট্রিক স্টার্ট আছে। Heavy Duty-তে শুধু কিক স্টার্ট।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the difference between the Heavy Duty and the Comfort?",
+        "hi": "Heavy Duty और Comfort में क्या फ़र्क है?",
+        "bn": "Heavy Duty আর Comfort-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The Heavy Duty versions have a rear seat that comes off to make room for goods. The Comfort i-Touchstart has one long fixed seat with a back rest, so it suits two people better than cargo. The engine figures are the same.",
+        "hi": "Heavy Duty वाले वेरिएंट में पीछे की सीट निकालकर सामान की जगह बनाई जा सकती है। Comfort i-Touchstart में बैक रेस्ट वाली एक लंबी फ़िक्स सीट है, इसलिए यह सामान से ज़्यादा दो लोगों की सवारी के लिए ठीक है। इंजन के आँकड़े एक जैसे हैं।",
+        "bn": "Heavy Duty ভ্যারিয়েন্টগুলোতে পিছনের সিট খুলে মালপত্রের জায়গা করা যায়। Comfort i-Touchstart-এ ব্যাক রেস্ট-সহ একটা লম্বা ফিক্সড সিট, তাই মাল বওয়ার চেয়ে দুজনে চড়ার জন্য বেশি মানানসই। ইঞ্জিনের পাওয়ার ও টর্ক একই।"
+      }
+    },
+    {
+      "q": {
+        "en": "How much weight can the TVS XL100 carry?",
+        "hi": "TVS XL100 कितना वज़न ले जा सकती है?",
+        "bn": "TVS XL100 কত ওজন বইতে পারে?"
+      },
+      "a": {
+        "en": "TVS gives a rated payload of 150 kg for all five versions. Payload means everything on board, so count the rider and any passenger as well as the goods.",
+        "hi": "TVS के मुताबिक पाँचों वेरिएंट 150 kg तक वज़न ले जा सकते हैं। इसका मतलब गाड़ी पर रखा कुल भार है, इसलिए सामान के साथ चलाने वाले और पीछे बैठने वाले का वज़न भी गिनें।",
+        "bn": "TVS-এর তথ্য অনুযায়ী পাঁচটা ভ্যারিয়েন্টই 150 kg পর্যন্ত ওজন বইতে পারে। এর মানে গাড়ির উপর চাপানো মোট ওজন, তাই মালপত্রের সঙ্গে চালক আর পিছনের যাত্রীর ওজনও ধরুন।"
+      }
+    }
+  ],
+  "rivals": [
+    "hero-hf-deluxe",
+    "tvs-radeon"
+  ],
+  "owner_note": "New page. The XL100 is a moped, and both this file and the brand row use the segment moped. Prices on TVS's Delhi page on 2 January 2027: Heavy Duty 48,600, HD i-Touchstart 57,460, Win Edition 60,680, Comfort i-Touchstart 60,980, HD Alloy 62,160; TVS's price service for Delhi and ZigWheels agree, and the lowest matches the brand row. TVS's table also holds old rows, left out: Comfort 46,841 (twice) and a second Comfort i-Touchstart at 60,480. TVS's questions page quotes a start of about 42,400 and an optional charging port; the version pages list the port as equipment. Mileage: TVS has only '15% more', no km/l. ZigWheels gives 65 (ARAI) in its table, specification page and variant list but 80 in its opening paragraph, so the headline is null. Top speed: 58 on TVS's questions and HD Alloy pages, 65 on ZigWheels. Ground clearance: 145 and 150 on TVS pages, 158 on ZigWheels. ZigWheels says the Win Edition is kick start only, but TVS's page for it describes i-Touchstart. TVS writes the output as 4.3 bhp, 4.35 PS or 4.4 PS for the same 3.2 kW. Tyres with tubes on the other four are as ZigWheels has them for the range. Warranty is from TVS's questions page. Colours are the picker names on the five version pages; ZigWheels also lists Luster Gold and Beaver Brown. Checker, 2 January 2027: TVS's price service for Delhi returns only the five prices used here, without the old Comfort row or the 60,480 one. ZigWheels calls both 65 and 80 km/l the ARAI figure."
+}

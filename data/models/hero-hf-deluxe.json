@@ -431,7 +431,9 @@
   ],
   "rivals": [
     "hero-splendor-plus",
-    "honda-shine-125"
+    "honda-shine-125",
+    "honda-shine-100",
+    "tvs-radeon"
   ],
   "owner_note": "New page. All five prices are from Hero's Delhi price page; Hero raised all but the All Black by 500 at the start of January 2027, and ZigWheels still has the old figures (the Pro on its own ZigWheels page). Autocar India, read before the rise, is about 1 to 2.5 percent lower (58,977 / 62,777 / 67,984 / 69,367 / 71,470), so no second figure. Mileage conflict to confirm: Hero's mileage page says 68 km/l ARAI, Hero's product page shows 72, ZigWheels lists 70 and Autocar India 68; the page uses 68 because Hero names the ARAI test there. Hero's product page prints one spec table, which includes the Pro's LED headlamp; engine, size and brake figures match ZigWheels for the normal versions. Hero gives 112 kg; ZigWheels gives 110 kg for the two kick-start versions. Self start on the Pro is from Hero's spec table. ZigWheels lists a low fuel warning lamp on every version, so it is not given as a Pro extra. Hero's brochure says the Pro also has i3S. Colour names are from the data in Hero's product page, with a repeat removed; ZigWheels has the same names. HF Deluxe Flex Fuel left out: it is a separate row in the brand file."
 }

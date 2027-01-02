@@ -1,0 +1,429 @@
+{
+  "slug": "tvs-orbiter",
+  "brand": "tvs-bikes",
+  "name": "TVS Orbiter",
+  "short": "TVS Orbiter",
+  "status": "on-sale",
+  "fuel": "electric",
+  "segment": "scooter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "TVS: Orbiter product page with price by city",
+      "url": "https://www.tvsmotor.com/electric-scooters/tvs-orbiter",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "TVS: Orbiter brochure (PDF)",
+      "url": "https://www.tvsmotor.com/electric-scooters/tvs-orbiter/-/media/Vehicles/Feature/TVSOrbiter/updatedcontent/TVS_Orbiter_Brochure_V5.pdf",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s3",
+      "title": "TVS: Orbiter questions and answers",
+      "url": "https://www.tvsmotor.com/electric-scooters/tvs-orbiter/faq",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s4",
+      "title": "TVS: Orbiter battery as a service",
+      "url": "https://www.tvsmotor.com/electric-scooters/tvs-orbiter/pricing/orbiter-baas",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: TVS Orbiter",
+      "url": "https://www.zigwheels.com/tvs-bikes/orbiter/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: TVS Orbiter price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/tvs/orbiter/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: TVS Orbiter",
+      "url": "https://www.autocarindia.com/bikes/tvs/orbiter",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a3",
+      "title": "Autocar India, 3 April 2026: TVS Orbiter price and variants",
+      "url": "https://www.autocarindia.com/auto-features/tvs-orbiter-price-and-variants-explained-440397",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Orbiter V1",
+      "price": 102150,
+      "source": "s1",
+      "note": {
+        "en": "1.8 kWh battery, 86 km or 92 km IDC range depending on the TVS page",
+        "hi": "1.8 kWh बैटरी, IDC रेंज TVS के अलग-अलग पेजों पर 86 km या 92 km",
+        "bn": "1.8 kWh ব্যাটারি, IDC রেঞ্জ TVS-এর আলাদা পেজে 86 km বা 92 km"
+      }
+    },
+    {
+      "name": "Orbiter V2",
+      "price": 120980,
+      "source": "s1",
+      "note": {
+        "en": "3.1 kWh battery, 158 km IDC range, six colours",
+        "hi": "3.1 kWh बैटरी, 158 km की IDC रेंज, छह रंग",
+        "bn": "3.1 kWh ব্যাটারি, IDC রেঞ্জ 158 km, ছয়টা রং"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "These are the prices TVS's own Orbiter page shows for Delhi on 2 January 2027, with GST and the charger but before any subsidy; ZigWheels shows the same two figures. TVS then takes off a central subsidy of ₹3,750 (V1) or ₹5,000 (V2) and a Delhi state subsidy of ₹15,000 (V1) or ₹27,000 (V2). Autocar India's price table still shows its lower prices from April 2026, ₹88,250 (V1) and ₹1,04,900 (V2), so we do not use it. Subsidies differ by state, so ask the dealer for a written quote.",
+    "hi": "ये वही कीमतें हैं जो 2 जनवरी 2027 को TVS के अपने Orbiter पेज पर दिल्ली के लिए दी गई थीं। इनमें GST और चार्जर शामिल हैं, लेकिन सब्सिडी नहीं घटाई गई है; ZigWheels पर भी यही दोनों कीमतें हैं। इसके बाद TVS केंद्र की सब्सिडी के ₹3,750 (V1) या ₹5,000 (V2) और दिल्ली सरकार की सब्सिडी के ₹15,000 (V1) या ₹27,000 (V2) घटाती है। Autocar India की प्राइस टेबल में अब भी अप्रैल 2026 की कम कीमतें, ₹88,250 (V1) और ₹1,04,900 (V2), लिखी हैं, इसलिए हमने उन्हें नहीं लिया। सब्सिडी हर राज्य में अलग है, इसलिए डीलर से लिखित कोटेशन लें।",
+    "bn": "এগুলো 2 জানুয়ারি 2027-এ TVS-এর নিজের Orbiter পেজে দিল্লির জন্য দেওয়া দাম। এতে GST আর চার্জার ধরা আছে, তবে ভর্তুকি বাদ দেওয়া হয়নি; ZigWheels-এও এই দুটো দামই আছে। এর পর TVS কেন্দ্রের ভর্তুকি বাবদ ₹3,750 (V1) বা ₹5,000 (V2) আর দিল্লি সরকারের ভর্তুকি বাবদ ₹15,000 (V1) বা ₹27,000 (V2) বাদ দেয়। Autocar India-র দামের টেবিলে এখনও এপ্রিল 2026-এর কম দাম, ₹88,250 (V1) আর ₹1,04,900 (V2), লেখা আছে, তাই সেগুলো আমরা নিইনি। ভর্তুকি এক এক রাজ্যে এক এক রকম, তাই ডিলারের কাছ থেকে লিখিত কোটেশন নিন।"
+  },
+  "headline": {
+    "cc": null,
+    "power_ps": null,
+    "torque_nm": 30,
+    "kerb_kg": 100,
+    "seat_mm": 760,
+    "tank_l": null,
+    "mileage_kmpl": null,
+    "battery_kwh": 1.8,
+    "range_km": null
+  },
+  "headline_source": "s2",
+  "headline_for": "Orbiter V1",
+  "range_text": "86 / 92 km",
+  "power_text": "3.4 / 3.9 PS",
+  "mileage": {
+    "text": {
+      "en": "86 km or 92 km (V1) or 158 km (V2), IDC figures. TVS gives both V1 figures on its own pages",
+      "hi": "86 km या 92 km (V1) या 158 km (V2), ये IDC के आँकड़े हैं। V1 के दोनों आँकड़े TVS के अपने पेजों पर हैं",
+      "bn": "86 km বা 92 km (V1) বা 158 km (V2), IDC রেঞ্জ। V1-এর দুটো হিসেবই TVS-এর নিজের পেজে আছে"
+    },
+    "kind": "claimed",
+    "source": "s3"
+  },
+  "specs": [
+    {
+      "key": "battery",
+      "value": {
+        "en": "1.8 kWh (V1); 3.1 kWh (V2), fixed",
+        "hi": "1.8 kWh (V1); 3.1 kWh (V2), बैटरी निकाली नहीं जा सकती",
+        "bn": "1.8 kWh (V1); 3.1 kWh (V2), ব্যাটারি খোলা যায় না"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "motor",
+      "value": {
+        "en": "Brushless DC hub motor",
+        "hi": "ब्रशलेस DC हब मोटर",
+        "bn": "ব্রাশলেস DC হাব মোটর"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "2.9 kW peak (about 3.9 PS) in the TVS brochure; 2.5 kW (about 3.4 PS) in the TVS answers. ZigWheels and Autocar India list 1.8 kW",
+        "hi": "TVS के ब्रोशर में 2.9 kW पीक (करीब 3.9 PS); TVS के सवाल-जवाब में 2.5 kW (करीब 3.4 PS)। ZigWheels और Autocar India पर 1.8 kW है",
+        "bn": "TVS-এর ব্রোশিওরে পিক পাওয়ার 2.9 kW (প্রায় 3.9 PS); TVS-এর প্রশ্নোত্তরে 2.5 kW (প্রায় 3.4 PS)। ZigWheels ও Autocar India-তে 1.8 kW"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "30 Nm",
+        "hi": "30 Nm",
+        "bn": "30 Nm"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "range_claimed",
+      "value": {
+        "en": "IDC: 86 km or 92 km (V1), 158 km (V2)",
+        "hi": "IDC: 86 km या 92 km (V1), 158 km (V2)",
+        "bn": "IDC: 86 km বা 92 km (V1), 158 km (V2)"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "charging",
+      "value": {
+        "en": "10 to 80%: 2 h (V1) or 3 h 30 min (V2) with the 650 W charger supplied; 1 h 30 min with the 950 W charger sold separately",
+        "hi": "10 से 80%: साथ मिलने वाले 650 W चार्जर से 2 घंटे (V1) या 3 घंटे 30 मिनट (V2); अलग से मिलने वाले 950 W चार्जर से 1 घंटा 30 मिनट",
+        "bn": "10 থেকে 80%: সঙ্গে দেওয়া 650 W চার্জারে 2 ঘণ্টা (V1) বা 3 ঘণ্টা 30 মিনিট (V2); আলাদা করে কেনা 950 W চার্জারে 1 ঘণ্টা 30 মিনিট"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "69 km/h in the brochure; 68 km/h in the TVS answers and on ZigWheels",
+        "hi": "ब्रोशर में 69 km/h; TVS के सवाल-जवाब और ZigWheels पर 68 km/h",
+        "bn": "ব্রোশিওরে 69 km/h; TVS-এর প্রশ্নোত্তরে আর ZigWheels-এ 68 km/h"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "100 kg (V1); 112 kg (V2). ZigWheels and Autocar India list 101 kg for the V1",
+        "hi": "100 kg (V1); 112 kg (V2)। ZigWheels और Autocar India पर V1 का वज़न 101 kg है",
+        "bn": "100 kg (V1); 112 kg (V2)। ZigWheels ও Autocar India-তে V1-এর ওজন 101 kg"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "760 mm",
+        "hi": "760 mm",
+        "bn": "760 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "165 mm",
+        "hi": "165 mm",
+        "bn": "165 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,855 mm long, 728 mm wide, 1,284 mm high",
+        "hi": "1,855 mm लंबा, 728 mm चौड़ा, 1,284 mm ऊँचा",
+        "bn": "লম্বায় 1,855 mm, চওড়ায় 728 mm, উচ্চতায় 1,284 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "Drum",
+        "hi": "ड्रम",
+        "bn": "ড্রাম"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "Drum",
+        "hi": "ड्रम",
+        "bn": "ড্রাম"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS listed; synchronised braking and regenerative braking",
+        "hi": "ABS का ज़िक्र नहीं है; सिंक्रोनाइज़्ड ब्रेकिंग और रीजेनरेटिव ब्रेकिंग",
+        "bn": "তালিকায় ABS নেই; সিঙ্ক্রোনাইজড ব্রেকিং ও রিজেনারেটিভ ব্রেকিং"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Two shock absorbers",
+        "hi": "दो शॉक एब्ज़ॉर्बर",
+        "bn": "দুটো শক অ্যাবজর্বার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/80-14; tubeless, from ZigWheels",
+        "hi": "90/80-14; ZigWheels के मुताबिक ट्यूबलेस",
+        "bn": "90/80-14; ZigWheels-এর হিসেবে টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "90/90-12; tubeless, from ZigWheels",
+        "hi": "90/90-12; ZigWheels के मुताबिक ट्यूबलेस",
+        "bn": "90/90-12; ZigWheels-এর হিসেবে টিউবলেস"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Colour LCD with Bluetooth and turn-by-turn navigation; cruise control; hill hold; parking assist forward and backward; 34 litre boot; USB port; LED lights",
+        "hi": "Bluetooth और टर्न-बाय-टर्न नेविगेशन वाला कलर LCD; क्रूज़ कंट्रोल; हिल होल्ड; आगे-पीछे चलाने वाला पार्किंग असिस्ट; 34 लीटर का बूट स्पेस; USB पोर्ट; LED लाइट",
+        "bn": "Bluetooth ও টার্ন-বাই-টার্ন নেভিগেশন সহ কালার LCD; ক্রুজ কন্ট্রোল; হিল হোল্ড; সামনে-পিছনে সরানোর পার্কিং অ্যাসিস্ট; 34 লিটারের বুট; USB পোর্ট; LED লাইট"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "3 years or 35,000 km (V1); 3 years or 50,000 km (V2). The V2 cover can be extended to 5 years or 70,000 km",
+        "hi": "3 साल या 35,000 km (V1); 3 साल या 50,000 km (V2)। V2 की वारंटी 5 साल या 70,000 km तक बढ़ाई जा सकती है",
+        "bn": "3 বছর বা 35,000 km (V1); 3 বছর বা 50,000 km (V2)। V2-র ওয়ারেন্টি 5 বছর বা 70,000 km পর্যন্ত বাড়ানো যায়"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Martian Copper",
+      "Stellar Silver",
+      "Neon Sunburst",
+      "Stratos Blue",
+      "Lunar Grey",
+      "Cosmic Titanium"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The TVS Orbiter is an electric scooter that sits below the iQube in TVS's range. The V1 has a 1.8 kWh battery and the V2 a 3.1 kWh one, and both have a 34 litre boot and cruise control. It suits people who want a plain scooter for everyday errands and short commutes.",
+    "hi": "TVS Orbiter एक इलेक्ट्रिक स्कूटर है, जो TVS की रेंज में iQube से नीचे आता है। V1 में 1.8 kWh की बैटरी है और V2 में 3.1 kWh की, और दोनों में 34 लीटर का बूट स्पेस और क्रूज़ कंट्रोल है। यह उन लोगों के लिए ठीक है जिन्हें रोज़ के काम और छोटी दूरी के लिए सीधा-सादा स्कूटर चाहिए।",
+    "bn": "TVS Orbiter একটা ইলেকট্রিক স্কুটার, TVS-এর রেঞ্জে iQube-এর নিচের ধাপে। V1-এ 1.8 kWh আর V2-তে 3.1 kWh ব্যাটারি, দুটোতেই 34 লিটারের বুট আর ক্রুজ কন্ট্রোল আছে। রোজের কাজ আর অল্প দূরত্বের জন্য যাঁরা সাদামাটা স্কুটার চান, এটা তাঁদের জন্য।"
+  },
+  "suits": {
+    "en": [
+      "City riders with a short daily run, who can look at the V1",
+      "Riders who want more days between charges, who can look at the V2",
+      "Families who carry bags or helmets and need a big boot"
+    ],
+    "hi": [
+      "शहर में रोज़ कम दूरी चलने वाले, जो V1 देख सकते हैं",
+      "जो रोज़-रोज़ चार्ज नहीं करना चाहते, वे V2 देख सकते हैं",
+      "ऐसे परिवार जिन्हें सामान या हेलमेट रखने के लिए बड़ा बूट स्पेस चाहिए"
+    ],
+    "bn": [
+      "যাঁরা শহরে রোজ অল্প পথ চালান, তাঁরা V1 দেখতে পারেন",
+      "যাঁরা রোজ রোজ চার্জ দিতে চান না, তাঁরা V2 দেখতে পারেন",
+      "যেসব পরিবারের ব্যাগ বা হেলমেট রাখার জন্য বড় বুট দরকার"
+    ]
+  },
+  "pros": {
+    "en": [
+      "34 litre boot, the same size as on the Ola S1 X",
+      "The V1 weighs 100 kg, against 109 kg for the iQube 2.3 kWh",
+      "Cruise control, hill hold and parking assist are on the feature list",
+      "The V2 has a claimed range of 158 km from a 3.1 kWh battery; the iQube 3.1 kWh is rated at 123 km"
+    ],
+    "hi": [
+      "34 लीटर का बूट स्पेस, यानी Ola S1 X जितना",
+      "V1 का वज़न 100 kg है, जबकि iQube 2.3 kWh का 109 kg",
+      "फ़ीचर लिस्ट में क्रूज़ कंट्रोल, हिल होल्ड और पार्किंग असिस्ट हैं",
+      "3.1 kWh बैटरी वाले V2 की रेंज का दावा 158 km है; iQube 3.1 kWh का 123 km"
+    ],
+    "bn": [
+      "34 লিটারের বুট, Ola S1 X-এর সমান",
+      "V1-এর ওজন 100 kg, iQube 2.3 kWh-এর 109 kg",
+      "ফিচারের তালিকায় ক্রুজ কন্ট্রোল, হিল হোল্ড আর পার্কিং অ্যাসিস্ট আছে",
+      "3.1 kWh ব্যাটারির V2-র দাবি করা রেঞ্জ 158 km; iQube 3.1 kWh-এর 123 km"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Drum brakes at both ends; the Chetak C2501 and every iQube above the 2.3 kWh have a front disc",
+      "The V1's claimed range is 86 or 92 km, against 113 km for the Chetak C2501",
+      "Top speed is 68 or 69 km/h; the Ola S1 X 2 kWh is listed at 101 km/h"
+    ],
+    "hi": [
+      "आगे-पीछे दोनों तरफ़ ड्रम ब्रेक हैं; Chetak C2501 और 2.3 kWh से ऊपर के हर iQube में आगे डिस्क है",
+      "V1 की रेंज का दावा 86 या 92 km है, जबकि Chetak C2501 का 113 km",
+      "टॉप स्पीड 68 या 69 km/h है; Ola S1 X 2 kWh की 101 km/h बताई गई है"
+    ],
+    "bn": [
+      "সামনে-পিছনে দুটোতেই ড্রাম ব্রেক; Chetak C2501 আর 2.3 kWh-এর উপরের সব iQube-এ সামনে ডিস্ক আছে",
+      "V1-এর দাবি করা রেঞ্জ 86 বা 92 km, Chetak C2501-এর 113 km",
+      "টপ স্পিড 68 বা 69 km/h; Ola S1 X 2 kWh-এর 101 km/h লেখা আছে"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Orbiter V1 and V2?",
+        "hi": "Orbiter V1 और V2 में क्या फ़र्क है?",
+        "bn": "Orbiter V1 আর V2-র মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "Mainly the battery: 1.8 kWh in the V1 and 3.1 kWh in the V2. The V2 goes further on a charge but weighs 12 kg more and takes longer to charge with the charger supplied. It comes in six colours; the V1 comes only in Martian Copper and Stellar Silver. The V2's warranty also covers more kilometres.",
+        "hi": "सबसे बड़ा फ़र्क बैटरी का है: V1 में 1.8 kWh और V2 में 3.1 kWh। V2 एक चार्ज में ज़्यादा चलता है, लेकिन 12 kg भारी है और साथ मिलने वाले चार्जर से चार्ज होने में ज़्यादा समय लेता है। V2 छह रंगों में आता है, V1 सिर्फ़ Martian Copper और Stellar Silver में। V2 की वारंटी में किलोमीटर भी ज़्यादा हैं।",
+        "bn": "মূল তফাত ব্যাটারিতে: V1-এ 1.8 kWh, V2-তে 3.1 kWh। V2 এক চার্জে বেশি চলে, তবে ওজন 12 kg বেশি আর সঙ্গে দেওয়া চার্জারে চার্জ হতেও সময় বেশি লাগে। V2 ছয়টা রঙে পাওয়া যায়, V1 শুধু Martian Copper আর Stellar Silver-এ। V2-র ওয়ারেন্টিতে কিলোমিটারও বেশি।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can I take out the Orbiter's battery to charge it?",
+        "hi": "क्या Orbiter की बैटरी निकालकर चार्ज कर सकते हैं?",
+        "bn": "Orbiter-এর ব্যাটারি খুলে চার্জ দেওয়া যায়?"
+      },
+      "a": {
+        "en": "No, the battery stays in the scooter. TVS says the charger needs a 15 A socket, so you need one where you park. The Orbiter does not support fast charging, but TVS sells a 950 W charger that is quicker than the 650 W one supplied.",
+        "hi": "नहीं, बैटरी स्कूटर में ही रहती है। TVS के मुताबिक चार्जर के लिए 15 A का सॉकेट चाहिए, इसलिए पार्किंग की जगह पर सॉकेट होना ज़रूरी है। Orbiter में फ़ास्ट चार्जिंग नहीं है, लेकिन TVS 950 W का चार्जर अलग से बेचती है, जो साथ मिलने वाले 650 W चार्जर से तेज़ है।",
+        "bn": "না, ব্যাটারি স্কুটারেই থাকে। TVS বলছে চার্জারের জন্য 15 A সকেট লাগে, তাই যেখানে স্কুটার রাখবেন সেখানে সকেট থাকা দরকার। Orbiter-এ ফাস্ট চার্জিং নেই, তবে TVS আলাদা করে 950 W চার্জার বিক্রি করে, যা সঙ্গে দেওয়া 650 W চার্জারের চেয়ে তাড়াতাড়ি চার্জ দেয়।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can I buy the Orbiter and pay for the battery monthly?",
+        "hi": "क्या Orbiter लेकर बैटरी के पैसे हर महीने दे सकते हैं?",
+        "bn": "Orbiter কিনে ব্যাটারির টাকা কি মাসে মাসে দেওয়া যায়?"
+      },
+      "a": {
+        "en": "Yes, TVS has a battery-as-a-service plan. You buy the scooter and pay for the battery over 12 to 60 months, with no limit on kilometres. TVS says the battery is yours once the term ends. The plan is not for commercial use. Ask the dealer for the total you would pay by the end.",
+        "hi": "हाँ, TVS का बैटरी-ऐज़-अ-सर्विस प्लान है। आप स्कूटर खरीदते हैं और बैटरी के पैसे 12 से 60 महीनों में देते हैं; किलोमीटर की कोई सीमा नहीं है। TVS के मुताबिक अवधि पूरी होने पर बैटरी आपकी हो जाती है। यह प्लान कमर्शियल इस्तेमाल के लिए नहीं है। डीलर से पूछ लें कि आखिर तक कुल कितना देना होगा।",
+        "bn": "হ্যাঁ, TVS-এর ব্যাটারি-অ্যাজ-আ-সার্ভিস প্ল্যান আছে। স্কুটারটা কিনবেন আর ব্যাটারির টাকা 12 থেকে 60 মাস ধরে দেবেন; কিলোমিটারের কোনও সীমা নেই। TVS বলছে, মেয়াদ শেষে ব্যাটারি আপনার হয়ে যায়। ব্যবসার কাজে এই প্ল্যান চলে না। শেষ পর্যন্ত মোট কত দিতে হবে, ডিলারের কাছে জেনে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "TVS Orbiter or TVS iQube?",
+        "hi": "TVS Orbiter लें या TVS iQube?",
+        "bn": "TVS Orbiter নাকি TVS iQube?"
+      },
+      "a": {
+        "en": "The Orbiter starts lower and its V2 claims a longer range than the iQube 3.1 kWh. The iQube has more battery sizes, up to 5.3 kWh, and a front disc on every version except the 2.3 kWh. Its seat is 770 mm high, against 760 mm on the Orbiter.",
+        "hi": "Orbiter की शुरुआती कीमत कम है और V2 की रेंज का दावा iQube 3.1 kWh से ज़्यादा है। iQube में 5.3 kWh तक के ज़्यादा बैटरी विकल्प हैं, और 2.3 kWh को छोड़कर हर वेरिएंट में आगे डिस्क ब्रेक है। iQube की सीट 770 mm ऊँची है, Orbiter की 760 mm।",
+        "bn": "Orbiter-এর শুরুর দাম কম, আর V2-র দাবি করা রেঞ্জ iQube 3.1 kWh-এর চেয়ে বেশি। iQube-এ 5.3 kWh পর্যন্ত বেশি রকম ব্যাটারি আছে, আর 2.3 kWh ছাড়া সব ভ্যারিয়েন্টে সামনে ডিস্ক ব্রেক। iQube-এর সিট 770 mm উঁচু, Orbiter-এর 760 mm।"
+      }
+    }
+  ],
+  "rivals": [
+    "tvs-iqube",
+    "vida-vx2",
+    "bajaj-chetak",
+    "ola-s1-x"
+  ],
+  "owner_note": "Delhi price read live on TVS's own Orbiter page by choosing Delhi: 1,02,150 (V1) and 1,20,980 (V2), ex-showroom with GST and charger; the page opens on another state (Bihar on the day, V1 1,05,150). ZigWheels is identical. Autocar India's table (88,250 and 1,04,900) has its April 2026 prices: its article of 3 April 2026 gives 84,500 and 99,900 after the PM E-Drive subsidy, and adding back 3,750 and 5,000 gives the table figures. Its story of 4 August 2026 already had the V1 at 99,250 (Bengaluru, without subsidy). The second figures were removed on 2 January 2027. TVS's Delhi sums after both subsidies and on-road charges are 89,425 (V1) and 95,342 (V2). TVS contradicts itself: V1 range is 86 km in its answers and 92 km on the product page and in the brochure; peak power 2.9 kW in the brochure and 2.5 kW in the answers; top speed 69 and 68 km/h; extended warranty is not available for the V1 in the brochure, while the page says up to 5 years or 70,000 km without naming a version. Range and power headlines are therefore empty. Installed battery is 1.8 and 3.1 kWh; the certified capacity in the brochure is 1.5 and 2.7 kWh. Torque (30 Nm) is from ZigWheels; that the tyres are tubeless also comes from there, the sizes are in the brochure. The hub motor is in TVS's answers. The V1 colours are from TVS's answers and Autocar India."
+}

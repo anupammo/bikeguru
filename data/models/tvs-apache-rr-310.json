@@ -1,0 +1,442 @@
+{
+  "slug": "tvs-apache-rr-310",
+  "brand": "tvs-bikes",
+  "name": "TVS Apache RR 310",
+  "short": "Apache RR 310",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "sports",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "TVS: Apache RR 310 price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-apache/rr-310/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "TVS: Apache RR 310 product page",
+      "url": "https://www.tvsmotor.com/tvs-apache/rr-310",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s3",
+      "title": "TVS: Apache RR 310 brochure (PDF)",
+      "url": "https://www.tvsmotor.com/tvs-apache/-/media/RR310Brochure/TVSApacheRR310Brochure.pdf",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: TVS Apache RR 310",
+      "url": "https://www.zigwheels.com/tvs-bikes/apache-rr-310/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: TVS Apache RR 310 price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/tvs/apache-rr310/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Racing Red without quickshifter",
+      "price": 267190,
+      "source": "s1",
+      "note": {
+        "en": "Racing Red; you use the clutch for every gear change",
+        "hi": "रंग Racing Red; हर बार गियर बदलने के लिए क्लच दबाना पड़ता है",
+        "bn": "রং Racing Red; প্রতিবার গিয়ার বদলাতে ক্লাচ চাপতে হয়"
+      }
+    },
+    {
+      "name": "Racing Red",
+      "price": 284190,
+      "source": "s1",
+      "note": {
+        "en": "Same colour with a quickshifter that works up and down",
+        "hi": "वही रंग, साथ में ऊपर और नीचे दोनों तरफ़ चलने वाला क्विकशिफ़्टर",
+        "bn": "একই রং, সঙ্গে গিয়ার তোলা আর নামানো দুদিকেই কাজ করা কুইকশিফটার"
+      }
+    },
+    {
+      "name": "Bomber Grey",
+      "price": 287790,
+      "source": "s1",
+      "note": {
+        "en": "Bomber Grey, with the quickshifter",
+        "hi": "रंग Bomber Grey, क्विकशिफ़्टर के साथ",
+        "bn": "রং Bomber Grey, কুইকশিফটার সহ"
+      }
+    },
+    {
+      "name": "Black Diamond Edition",
+      "price": 288790,
+      "source": "s1",
+      "note": {
+        "en": "All-black finish; ZigWheels says it has keyless ignition",
+        "hi": "पूरी काली बाइक; ZigWheels के मुताबिक इसमें कीलेस इग्निशन है",
+        "bn": "পুরো কালো বাইক; ZigWheels-এর মতে এতে কীলেস ইগনিশন আছে"
+      }
+    },
+    {
+      "name": "Anniversary Edition",
+      "price": 334040,
+      "source": "s1",
+      "note": {
+        "en": "Limited edition in Black and Champagne Gold",
+        "hi": "लिमिटेड एडिशन, रंग Black and Champagne Gold",
+        "bn": "লিমিটেড এডিশন, রং Black and Champagne Gold"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "These are TVS's Delhi prices, read on 2 January 2027. TVS's Delhi price page shows the two Racing Red versions; the other three came from the price service behind that page. ZigWheels shows the same five figures. TVS's main RR 310 page still printed an older starting price, about 5,000 rupees lower. Autocar India is 2 to 3 percent lower for the versions it lists, and almost 6 percent lower for the Anniversary Edition. Its lowest price is the same older one as on that TVS page, so its table looks out of date and we do not use it. Ask the dealer to confirm the price for your city.",
+    "hi": "ये TVS की दिल्ली की कीमतें हैं, जो 2 जनवरी 2027 को देखी गईं। TVS के दिल्ली वाले प्राइस पेज पर Racing Red के दो वेरिएंट दिखते हैं; बाकी तीन की कीमतें उसी पेज की प्राइस सर्विस से ली गई हैं। ZigWheels पर भी यही पाँच कीमतें हैं। TVS के मुख्य RR 310 पेज पर तब भी करीब 5,000 रुपये कम वाली पुरानी शुरुआती कीमत लिखी थी। Autocar India जो वेरिएंट दिखाता है, उनकी कीमत वहाँ 2 से 3 प्रतिशत कम है, और Anniversary Edition की करीब 6 प्रतिशत कम। Autocar India की शुरुआती कीमत भी TVS के मुख्य पेज वाली पुरानी कीमत ही है, इसलिए उसकी टेबल पुरानी लगती है और हमने उसे नहीं लिया। अपने शहर की कीमत डीलर से पक्की कर लें।",
+    "bn": "এগুলো TVS-এর দিল্লির দাম, 2 জানুয়ারি 2027-এ দেখা। TVS-এর দিল্লির দামের পেজে Racing Red-এর দুটো ভ্যারিয়েন্ট দেখা যায়; বাকি তিনটের দাম ওই পেজেরই প্রাইস সার্ভিস থেকে নেওয়া। ZigWheels-এও এই পাঁচটা দামই আছে। TVS-এর মূল RR 310 পেজে তখনও প্রায় 5,000 টাকা কম পুরনো শুরুর দাম লেখা ছিল। Autocar India যে ভ্যারিয়েন্টগুলো দেখায়, সেখানে দাম 2 থেকে 3 শতাংশ কম, আর Anniversary Edition-এর দাম প্রায় 6 শতাংশ কম। সেখানকার শুরুর দাম TVS-এর মূল পেজের ওই পুরনো দামের সমান, তাই ওই সাইটের দামের টেবিলটা পুরনো মনে হচ্ছে, সেই দাম আমরা নিইনি। নিজের শহরের দাম ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 312.2,
+    "power_ps": 38,
+    "torque_nm": 29,
+    "kerb_kg": 174,
+    "seat_mm": 810,
+    "tank_l": 11,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s3",
+  "mileage": {
+    "text": {
+      "en": "34 km/l, ARAI figure in ZigWheels' variant table for all five versions; the text on the same page says 34.45 km/l. Autocar India lists 34.7 km/l as the ARAI figure. TVS's pages and brochure give no mileage figure.",
+      "hi": "34 km/l, ZigWheels की वेरिएंट टेबल में पाँचों वेरिएंट के लिए दिया गया ARAI का आँकड़ा; उसी पेज के लेख में 34.45 km/l लिखा है। Autocar India पर ARAI का आँकड़ा 34.7 km/l दिया है। TVS के पेजों और ब्रोशर में माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "34 km/l, ZigWheels-এর ভ্যারিয়েন্ট টেবিলে পাঁচটা ভ্যারিয়েন্টের জন্যই দেওয়া ARAI মাইলেজ; ওই পেজেরই লেখায় আছে 34.45 km/l। Autocar India-তে ARAI মাইলেজ লেখা 34.7 km/l। TVS-এর পেজে বা ব্রোশিওরে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4-stroke, DOHC, 4 valves, fuel injection, tilted backwards in the frame",
+        "hi": "सिंगल सिलेंडर, 4-स्ट्रोक, DOHC, 4 वाल्व, फ़्यूल इंजेक्शन, फ़्रेम में पीछे की तरफ़ झुका हुआ",
+        "bn": "সিঙ্গল সিলিন্ডার, 4-স্ট্রোক, DOHC, 4 ভালভ, ফুয়েল ইনজেকশন, ফ্রেমে পিছনের দিকে হেলানো"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "312.2 cc",
+        "hi": "312.2 cc",
+        "bn": "312.2 cc"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "38 PS (28 kW) at 9,800 rpm in Sport and Track modes; 30 PS (22 kW) at 7,600 rpm in Urban and Rain",
+        "hi": "Sport और Track मोड में 38 PS (28 kW), 9,800 rpm पर; Urban और Rain में 30 PS (22 kW), 7,600 rpm पर",
+        "bn": "Sport আর Track মোডে 9,800 rpm-এ 38 PS (28 kW); Urban আর Rain-এ 7,600 rpm-এ 30 PS (22 kW)"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "29 Nm at 7,900 rpm in Sport and Track modes; 26.5 Nm at 6,700 rpm in Urban and Rain",
+        "hi": "Sport और Track मोड में 29 Nm, 7,900 rpm पर; Urban और Rain में 26.5 Nm, 6,700 rpm पर",
+        "bn": "Sport আর Track মোডে 7,900 rpm-এ 29 Nm; Urban আর Rain-এ 6,700 rpm-এ 26.5 Nm"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed, slipper clutch; two-way quickshifter on all versions except the lowest-priced one",
+        "hi": "6-स्पीड, स्लिपर क्लच; सबसे कम कीमत वाले वेरिएंट को छोड़कर बाकी में दोनों तरफ़ चलने वाला क्विकशिफ़्टर",
+        "bn": "6-স্পিড, স্লিপার ক্লাচ; সবচেয়ে কম দামেরটা বাদে বাকি ভ্যারিয়েন্টে দুদিকে কাজ করা কুইকশিফটার"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Liquid cooled",
+        "hi": "लिक्विड कूल्ड",
+        "bn": "লিকুইড কুলড"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "11 litres",
+        "hi": "11 लीटर",
+        "bn": "11 লিটার"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "164 km/h claimed, in Sport and Track modes",
+        "hi": "164 km/h, Sport और Track मोड में (कंपनी का दावा)",
+        "bn": "164 km/h, Sport আর Track মোডে (কোম্পানির দাবি)"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "174 kg",
+        "hi": "174 kg",
+        "bn": "174 kg"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "810 mm",
+        "hi": "810 mm",
+        "bn": "810 mm"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "180 mm",
+        "hi": "180 mm",
+        "bn": "180 mm"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,365 mm",
+        "hi": "1,365 mm",
+        "bn": "1,365 mm"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,001 x 786 x 1,135 mm",
+        "hi": "2,001 x 786 x 1,135 mm",
+        "bn": "2,001 x 786 x 1,135 mm"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "300 mm petal disc",
+        "hi": "300 mm पेटल डिस्क",
+        "bn": "300 mm পেটাল ডিস্ক"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "240 mm petal disc",
+        "hi": "240 mm पेटल डिस्क",
+        "bn": "240 mm পেটাল ডিস্ক"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel, working with the four riding modes",
+        "hi": "डुअल-चैनल, चारों राइडिंग मोड के साथ काम करता है",
+        "bn": "ডুয়াল-চ্যানেল, চারটে রাইডিং মোডের সঙ্গে কাজ করে"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Upside-down cartridge fork; the optional Dynamic Kit adds preload, compression and rebound adjustment",
+        "hi": "अपसाइड-डाउन कार्ट्रिज फ़ोर्क; अलग से मिलने वाली Dynamic Kit में प्रीलोड, कंप्रेशन और रीबाउंड एडजस्ट होते हैं",
+        "bn": "আপসাইড-ডাউন কার্ট্রিজ ফর্ক; আলাদা কেনা Dynamic Kit-এ প্রিলোড, কমপ্রেশন আর রিবাউন্ড অ্যাডজাস্ট করা যায়"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Monoshock with aluminium swingarm; preload and rebound adjustable with the Dynamic Kit",
+        "hi": "एल्युमिनियम स्विंगआर्म के साथ मोनोशॉक; Dynamic Kit के साथ प्रीलोड और रीबाउंड एडजस्ट होते हैं",
+        "bn": "অ্যালুমিনিয়াম সুইংআর্মের সঙ্গে মনোশক; Dynamic Kit থাকলে প্রিলোড আর রিবাউন্ড অ্যাডজাস্ট করা যায়"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "110/70 ZR17, tubeless",
+        "hi": "110/70 ZR17, ट्यूबलेस",
+        "bn": "110/70 ZR17, টিউবলেস"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "150/60 ZR17, tubeless",
+        "hi": "150/60 ZR17, ट्यूबलेस",
+        "bn": "150/60 ZR17, টিউবলেস"
+      },
+      "source": "s3"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Full fairing with winglets, 5-inch TFT display with Bluetooth and navigation, Track, Sport, Urban and Rain modes, cruise control, LED twin-projector headlamp",
+        "hi": "विंगलेट वाली पूरी फ़ेयरिंग, Bluetooth और नेविगेशन वाला 5 इंच का TFT डिस्प्ले, Track, Sport, Urban और Rain मोड, क्रूज़ कंट्रोल, LED ट्विन-प्रोजेक्टर हेडलैंप",
+        "bn": "উইংলেট সহ পুরো ফেয়ারিং, Bluetooth ও নেভিগেশন সহ 5 ইঞ্চির TFT ডিসপ্লে, Track, Sport, Urban আর Rain মোড, ক্রুজ কন্ট্রোল, LED টুইন-প্রজেক্টর হেডল্যাম্প"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Racing Red",
+      "Bomber Grey",
+      "Sepang Blue Race Replica",
+      "Black Diamond Edition",
+      "Black and Champagne Gold"
+    ],
+    "source": "z1"
+  },
+  "summary": {
+    "en": "The TVS Apache RR 310 is a fully faired sports bike with a 312.2 cc engine that makes 38 PS. It has four riding modes, cruise control and a TFT display, and TVS sells kits that add adjustable suspension and more electronics. The lowest-priced version has no quickshifter; the other four do.",
+    "hi": "TVS Apache RR 310 पूरी फ़ेयरिंग वाली स्पोर्ट्स बाइक है, जिसका 312.2 cc इंजन 38 PS की पावर देता है। इसमें चार राइडिंग मोड, क्रूज़ कंट्रोल और TFT डिस्प्ले हैं, और TVS अलग से ऐसी किट बेचती है जिनसे एडजस्टेबल सस्पेंशन और ज़्यादा इलेक्ट्रॉनिक्स जुड़ते हैं। सबसे कम कीमत वाले वेरिएंट में क्विकशिफ़्टर नहीं है, बाकी चार में है।",
+    "bn": "TVS Apache RR 310 পুরো ফেয়ারিং দেওয়া স্পোর্টস বাইক, এর 312.2 cc ইঞ্জিন 38 PS পাওয়ার দেয়। চারটে রাইডিং মোড, ক্রুজ কন্ট্রোল আর TFT ডিসপ্লে আছে, আর TVS আলাদা কিট বিক্রি করে, যাতে অ্যাডজাস্ট করা যায় এমন সাসপেনশন আর বাড়তি ইলেকট্রনিক্স যোগ হয়। সবচেয়ে কম দামের ভ্যারিয়েন্টে কুইকশিফটার নেই, বাকি চারটেয় আছে।"
+  },
+  "suits": {
+    "en": [
+      "Riders moving up from a 150 to 200 cc sports bike",
+      "Weekend track-day riders who may add the suspension kit later",
+      "Highway riders who want a fairing and cruise control"
+    ],
+    "hi": [
+      "150 से 200 cc की स्पोर्ट्स बाइक से बड़ी बाइक पर आने वाले",
+      "वीकेंड पर ट्रैक पर चलाने वाले, जो बाद में सस्पेंशन किट जोड़ना चाहें",
+      "हाईवे पर चलने वाले, जिन्हें फ़ेयरिंग और क्रूज़ कंट्रोल चाहिए"
+    ],
+    "bn": [
+      "যাঁরা 150 থেকে 200 cc-র স্পোর্টস বাইক থেকে বড় বাইকে যেতে চান",
+      "যাঁরা ছুটির দিনে ট্র্যাকে চালান আর পরে সাসপেনশন কিট যোগ করতে চাইতে পারেন",
+      "হাইওয়ের রাইডার, যাঁরা ফেয়ারিং আর ক্রুজ কন্ট্রোল চান"
+    ]
+  },
+  "pros": {
+    "en": [
+      "38 PS, against 34 PS for the BMW G 310 RR and 18.4 PS for the Yamaha R15 V4",
+      "Starts lower than both the 390 Duke and the G 310 RR",
+      "Four riding modes, cruise control and a 5-inch TFT display on the same bike",
+      "Factory kits can add adjustable suspension and a tyre-pressure monitor"
+    ],
+    "hi": [
+      "पावर 38 PS, जबकि BMW G 310 RR में 34 PS और Yamaha R15 V4 में 18.4 PS है",
+      "शुरुआती कीमत 390 Duke और G 310 RR, दोनों से कम",
+      "चार राइडिंग मोड, क्रूज़ कंट्रोल और 5 इंच का TFT डिस्प्ले, सब एक ही बाइक में",
+      "कंपनी की किट से एडजस्टेबल सस्पेंशन और टायर प्रेशर मॉनिटर जोड़ सकते हैं"
+    ],
+    "bn": [
+      "পাওয়ার 38 PS, BMW G 310 RR-এ 34 PS আর Yamaha R15 V4-এ 18.4 PS",
+      "শুরুর দাম 390 Duke আর G 310 RR, দুটোর চেয়েই কম",
+      "চারটে রাইডিং মোড, ক্রুজ কন্ট্রোল আর 5 ইঞ্চির TFT ডিসপ্লে, সব একই বাইকে",
+      "কোম্পানির কিট দিয়ে অ্যাডজাস্ট করা যায় এমন সাসপেনশন আর টায়ার প্রেশার মনিটর যোগ করা যায়"
+    ]
+  },
+  "cons": {
+    "en": [
+      "11-litre tank, against 15 litres on the 390 Duke",
+      "The lowest-priced version has no quickshifter, while the 390 Duke has one as standard",
+      "Weighs 174 kg, against 168.3 kg for the 390 Duke and 141 kg for the R15 V4"
+    ],
+    "hi": [
+      "11 लीटर का टैंक, जबकि 390 Duke में 15 लीटर का है",
+      "सबसे कम कीमत वाले वेरिएंट में क्विकशिफ़्टर नहीं है, जबकि 390 Duke में यह स्टैंडर्ड है",
+      "वज़न 174 kg है, जबकि 390 Duke का 168.3 kg और R15 V4 का 141 kg है"
+    ],
+    "bn": [
+      "11 লিটারের ট্যাঙ্ক, 390 Duke-এ সেটা 15 লিটার",
+      "সবচেয়ে কম দামের ভ্যারিয়েন্টে কুইকশিফটার নেই, অথচ 390 Duke-এ সেটা স্ট্যান্ডার্ড",
+      "ওজন 174 kg, 390 Duke-এর 168.3 kg আর R15 V4-এর 141 kg"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the Apache RR 310 variants?",
+        "hi": "Apache RR 310 के वेरिएंट में क्या फ़र्क है?",
+        "bn": "Apache RR 310-এর ভ্যারিয়েন্টগুলোর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "All five use the same engine. The cheapest, in Racing Red, has no quickshifter. Racing Red with the quickshifter and Bomber Grey come next. The Black Diamond Edition is all black, and ZigWheels says it has keyless ignition. The Anniversary Edition is a limited version in Black and Champagne Gold. ZigWheels also lists a Sepang Blue Race Replica colour, but TVS gives no separate Delhi price for it, so ask the dealer about it.",
+        "hi": "पाँचों में इंजन एक ही है। सबसे सस्ता वेरिएंट Racing Red रंग में है और उसमें क्विकशिफ़्टर नहीं है। इसके बाद क्विकशिफ़्टर वाली Racing Red और Bomber Grey आती हैं। Black Diamond Edition पूरी काली है, और ZigWheels के मुताबिक इसमें कीलेस इग्निशन है। Anniversary Edition, Black and Champagne Gold रंग का लिमिटेड वेरिएंट है। ZigWheels पर Sepang Blue Race Replica रंग भी है, पर TVS ने दिल्ली के लिए इसकी अलग कीमत नहीं दी है, इसलिए इसके बारे में डीलर से पूछ लें।",
+        "bn": "পাঁচটাতেই ইঞ্জিন এক। সবচেয়ে সস্তা, Racing Red রঙের ভ্যারিয়েন্টে কুইকশিফটার নেই। এরপর আসে কুইকশিফটার সহ Racing Red আর Bomber Grey। Black Diamond Edition পুরো কালো, ZigWheels-এর মতে এতে কীলেস ইগনিশন আছে। Anniversary Edition হল Black and Champagne Gold রঙের লিমিটেড ভ্যারিয়েন্ট। ZigWheels-এ Sepang Blue Race Replica রংও আছে, কিন্তু TVS দিল্লির জন্য এর আলাদা দাম দেয়নি, তাই এটার কথা ডিলারের কাছে জেনে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Apache RR 310 or Yamaha R15 V4?",
+        "hi": "Apache RR 310 लें या Yamaha R15 V4?",
+        "bn": "Apache RR 310 নাকি Yamaha R15 V4?"
+      },
+      "a": {
+        "en": "The RR 310 has twice the power, 38 PS against 18.4, plus cruise control and wider tyres, so it makes more sense if you ride on highways or a track. The R15 V4 weighs 33 kg less, costs much less and has a claimed 45 km/l, which suits a first sports bike or a daily commute.",
+        "hi": "RR 310 की पावर दोगुनी है, 38 PS बनाम 18.4 PS, और इसमें क्रूज़ कंट्रोल और चौड़े टायर भी हैं, इसलिए हाईवे या ट्रैक पर चलाने वालों के लिए यह ज़्यादा ठीक है। R15 V4, 33 kg हल्की है, कीमत काफ़ी कम है और दावे वाला माइलेज 45 km/l है, इसलिए पहली स्पोर्ट्स बाइक या रोज़ के सफ़र के लिए वह ठीक रहती है।",
+        "bn": "RR 310-এর পাওয়ার দ্বিগুণ, 38 PS বনাম 18.4 PS, সঙ্গে ক্রুজ কন্ট্রোল আর চওড়া টায়ার, তাই হাইওয়ে বা ট্র্যাকে চালালে এটা বেশি মানায়। R15 V4-এর ওজন 33 kg কম, দাম অনেক কম আর দাবি করা মাইলেজ 45 km/l, তাই প্রথম স্পোর্টস বাইক বা রোজের যাতায়াতের জন্য সেটা ভালো।"
+      }
+    },
+    {
+      "q": {
+        "en": "How is the Apache RR 310 different from the BMW G 310 RR?",
+        "hi": "Apache RR 310 और BMW G 310 RR में क्या फ़र्क है?",
+        "bn": "Apache RR 310 আর BMW G 310 RR-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "On paper they are close: both are faired 312 cc bikes with the same 174 kg weight, 1,365 mm wheelbase, 11-litre tank and brake disc sizes. The TVS makes 38 PS against 34 for the BMW, starts at a lower price and can be ordered with kits. The BMW comes with a 3-year warranty; ask the TVS dealer for the warranty in writing.",
+        "hi": "आँकड़ों में दोनों पास-पास हैं: दोनों फ़ेयरिंग वाली 312 cc बाइक हैं, वज़न 174 kg, व्हीलबेस 1,365 mm, टैंक 11 लीटर और ब्रेक डिस्क के साइज़ भी एक जैसे हैं। TVS में 38 PS है और BMW में 34 PS; TVS की शुरुआती कीमत कम है और इसे किट के साथ ऑर्डर कर सकते हैं। BMW के साथ 3 साल की वारंटी है; TVS की वारंटी डीलर से लिखित में ले लें।",
+        "bn": "কাগজে-কলমে দুটো কাছাকাছি: দুটোই ফেয়ারিং দেওয়া 312 cc বাইক, ওজন 174 kg, হুইলবেস 1,365 mm, ট্যাঙ্ক 11 লিটার আর ব্রেক ডিস্কের মাপও এক। TVS-এর পাওয়ার 38 PS, BMW-র 34 PS; TVS-এর শুরুর দাম কম আর কিট সহ অর্ডার করা যায়। BMW-র সঙ্গে 3 বছরের ওয়ারেন্টি আছে; TVS-এর ওয়ারেন্টি ডিলারের কাছ থেকে লিখিতভাবে জেনে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "What are the Dynamic and Dynamic Pro kits?",
+        "hi": "Dynamic और Dynamic Pro किट क्या हैं?",
+        "bn": "Dynamic আর Dynamic Pro কিট কী?"
+      },
+      "a": {
+        "en": "They are paid options that TVS fits when you order the bike through its Built To Order service. The Dynamic Kit brings adjustable suspension and a tyre-pressure monitor. The Dynamic Pro Kit brings stability control that reads the lean angle of the bike. Neither is part of the prices listed here.",
+        "hi": "ये अलग से पैसे देकर मिलने वाले विकल्प हैं, जो TVS की Built To Order सुविधा से बाइक ऑर्डर करने पर लगाए जाते हैं। Dynamic Kit में एडजस्टेबल सस्पेंशन और टायर प्रेशर मॉनिटर मिलता है। Dynamic Pro Kit में ऐसा स्टेबिलिटी कंट्रोल मिलता है जो मोड़ पर बाइक का झुकाव समझता है। यहाँ दी गई कीमतों में ये किट शामिल नहीं हैं।",
+        "bn": "এগুলো আলাদা টাকা দিয়ে নেওয়ার জিনিস, TVS-এর Built To Order ব্যবস্থায় বাইক অর্ডার করলে লাগানো হয়। Dynamic Kit-এ থাকে অ্যাডজাস্ট করা যায় এমন সাসপেনশন আর টায়ার প্রেশার মনিটর। Dynamic Pro Kit-এ থাকে এমন স্টেবিলিটি কন্ট্রোল, যা বাঁকে বাইক কতটা হেলেছে তা বোঝে। এখানে দেওয়া দামের মধ্যে এই কিটগুলো ধরা নেই।"
+      }
+    }
+  ],
+  "rivals": [
+    "yamaha-r-15",
+    "ktm-duke-390",
+    "bmw-g310"
+  ],
+  "owner_note": "New page. TVS's Delhi price page shows only the two Racing Red versions; all five prices were read from the price service behind it on 2 January 2027 (2,67,190 / 2,84,190 / 2,87,790 / 2,88,790 / 3,34,040); ZigWheels shows the same and the lowest matches the brand row. TVS's main RR 310 page still prints 2,62,240. Autocar India has 2,62,240 and 2,78,190 (under 5 percent lower) and 3,15,390 for the Anniversary Edition (5.6 percent lower; shown as a second price until 2 January 2027, then removed, because TVS gives the price and Autocar India's starting price equals the old one on TVS's main page). Mileage: ZigWheels 34 and 34.45, Autocar India 34.7, all ARAI; the headline is empty. Top speed is 164 km/h in TVS's specification table, though the brochure also prints 160 in one place. TVS names only one version as without quickshifter, so the other four are described as having it. Sepang Blue is a colour on ZigWheels and Autocar India but has no row in TVS's Delhi list. No warranty figure was found on any page opened, so it is left out. The TVS Apache RTR 310 shares this engine size, but our Apache RTR page shows RTR 160 4V figures in comparison tables, so it is not used as a rival here; the BMW G 310 RR is."
+}

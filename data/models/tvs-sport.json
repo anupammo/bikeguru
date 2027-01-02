@@ -1,0 +1,442 @@
+{
+  "slug": "tvs-sport",
+  "brand": "tvs-bikes",
+  "name": "TVS Sport",
+  "short": "Sport",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "commuter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "TVS: Sport price in Delhi",
+      "url": "https://www.tvsmotor.com/tvs-sport/price-in-delhi",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "TVS: Sport",
+      "url": "https://www.tvsmotor.com/commuter/tvs-sport",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s3",
+      "title": "TVS: Sport colours",
+      "url": "https://www.tvsmotor.com/tvs-sport/colours",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s4",
+      "title": "TVS: Sport features",
+      "url": "https://www.tvsmotor.com/tvs-sport/features",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s5",
+      "title": "TVS: Sport mileage",
+      "url": "https://www.tvsmotor.com/tvs-sport/mileage",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: TVS Sport",
+      "url": "https://www.zigwheels.com/tvs-bikes/sport/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z2",
+      "title": "ZigWheels: TVS Sport specifications",
+      "url": "https://www.zigwheels.com/tvs-bikes/sport/specifications/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: TVS Sport price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/tvs/sport/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: TVS Sport specifications",
+      "url": "https://www.autocarindia.com/bikes/tvs/sport/specifications",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "Self Start (ES)",
+      "price": 59100,
+      "source": "s1",
+      "note": {
+        "en": "Starlight Blue, All Black, All Grey or All Red",
+        "hi": "Starlight Blue, All Black, All Grey या All Red",
+        "bn": "Starlight Blue, All Black, All Grey বা All Red"
+      }
+    },
+    {
+      "name": "Self Start (ES Plus)",
+      "price": 59950,
+      "source": "s1",
+      "note": {
+        "en": "Black Neon or Grey Red",
+        "hi": "Black Neon या Grey Red",
+        "bn": "Black Neon বা Grey Red"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "These are the Delhi ex-showroom figures on TVS's own price page on 2 January 2027, and ZigWheels shows the same. TVS's price page also lists an ELS version at ₹57,500, but it gives ₹59,100 as the starting price and TVS's main Sport page names only the ES and ES Plus as versions, so the ELS is not in the table. Autocar India, updated on 26 December 2026, shows ₹55,500 for the ES and ₹57,500 for the ES Plus. An answer on TVS's main Sport page still gives those lower figures too, so ask the dealer for the current price.",
+    "hi": "ये दिल्ली की एक्स-शोरूम कीमतें हैं, जो 2 जनवरी 2027 को TVS के अपने प्राइस पेज पर दी गई थीं। ZigWheels पर भी यही कीमतें हैं। TVS के प्राइस पेज पर ₹57,500 का ELS वेरिएंट भी लिखा है, पर वहाँ शुरुआती कीमत ₹59,100 दी गई है और TVS के मुख्य Sport पेज पर वेरिएंट के तौर पर सिर्फ़ ES और ES Plus के नाम हैं, इसलिए ELS टेबल में नहीं है। Autocar India के पेज पर, जो 26 दिसंबर 2026 को अपडेट हुआ था, ES की कीमत ₹55,500 और ES Plus की ₹57,500 है। TVS के मुख्य Sport पेज पर एक सवाल के जवाब में भी अब तक यही कम कीमतें लिखी हैं, इसलिए ताज़ा कीमत डीलर से पूछ लें।",
+    "bn": "এগুলো দিল্লির এক্স-শোরুম দাম, 2 জানুয়ারি 2027-এ TVS-এর নিজের দামের পেজে দেওয়া ছিল। ZigWheels-এও একই দাম। TVS-এর দামের পেজে ₹57,500 দামের একটা ELS ভ্যারিয়েন্টও আছে, কিন্তু সেখানে শুরুর দাম দেওয়া ₹59,100, আর TVS-এর মূল Sport পেজে ভ্যারিয়েন্ট হিসেবে শুধু ES ও ES Plus-এর নাম আছে, তাই ELS টেবিলে রাখা হয়নি। Autocar India-র পেজে, যেটা 26 ডিসেম্বর 2026-এ আপডেট হয়েছে, ES-এর দাম ₹55,500 আর ES Plus-এর দাম ₹57,500। TVS-এর মূল Sport পেজে একটা প্রশ্নের উত্তরেও এখনও ওই কম দামই লেখা, তাই এখনকার দাম ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 109.7,
+    "power_ps": 8.2,
+    "torque_nm": 8.7,
+    "kerb_kg": 112,
+    "seat_mm": 790,
+    "tank_l": 10,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s2",
+  "mileage": {
+    "text": {
+      "en": "70 km/l, ARAI figure on ZigWheels for both versions. Autocar India gives 80 km/l, also as an ARAI figure. TVS's own mileage page has a figure only for the ELS, which is not in our price table.",
+      "hi": "70 km/l, ZigWheels पर दोनों वेरिएंट के लिए दिया गया ARAI का आँकड़ा। Autocar India 80 km/l बताती है, वह भी ARAI के आँकड़े के तौर पर। TVS के अपने माइलेज पेज पर सिर्फ़ ELS का आँकड़ा है, जो हमारी कीमत वाली टेबल में नहीं है।",
+      "bn": "70 km/l, দুটো ভ্যারিয়েন্টের জন্যই ZigWheels-এ দেওয়া ARAI মাইলেজ। Autocar India 80 km/l লিখেছে, সেটাও ARAI মাইলেজ হিসেবে। TVS-এর নিজের মাইলেজ পেজে শুধু ELS-এর মাইলেজ আছে, যে ভ্যারিয়েন্ট আমাদের দামের টেবিলে নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, air-cooled, 4-stroke, ETFi fuel injection",
+        "hi": "सिंगल सिलेंडर, एयर कूल्ड, 4-स्ट्रोक, ETFi फ़्यूल इंजेक्शन",
+        "bn": "সিঙ্গল সিলিন্ডার, এয়ার কুলড, 4-স্ট্রোক, ETFi ফুয়েল ইনজেকশন"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "109.7 cc",
+        "hi": "109.7 cc",
+        "bn": "109.7 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "6.03 kW (about 8.2 PS) at 7,350 rpm",
+        "hi": "6.03 kW (करीब 8.2 PS), 7,350 rpm पर",
+        "bn": "7,350 rpm-এ 6.03 kW (প্রায় 8.2 PS)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "8.7 Nm at 4,500 rpm",
+        "hi": "8.7 Nm, 4,500 rpm पर",
+        "bn": "4,500 rpm-এ 8.7 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "4-speed",
+        "hi": "4-स्पीड",
+        "bn": "4-স্পিড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Air",
+        "hi": "एयर",
+        "bn": "এয়ার কুলড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "10 litres",
+        "hi": "10 लीटर",
+        "bn": "10 লিটার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "90 km/h (claimed)",
+        "hi": "90 km/h (कंपनी का दावा)",
+        "bn": "90 km/h (কোম্পানির দাবি)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "112 kg (ES and ES Plus)",
+        "hi": "112 kg (ES और ES Plus)",
+        "bn": "112 kg (ES ও ES Plus)"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "790 mm",
+        "hi": "790 mm",
+        "bn": "790 mm"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "175 mm",
+        "hi": "175 mm",
+        "bn": "175 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,236 mm",
+        "hi": "1,236 mm",
+        "bn": "1,236 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,950 mm long, 705 mm wide, 1,080 mm high",
+        "hi": "1,950 mm लंबी, 705 mm चौड़ी, 1,080 mm ऊँची",
+        "bn": "লম্বায় 1,950 mm, চওড়ায় 705 mm, উচ্চতায় 1,080 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "130 mm drum (ES and ES Plus)",
+        "hi": "130 mm ड्रम (ES और ES Plus)",
+        "bn": "130 mm ড্রাম (ES ও ES Plus)"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "110 mm drum (ES and ES Plus)",
+        "hi": "110 mm ड्रम (ES और ES Plus)",
+        "bn": "110 mm ড্রাম (ES ও ES Plus)"
+      },
+      "source": "z2"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS on the ES or ES Plus; synchronized braking (SBT)",
+        "hi": "ES और ES Plus दोनों में ABS नहीं है; सिंक्रोनाइज़्ड ब्रेकिंग (SBT)",
+        "bn": "ES ও ES Plus কোনওটাতেই ABS নেই; সিঙ্ক্রোনাইজড ব্রেকিং (SBT)"
+      },
+      "source": "s4"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork, oil-damped",
+        "hi": "टेलिस्कोपिक फ़ोर्क, ऑयल-डैम्प्ड",
+        "bn": "টেলিস্কোপিক ফর্ক, অয়েল-ড্যাম্পড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Hydraulic shock absorbers, 5-step adjustable",
+        "hi": "हाइड्रोलिक शॉक एब्ज़ॉर्बर, 5-स्टेप एडजस्टेबल",
+        "bn": "হাইড্রলিক শক অ্যাবজর্বার, 5-স্টেপ অ্যাডজাস্টেবল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "2.75-17, tube type",
+        "hi": "2.75-17, ट्यूब वाला",
+        "bn": "2.75-17, টিউব টায়ার"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "3.00-17, tube type",
+        "hi": "3.00-17, ट्यूब वाला",
+        "bn": "3.00-17, টিউব টায়ার"
+      },
+      "source": "a2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "ES and ES Plus: electric start that works in any gear, halogen headlamp with LED position lamps, Econometer, alloy wheels, aluminium grab rail; kick start and an analogue meter, according to ZigWheels. TVS also shows a USB charger without naming the version; Autocar India lists it for the ES Plus only",
+        "hi": "ES और ES Plus: किसी भी गियर में काम करने वाला इलेक्ट्रिक स्टार्ट, हैलोजन हेडलैंप के साथ LED पोज़िशन लैंप, Econometer, अलॉय व्हील, एल्युमीनियम ग्रैब रेल; ZigWheels के मुताबिक किक स्टार्ट और एनालॉग मीटर भी। TVS ने USB चार्जर भी दिखाया है, पर वेरिएंट का नाम नहीं लिखा; Autocar India के मुताबिक वह सिर्फ़ ES Plus में है",
+        "bn": "ES ও ES Plus: যেকোনও গিয়ারে কাজ করে এমন ইলেকট্রিক স্টার্ট, হ্যালোজেন হেডল্যাম্পের সঙ্গে LED পজিশন ল্যাম্প, Econometer, অ্যালয় হুইল, অ্যালুমিনিয়াম গ্র্যাব রেল; ZigWheels অনুযায়ী কিক স্টার্ট ও অ্যানালগ মিটারও আছে। TVS একটা USB চার্জারও দেখিয়েছে, তবে কোন ভ্যারিয়েন্টে তা বলেনি; Autocar India অনুযায়ী সেটা শুধু ES Plus-এ"
+      },
+      "source": "s2"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Starlight Blue",
+      "All Black",
+      "All Grey",
+      "All Red",
+      "Black Neon",
+      "Grey Red"
+    ],
+    "source": "s3"
+  },
+  "summary": {
+    "en": "The TVS Sport is a 109.7 cc commuter motorcycle with a 4-speed gearbox, a 10 litre tank and a kerb weight of 112 kg. Both versions, the ES and the ES Plus, have electric start and the same engine. It is a plain bike for daily town use.",
+    "hi": "TVS Sport एक 109.7 cc की कम्यूटर बाइक है, जिसमें 4-स्पीड गियरबॉक्स और 10 लीटर का टैंक है और जिसका कर्ब वज़न 112 kg है। ES और ES Plus, दोनों वेरिएंट में इलेक्ट्रिक स्टार्ट और एक ही इंजन है। यह शहर में रोज़ चलाने के लिए एक सीधी-सादी बाइक है।",
+    "bn": "TVS Sport একটা 109.7 cc কমিউটার মোটরসাইকেল, এতে আছে 4-স্পিড গিয়ারবক্স আর 10 লিটারের ট্যাঙ্ক, কার্ব ওয়েট 112 kg। ES ও ES Plus, দুটো ভ্যারিয়েন্টেই ইলেকট্রিক স্টার্ট আর একই ইঞ্জিন। শহরে রোজ চালানোর জন্য সাদামাটা একটা বাইক।"
+  },
+  "suits": {
+    "en": [
+      "Buyers on a tight budget who still want electric start",
+      "Daily commuters who ride mostly at town speeds",
+      "Riders who are happy with simple equipment"
+    ],
+    "hi": [
+      "कम बजट वाले खरीदार, जिन्हें फिर भी इलेक्ट्रिक स्टार्ट चाहिए",
+      "रोज़ आने-जाने वाले, जो ज़्यादातर शहर की स्पीड पर चलाते हैं",
+      "जो सादे फ़ीचर से काम चला सकते हैं"
+    ],
+    "bn": [
+      "কম বাজেটের ক্রেতা, যাঁরা তবু ইলেকট্রিক স্টার্ট চান",
+      "যাঁরা রোজ যাতায়াত করেন আর বেশিরভাগ সময় শহরের স্পিডে চালান",
+      "সাধারণ ফিচারেই যাঁদের কাজ চলে যায়"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Electric start on both versions, and it works in any gear",
+      "109.7 cc engine with 8.7 Nm, against 8.05 Nm for the HF Deluxe, Splendor+ and Shine 100",
+      "10 litre tank, larger than on the HF Deluxe, Splendor+ and Shine 100",
+      "Rear shock absorbers can be set in 5 steps"
+    ],
+    "hi": [
+      "दोनों वेरिएंट में इलेक्ट्रिक स्टार्ट है, जो किसी भी गियर में काम करता है",
+      "109.7 cc का इंजन 8.7 Nm टॉर्क देता है, जबकि HF Deluxe, Splendor+ और Shine 100 में 8.05 Nm है",
+      "10 लीटर का टैंक, जो HF Deluxe, Splendor+ और Shine 100 से बड़ा है",
+      "पीछे के शॉक एब्ज़ॉर्बर 5 स्टेप में एडजस्ट होते हैं"
+    ],
+    "bn": [
+      "দুটো ভ্যারিয়েন্টেই ইলেকট্রিক স্টার্ট, যেকোনও গিয়ারে কাজ করে",
+      "109.7 cc ইঞ্জিনে টর্ক 8.7 Nm, HF Deluxe, Splendor+ আর Shine 100-এ 8.05 Nm",
+      "10 লিটারের ট্যাঙ্ক, HF Deluxe, Splendor+ আর Shine 100-এর চেয়ে বড়",
+      "পিছনের শক অ্যাবজর্বার 5 ধাপে অ্যাডজাস্ট করা যায়"
+    ]
+  },
+  "cons": {
+    "en": [
+      "Tube tyres, while the HF Deluxe, Splendor+ and Platina 110 have tubeless ones",
+      "No front disc on either version, while the Splendor+ XTEC offers one",
+      "Kerb weight is 112 kg, against 99 kg for the Shine 100"
+    ],
+    "hi": [
+      "टायर ट्यूब वाले हैं, जबकि HF Deluxe, Splendor+ और Platina 110 में ट्यूबलेस हैं",
+      "किसी भी वेरिएंट में आगे डिस्क ब्रेक नहीं है, जबकि Splendor+ XTEC में इसका विकल्प है",
+      "कर्ब वज़न 112 kg है, जबकि Shine 100 का 99 kg"
+    ],
+    "bn": [
+      "টিউব টায়ার, অথচ HF Deluxe, Splendor+ আর Platina 110-এ টিউবলেস",
+      "কোনও ভ্যারিয়েন্টেই সামনে ডিস্ক নেই, অথচ Splendor+ XTEC-এ পাওয়া যায়",
+      "কার্ব ওয়েট 112 kg, Shine 100-এর 99 kg"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "What is the difference between the TVS Sport ES and ES Plus?",
+        "hi": "TVS Sport ES और ES Plus में क्या फ़र्क है?",
+        "bn": "TVS Sport ES আর ES Plus-এর মধ্যে তফাত কী?"
+      },
+      "a": {
+        "en": "The engine, gearbox and drum brakes are the same. The ES comes in Starlight Blue, All Black, All Grey and All Red, and the ES Plus in Black Neon and Grey Red. Autocar India also lists a USB charging port for the ES Plus, so check it on the bike at the showroom.",
+        "hi": "इंजन, गियरबॉक्स और ड्रम ब्रेक एक जैसे हैं। ES के रंग Starlight Blue, All Black, All Grey और All Red हैं, और ES Plus के Black Neon और Grey Red। Autocar India के मुताबिक ES Plus में USB चार्जिंग पोर्ट भी है, इसलिए शोरूम में बाइक पर देख लें।",
+        "bn": "ইঞ্জিন, গিয়ারবক্স আর ড্রাম ব্রেক একই। ES পাওয়া যায় Starlight Blue, All Black, All Grey ও All Red রঙে, আর ES Plus পাওয়া যায় Black Neon ও Grey Red রঙে। Autocar India-র তথ্য অনুযায়ী ES Plus-এ USB চার্জিং পোর্টও আছে, তাই শোরুমে বাইকে দেখে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the TVS Sport have a disc brake or ABS?",
+        "hi": "क्या TVS Sport में डिस्क ब्रेक या ABS है?",
+        "bn": "TVS Sport-এ কি ডিস্ক ব্রেক বা ABS আছে?"
+      },
+      "a": {
+        "en": "No. Both versions have a 130 mm front drum and a 110 mm rear drum, with TVS's synchronized braking system.",
+        "hi": "नहीं। दोनों वेरिएंट में आगे 130 mm और पीछे 110 mm का ड्रम ब्रेक है, TVS के सिंक्रोनाइज़्ड ब्रेकिंग सिस्टम के साथ।",
+        "bn": "না। দুটো ভ্যারিয়েন্টেই সামনে 130 mm আর পিছনে 110 mm ড্রাম ব্রেক, সঙ্গে TVS-এর সিঙ্ক্রোনাইজড ব্রেকিং সিস্টেম।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the TVS Sport ELS still sold?",
+        "hi": "क्या TVS Sport ELS अब भी मिलती है?",
+        "bn": "TVS Sport ELS কি এখনও পাওয়া যায়?"
+      },
+      "a": {
+        "en": "TVS's pages do not agree. Its Delhi price table still lists the ELS and its mileage page gives 67 km/l for it, but its main Sport page names only the ES and ES Plus. ZigWheels and Autocar India also list only those two, so check with a dealer.",
+        "hi": "TVS के अपने पेज आपस में मेल नहीं खाते। दिल्ली की प्राइस टेबल में ELS अब भी है और माइलेज पेज पर उसके लिए 67 km/l लिखा है, पर मुख्य Sport पेज पर सिर्फ़ ES और ES Plus के नाम हैं। ZigWheels और Autocar India पर भी यही दो वेरिएंट हैं, इसलिए डीलर से पूछ लें।",
+        "bn": "TVS-এর নিজের পেজগুলোর মধ্যেই মিল নেই। দিল্লির দামের টেবিলে ELS এখনও আছে, মাইলেজ পেজে তার জন্য 67 km/l লেখা, কিন্তু মূল Sport পেজে শুধু ES ও ES Plus-এর নাম। ZigWheels আর Autocar India-তেও শুধু এই দুটোই আছে, তাই ডিলারের কাছে জেনে নিন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Does the TVS Sport have tubeless tyres?",
+        "hi": "क्या TVS Sport में ट्यूबलेस टायर हैं?",
+        "bn": "TVS Sport-এ কি টিউবলেস টায়ার আছে?"
+      },
+      "a": {
+        "en": "No. ZigWheels and Autocar India both list tube tyres on its 17-inch alloy wheels. TVS's page does not give the tyre type.",
+        "hi": "नहीं। ZigWheels और Autocar India दोनों के मुताबिक इसके 17 इंच के अलॉय व्हील पर ट्यूब वाले टायर हैं। TVS के पेज पर टायर का टाइप नहीं लिखा है।",
+        "bn": "না। ZigWheels ও Autocar India দুটোই জানাচ্ছে, এর 17 ইঞ্চির অ্যালয় হুইলে টিউব টায়ার। TVS-এর পেজে টায়ারের ধরন লেখা নেই।"
+      }
+    }
+  ],
+  "rivals": [
+    "hero-hf-deluxe",
+    "honda-shine-100",
+    "hero-splendor-plus",
+    "bajaj-platina-110"
+  ],
+  "owner_note": "New page. TVS's Delhi page on 2 January 2027: Starting From 59,100; table ELS 57,500, ES 59,100, ES Plus 59,950. ZigWheels (January 2027) has only ES and ES+ at the same prices. The ELS is left out because TVS's main Sport page names only ES and ES+ and ZigWheels does not have it; this matches the brand row. Older FAQ answers on TVS's colour and features pages still describe an ES and ELS line-up with old colours. CONFLICT: Autocar India (26 December 2026) has 55,500 and 57,500, 6 percent lower for the ES (also only in the note, because TVS's own page gives the price) and 4 percent lower for the ES Plus (under 5 percent, so only in the note). A FAQ on TVS's own Sport page repeats 55,500 to 57,500. Mileage conflict, so no headline figure: ZigWheels 70 ARAI, Autocar India 80 ARAI, TVS's mileage page 67 for the ELS, on a page that still carries placeholder text. Only the 70 and 80 are in the mileage text, because they are for the versions in the table; the 67 for the ELS is in a FAQ. TVS's 2024 brochure uses 80 in a running cost table, so it was not used. Brake sizes and tyres are not on TVS's page; the 790 mm seat height is in an answer on TVS's features page. ZigWheels' spec table has a USB port without naming a version; Autocar India says only the ES Plus has it. No warranty figure was found on a page that was opened. ZigWheels also lists heated grips and an engine temperature indicator, which are not believable and are left out."
+}

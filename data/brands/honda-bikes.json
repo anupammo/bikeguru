@@ -222,7 +222,7 @@
       "price_from": 65642,
       "city": "Delhi",
       "source": "s1",
-      "model": null
+      "model": "honda-shine-100"
     },
     {
       "name": "Shine 100 DX",
@@ -292,7 +292,7 @@
       "price_from": 118770,
       "city": "Delhi",
       "source": "s7",
-      "model": null
+      "model": "honda-sp-160"
     },
     {
       "name": "Hornet 2.0",
@@ -322,7 +322,7 @@
       "price_from": 193139,
       "city": "Delhi",
       "source": "s10",
-      "model": null
+      "model": "honda-hness-cb350"
     },
     {
       "name": "Activa 125",
@@ -492,7 +492,7 @@
       "price_from": 120133,
       "city": "India",
       "source": "n16",
-      "model": null
+      "model": "honda-activa-e"
     },
     {
       "name": "QC3",

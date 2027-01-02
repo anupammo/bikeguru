@@ -406,7 +406,7 @@
     "ather-450x",
     "tvs-iqube",
     "bajaj-chetak",
-    "ola-s1-pro"
+    "suzuki-e-access"
   ],
   "owner_note": "Rebuilt from Ather's live pages. City is Bengaluru because that is what Ather shows by default. Ather's specification sheet writes the smaller pack as 2.7 kWh / 2.9 kWh without saying which version has which, so the headline battery size is left empty. Question-and-answer text on the Rizta page still has older, conflicting prices and was not used. PS is converted from kW."
 }

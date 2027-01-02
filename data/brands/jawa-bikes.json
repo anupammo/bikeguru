@@ -41,9 +41,9 @@
     }
   ],
   "intro": {
-    "en": "Jawa sells five petrol motorcycles in India: the 42, 42 FJ, 42 Bobber, 350 and Perak. All have retro styling. The Jawa 42 has a 294 cc engine and the other four have a 334 cc liquid-cooled single.",
-    "hi": "Jawa भारत में पाँच पेट्रोल बाइक बेचती है: 42, 42 FJ, 42 Bobber, 350 और Perak। सभी का स्टाइल रेट्रो है। Jawa 42 में 294 cc का इंजन है और बाकी चार में 334 cc का लिक्विड कूल्ड सिंगल सिलेंडर इंजन है।",
-    "bn": "Jawa ভারতে পাঁচটা পেট্রোল মোটরসাইকেল বিক্রি করে: 42, 42 FJ, 42 Bobber, 350 আর Perak। সবগুলোরই রেট্রো স্টাইল। Jawa 42-এ আছে 294 cc ইঞ্জিন, আর বাকি চারটেতে 334 cc লিকুইড কুলড সিঙ্গল সিলিন্ডার ইঞ্জিন।"
+    "en": "Jawa sells five petrol motorcycles in India: the 42, 42 FJ, 42 Bobber, 350 and Perak. All have retro styling. The Jawa 42 has a 294.72 cc engine and the other four have a 334 cc liquid-cooled single.",
+    "hi": "Jawa भारत में पाँच पेट्रोल बाइक बेचती है: 42, 42 FJ, 42 Bobber, 350 और Perak। सभी का स्टाइल रेट्रो है। Jawa 42 में 294.72 cc का इंजन है और बाकी चार में 334 cc का लिक्विड कूल्ड सिंगल सिलेंडर इंजन है।",
+    "bn": "Jawa ভারতে পাঁচটা পেট্রোল মোটরসাইকেল বিক্রি করে: 42, 42 FJ, 42 Bobber, 350 আর Perak। সবগুলোরই রেট্রো স্টাইল। Jawa 42-এ আছে 294.72 cc ইঞ্জিন, আর বাকি চারটেতে 334 cc লিকুইড কুলড সিঙ্গল সিলিন্ডার ইঞ্জিন।"
   },
   "range": [
     {
@@ -54,7 +54,7 @@
       "price_from": 184942,
       "city": "Delhi",
       "source": "s1",
-      "model": null
+      "model": "jawa-42"
     },
     {
       "name": "Jawa 42 FJ",

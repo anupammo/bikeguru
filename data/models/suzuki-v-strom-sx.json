@@ -1,0 +1,418 @@
+{
+  "slug": "suzuki-v-strom-sx",
+  "brand": "suzuki-bikes",
+  "name": "Suzuki V-Strom SX",
+  "short": "V-Strom SX",
+  "status": "on-sale",
+  "fuel": "petrol",
+  "segment": "adventure",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Suzuki: V-Strom SX product page",
+      "url": "https://www.suzukimotorcycle.co.in/product-details/v-strom-sx",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "s2",
+      "title": "Suzuki: V-Strom SX brochure (PDF)",
+      "url": "https://www.suzukimotorcycle.co.in/brochure/V-Strom%20Brochure.pdf",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Suzuki V-Strom SX",
+      "url": "https://www.zigwheels.com/suzuki-bikes/v-strom-sx/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Suzuki V-Strom SX price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/suzuki/v-strom-sx/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Suzuki V-Strom SX mileage",
+      "url": "https://www.autocarindia.com/bikes/suzuki/v-strom-sx/mileage",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a3",
+      "title": "Autocar India: V-Strom SX gets a new matte grey colour",
+      "url": "https://www.autocarindia.com/bike-news/suzuki-v-strom-sx-gets-a-new-matte-grey-colour-440953",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "V-Strom SX",
+      "price": 202619,
+      "source": "s1",
+      "note": {
+        "en": "One version in five colours, with dual-channel ABS and a Bluetooth LCD meter",
+        "hi": "एक ही वेरिएंट, पाँच रंग, डुअल-चैनल ABS और Bluetooth वाला LCD मीटर",
+        "bn": "একটাই ভ্যারিয়েন্ট, পাঁচটা রং, ডুয়াল-চ্যানেল ABS আর Bluetooth সহ LCD মিটার"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "The price is the Delhi ex-showroom figure on Suzuki's V-Strom SX page on 2 January 2027. ZigWheels shows the same price. Autocar India is about 2 percent lower, so ask the dealer for the current figure.",
+    "hi": "यह दिल्ली की एक्स-शोरूम कीमत है, जो 2 जनवरी 2027 को Suzuki के V-Strom SX पेज पर दी गई थी। ZigWheels पर भी यही कीमत है। Autocar India पर कीमत करीब 2 प्रतिशत कम है, इसलिए डीलर से ताज़ा कीमत पूछ लें।",
+    "bn": "এটা দিল্লির এক্স-শোরুম দাম, 2 জানুয়ারি 2027-এ Suzuki-র V-Strom SX পেজে দেওয়া ছিল। ZigWheels-এও একই দাম। Autocar India-তে দাম প্রায় 2 শতাংশ কম, তাই এখনকার দাম ডিলারের কাছে জেনে নিন।"
+  },
+  "headline": {
+    "cc": 249,
+    "power_ps": 26.5,
+    "torque_nm": 22.2,
+    "kerb_kg": 167,
+    "seat_mm": 835,
+    "tank_l": 12,
+    "mileage_kmpl": null,
+    "battery_kwh": null,
+    "range_km": null
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "32 km/l, ARAI figure as listed by ZigWheels. Autocar India lists 36 km/l as the ARAI figure. Suzuki's page and brochure give no mileage figure.",
+      "hi": "32 km/l, ZigWheels पर दिया गया ARAI का आँकड़ा। Autocar India पर ARAI का आँकड़ा 36 km/l दिया है। Suzuki के पेज और ब्रोशर में माइलेज का कोई आँकड़ा नहीं है।",
+      "bn": "32 km/l, ZigWheels-এ দেওয়া ARAI মাইলেজ। Autocar India-তে ARAI মাইলেজ লেখা 36 km/l। Suzuki-র পেজ বা ব্রোশিওরে কোনও মাইলেজ দেওয়া নেই।"
+    },
+    "kind": "claimed",
+    "source": "z1"
+  },
+  "specs": [
+    {
+      "key": "engine",
+      "value": {
+        "en": "Single cylinder, 4-stroke, SOHC, 4 valves, fuel injection",
+        "hi": "सिंगल सिलेंडर, 4-स्ट्रोक, SOHC, 4 वाल्व, फ़्यूल इंजेक्शन",
+        "bn": "সিঙ্গল সিলিন্ডার, 4-স্ট্রোক, SOHC, 4 ভালভ, ফুয়েল ইনজেকশন"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "displacement",
+      "value": {
+        "en": "249 cc",
+        "hi": "249 cc",
+        "bn": "249 cc"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "26.5 PS at 9,300 rpm",
+        "hi": "26.5 PS, 9,300 rpm पर",
+        "bn": "9,300 rpm-এ 26.5 PS"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "22.2 Nm at 7,300 rpm",
+        "hi": "22.2 Nm, 7,300 rpm पर",
+        "bn": "7,300 rpm-এ 22.2 Nm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "gearbox",
+      "value": {
+        "en": "6-speed",
+        "hi": "6-स्पीड",
+        "bn": "6-স্পিড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "cooling",
+      "value": {
+        "en": "Oil cooled",
+        "hi": "ऑयल कूल्ड",
+        "bn": "অয়েল কুলড"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "fuel_tank",
+      "value": {
+        "en": "12 litres",
+        "hi": "12 लीटर",
+        "bn": "12 লিটার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "140 km/h claimed, as listed by ZigWheels",
+        "hi": "140 km/h, ZigWheels पर दिया गया कंपनी का दावा",
+        "bn": "140 km/h, ZigWheels-এ দেওয়া কোম্পানির দাবি"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "167 kg",
+        "hi": "167 kg",
+        "bn": "167 kg"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "835 mm; Suzuki also sells a seat that is 25 mm lower, as an accessory",
+        "hi": "835 mm; Suzuki एक्सेसरी के तौर पर 25 mm नीची सीट भी बेचती है",
+        "bn": "835 mm; Suzuki আলাদা অ্যাকসেসরি হিসেবে 25 mm নিচু সিটও বিক্রি করে"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "205 mm",
+        "hi": "205 mm",
+        "bn": "205 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,440 mm",
+        "hi": "1,440 mm",
+        "bn": "1,440 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "2,180 x 880 x 1,355 mm",
+        "hi": "2,180 x 880 x 1,355 mm",
+        "bn": "2,180 x 880 x 1,355 mm"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "300 mm disc",
+        "hi": "300 mm डिस्क",
+        "bn": "300 mm ডিস্ক"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "220 mm disc",
+        "hi": "220 mm डिस्क",
+        "bn": "220 mm ডিস্ক"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "Dual-channel",
+        "hi": "डुअल-चैनल",
+        "bn": "ডুয়াল-চ্যানেল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic forks, 120 mm travel",
+        "hi": "टेलिस्कोपिक फ़ोर्क, 120 mm ट्रैवल",
+        "bn": "টেলিস্কোপিক ফর্ক, 120 mm ট্র্যাভেল"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Swingarm with 7-step adjustable preload",
+        "hi": "स्विंगआर्म, 7-स्टेप एडजस्टेबल प्रीलोड",
+        "bn": "সুইংআর্ম, প্রিলোড 7 ধাপে অ্যাডজাস্ট করা যায়"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "100/90-19, tubeless, on an alloy wheel",
+        "hi": "100/90-19, ट्यूबलेस, अलॉय व्हील पर",
+        "bn": "100/90-19, টিউবলেস, অ্যালয় হুইলে"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "140/70-17, tubeless, on an alloy wheel",
+        "hi": "140/70-17, ट्यूबलेस, अलॉय व्हील पर",
+        "bn": "140/70-17, টিউবলেস, অ্যালয় হুইলে"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "LED headlamp and tail lamp, LCD meter with gear position, Suzuki Ride Connect over Bluetooth (calls, SMS, WhatsApp alerts and turn-by-turn navigation), USB outlet, windscreen, knuckle covers, under-cowl and an aluminium rear carrier rated for 6 kg",
+        "hi": "LED हेडलैंप और टेललैंप, गियर पोज़िशन दिखाने वाला LCD मीटर, Bluetooth पर Suzuki Ride Connect (कॉल, SMS, WhatsApp अलर्ट और टर्न-बाय-टर्न नेविगेशन), USB सॉकेट, विंडस्क्रीन, नकल कवर, अंडर-काउल और 6 kg तक का सामान उठाने वाला एल्युमिनियम का रियर कैरियर",
+        "bn": "LED হেডল্যাম্প ও টেলল্যাম্প, গিয়ার পজিশন সহ LCD মিটার, Bluetooth-এ Suzuki Ride Connect (কল, SMS, WhatsApp অ্যালার্ট আর টার্ন-বাই-টার্ন নেভিগেশন), USB সকেট, উইন্ডস্ক্রিন, নাকল কভার, আন্ডার-কাউল আর 6 kg পর্যন্ত মাল নেওয়ার অ্যালুমিনিয়াম রিয়ার ক্যারিয়ার"
+      },
+      "source": "s2"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "2 years or 30,000 km, as listed by ZigWheels",
+        "hi": "2 साल या 30,000 km, ZigWheels के मुताबिक",
+        "bn": "2 বছর বা 30,000 km, ZigWheels-এর তথ্য অনুযায়ী"
+      },
+      "source": "z1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Champion Yellow No. 2 / Glass Sparkle Black",
+      "Glass Sparkle Black",
+      "Glass Sparkle Black / Metallic Matte Fibroin Gray",
+      "Pearl Glacier White / Metallic Matte Stellar Blue",
+      "Pearl Fresh Blue / Glass Sparkle Black"
+    ],
+    "source": "s1"
+  },
+  "summary": {
+    "en": "The Suzuki V-Strom SX is an adventure tourer with a 249 cc oil-cooled engine, a 19-inch front wheel and tubeless tyres on alloy wheels. It is sold in one version, with a windscreen, knuckle covers and a rear carrier fitted. Its 120 mm of front suspension travel suits highways and light trails more than rough off-road riding.",
+    "hi": "Suzuki V-Strom SX एडवेंचर टूरर बाइक है, जिसमें 249 cc का ऑयल कूल्ड इंजन, 19 इंच का अगला पहिया और अलॉय व्हील पर ट्यूबलेस टायर हैं। यह एक ही वेरिएंट में आती है, जिसमें विंडस्क्रीन, नकल कवर और रियर कैरियर साथ मिलते हैं। आगे 120 mm का सस्पेंशन ट्रैवल है, इसलिए यह मुश्किल ऑफ़-रोड से ज़्यादा हाईवे और हल्के कच्चे रास्तों के लिए ठीक है।",
+    "bn": "Suzuki V-Strom SX একটা অ্যাডভেঞ্চার ট্যুরার, এতে আছে 249 cc অয়েল কুলড ইঞ্জিন, সামনে 19 ইঞ্চির চাকা আর অ্যালয় হুইলে টিউবলেস টায়ার। একটাই ভ্যারিয়েন্টে পাওয়া যায়, উইন্ডস্ক্রিন, নাকল কভার আর রিয়ার ক্যারিয়ার সঙ্গেই থাকে। সামনে সাসপেনশন ট্র্যাভেল 120 mm, তাই কঠিন অফ-রোডের চেয়ে হাইওয়ে আর হালকা কাঁচা রাস্তাতেই বেশি মানায়।"
+  },
+  "suits": {
+    "en": [
+      "Highway tourers who leave the tarmac only now and then",
+      "Riders who want tubeless tyres on an adventure bike",
+      "Riders who find the 196 kg Himalayan 450 too heavy"
+    ],
+    "hi": [
+      "हाईवे पर टूर करने वाले, जो पक्की सड़क से कभी-कभार ही उतरते हैं",
+      "जिन्हें एडवेंचर बाइक में ट्यूबलेस टायर चाहिए",
+      "जिन्हें 196 kg की Himalayan 450 भारी लगती है"
+    ],
+    "bn": [
+      "যাঁরা হাইওয়েতে ট্যুর করেন আর পাকা রাস্তা ছেড়ে নামেন কালেভদ্রে",
+      "যাঁরা অ্যাডভেঞ্চার বাইকে টিউবলেস টায়ার চান",
+      "যাঁদের কাছে 196 kg-র Himalayan 450 বেশি ভারী লাগে"
+    ]
+  },
+  "pros": {
+    "en": [
+      "Tubeless tyres on alloy wheels, while both versions of the Xpulse 210 have tube-type tyres",
+      "26.5 PS, against 24.6 PS for the Xpulse 210",
+      "Weighs 167 kg, against 196 kg for the Himalayan 450",
+      "Dual-channel ABS is standard; on the Xpulse 210 only the Top has it"
+    ],
+    "hi": [
+      "अलॉय व्हील पर ट्यूबलेस टायर, जबकि Xpulse 210 के दोनों वेरिएंट में ट्यूब वाले टायर हैं",
+      "पावर 26.5 PS, जबकि Xpulse 210 में 24.6 PS है",
+      "वज़न 167 kg, जबकि Himalayan 450 का 196 kg है",
+      "डुअल-चैनल ABS स्टैंडर्ड है, जबकि Xpulse 210 में यह सिर्फ़ Top में मिलता है"
+    ],
+    "bn": [
+      "অ্যালয় হুইলে টিউবলেস টায়ার, Xpulse 210-এর দুটো ভ্যারিয়েন্টেই টিউব টায়ার",
+      "পাওয়ার 26.5 PS, Xpulse 210-এ সেটা 24.6 PS",
+      "ওজন 167 kg, Himalayan 450-এর ওজন 196 kg",
+      "ডুয়াল-চ্যানেল ABS স্ট্যান্ডার্ড, Xpulse 210-এ সেটা শুধু Top-এ আছে"
+    ]
+  },
+  "cons": {
+    "en": [
+      "120 mm of front suspension travel, against 210 mm on the Xpulse 210 and 200 mm on the Himalayan 450",
+      "205 mm of ground clearance, against 220 mm on the Xpulse 210 and 230 mm on the Himalayan 450",
+      "ZigWheels lists a 2-year or 30,000 km warranty, while Hero gives 5 years or 70,000 km on the Xpulse 210"
+    ],
+    "hi": [
+      "आगे सस्पेंशन ट्रैवल 120 mm है, जबकि Xpulse 210 में 210 mm और Himalayan 450 में 200 mm है",
+      "ग्राउंड क्लीयरेंस 205 mm है, जबकि Xpulse 210 में 220 mm और Himalayan 450 में 230 mm है",
+      "ZigWheels के मुताबिक वारंटी 2 साल या 30,000 km की है, जबकि Hero, Xpulse 210 पर 5 साल या 70,000 km की वारंटी देती है"
+    ],
+    "bn": [
+      "সামনে সাসপেনশন ট্র্যাভেল 120 mm, Xpulse 210-এ 210 mm আর Himalayan 450-এ 200 mm",
+      "গ্রাউন্ড ক্লিয়ারেন্স 205 mm, Xpulse 210-এ 220 mm আর Himalayan 450-এ 230 mm",
+      "ZigWheels-এর তথ্যে ওয়ারেন্টি 2 বছর বা 30,000 km, অথচ Hero Xpulse 210-এ 5 বছর বা 70,000 km ওয়ারেন্টি দেয়"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "V-Strom SX or Hero Xpulse 210?",
+        "hi": "V-Strom SX लें या Hero Xpulse 210?",
+        "bn": "V-Strom SX নাকি Hero Xpulse 210?"
+      },
+      "a": {
+        "en": "For mostly tarred roads and highways, the V-Strom SX makes sense with its 26.5 PS, tubeless tyres and 19-inch front wheel. For rough trails, the Xpulse 210 is better equipped: a 21-inch front wheel, 210 mm of front travel and 220 mm of ground clearance. It also costs less, but its tyres are tube type and the Base has single-channel ABS.",
+        "hi": "ज़्यादातर पक्की सड़क और हाईवे पर चलना है, तो 26.5 PS, ट्यूबलेस टायर और 19 इंच के अगले पहिए वाली V-Strom SX ठीक है। खराब कच्चे रास्तों के लिए Xpulse 210 ज़्यादा तैयार है: 21 इंच का अगला पहिया, आगे 210 mm का ट्रैवल और 220 mm का ग्राउंड क्लीयरेंस। उसकी कीमत भी कम है, पर टायर ट्यूब वाले हैं और Base में सिंगल-चैनल ABS है।",
+        "bn": "বেশিরভাগ সময় পাকা রাস্তা আর হাইওয়েতে চালালে V-Strom SX মানানসই: 26.5 PS, টিউবলেস টায়ার আর সামনে 19 ইঞ্চির চাকা। খারাপ কাঁচা রাস্তার জন্য Xpulse 210 বেশি তৈরি: সামনে 21 ইঞ্চির চাকা, 210 mm ট্র্যাভেল আর 220 mm গ্রাউন্ড ক্লিয়ারেন্স। দামও কম, তবে টায়ার টিউব টাইপ আর Base-এ সিঙ্গল-চ্যানেল ABS।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the V-Strom SX seat too high for shorter riders?",
+        "hi": "क्या कम कद वालों के लिए V-Strom SX की सीट ऊँची है?",
+        "bn": "কম উচ্চতার রাইডারদের জন্য V-Strom SX-এর সিট কি বেশি উঁচু?"
+      },
+      "a": {
+        "en": "The seat is 835 mm high, 10 mm above the Himalayan 450's lowest standard setting. Suzuki sells a seat that is 25 mm lower as an accessory. Ask the dealer whether it is in stock, and sit on the bike before you book.",
+        "hi": "सीट 835 mm ऊँची है, यानी Himalayan 450 की स्टैंडर्ड सीट की सबसे नीची सेटिंग से 10 mm ज़्यादा। Suzuki एक्सेसरी के तौर पर 25 mm नीची सीट बेचती है। डीलर से पूछ लें कि वह स्टॉक में है या नहीं, और बुक करने से पहले बाइक पर बैठकर देख लें।",
+        "bn": "সিট 835 mm উঁচু, Himalayan 450-এর স্ট্যান্ডার্ড সিটের সবচেয়ে নিচু সেটিংয়ের চেয়ে 10 mm বেশি। Suzuki অ্যাকসেসরি হিসেবে 25 mm নিচু একটা সিট বিক্রি করে। সেটা স্টকে আছে কি না ডিলারের কাছে জেনে নিন, আর বুক করার আগে বাইকে বসে দেখুন।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can the V-Strom SX go off-road?",
+        "hi": "क्या V-Strom SX ऑफ़-रोड चल सकती है?",
+        "bn": "V-Strom SX কি অফ-রোডে চালানো যায়?"
+      },
+      "a": {
+        "en": "It can take gravel and broken village roads: ground clearance is 205 mm and the front wheel is 19 inches. For rocky trails the limits are 120 mm of front travel and alloy wheels. The Xpulse 210 and Himalayan 450 have 21-inch spoke front wheels and much longer suspension travel.",
+        "hi": "बजरी और गाँव की टूटी सड़कों पर यह चल जाती है: ग्राउंड क्लीयरेंस 205 mm है और अगला पहिया 19 इंच का। पथरीले रास्तों पर आगे का 120 mm ट्रैवल और अलॉय व्हील इसकी सीमा हैं। Xpulse 210 और Himalayan 450 में आगे 21 इंच के स्पोक व्हील और कहीं ज़्यादा सस्पेंशन ट्रैवल है।",
+        "bn": "নুড়ি আর গ্রামের ভাঙা রাস্তায় চলে যায়: গ্রাউন্ড ক্লিয়ারেন্স 205 mm আর সামনের চাকা 19 ইঞ্চির। পাথুরে রাস্তায় বাধা হল সামনের 120 mm ট্র্যাভেল আর অ্যালয় হুইল। Xpulse 210 আর Himalayan 450-এ সামনে 21 ইঞ্চির স্পোক হুইল আর অনেক বেশি সাসপেনশন ট্র্যাভেল আছে।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is new on the V-Strom SX?",
+        "hi": "V-Strom SX में नया क्या है?",
+        "bn": "V-Strom SX-এ নতুন কী এসেছে?"
+      },
+      "a": {
+        "en": "Autocar India reported in October 2026 that Suzuki had added a fifth colour, a matte grey that Suzuki lists as Glass Sparkle Black / Metallic Matte Fibroin Gray. It came at the same price as the other colours, and the engine and features did not change.",
+        "hi": "Autocar India ने अक्टूबर 2026 में बताया कि Suzuki ने पाँचवाँ रंग जोड़ा है। यह मैट ग्रे है, जिसे Suzuki ने Glass Sparkle Black / Metallic Matte Fibroin Gray नाम दिया है। इसकी कीमत बाकी रंगों जितनी ही रखी गई, और इंजन व फ़ीचर नहीं बदले।",
+        "bn": "Autocar India 2026-এর অক্টোবরে জানায়, Suzuki পঞ্চম একটা রং এনেছে। এটা ম্যাট গ্রে, Suzuki-র তালিকায় নাম Glass Sparkle Black / Metallic Matte Fibroin Gray। দাম বাকি রংগুলোর সমানই রাখা হয়, ইঞ্জিন আর ফিচারও বদলায়নি।"
+      }
+    }
+  ],
+  "rivals": [
+    "hero-xpulse-210",
+    "royal-enfield-himalayan-450",
+    "yezdi-adventure"
+  ],
+  "owner_note": "New page. Suzuki's own price service gave 2,02,619 for Delhi on 2 January 2027, the same as the answer on the product page, the brand row and ZigWheels. Autocar India's Delhi page has 1,98,018 (2.3 percent lower, so no second figure). Mileage differs: ZigWheels 32, Autocar India 36, both called ARAI, so the headline is empty. Autocar India's own test and owner figures are not used. Brake disc sizes, top speed and warranty are from ZigWheels; Suzuki's page says only disc. Kerb weight, sizes and power are from Suzuki's brochure. Autocar India's October 2026 news gives the power at 9,000 rpm, Suzuki says 9,300. The colour names are Suzuki's; Autocar India's model page still lists four colours, its news story five. Suzuki's product page also carries text about the V-Strom 650XT and 250, which was ignored. Not the same bike as the V-Strom 800DE."
+}

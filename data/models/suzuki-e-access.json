@@ -1,0 +1,405 @@
+{
+  "slug": "suzuki-e-access",
+  "brand": "suzuki-bikes",
+  "name": "Suzuki e-Access",
+  "short": "Suzuki e-Access",
+  "status": "on-sale",
+  "fuel": "electric",
+  "segment": "scooter",
+  "checked": "2027-01-02",
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Suzuki Motorcycle India: e-Access",
+      "url": "https://www.suzukimotorcycle.co.in/product-details/e-access",
+      "official": true,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "z1",
+      "title": "ZigWheels: Suzuki e-Access",
+      "url": "https://www.zigwheels.com/suzuki-bikes/e-access/",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a1",
+      "title": "Autocar India: Suzuki e-Access price in Delhi",
+      "url": "https://www.autocarindia.com/bikes/suzuki/e-access/price-in-delhi",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a2",
+      "title": "Autocar India: Suzuki e-Access",
+      "url": "https://www.autocarindia.com/bikes/suzuki/e-access",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a3",
+      "title": "Autocar India, 3 December 2026: e-Access price cut",
+      "url": "https://www.autocarindia.com/bike-news/suzuki-e-access-price-reduced-by-rs-14000-441497",
+      "official": false,
+      "seen": "2027-01-02"
+    },
+    {
+      "id": "a4",
+      "title": "Autocar India: Suzuki e-Access launch",
+      "url": "https://www.autocarindia.com/bike-news/suzuki-e-access-launched-at-rs-188-lakh-438769",
+      "official": false,
+      "seen": "2027-01-02"
+    }
+  ],
+  "city": "Delhi",
+  "variants": [
+    {
+      "name": "e-Access",
+      "price": 175200,
+      "source": "s1",
+      "note": {
+        "en": "3.07 kWh battery, 95 km claimed range, 71 km/h top speed",
+        "hi": "3.07 kWh बैटरी, कंपनी के दावे के हिसाब से 95 km रेंज, 71 km/h की टॉप स्पीड",
+        "bn": "3.07 kWh ব্যাটারি, কোম্পানির দাবি অনুযায়ী রেঞ্জ 95 km, টপ স্পিড 71 km/h"
+      }
+    }
+  ],
+  "price_note": {
+    "en": "This is the Delhi ex-showroom figure on Suzuki's own page on 2 January 2027, and ZigWheels shows the same. Autocar India's price table is about 8 percent higher. It looks like the older price, before the cut that Autocar India itself reported on 3 December 2026, so we do not use it. Check that the dealer's written quote has the price after the cut.",
+    "hi": "यह दिल्ली की एक्स-शोरूम कीमत है, जो 2 जनवरी 2027 को Suzuki के अपने पेज पर थी, और ZigWheels पर भी यही है। Autocar India की प्राइस टेबल में कीमत करीब 8 प्रतिशत ज़्यादा है। वह उस कटौती से पहले की पुरानी कीमत लगती है जिसकी खबर खुद Autocar India ने 3 दिसंबर 2026 को दी थी, इसलिए हमने उसे नहीं लिया। डीलर के लिखित कोटेशन में देख लें कि कीमत कटौती के बाद वाली है।",
+    "bn": "এটা 2 জানুয়ারি 2027-এ Suzuki-র নিজের পেজে দেওয়া দিল্লির এক্স-শোরুম দাম, ZigWheels-এও একই দাম। Autocar India-র দামের টেবিলে দাম প্রায় 8 শতাংশ বেশি। মনে হচ্ছে ওটা দাম কমার আগের পুরনো দাম, কারণ 3 ডিসেম্বর 2026-এ দাম কমার খবর Autocar India নিজেই দিয়েছিল, তাই সেটা আমরা নিইনি। ডিলারের লিখিত কোটেশনে কমানো দামটাই আছে কি না দেখে নিন।"
+  },
+  "headline": {
+    "cc": null,
+    "power_ps": 5.6,
+    "torque_nm": 15,
+    "kerb_kg": 122,
+    "seat_mm": 765,
+    "tank_l": null,
+    "mileage_kmpl": null,
+    "battery_kwh": 3.07,
+    "range_km": 95
+  },
+  "headline_source": "s1",
+  "mileage": {
+    "text": {
+      "en": "95 km (AIS 040 test)",
+      "hi": "95 km (AIS 040 टेस्ट)",
+      "bn": "95 km (AIS 040 পরীক্ষা)"
+    },
+    "kind": "claimed",
+    "source": "s1"
+  },
+  "specs": [
+    {
+      "key": "battery",
+      "value": {
+        "en": "3.07 kWh lithium iron phosphate (LFP), fixed",
+        "hi": "3.07 kWh लिथियम आयरन फ़ॉस्फ़ेट (LFP), बैटरी निकाली नहीं जा सकती",
+        "bn": "3.07 kWh লিথিয়াম আয়রন ফসফেট (LFP), ব্যাটারি খোলা যায় না"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "motor",
+      "value": {
+        "en": "Motor mounted on the swingarm, belt drive",
+        "hi": "स्विंगआर्म पर लगी मोटर, बेल्ट ड्राइव",
+        "bn": "সুইংআর্মে বসানো মোটর, বেল্ট ড্রাইভ"
+      },
+      "source": "a4"
+    },
+    {
+      "key": "power",
+      "value": {
+        "en": "4.1 kW peak (about 5.6 PS)",
+        "hi": "4.1 kW पीक (करीब 5.6 PS)",
+        "bn": "পিক পাওয়ার 4.1 kW (প্রায় 5.6 PS)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "torque",
+      "value": {
+        "en": "15 Nm",
+        "hi": "15 Nm",
+        "bn": "15 Nm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "range_claimed",
+      "value": {
+        "en": "95 km under the AIS 040 test, from Suzuki; ZigWheels and Autocar India call it an IDC figure",
+        "hi": "Suzuki के मुताबिक AIS 040 टेस्ट में 95 km; ZigWheels और Autocar India इसे IDC रेंज बताते हैं",
+        "bn": "Suzuki-র হিসেবে AIS 040 পরীক্ষায় 95 km; ZigWheels ও Autocar India একে IDC রেঞ্জ বলে"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "charging",
+      "value": {
+        "en": "Portable charger: 4 h 30 min to 80%, 6 h 20 min to 100%. Fast charger: 1 h 12 min to 80%, 2 h 12 min to 100%",
+        "hi": "पोर्टेबल चार्जर: 80% तक 4 घंटे 30 मिनट, 100% तक 6 घंटे 20 मिनट। फ़ास्ट चार्जर: 80% तक 1 घंटा 12 मिनट, 100% तक 2 घंटे 12 मिनट",
+        "bn": "পোর্টেবল চার্জার: 80% পর্যন্ত 4 ঘণ্টা 30 মিনিট, 100% পর্যন্ত 6 ঘণ্টা 20 মিনিট। ফাস্ট চার্জার: 80% পর্যন্ত 1 ঘণ্টা 12 মিনিট, 100% পর্যন্ত 2 ঘণ্টা 12 মিনিট"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "top_speed",
+      "value": {
+        "en": "71 km/h (Ride A and B); 55 km/h (Eco)",
+        "hi": "71 km/h (Ride A और B); 55 km/h (Eco)",
+        "bn": "71 km/h (Ride A ও B); 55 km/h (Eco)"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "kerb_weight",
+      "value": {
+        "en": "122 kg",
+        "hi": "122 kg",
+        "bn": "122 kg"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "seat_height",
+      "value": {
+        "en": "765 mm",
+        "hi": "765 mm",
+        "bn": "765 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "ground_clearance",
+      "value": {
+        "en": "160 mm",
+        "hi": "160 mm",
+        "bn": "160 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "wheelbase",
+      "value": {
+        "en": "1,305 mm",
+        "hi": "1,305 mm",
+        "bn": "1,305 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "dimensions",
+      "value": {
+        "en": "1,860 mm long, 715 mm wide, 1,135 mm high",
+        "hi": "1,860 mm लंबा, 715 mm चौड़ा, 1,135 mm ऊँचा",
+        "bn": "লম্বায় 1,860 mm, চওড়ায় 715 mm, উচ্চতায় 1,135 mm"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_brake",
+      "value": {
+        "en": "190 mm disc",
+        "hi": "190 mm डिस्क",
+        "bn": "190 mm ডিস্ক"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "rear_brake",
+      "value": {
+        "en": "130 mm drum",
+        "hi": "130 mm ड्रम",
+        "bn": "130 mm ড্রাম"
+      },
+      "source": "z1"
+    },
+    {
+      "key": "abs",
+      "value": {
+        "en": "No ABS listed; combined braking and regenerative braking",
+        "hi": "ABS का ज़िक्र नहीं है; कंबाइंड ब्रेकिंग और रीजेनरेटिव ब्रेकिंग",
+        "bn": "তালিকায় ABS নেই; কম্বাইন্ড ব্রেকিং ও রিজেনারেটিভ ব্রেকিং"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_suspension",
+      "value": {
+        "en": "Telescopic fork",
+        "hi": "टेलिस्कोपिक फ़ोर्क",
+        "bn": "টেলিস্কোপিক ফর্ক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_suspension",
+      "value": {
+        "en": "Swingarm with coil spring",
+        "hi": "कॉइल स्प्रिंग वाला स्विंगआर्म",
+        "bn": "কয়েল স্প্রিং সহ সুইংআর্ম"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "front_tyre",
+      "value": {
+        "en": "90/90-12, tubeless",
+        "hi": "90/90-12, ट्यूबलेस",
+        "bn": "90/90-12, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "rear_tyre",
+      "value": {
+        "en": "100/80-12, tubeless",
+        "hi": "100/80-12, ट्यूबलेस",
+        "bn": "100/80-12, টিউবলেস"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "features",
+      "value": {
+        "en": "Colour TFT display with Bluetooth; keyless start; Eco, Ride A and Ride B modes; reverse mode; USB port; LED lights; rear brake lock",
+        "hi": "Bluetooth वाला कलर TFT डिस्प्ले; बिना चाबी लगाए स्टार्ट; Eco, Ride A और Ride B मोड; रिवर्स मोड; USB पोर्ट; LED लाइट; रियर ब्रेक लॉक",
+        "bn": "Bluetooth সহ কালার TFT ডিসপ্লে; চাবি না লাগিয়েই স্টার্ট; Eco, Ride A ও Ride B মোড; রিভার্স মোড; USB পোর্ট; LED লাইট; রিয়ার ব্রেক লক"
+      },
+      "source": "s1"
+    },
+    {
+      "key": "warranty",
+      "value": {
+        "en": "7 years or 70,000 km on ZigWheels; 7 years or 80,000 km on Autocar India. Suzuki's page gives no figure",
+        "hi": "ZigWheels पर 7 साल या 70,000 km; Autocar India पर 7 साल या 80,000 km। Suzuki के पेज पर कोई आँकड़ा नहीं है",
+        "bn": "ZigWheels-এ 7 বছর বা 70,000 km; Autocar India-তে 7 বছর বা 80,000 km। Suzuki-র পেজে কিছু লেখা নেই"
+      },
+      "source": "z1"
+    }
+  ],
+  "colours": {
+    "names": [
+      "Metallic Mat Black No. 2 / Metallic Mat Bordeaux Red",
+      "Pearl Grace White / Metallic Mat Fibroin Gray",
+      "Pearl Jade Green / Metallic Mat Fibroin Gray",
+      "Metallic Mat Blue No. 2 / Metallic Mat Fibroin Gray"
+    ],
+    "source": "z1"
+  },
+  "summary": {
+    "en": "The Suzuki e-Access is Suzuki's electric family scooter, sold in one version with a 3.07 kWh LFP battery and a belt drive. Its claimed range is 95 km and its top speed 71 km/h. It suits city families who care more about a long-lasting battery than about range or features, and who can pay more than the iQube's starting price.",
+    "hi": "Suzuki e-Access, Suzuki का फ़ैमिली इलेक्ट्रिक स्कूटर है, जो 3.07 kWh की LFP बैटरी और बेल्ट ड्राइव के साथ एक ही वेरिएंट में आता है। रेंज का दावा 95 km है और टॉप स्पीड 71 km/h। यह शहर के उन परिवारों के लिए ठीक है जिनके लिए रेंज या फ़ीचर से ज़्यादा बैटरी की लंबी उम्र मायने रखती है और जो iQube की शुरुआती कीमत से ज़्यादा खर्च कर सकते हैं।",
+    "bn": "Suzuki e-Access হল Suzuki-র ফ্যামিলি ইলেকট্রিক স্কুটার, 3.07 kWh LFP ব্যাটারি আর বেল্ট ড্রাইভ নিয়ে একটাই ভ্যারিয়েন্টে আসে। দাবি করা রেঞ্জ 95 km, টপ স্পিড 71 km/h। শহরের যেসব পরিবারের কাছে রেঞ্জ বা ফিচারের চেয়ে ব্যাটারির লম্বা আয়ু বেশি জরুরি আর যাঁরা iQube-এর শুরুর দামের চেয়ে বেশি খরচ করতে পারেন, এটা তাঁদের জন্য।"
+  },
+  "suits": {
+    "en": [
+      "City families who keep a scooter for many years",
+      "Riders with a short daily run who can charge overnight where they park"
+    ],
+    "hi": [
+      "शहर के ऐसे परिवार जो एक स्कूटर कई साल चलाते हैं",
+      "रोज़ कम दूरी चलने वाले, जो पार्किंग की जगह पर रात में चार्ज कर सकते हैं"
+    ],
+    "bn": [
+      "শহরের যেসব পরিবার একটা স্কুটার অনেক বছর চালায়",
+      "যাঁরা রোজ অল্প পথ চালান আর পার্কিংয়ের জায়গায় রাতে চার্জ দিতে পারেন"
+    ]
+  },
+  "pros": {
+    "en": [
+      "LFP battery, which Suzuki chose for its longer cycle life",
+      "Belt drive needs no lubrication, and Suzuki puts its life at about 7 years or 70,000 km",
+      "Fast charging to 80% in 1 h 12 min at a suitable charger",
+      "765 mm seat, lower than the iQube's 770 mm and the Rizta's 780 mm"
+    ],
+    "hi": [
+      "LFP बैटरी, जिसे Suzuki ने ज़्यादा चार्ज साइकल चलने की वजह से चुना है",
+      "बेल्ट ड्राइव में लुब्रिकेशन की ज़रूरत नहीं, और Suzuki इसकी उम्र करीब 7 साल या 70,000 km बताती है",
+      "फ़ास्ट चार्जर पर 80% तक 1 घंटा 12 मिनट में चार्ज",
+      "765 mm की सीट, जो iQube की 770 mm और Rizta की 780 mm सीट से नीची है"
+    ],
+    "bn": [
+      "LFP ব্যাটারি, বেশি বার চার্জ দেওয়া যায় বলে Suzuki এটা বেছেছে",
+      "বেল্ট ড্রাইভে লুব্রিকেশন লাগে না, Suzuki-র হিসেবে এটা প্রায় 7 বছর বা 70,000 km চলে",
+      "ফাস্ট চার্জারে 80% চার্জ 1 ঘণ্টা 12 মিনিটে",
+      "সিট 765 mm, iQube-এর 770 mm আর Rizta-র 780 mm-এর চেয়ে নিচু"
+    ]
+  },
+  "cons": {
+    "en": [
+      "The starting price is well above that of the iQube, Rizta and Chetak",
+      "The claimed range is 95 km, while the iQube starts at 114 km and the Rizta at 123 km",
+      "Top speed is 71 km/h, against 80 km/h for the Rizta"
+    ],
+    "hi": [
+      "शुरुआती कीमत iQube, Rizta और Chetak से काफ़ी ज़्यादा है",
+      "रेंज का दावा 95 km है, जबकि iQube की रेंज 114 km से और Rizta की 123 km से शुरू होती है",
+      "टॉप स्पीड 71 km/h है, जबकि Rizta की 80 km/h"
+    ],
+    "bn": [
+      "শুরুর দাম iQube, Rizta আর Chetak-এর চেয়ে অনেকটা বেশি",
+      "দাবি করা রেঞ্জ 95 km, অথচ iQube-এর রেঞ্জ 114 km থেকে আর Rizta-র 123 km থেকে শুরু",
+      "টপ স্পিড 71 km/h, Rizta-র 80 km/h"
+    ]
+  },
+  "faqs": [
+    {
+      "q": {
+        "en": "Is the e-Access an electric version of the Access 125?",
+        "hi": "क्या e-Access, Access 125 का इलेक्ट्रिक वर्शन है?",
+        "bn": "e-Access কি Access 125-এরই ইলেকট্রিক সংস্করণ?"
+      },
+      "a": {
+        "en": "It shares the Access name and the family-scooter idea, but it is a separate model with its own motor, battery and belt drive. The Access 125 runs on petrol and Suzuki still sells it. This page covers only the electric e-Access.",
+        "hi": "Access नाम और फ़ैमिली स्कूटर वाली सोच एक जैसी है, लेकिन यह अलग मॉडल है, जिसकी मोटर, बैटरी और बेल्ट ड्राइव अपनी है। Access 125 पेट्रोल से चलता है और Suzuki उसे अब भी बेचती है। यह पेज सिर्फ़ इलेक्ट्रिक e-Access के बारे में है।",
+        "bn": "Access নামটা আর ফ্যামিলি স্কুটারের ভাবনাটা এক, কিন্তু এটা আলাদা মডেল, মোটর, ব্যাটারি আর বেল্ট ড্রাইভ নিজস্ব। Access 125 পেট্রোলে চলে, Suzuki সেটা এখনও বিক্রি করে। এই পেজটা শুধু ইলেকট্রিক e-Access নিয়ে।"
+      }
+    },
+    {
+      "q": {
+        "en": "How long does the e-Access take to charge?",
+        "hi": "e-Access को चार्ज होने में कितना समय लगता है?",
+        "bn": "e-Access চার্জ হতে কতক্ষণ লাগে?"
+      },
+      "a": {
+        "en": "With the portable charger, Suzuki lists 4 hours 30 minutes from empty to 80% and 6 hours 20 minutes to full. A fast charger takes 1 hour 12 minutes to 80%. Autocar India reported at launch that Suzuki had fast chargers at more than 240 of its outlets. The battery is fixed, so you need a socket where you park.",
+        "hi": "Suzuki के मुताबिक पोर्टेबल चार्जर से 0 से 80% तक 4 घंटे 30 मिनट और पूरा चार्ज होने में 6 घंटे 20 मिनट लगते हैं। फ़ास्ट चार्जर से 80% तक 1 घंटा 12 मिनट लगता है। Autocar India ने लॉन्च के समय लिखा था कि Suzuki के 240 से ज़्यादा आउटलेट पर फ़ास्ट चार्जर हैं। बैटरी निकाली नहीं जा सकती, इसलिए पार्किंग की जगह पर सॉकेट चाहिए।",
+        "bn": "Suzuki-র হিসেবে পোর্টেবল চার্জারে 0 থেকে 80% হতে 4 ঘণ্টা 30 মিনিট আর পুরো চার্জ হতে 6 ঘণ্টা 20 মিনিট লাগে। ফাস্ট চার্জারে 80% হতে 1 ঘণ্টা 12 মিনিট। লঞ্চের সময় Autocar India জানিয়েছিল, Suzuki-র 240টিরও বেশি আউটলেটে ফাস্ট চার্জার আছে। ব্যাটারি খোলা যায় না, তাই যেখানে স্কুটার রাখবেন সেখানে সকেট লাগবে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Why does the e-Access use an LFP battery?",
+        "hi": "e-Access में LFP बैटरी क्यों है?",
+        "bn": "e-Access-এ LFP ব্যাটারি কেন?"
+      },
+      "a": {
+        "en": "Suzuki says an LFP battery typically lasts about four times as many charge cycles as the NMC type and is more dependable if damaged. It does not mean more range, though: the claimed figure here is 95 km, less than any iQube or Rizta claims.",
+        "hi": "Suzuki के मुताबिक LFP बैटरी आम तौर पर NMC बैटरी के मुकाबले करीब चार गुना चार्ज साइकल चलती है और नुकसान पहुँचने पर ज़्यादा भरोसेमंद रहती है। लेकिन इसका मतलब ज़्यादा रेंज नहीं है: यहाँ रेंज का दावा 95 km है, जो हर iQube और Rizta से कम है।",
+        "bn": "Suzuki বলছে, LFP ব্যাটারি সাধারণত NMC ব্যাটারির প্রায় চার গুণ চার্জ সাইকেল চলে আর ক্ষতি হলেও বেশি নির্ভরযোগ্য থাকে। তবে তার মানে বেশি রেঞ্জ নয়: এখানে দাবি করা রেঞ্জ 95 km, যা সব iQube আর Rizta-র চেয়ে কম।"
+      }
+    },
+    {
+      "q": {
+        "en": "Suzuki e-Access or TVS iQube?",
+        "hi": "Suzuki e-Access लें या TVS iQube?",
+        "bn": "Suzuki e-Access নাকি TVS iQube?"
+      },
+      "a": {
+        "en": "The iQube offers several battery sizes, a longer claimed range and a lower starting price. The e-Access has one battery, but it is the LFP type, and it adds keyless start and a belt drive. Look at the iQube for range and choice, and at the e-Access if battery life over many years matters more to you.",
+        "hi": "iQube में कई बैटरी साइज़, ज़्यादा रेंज का दावा और कम शुरुआती कीमत है। e-Access में बैटरी एक ही है, लेकिन वह LFP है, और साथ में बिना चाबी लगाए स्टार्ट और बेल्ट ड्राइव मिलती है। रेंज और विकल्प चाहिए तो iQube देखें, और कई साल तक बैटरी की उम्र ज़्यादा मायने रखती है तो e-Access।",
+        "bn": "iQube-এ কয়েক রকম ব্যাটারি, দাবি করা রেঞ্জ বেশি আর শুরুর দাম কম। e-Access-এ ব্যাটারি একটাই, তবে সেটা LFP, সঙ্গে আছে চাবি না লাগিয়ে স্টার্ট আর বেল্ট ড্রাইভ। রেঞ্জ আর বাছাইয়ের সুযোগ চাইলে iQube দেখুন, অনেক বছর ধরে ব্যাটারির আয়ু বেশি জরুরি হলে e-Access।"
+      }
+    }
+  ],
+  "rivals": [
+    "tvs-iqube",
+    "ather-rizta",
+    "bajaj-chetak"
+  ],
+  "owner_note": "Delhi price read live on Suzuki's page by choosing Delhi: 1,75,200, the same as ZigWheels, and the brand row now cites Suzuki's page too. Autocar India's Delhi page still says 1,88,490, though its own story of 3 December 2026 reports a 14,000 cut to a rounded 1.78 lakh; it looks out of date, so the second figure was removed on 2 January 2027. Suzuki gives the range as 95 km under AIS 040; ZigWheels and Autocar India call it IDC; the page gives Suzuki's wording first. Warranty: Suzuki's page is silent; ZigWheels 7 years or 70,000 km, Autocar India 7 years or 80,000 km (extended cover offered free at launch). Disc and drum sizes are ZigWheels'. Suzuki calls the under-seat space generous and ZigWheels calls it small; no litre figure was found, so the page does not judge it."
+}

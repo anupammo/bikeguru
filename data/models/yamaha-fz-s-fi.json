@@ -324,39 +324,39 @@
   },
   "pros": {
     "en": [
-      "Weighs 137 kg, against 139 kg for the Honda Unicorn and 148 kg for the Suzuki Gixxer SF",
+      "Weighs 137 kg, against 139 kg for the Honda Unicorn and 149 kg for the Hero Xtreme 160R 4V",
       "Traction control is standard; on the Bajaj Pulsar N160 only some versions have it",
       "220 mm rear disc, where the Honda Unicorn has a drum",
-      "13 litre tank, one litre more than the Gixxer SF and the TVS Apache RTR 160 4V"
+      "13 litre tank, one litre more than the Xtreme 160R 4V and the TVS Apache RTR 160 4V"
     ],
     "hi": [
-      "वज़न 137 kg, जबकि Honda Unicorn का 139 kg और Suzuki Gixxer SF का 148 kg है",
+      "वज़न 137 kg, जबकि Honda Unicorn का 139 kg और Hero Xtreme 160R 4V का 149 kg है",
       "ट्रैक्शन कंट्रोल स्टैंडर्ड मिलता है; Bajaj Pulsar N160 में यह सिर्फ़ कुछ वेरिएंट में है",
       "पीछे 220 mm की डिस्क है, जबकि Honda Unicorn में ड्रम है",
-      "13 लीटर का टैंक, यानी Gixxer SF और TVS Apache RTR 160 4V से एक लीटर ज़्यादा"
+      "13 लीटर का टैंक, यानी Xtreme 160R 4V और TVS Apache RTR 160 4V से एक लीटर ज़्यादा"
     ],
     "bn": [
-      "ওজন 137 kg, Honda Unicorn-এর 139 kg আর Suzuki Gixxer SF-এর 148 kg",
+      "ওজন 137 kg, Honda Unicorn-এর 139 kg আর Hero Xtreme 160R 4V-র 149 kg",
       "ট্র্যাকশন কন্ট্রোল স্ট্যান্ডার্ড হিসেবে আছে; Bajaj Pulsar N160-র শুধু কিছু ভ্যারিয়েন্টে আছে",
       "পিছনে 220 mm ডিস্ক, Honda Unicorn-এ সেখানে ড্রাম",
-      "13 লিটারের ট্যাঙ্ক, Gixxer SF আর TVS Apache RTR 160 4V-র চেয়ে এক লিটার বেশি"
+      "13 লিটারের ট্যাঙ্ক, Xtreme 160R 4V আর TVS Apache RTR 160 4V-র চেয়ে এক লিটার বেশি"
     ]
   },
   "cons": {
     "en": [
       "12.4 PS is less than the Honda Unicorn's 13.2 PS and the 16 PS of the lowest-priced Pulsar N160",
       "Only single-channel ABS, while the Pulsar N160 and Apache RTR 160 4V also come with dual-channel",
-      "No navigation on the meter, which the Suzuki Gixxer SF has, and no kick starter, which the Honda Unicorn has"
+      "No navigation on the meter, and no kick starter, which the Honda Unicorn has"
     ],
     "hi": [
       "12.4 PS की पावर Honda Unicorn के 13.2 PS और सबसे कम कीमत वाली Pulsar N160 के 16 PS से कम है",
       "ABS सिर्फ़ सिंगल-चैनल है, जबकि Pulsar N160 और Apache RTR 160 4V डुअल-चैनल में भी आती हैं",
-      "मीटर पर नेविगेशन नहीं है, जो Suzuki Gixxer SF में है, और किक स्टार्ट नहीं है, जो Honda Unicorn में है"
+      "मीटर पर नेविगेशन नहीं है, और किक स्टार्ट भी नहीं है, जो Honda Unicorn में है"
     ],
     "bn": [
       "পাওয়ার 12.4 PS, Honda Unicorn-এর 13.2 PS আর সবচেয়ে কম দামের Pulsar N160-র 16 PS-এর চেয়ে কম",
       "শুধু সিঙ্গল-চ্যানেল ABS, Pulsar N160 আর Apache RTR 160 4V ডুয়াল-চ্যানেলেও পাওয়া যায়",
-      "মিটারে নেভিগেশন নেই, যা Suzuki Gixxer SF-এ আছে, আর কিক স্টার্ট নেই, যা Honda Unicorn-এ আছে"
+      "মিটারে নেভিগেশন নেই, আর কিক স্টার্টও নেই, যা Honda Unicorn-এ আছে"
     ]
   },
   "faqs": [
@@ -413,7 +413,7 @@
     "bajaj-pulsar-n160",
     "tvs-rtr",
     "honda-unicorn",
-    "suzuki-gixxer-sf-150"
+    "hero-xtreme-160r-4v"
   ],
   "owner_note": "New page. Yamaha gives the FZ-S Fi and the FZ-S Fi Hybrid separate menu entries, pages and price boxes, so the Hybrid is in a FAQ and the page has one version. Autocar India calls it Standard, ZigWheels STD. Delhi price read in a browser from Yamaha's price box on 2 January 2027: 1,34,200, the same for all five colours; agrees with the brand row. The Hybrid shows 1,44,640, also as in its row. ZigWheels: 1,32,150 and 1,42,470, which equal a second, older price field behind Yamaha's own price box. Autocar India: 1,29,880 for the Standard. All under 5 percent, so no second figure. Mileage: 60 as ARAI on ZigWheels for both the STD and the Hybrid; its answers give it once for the FZ-S Fi and once for the Hybrid. ZigWheels gives 46 for the older FZS-FI V4, a discontinued version with the same engine size. Autocar India gives no ARAI figure, only averages of about 47.5 in the city and 49.9 on the highway, not used. Yamaha's weight is 137 kg, Autocar India says 135. ZigWheels credits Bluetooth to the Hybrid only; Yamaha's page lists it for the FZ-S Fi too and is followed. Autocar India wrote that Matte Black was dropped; Yamaha's page still shows it. Warranty and top speed are from ZigWheels."
 }

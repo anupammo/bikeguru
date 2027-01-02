@@ -157,19 +157,12 @@
       "url": "https://www.zigwheels.com/bajaj-bikes/chetak/",
       "official": false,
       "seen": "2027-01-01"
-    },
-    {
-      "id": "a1",
-      "title": "Autocar India: Bajaj Chetak price in Delhi",
-      "url": "https://www.autocarindia.com/bikes/bajaj/chetak/price-in-delhi",
-      "official": false,
-      "seen": "2027-01-01"
     }
   ],
   "intro": {
-    "en": "Bajaj Auto sells motorcycles in India under the Pulsar, Dominar, Avenger, Platina, CT and Freedom names, and electric scooters under the Chetak name. The Chetak prices here come from ZigWheels; Autocar India shows lower ones, so check with a dealer. The petrol range runs from 100 cc commuters to the 349 cc Dominar 400 and Pulsar NS400Z, and includes the Freedom 125, which runs on both CNG and petrol. Bajaj also builds the Triumph Speed 400 in India for Triumph.",
-    "hi": "Bajaj Auto भारत में Pulsar, Dominar, Avenger, Platina, CT और Freedom नाम से बाइक बेचती है, और Chetak नाम से इलेक्ट्रिक स्कूटर। यहाँ Chetak की कीमतें ZigWheels से ली गई हैं। Autocar India पर ये कीमतें कम हैं, इसलिए डीलर से पूछ लें। इसकी पेट्रोल रेंज 100 cc की कम्यूटर बाइकों से लेकर 349 cc की Dominar 400 और Pulsar NS400Z तक है, और इसमें CNG और पेट्रोल दोनों से चलने वाली Freedom 125 भी शामिल है। Bajaj भारत में Triumph के लिए Triumph Speed 400 भी बनाती है।",
-    "bn": "Bajaj Auto ভারতে Pulsar, Dominar, Avenger, Platina, CT আর Freedom নামে মোটরসাইকেল বিক্রি করে, আর Chetak নামে ইলেকট্রিক স্কুটার। এখানে Chetak-এর দামগুলো ZigWheels থেকে নেওয়া। Autocar India-তে দাম আরও কম দেখাচ্ছে, তাই ডিলারের কাছে জেনে নিন। পেট্রোল রেঞ্জ 100 cc কমিউটার থেকে 349 cc-র Dominar 400 ও Pulsar NS400Z পর্যন্ত, আর এর মধ্যে CNG ও পেট্রোল দুটোতেই চলা Freedom 125-ও আছে। Bajaj ভারতে Triumph-এর জন্য Triumph Speed 400-ও তৈরি করে।"
+    "en": "Bajaj Auto sells motorcycles in India under the Pulsar, Dominar, Avenger, Platina, CT and Freedom names, and electric scooters under the Chetak name. The Chetak prices here come from ZigWheels, not from Bajaj, so check with a dealer. The petrol range runs from 100 cc commuters to the 349 cc Dominar 400 and Pulsar NS400Z, and includes the Freedom 125, which runs on both CNG and petrol. Bajaj also builds the Triumph Speed 400 in India for Triumph.",
+    "hi": "Bajaj Auto भारत में Pulsar, Dominar, Avenger, Platina, CT और Freedom नाम से बाइक बेचती है, और Chetak नाम से इलेक्ट्रिक स्कूटर। यहाँ Chetak की कीमतें Bajaj से नहीं, ZigWheels से ली गई हैं, इसलिए डीलर से पूछ लें। इसकी पेट्रोल रेंज 100 cc की कम्यूटर बाइकों से लेकर 349 cc की Dominar 400 और Pulsar NS400Z तक है, और इसमें CNG और पेट्रोल दोनों से चलने वाली Freedom 125 भी शामिल है। Bajaj भारत में Triumph के लिए Triumph Speed 400 भी बनाती है।",
+    "bn": "Bajaj Auto ভারতে Pulsar, Dominar, Avenger, Platina, CT আর Freedom নামে মোটরসাইকেল বিক্রি করে, আর Chetak নামে ইলেকট্রিক স্কুটার। এখানে Chetak-এর দামগুলো Bajaj-এর নয়, ZigWheels থেকে নেওয়া, তাই ডিলারের কাছে জেনে নিন। পেট্রোল রেঞ্জ 100 cc কমিউটার থেকে 349 cc-র Dominar 400 ও Pulsar NS400Z পর্যন্ত, আর এর মধ্যে CNG ও পেট্রোল দুটোতেই চলা Freedom 125-ও আছে। Bajaj ভারতে Triumph-এর জন্য Triumph Speed 400-ও তৈরি করে।"
   },
   "range": [
     {
@@ -200,7 +193,7 @@
       "price_from": 76794,
       "city": "Delhi",
       "source": "s6",
-      "model": null
+      "model": "bajaj-platina-110"
     },
     {
       "name": "Pulsar 125",
@@ -230,7 +223,7 @@
       "price_from": 116295,
       "city": "Delhi",
       "source": "s10",
-      "model": null
+      "model": "bajaj-pulsar-150"
     },
     {
       "name": "Freedom 125 NG04 Disc LED (CNG and petrol)",
@@ -361,10 +354,7 @@
       "city": "Delhi",
       "source": "n2",
       "model": "bajaj-chetak",
-      "also": {
-        "price": 96399,
-        "source": "a1"
-      }
+      "also": null
     },
     {
       "name": "Chetak C3001",
@@ -375,10 +365,7 @@
       "city": "Delhi",
       "source": "n3",
       "model": "bajaj-chetak",
-      "also": {
-        "price": 99500,
-        "source": "a1"
-      }
+      "also": null
     },
     {
       "name": "Chetak C3503",
@@ -389,10 +376,7 @@
       "city": "Delhi",
       "source": "n3",
       "model": "bajaj-chetak",
-      "also": {
-        "price": 109500,
-        "source": "a1"
-      }
+      "also": null
     },
     {
       "name": "Chetak C3502",
@@ -403,10 +387,7 @@
       "city": "Delhi",
       "source": "n3",
       "model": "bajaj-chetak",
-      "also": {
-        "price": 122500,
-        "source": "a1"
-      }
+      "also": null
     },
     {
       "name": "Chetak C3501",
@@ -417,10 +398,7 @@
       "city": "Delhi",
       "source": "n3",
       "model": "bajaj-chetak",
-      "also": {
-        "price": 134500,
-        "source": "a1"
-      }
+      "also": null
     }
   ],
   "faqs": [
@@ -461,5 +439,5 @@
       }
     }
   ],
-  "owner_note": "Old grid had stale prices, wrong engine sizes and wrong images, and listed bikes no longer in Bajaj's menu (N150, N250 2-valve, F250). The new list follows the motorcycle menu on bajajauto.com. Checker: every price was read again on the rendered Bajaj product page (Delhi), and each row now cites its own page. Two starting prices were wrong because the price feed still holds variants the product page no longer shows: Pulsar NS200 (1,38,302 changed to 1,60,374, which ZigWheels matches) and Freedom 125 (1,04,058 changed to 1,19,776; Bajaj's page sells only the NG04 Disc LED, though ZigWheels still lists a drum version at the lower price). Pulsar 180 and Pulsar N125 are in the feed but not in the menu, so they are left out. Chetak electric scooters have their own site and were not checked. Dominar 250 is now cheaper than the Dominar 400. Added 1 January 2027: Chetak's own site could not be opened, so all five Chetak rows are ZigWheels Delhi prices marked January 2027, not official. CONFLICT over 3 percent: Autocar India (28 December 2026) has 96,399 for the C2501, 99,500 for the C3001, 1,09,500 for the C3503, 1,22,500 for the C3502 and 1,34,500 for the C3501. No report explaining the gap was found. Ask a dealer. Pulsar N160 S is the S column on Bajaj's own N160 page (Delhi): a different 4-valve engine from the N160 row; the SS costs 1,43,765. Pulsar 180 and Pulsar N125 left out: ZigWheels marks both as discontinued and they are not in Bajaj's menu. The Triumph Speed 400 row has since moved to the Triumph page."
+  "owner_note": "Old grid had stale prices, wrong engine sizes and wrong images, and listed bikes no longer in Bajaj's menu (N150, N250 2-valve, F250). The new list follows the motorcycle menu on bajajauto.com. Checker: every price was read again on the rendered Bajaj product page (Delhi), and each row now cites its own page. Two starting prices were wrong because the price feed still holds variants the product page no longer shows: Pulsar NS200 (1,38,302 changed to 1,60,374, which ZigWheels matches) and Freedom 125 (1,04,058 changed to 1,19,776; Bajaj's page sells only the NG04 Disc LED, though ZigWheels still lists a drum version at the lower price). Pulsar 180 and Pulsar N125 are in the feed but not in the menu, so they are left out. Chetak electric scooters have their own site and were not checked. Dominar 250 is now cheaper than the Dominar 400. Added 1 January 2027: Chetak's own site could not be opened, so all five Chetak rows are ZigWheels Delhi prices marked January 2027, not official. Autocar India's table (28 December 2026) has 96,399 for the C2501, 99,500 for the C3001, 1,09,500 for the C3503, 1,22,500 for the C3502 and 1,34,500 for the C3501. These were shown as second figures until 2 January 2027 and then removed, because its own later articles show the table is old. Confirm the five prices with a dealer. Pulsar N160 S is the S column on Bajaj's own N160 page (Delhi): a different 4-valve engine from the N160 row; the SS costs 1,43,765. Pulsar 180 and Pulsar N125 left out: ZigWheels marks both as discontinued and they are not in Bajaj's menu. The Triumph Speed 400 row has since moved to the Triumph page."
 }
