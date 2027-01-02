@@ -84,8 +84,13 @@ def dims(p):
 PHOTO = {p.stem: dims(p) for p in sorted((ROOT / 'static/assets/img').glob('*.webp'))}
 def img(k, alt, lazy=True):
     w, h = PHOTO[k]; w, h = (round(w * 330 / h), 330) if not lazy and h > 330 else (w, h); return f'<img src="{A[f"/assets/img/{k}.webp"]}" width="{w}" height="{h}" alt="{e(alt)}" ' + ('loading="lazy" decoding="async">' if lazy else 'fetchpriority="high">')
+CREDIT = json.loads((ROOT / 'data/photos.json').read_text(encoding='utf-8'))   # freely licensed photos: who took them and under which licence
+def credit(t, k):
+    c = CREDIT.get(k)
+    return f'<a href="{e(c["page"])}" rel="noopener nofollow">{e(c["by"])}</a>, ' + (f'<a href="{e(c["licence_url"])}" rel="noopener nofollow license">{e(c["licence"])}</a>' if c.get('licence_url') else e(c['licence'])) if c else ''
+def pnote(t, k): return t('photo_note') + (f' <span class="credit">{t("photo_by")} {credit(t, k)}. {t("photo_edit")}</span>' if k in CREDIT else '')
 def pic(k, seg, ev, alt, lazy=True): return img(k, alt, lazy) if k in PHOTO else art(seg, ev)
-def figure(t, k, seg, ev, alt): return f'<div class="deco"><figure class="art{" photo" if k in PHOTO else ""}">{pic(k, seg, ev, alt, False)}<figcaption>{t("photo_note") if k in PHOTO else t("art_note")}</figcaption></figure></div>'
+def figure(t, k, seg, ev, alt): return f'<div class="deco"><figure class="art{" photo" if k in PHOTO else ""}">{pic(k, seg, ev, alt, False)}<figcaption>{pnote(t, k) if k in PHOTO else t("art_note")}</figcaption></figure></div>'
 
 # ---------- assets ----------
 def assets():
@@ -121,7 +126,7 @@ def page(t, slug, title, desc, body, kind='page', crumbs=(), extra_ld=(), og=Non
     alt = {l: BASE + L(l).url(slug) for l in langs}
     full = f'{title} | {NAME}' if NAME not in title and len(f'{title} | {NAME}') <= 60 else title
     og = og or {}
-    spec = {'title': og.get('title', title), 'support': og.get('support', desc.split('. ')[0]), 'eyebrow': og.get('eyebrow', ''), 'art': og.get('art', 'roadster'), 'ev': og.get('ev', False), 'lang': lang, 'url': BASE.split('//')[1], **({'photo': og['photo']} if og.get('photo') in PHOTO else {}), **({'pair': og['pair']} if og.get('pair') else {})}
+    spec = {'title': og.get('title', title), 'support': og.get('support', desc.split('. ')[0]), 'eyebrow': og.get('eyebrow', ''), 'art': og.get('art', 'roadster'), 'ev': og.get('ev', False), 'lang': lang, 'url': BASE.split('//')[1], **({'photo': og['photo'], 'v': A[f"/assets/img/{og['photo']}.webp"][-15:]} if og.get('photo') in PHOTO else {}), **({'pair': og['pair'], 'v': ''.join(A[f'/assets/img/{k}.webp'][-15:] for k in og['pair'] if k in PHOTO)} if og.get('pair') else {})}
     oname = f'{lang}-{slug or "home"}'
     if index: OG.append({'name': oname, 'spec': spec})
     ogurl = f'{BASE}/og/{oname if index else lang + "-home"}.jpg' + (f'?v={h8(json.dumps(spec, sort_keys=True))}' if index else '')
@@ -144,7 +149,7 @@ def page(t, slug, title, desc, body, kind='page', crumbs=(), extra_ld=(), og=Non
     hre = ''.join(f'<link rel="alternate" hreflang="{l}" href="{u}">\n' for l, u in alt.items()) + f'<link rel="alternate" hreflang="x-default" href="{alt["en"]}">\n' if len(langs) > 1 and index else ''
     robots = 'index,follow,max-image-preview:large' if index and SITE['indexable'] else 'noindex,follow'
     ads = f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={SITE["adsense_client"]}" crossorigin="anonymous"></script>\n' if SITE['ads'] and index else ''
-    foot_l = [('about-us', 'about'), ('contact-us', 'contact'), ('faq-page', 'faq')]
+    foot_l = [('about-us', 'about'), ('contact-us', 'contact'), ('faq-page', 'faq')] + ([('photo-credits', 'credits')] if CREDIT else [])
     tjs = f'\n<script src="{A["/assets/js/tools.js"]}" defer></script>' if kind in ('tool', 'compare') else ''
     doc = f'''<!doctype html>
 <html lang="{lang}" data-kind="{kind}">
@@ -419,7 +424,7 @@ def versus(t, slug):
     ct = lambda m: f' ({e(t.city(m["city"]))})' if ma['city'] != mb['city'] else ''
     th = lambda s, n: f'<th scope="col"><a href="{t.url(s)}">{e(n)}</a></th>'
     pic2 = lambda s, n: f'<figure class="art{" photo" if s in PHOTO else ""}">{pic(s, MODELS[s]["segment"], ma["fuel"] == "electric", MODELS[s]["name"], False)}<figcaption>{e(n)}</figcaption></figure>'
-    o = f'<section class="hero wrap"><div><h1>{e(t("v_h1", a=na, b=nb))}</h1><p class="lead">{e(t.t(x["lead"]))}</p><p class="src" data-share>{e(na)}: {t("from", p=inr(pa))}{ct(ma)} · {e(nb)}: {t("from", p=inr(pb))}{ct(mb)} · {t("checked", d=t.date(chk))}</p></div></section><section class="wrap"><div class="duo">{pic2(a, na)}{pic2(b, nb)}</div><p class="src">{t("photo_note") if a in PHOTO and b in PHOTO else t("art_note") if a not in PHOTO and b not in PHOTO else t("photo_note") + " " + t("duo_note")}</p></section>'
+    o = f'<section class="hero wrap"><div><h1>{e(t("v_h1", a=na, b=nb))}</h1><p class="lead">{e(t.t(x["lead"]))}</p><p class="src" data-share>{e(na)}: {t("from", p=inr(pa))}{ct(ma)} · {e(nb)}: {t("from", p=inr(pb))}{ct(mb)} · {t("checked", d=t.date(chk))}</p></div></section><section class="wrap"><div class="duo">{pic2(a, na)}{pic2(b, nb)}</div><p class="src">{t("photo_note") if a in PHOTO and b in PHOTO else t("art_note") if a not in PHOTO and b not in PHOTO else t("photo_note") + " " + t("duo_note")}{"".join(f" {e(n)}: {credit(t, s)}." for s, n in ((a, na), (b, nb)) if s in CREDIT)}</p></section>'
     o += sec(t('v_suits'), '<div class="grid two">' + ''.join(f'<div class="card"><h3 class="h" style="font-size:1.1rem">{e(t("v_pick", a=n))}</h3>{bullets(t, x[k], "good")}<div class="btns"><a class="btn alt" href="{t.url(s)}">{e(t("v_full", a=n))}</a></div></div>' for s, n, k in ((a, na, 'pa'), (b, nb, 'pb'))) + f'</div><p class="note">{e(t.t(x["note"]))}</p>', 'suits')
     o += sec(t('v_table'), f'<div class="tbl"><table class="cmp vs"><thead><tr><td></td>{th(a, na)}{th(b, nb)}</tr></thead><tbody>' + ''.join(f'<tr{"" if u == v else " class=diff"}><th scope="row">{l}</th><td>{e(u)}</td><td>{e(v)}</td></tr>' for l, u, v in R) + f'</tbody></table></div><p class="src">{t("v_note")}</p>', 'specs')
     vt = lambda s, n: f'<div class="tbl"><table><caption>{e(n)} · {t("exshow", c=t.city(MODELS[s]["city"]))}</caption><tbody>' + ''.join(f'<tr><th scope="row">{e(v["name"])}</th><td class="num">{inr(v["price"]) if v.get("price") else t("tbc")}{second(MODELS[s], v)}</td></tr>' for v in MODELS[s]['variants']) + '</tbody></table></div>'
@@ -559,9 +564,13 @@ def faqp(t):
 def legalp(s):
     t = L('en'); n, desc, parts = legal(SITE['ads'])[s]
     page(t, s, n, desc, f'<section class="hero wrap"><div><h1>{n}</h1><p class="src">Last updated {t.date(SITE["updated"])}</p></div></section><section class="wrap"><div class="prose">{prose(t, parts)}</div></section>', 'page', [(n, t.url(s))], langs=('en',), og={'support': desc}, share=False)
+def creditsp(t):
+    nm = lambda k: MODELS[k]['name'] if k in MODELS else BRANDS[k]['name']
+    rows = ''.join(f'<li><a href="{t.url(k)}">{e(nm(k))}</a>: {e(c["title"])}. {t("photo_by")} {credit(t, k)}</li>' for k, c in sorted(CREDIT.items(), key=lambda x: nm(x[0])))
+    page(t, 'photo-credits', t('credits_h1'), t('credits_desc'), f'<section class="hero wrap"><div><h1>{t("credits_h1")}</h1><p class="lead">{t("credits_lead")}</p></div></section><section class="wrap"><ul class="list credits">{rows}</ul></section>', 'page', [(t('credits'), t.url('photo-credits'))], og={'support': t('credits_desc')}, share=False)
 def sitemapp(t):
     g = lambda h, it: f'<section class="sec wrap"><h2>{h}</h2><div class="card"><ul class="list" style="columns:16rem">' + ''.join(f'<li><a href="{t.url(s)}" style="display:inline-flex;align-items:center;min-height:44px">{e(n)}</a></li>' for s, n in it) + '</ul></div></section>'
-    o = f'<section class="hero wrap"><h1>{t("sitemap")}</h1></section>' + g(t('brands'), [(b, BRANDS[b]['name']) for b in BR]) + g(t('cats'), [(s, t.t(x['name'])) for s, x in CATS.items()] + [('electric-scooters', t('ev_h1'))]) + g(t('model'), [(s, MODELS[s]['name']) for s in sorted(MODELS, key=lambda s: MODELS[s]['name'])]) + g(t('tools'), [(s, t.t(x['name'])) for s, x in TOOLS.items()] + [('compare-bikes', t.t(COMPARE['name']))] + [(s, t('l_h1', **l_kw(t, v))) for s, v in BANDS] + [(s, t.t(x['short'])) for s, x in LISTS.items()]) + g(t('h_popular'), [(s, f"{x['na']} vs {x['nb']}") for s, x in PAIRS.items()]) + g(t('f_legal'), [('about-us', t('about')), ('contact-us', t('contact')), ('faq-page', t('faq'))])
+    o = f'<section class="hero wrap"><h1>{t("sitemap")}</h1></section>' + g(t('brands'), [(b, BRANDS[b]['name']) for b in BR]) + g(t('cats'), [(s, t.t(x['name'])) for s, x in CATS.items()] + [('electric-scooters', t('ev_h1'))]) + g(t('model'), [(s, MODELS[s]['name']) for s in sorted(MODELS, key=lambda s: MODELS[s]['name'])]) + g(t('tools'), [(s, t.t(x['name'])) for s, x in TOOLS.items()] + [('compare-bikes', t.t(COMPARE['name']))] + [(s, t('l_h1', **l_kw(t, v))) for s, v in BANDS] + [(s, t.t(x['short'])) for s, x in LISTS.items()]) + g(t('h_popular'), [(s, f"{x['na']} vs {x['nb']}") for s, x in PAIRS.items()]) + g(t('f_legal'), [('about-us', t('about')), ('contact-us', t('contact')), ('faq-page', t('faq'))] + ([('photo-credits', t('credits'))] if CREDIT else []))
     page(t, 'sitemap', t.t(TITLES['sitemap']), t.t(SITEMAP_DESC), o, 'page', [(t('sitemap'), t.url('sitemap'))], og={'title': t('sitemap'), 'support': t.t(SITEMAP_DESC)}, share=False)
 def small(slug, h1, p):
     t = L('en'); tri = ''.join(f'<p lang="{l}">{S[p][i] if p in S else OFF[i]}</p>' for i, l in enumerate(LANGS) if l != 'en')
@@ -603,6 +612,7 @@ def main():
         for s in PAIRS: versus(t, s)
         for s in TOOLS: tool(t, s)
         hub(t); compare(t); info(t, 'about-us'); info(t, 'contact-us'); faqp(t); sitemapp(t)
+        if CREDIT: creditsp(t)
     for s in ('privacy-policy', 'terms-and-conditions'): legalp(s)
     small('404', 'nf_h1', 'nf_p'); small('offline', '-', '-')
     si = {}
